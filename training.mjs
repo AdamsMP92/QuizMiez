@@ -1,0 +1,49 @@
+const nounWithArticle = /^(der|die|das)\s+(\S.*)$/i;
+
+export function poolFor(entries, { mode, topic, wordType }) {
+  return entries.filter((entry) => {
+    if (topic !== "Alle" && entry.topic !== topic) return false;
+    if (mode === "article") {
+      return entry.wordType === "Nomen" && nounWithArticle.test(entry.german);
+    }
+    return wordType === "Alle" || entry.wordType === wordType;
+  });
+}
+
+export function questionFor(entry, { mode, direction }) {
+  if (mode === "article") {
+    const [, article, noun] = entry.german.match(nounWithArticle);
+    return { entry, prompt: noun, expected: article.toLowerCase() };
+  }
+  if (direction === "de-en") {
+    return { entry, prompt: entry.german, expected: entry.english };
+  }
+  return { entry, prompt: entry.english, expected: entry.german };
+}
+
+export function makeQuestions(pool, settings) {
+  const shuffled = [...pool];
+  for (let i = shuffled.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+  }
+  return shuffled.slice(0, settings.count).map((entry) => questionFor(entry, settings));
+}
+
+function normalize(text) {
+  return text.normalize("NFC").trim().toLowerCase().replace(/\s+/g, " ");
+}
+
+export function checkAnswer({ entry, expected }, given) {
+  const answer = normalize(given);
+  const solution = normalize(expected);
+  if (answer === solution) return "correct";
+
+  if (entry.wordType === "Nomen" && expected === entry.german) {
+    const noun = solution.match(nounWithArticle)?.[2];
+    if (noun && (answer === noun || answer.match(nounWithArticle)?.[2] === noun)) {
+      return "article";
+    }
+  }
+  return "wrong";
+}
