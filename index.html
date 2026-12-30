@@ -19,6 +19,9 @@
       <symbol id="house" viewBox="0 0 24 24"><path d="M3 10 12 3l9 7v10H3zM10 20v-6h4v6"/></symbol>
       <symbol id="leaf" viewBox="0 0 24 24"><path d="M4 20 15 9M6 18C-4 3 16 6 20 2c1 9-1 22-14 16Z"/></symbol>
       <symbol id="city" viewBox="0 0 24 24"><path d="M2 21h20M4 20V4h10v16m0-10h6v10M8 8h2m-2 4h2m-2 4h2"/></symbol>
+      <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+      <symbol id="waves" viewBox="0 0 24 24"><path d="M2 6q2.5-3 5 0t5 0 5 0 5 0M2 12q2.5-3 5 0t5 0 5 0 5 0M2 18q2.5-3 5 0t5 0 5 0 5 0"/></symbol>
+      <symbol id="person" viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"/><path d="M4 21a8 7 0 0 1 16 0"/></symbol>
     </svg>
 
     <header class="topbar">
@@ -42,6 +45,10 @@
         <button type="button" value="article" aria-pressed="false" disabled>
           <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18 9 5l6 13M5 14h8m3-2 2 2 4-5"/></svg>
           Artikelquiz
+        </button>
+        <button type="button" value="germany" aria-pressed="false" disabled>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 5 6-2 6 2 6-2v16l-6 2-6-2-6 2ZM9 3v16m6-14v16"/></svg>
+          Deutschlandquiz
         </button>
       </nav>
       <button id="configure" class="outline" type="button" aria-label="Runde anpassen" aria-haspopup="dialog" disabled>
@@ -132,6 +139,12 @@
                 <button type="button" value="die" aria-keyshortcuts="2"><kbd aria-hidden="true">2</kbd>die</button>
                 <button type="button" value="das" aria-keyshortcuts="3"><kbd aria-hidden="true">3</kbd>das</button>
               </div>
+              <div id="quizChoices" role="group" aria-labelledby="word" hidden>
+                <button type="button" aria-keyshortcuts="1"><kbd aria-hidden="true">1</kbd><span></span></button>
+                <button type="button" aria-keyshortcuts="2"><kbd aria-hidden="true">2</kbd><span></span></button>
+                <button type="button" aria-keyshortcuts="3"><kbd aria-hidden="true">3</kbd><span></span></button>
+                <button type="button" aria-keyshortcuts="4"><kbd aria-hidden="true">4</kbd><span></span></button>
+              </div>
               <p id="feedback" role="status"></p>
               <button id="next" type="button" class="primary" hidden>
                 <span>Weiter</span> <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
@@ -168,7 +181,8 @@
 
     <footer>
       <span id="inventory"></span>
-      <span>Lernmaterial ohne Gewähr für Vollständigkeit und Richtigkeit der Übersetzungen.</span>
+      <span id="translationNote">Lernmaterial ohne Gewähr für Vollständigkeit und Richtigkeit der Übersetzungen.</span>
+      <span id="quizNote" hidden>Über „Runde anpassen“ kannst du eine Kategorie auswählen.</span>
     </footer>
 
     <dialog id="settings" aria-labelledby="settingsHeading">
@@ -180,7 +194,7 @@
           </button>
         </div>
         <div class="fields">
-          <label>Thema<select id="topicSelect"></select></label>
+          <label><span id="topicLabel">Thema</span><select id="topicSelect"></select></label>
           <label>Wortart<select id="wordTypeSelect"></select></label>
           <label>Richtung
             <select id="directionSelect">
@@ -188,7 +202,7 @@
               <option value="de-en">Deutsch → Englisch</option>
             </select>
           </label>
-          <label>Wörter pro Runde<input type="number" id="countInput" min="1" value="10" inputmode="numeric" required /></label>
+          <label><span id="countLabel">Wörter pro Runde</span><input type="number" id="countInput" min="1" value="10" inputmode="numeric" required /></label>
         </div>
         <p id="available" role="status"></p>
         <div class="actions">
