@@ -280,6 +280,286 @@
       "distractors": ["Erzgebirge", "Harz", "Bayerischer Wald"],
       "explanation": "Auf der tschechischen Seite des Riesengebirges markiert ein Steinkreis den Beginn der Elbe.",
       "source": "https://www.elberadweg.de/Poi/elbquelle-pramen-labe-riesengebirge/"
+    },
+    {
+      "question": "Welcher Kanal kreuzt in Minden die Weser?",
+      "answer": "Mittellandkanal",
+      "distractors": ["Dortmund-Ems-Kanal", "Nord-Ostsee-Kanal", "Rhein-Herne-Kanal"],
+      "explanation": "Eine Schleuse hilft den Schiffen, den Höhenunterschied von rund 13 Metern zwischen Fluss und Kanal zu überwinden.",
+      "source": "https://weser-radweg.de/index.php?ORTSAUSWAHL=31&id=hotels_und_staedte"
+    },
+    {
+      "question": "Wie heißt der Durchbruch der Weser zwischen dem Wiehengebirge und dem Wesergebirge?",
+      "answer": "Porta Westfalica",
+      "distractors": ["Binger Loch", "Donaudurchbruch", "Westfälische Bucht"],
+      "explanation": "Hier verlässt die Weser das Bergland. Im Norddeutschen Tiefland beginnt der Abschnitt, den man Mittelweser nennt.",
+      "source": "https://www.weser-radweg.de/index.php?id=hydrologie"
+    },
+    {
+      "question": "Wie fährt ein neues Kreuzfahrtschiff der Meyer Werft meist die Ems hinunter?",
+      "answer": "Mit dem Heck voraus",
+      "distractors": ["Mit dem Bug voraus", "Auf einem Schwimmponton", "In zwei getrennten Hälften"],
+      "explanation": "Die Rückwärtsfahrt erleichtert es, die großen Schiffe auf der engen Ems zu steuern.",
+      "source": "https://besucherzentrum-meyerwerft.de/faq/"
+    },
+    {
+      "question": "Welche Gefahr soll das Sperrwerk bei Gandersum an der Ems abwehren?",
+      "answer": "Sturmfluten",
+      "distractors": ["Ölunfälle", "Uferabbrüche durch Wellenschlag", "Das Zufrieren der Fahrrinne"],
+      "explanation": "Bei einer schweren Sturmflut schließen sich die Tore des Sperrwerks. Außerdem kann man hier die Ems für große Schiffe aufstauen.",
+      "source": "https://www.emsradweg.de/emsradweg/pois/emssperrwerk-gandersum.php"
+    },
+    {
+      "question": "Welchen Spitznamen trägt die Loschwitzer Brücke über die Elbe in Dresden?",
+      "answer": "Blaues Wunder",
+      "distractors": ["Goldenes Tor", "Eiserner Steg", "Silberner Bogen"],
+      "explanation": "Die Brücke wurde zwischen 1891 und 1893 gebaut. Ihren Spitznamen verdankt sie dem hellblauen Anstrich.",
+      "source": "https://www.dresden.de/media/pdf/gesundheit/WHO/Bewegung-im-Stadtteil_Blasewitz.pdf#page=13"
+    },
+    {
+      "question": "Wie heißt die Elbe auf Tschechisch?",
+      "answer": "Labe",
+      "distractors": ["Vltava", "Odra", "Ohře"],
+      "explanation": "An der Quelle in Tschechien liest man die Bezeichnung „Pramen Labe“. Das heißt „Elbquelle“.",
+      "source": "https://www.elberadweg.de/Poi/elbquelle-pramen-labe-riesengebirge/"
+    },
+    {
+      "question": "An welchem Fluss liegt die für ihre Brückenhäuser bekannte Kurstadt Bad Kreuznach?",
+      "answer": "Nahe",
+      "distractors": ["Ahr", "Lahn", "Mosel"],
+      "explanation": "Die Fachwerkhäuser stehen auf den Pfeilern der Alten Nahebrücke. Die Brücke entstand um das Jahr 1300.",
+      "source": "https://www.rheinhessen.de/poi/brueckenhaeuser-alte-nahebruecke-neustadt"
+    },
+    {
+      "question": "Was überquert bei Magdeburg die Elbe auf einer 918 Meter langen Stahlbrücke?",
+      "answer": "Ein Kanal mit Schiffen",
+      "distractors": ["Eine Eisenbahnlinie", "Eine Straßenbahnlinie", "Eine Autobahn"],
+      "explanation": "Auf der Kanalbrücke können Schiffe des Mittellandkanals die Elbe überqueren und sich zwölf Kilometer Umweg sparen.",
+      "source": "https://www.magdeburg-tourist.de/Tourismus-Freizeit/Sehenswertes/Sehensw%C3%BCrdigkeiten/Detail/index.php?La=&NavID=557.216.1&oNavID=557.216.1&object=tx%2C115.1143.1"
+    },
+    {
+      "question": "In welcher Stadt beginnt die Zählung der Rheinkilometer bei null?",
+      "answer": "Konstanz",
+      "distractors": ["Mainz", "Bonn", "Basel"],
+      "explanation": "Die Zählung beginnt am östlichen Ende des Seerheins am Bodensee.",
+      "source": "https://www.konstanz-info.com/attraktionen/seerhein-f1c14c1e0a"
+    },
+    {
+      "question": "Wie heißt der einstige Zollturm auf einer kleinen Rheininsel vor Bingen?",
+      "answer": "Mäuseturm",
+      "distractors": ["Pulverturm", "Adlerturm", "Schwanenturm"],
+      "explanation": "Der Turm gehörte ab 1298 zur Zollanlage der Burg Ehrenfels. Später diente er auch als Signalstelle für die Schifffahrt.",
+      "source": "https://www.romantischer-rhein.de/a-maeuseturm"
+    },
+    {
+      "question": "Bei welcher Stadt mündet der Neckar in den Rhein?",
+      "answer": "Mannheim",
+      "distractors": ["Stuttgart", "Heilbronn", "Karlsruhe"],
+      "explanation": "Die beiden Flüsse treffen in der Oberrheinischen Tiefebene aufeinander.",
+      "source": "https://www.visit-mannheim.de/erleben-entdecken/wissenswertes-mannheim"
+    },
+    {
+      "question": "Wer soll der Sage nach den Nibelungenschatz im Rhein versenkt haben?",
+      "answer": "Hagen von Tronje",
+      "distractors": ["Siegfried", "König Gunther", "Dietrich von Bern"],
+      "explanation": "In Worms erinnert ein Denkmal an Hagen und den sagenhaften Schatz.",
+      "source": "https://www.worms-erleben.de/erleben/entdecken-und-staunen/sehenswuerdigkeiten/hagendenkmal.php"
+    },
+    {
+      "question": "Welche Rebsorte dominiert den Rotweinanbau an der Ahr?",
+      "answer": "Spätburgunder",
+      "distractors": ["Dornfelder", "Trollinger", "Lemberger"],
+      "explanation": "Die Reben gedeihen unter anderem auf steilen Terrassen mit Schieferböden im engen Ahrtal.",
+      "source": "https://www.ahrwein.de/die-region/die-rebsorten"
+    },
+    {
+      "question": "Welche Farben tragen die beiden Quellflüsse des Mains in ihren Namen?",
+      "answer": "Weiß und Rot",
+      "distractors": ["Blau und Grün", "Schwarz und Gelb", "Rot und Schwarz"],
+      "explanation": "Bei Kulmbach fließen der Weiße Main und der Rote Main zusammen.",
+      "source": "https://www.kulmbach.de/seite/712501/mehr-erleben.html"
+    },
+    {
+      "question": "Über welches Flusstal führt die Müngstener Brücke, Deutschlands höchste Eisenbahnbrücke?",
+      "answer": "Über das Tal der Wupper",
+      "distractors": ["Über das Tal der Ruhr", "Über das Tal der Sieg", "Über das Tal der Lippe"],
+      "explanation": "Unter der Brücke liegt der Müngstener Brückenpark direkt an der Wupper.",
+      "source": "https://www.remscheid-tourismus.de/destinationdata-details/poi/brueckenpark-muengsten"
+    },
+    {
+      "question": "Wie heißt die Wupper auf den ersten Kilometern nach ihrer Quelle?",
+      "answer": "Wipper",
+      "distractors": ["Werse", "Wümme", "Weser"],
+      "explanation": "Bis nach Wipperfürth trägt der Fluss den Namen Wipper. Erst weiter flussabwärts heißt er Wupper.",
+      "source": "https://hochwasserportal.wupperverband.de/Gew%C3%A4sser/Wupper/"
+    },
+    {
+      "question": "Welchen Fluss staute man in Essen zum Baldeneysee auf?",
+      "answer": "Ruhr",
+      "distractors": ["Emscher", "Lippe", "Rhein"],
+      "explanation": "Der See entstand 1933 durch das Wehr in Essen-Werden. Das Aufstauen sollte die natürliche Reinigung des Flusswassers fördern.",
+      "source": "https://media.essen.de/media/wwwessende/aemter/61/dokumente_7/aktionen/baldeneysee/Entwicklungskonzept_Baldeneysee.pdf#page=7"
+    },
+    {
+      "question": "In welchen Fluss mündet die Rur, die durch Monschau und Düren fließt?",
+      "answer": "Maas",
+      "distractors": ["Rhein", "Mosel", "Saar"],
+      "explanation": "Die Rur aus der Eifel erreicht in den Niederlanden die Maas. Ihr Name wird ohne h geschrieben.",
+      "source": "https://gewaesser.rudern.de/rur"
+    },
+    {
+      "question": "In welcher Stadt endet der Lauf der Lahn am Rhein?",
+      "answer": "In Lahnstein",
+      "distractors": ["In Marburg", "In Gießen", "In Limburg an der Lahn"],
+      "explanation": "Im Stadtteil Niederlahnstein treffen die beiden Flüsse aufeinander.",
+      "source": "https://www.visit-lahnstein.de/freizeit/wandern/lahnwanderweg/"
+    },
+    {
+      "question": "Welcher Fluss formte den Felsdurchbruch „Scheibum“ bei Saulgrub?",
+      "answer": "Ammer",
+      "distractors": ["Isar", "Iller", "Inn"],
+      "explanation": "Der Felsdurchbruch in den Ammergauer Alpen ist etwa 600 Meter lang und bis zu 60 Meter tief.",
+      "source": "https://www.ammergauer-alpen.de/saulgrub/scheibum"
+    },
+    {
+      "question": "Auf welchem Berg in der Rhön entspringt die Fulda?",
+      "answer": "Wasserkuppe",
+      "distractors": ["Kreuzberg", "Milseburg", "Heidelstein"],
+      "explanation": "Von der Wasserkuppe bis zum Zusammenfluss mit der Werra legt die Fulda rund 220 Kilometer zurück.",
+      "source": "https://www.weser-radweg.de/index.php?id=hydrologie"
+    },
+    {
+      "question": "Zwischen Deutschland und welchem Nachbarland bildet die Mosel einen Teil der Grenze?",
+      "answer": "Luxemburg",
+      "distractors": ["Belgien", "Niederlande", "Schweiz"],
+      "explanation": "Nach ihrem Lauf durch Frankreich bildet die Mosel auf rund 36 Kilometern die Grenze zwischen Deutschland und Luxemburg.",
+      "source": "https://www.mosel.de/region/lage/"
+    },
+    {
+      "question": "Welche beiden Mittelgebirge trennt die Mosel zwischen Trier und Koblenz?",
+      "answer": "Eifel und Hunsrück",
+      "distractors": ["Taunus und Westerwald", "Harz und Kyffhäuser", "Schwarzwald und Odenwald"],
+      "explanation": "In vielen Schleifen windet sich die Mosel durch das tief eingeschnittene Tal zwischen Eifel und Hunsrück.",
+      "source": "https://www.mosel.de/region/lage/"
+    },
+    {
+      "question": "Was wird am steilen Hang des Calmont an der Moselschleife bei Bremm angebaut?",
+      "answer": "Weinreben",
+      "distractors": ["Hopfen", "Tabak", "Speisespargel"],
+      "explanation": "Über den Calmont führt ein Klettersteig mit Blick auf die Moselschleife und die Ruine des Klosters Stuben.",
+      "source": "https://www.visitmosel.de/tour/der-calmont-klettersteig-bremm-ediger-eller-neef"
+    },
+    {
+      "question": "Warum verlegte man die Mündung der Havel in die Elbe nach Gnevsdorf?",
+      "answer": "Zum Schutz vor Hochwasser",
+      "distractors": ["Für den Bau eines Hafens", "Um Strom zu erzeugen", "Zur Bewässerung von Weinbergen"],
+      "explanation": "Vom Gnevsdorfer Wehr aus sieht man, wo die beiden Flüsse heute zusammentreffen.",
+      "source": "https://dieprignitz.de/?cid=1627378799&name=Haltepunkt+Natur%3A+Am+Gnevsdorfer+Wehr"
+    },
+    {
+      "question": "Wie nennt man die vielen schmalen Wasserläufe der Spree im Spreewald?",
+      "answer": "Fließe",
+      "distractors": ["Priele", "Fleete", "Grachten"],
+      "source": "https://www.spreewald-info.de/region/oberspreewald",
+      "explanation": "Im Oberspreewald verzweigt sich die Spree in Hunderte von Wasserläufen. Das Gefälle ist hier sehr gering."
+    },
+    {
+      "question": "Welche Bahn überquert in Berlin auf der Oberbaumbrücke die Spree?",
+      "answer": "Die U-Bahn",
+      "distractors": ["Die S-Bahn", "Die Straßenbahn", "Der ICE"],
+      "explanation": "Auf der Brücke zwischen Friedrichshain und Kreuzberg fahren unter anderem die Züge der Linie U1.",
+      "source": "https://www.visitberlin.de/de/oberbaumbruecke"
+    },
+    {
+      "question": "Welcher Fluss schlängelt sich vom Kummerower See aus durch ausgedehnte Moore bis nach Anklam?",
+      "answer": "Peene",
+      "distractors": ["Warnow", "Trave", "Uecker"],
+      "explanation": "Die Peene fließt mit sehr geringer Strömung durch die Moorlandschaft und mündet östlich von Anklam in den Peenestrom.",
+      "source": "https://www.naturpark-flusslandschaft-peenetal.de/wissen-verstehen/der-naturpark/kurzvorstellung"
+    },
+    {
+      "question": "In welches Meer mündet die Eider nach ihrem Weg durch Schleswig-Holstein?",
+      "answer": "In die Nordsee",
+      "distractors": ["In die Ostsee", "Ins Schwarze Meer", "Ins Mittelmeer"],
+      "explanation": "Nahe der Mündung schützt das Eidersperrwerk das Land vor Sturmfluten.",
+      "source": "https://www.nordseetourismus.de/eidersperrwerk-wesselburenerkoog"
+    },
+    {
+      "question": "In welchem Gebirge entspringt die Saale, die durch Jena und Halle fließt?",
+      "answer": "Fichtelgebirge",
+      "distractors": ["Thüringer Wald", "Erzgebirge", "Harz"],
+      "explanation": "Die Quelle liegt bei Zell in Bayern. Vom Bahnhof in Münchberg sind es etwa zwölf Kilometer dorthin.",
+      "source": "https://www.saaleradweg.de/planung/an-und-abreise/"
+    },
+    {
+      "question": "Welcher Fluss mündet in Augsburg in den Lech?",
+      "answer": "Wertach",
+      "distractors": ["Iller", "Amper", "Altmühl"],
+      "explanation": "Die Wertach ist ein großer Zufluss des Lechs. Der Lech selbst fließt bei Marxheim in die Donau.",
+      "source": "https://www.wwa-don.bayern.de/themen/fluesse_seen/gewaesserportraits/lech/index.htm"
+    },
+    {
+      "question": "Welcher Fluss mündet bei Deggendorf in die Donau?",
+      "answer": "Isar",
+      "distractors": ["Inn", "Lech", "Naab"],
+      "explanation": "An der Isarmündung am Rand des Bayerischen Waldes erstreckt sich eine große Auenlandschaft.",
+      "source": "https://www.infozentrum-isarmuendung.de/isarmuendungsgebiet/natur-erleben/die-isarmuendung/"
+    },
+    {
+      "question": "Die Ammer fließt in den Ammersee. Wie heißt der Fluss, der aus dem See herausfließt?",
+      "answer": "Amper",
+      "distractors": ["Würm", "Loisach", "Mangfall"],
+      "explanation": "Die Amper ist der Abfluss des Ammersees. Viele ihrer früheren Schleifen wurden bei der Begradigung abgetrennt.",
+      "source": "https://www.wwa-m.bayern.de/themen/fluesse_seen/gewaesserportraits/index.htm"
+    },
+    {
+      "question": "Welcher Fluss durchquert die bayerischen Städte Cham und Roding?",
+      "answer": "Regen",
+      "distractors": ["Naab", "Ilz", "Vils"],
+      "explanation": "Bei Marienthal macht der Regen einen scharfen Knick und ändert seine Richtung von Westen nach Süden.",
+      "source": "https://www.wwa-r.bayern.de/themen/fluesse_seen/gewaesserportraits/regen/index.htm"
+    },
+    {
+      "question": "Welcher Kanal folgt ab Dietfurt dem unteren Lauf der Altmühl bis zur Donau?",
+      "answer": "Main-Donau-Kanal",
+      "distractors": ["Elbe-Seitenkanal", "Mittellandkanal", "Rhein-Herne-Kanal"],
+      "explanation": "Der gemeinsame Abschnitt führt über Riedenburg bis nach Kelheim, wo er in die Donau mündet.",
+      "source": "https://www.umweltatlas.bayern.de/standortauskunft/rest/reporting/sb_flusswasserkoerper_2021/generate?additionallayerfieldvalue=1_F226#page=1"
+    },
+    {
+      "question": "In welcher Stadt mündet die Blau in die Donau?",
+      "answer": "Ulm",
+      "distractors": ["Donauwörth", "Sigmaringen", "Ingolstadt"],
+      "explanation": "Von der Quelle im Blautopf in Blaubeuren bis zur Mündung in Ulm fließt die Blau rund 22 Kilometer.",
+      "source": "https://www.blaubeuren.de/Geopoint-Blautopf"
+    },
+    {
+      "question": "Welche Sportart machte die stehende Welle im Münchner Eisbach bekannt?",
+      "answer": "Surfen",
+      "distractors": ["Wasserball", "Rudern", "Turmspringen"],
+      "explanation": "Mitten im Englischen Garten können die Sportler auf einer Welle reiten, die an derselben Stelle bleibt.",
+      "source": "https://www.muenchen.de/sehenswuerdigkeiten/top-sehenswuerdigkeiten/eisbach-surferwelle"
+    },
+    {
+      "question": "Welchen Rohstoff transportierten die Flößer auf der Kinzig aus dem Schwarzwald?",
+      "answer": "Holz",
+      "distractors": ["Steinsalz", "Eisenerz", "Braunkohle"],
+      "explanation": "Im Schüttesägemuseum an der Kinzig lernt man die Arbeit der Flößer und der Sägewerke kennen.",
+      "source": "https://www.schwarzwald-tourismus.info/attraktionen/schuettesaegemuseum-86dcd1a50d"
+    },
+    {
+      "question": "Zwischen welchen beiden Meeren liegt die Wasserscheide, die der Main-Donau-Kanal überquert?",
+      "answer": "Nordsee und Schwarzes Meer",
+      "distractors": ["Ostsee und Mittelmeer", "Nordsee und Ostsee", "Schwarzes Meer und Ostsee"],
+      "explanation": "Schon der historische Karlsgraben zwischen Rezat und Altmühl sollte diese Wasserscheide überwinden.",
+      "source": "https://www.museum-der-1000-orte.de/bauwerke/bauwerk/main-donau-kanal"
+    },
+    {
+      "question": "Über welches Gestein stürzt der Brühlbach am Uracher Wasserfall ins Tal?",
+      "answer": "Kalktuff",
+      "distractors": ["Granit", "Basalt", "Schiefer"],
+      "explanation": "Auf der Schwäbischen Alb fällt das Wasser hier 37 Meter über eine Kante aus Tuffstein.",
+      "source": "https://www.schwaebischealb.de/albstaedte/sound-der-alb"
     }
   ]
 }

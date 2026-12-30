@@ -280,6 +280,286 @@
       "distractors": ["An die Glasherstellung", "An den Weinbau", "An den Schiffbau"],
       "explanation": "Das begehbare Denkmal aus Stahl ist 30 Meter hoch.",
       "source": "https://www.urlaub.saarland/attraktion/bergehalde-ensdorf-mit-saarpolygon-54eb7e6dbb"
+    },
+    {
+      "question": "Aus welcher Stadt kamen die Reliquien der Heiligen Drei Könige 1164 nach Köln?",
+      "answer": "Mailand",
+      "distractors": ["Rom", "Paris", "Venedig"],
+      "explanation": "Für die Gebeine entstand später der kostbare Dreikönigenschrein im Kölner Dom.",
+      "source": "https://www.koelner-dom.de/kunstwerke/dreikoenigenschrein"
+    },
+    {
+      "question": "Welche Form hat der Grundriss des zentralen Kuppelbaus im Aachener Dom?",
+      "answer": "Ein Achteck",
+      "distractors": ["Ein Sechseck", "Ein Viereck", "Ein Kreis"],
+      "explanation": "Dieser Teil des Doms heißt Oktogon. Seine Kuppel ist rund 30 Meter hoch.",
+      "source": "https://www.aachenerdom.de/ort-der-geschichte/architektur-und-entstehungsgeschichte/der-dom-in-zahlen/"
+    },
+    {
+      "question": "Welcher Baustil prägt den Kaiserdom zu Speyer?",
+      "answer": "Romanik",
+      "distractors": ["Gotik", "Barock", "Klassizismus"],
+      "explanation": "Der Bau begann 1030 unter Kaiser Konrad II. Der Dom ist die größte romanische Kirche der Welt.",
+      "source": "https://www.unesco.de/staette/speyerer-dom/"
+    },
+    {
+      "question": "Welchen Teil der Bibel übersetzte Martin Luther auf der Wartburg ins Deutsche?",
+      "answer": "Das Neue Testament",
+      "distractors": ["Die fünf Bücher Mose", "Das Buch der Psalmen", "Das Buch der Sprüche"],
+      "explanation": "Luther arbeitete dort 1521 und 1522 mit dem griechischen Text.",
+      "source": "https://www.wartburg.de/personen/martin-luther"
+    },
+    {
+      "question": "Welchen Teil von Schloss Augustusburg in Brühl gestaltete Balthasar Neumann?",
+      "answer": "Das Treppenhaus",
+      "distractors": ["Den Schlossgarten", "Die Schlossküche", "Den Marstall"],
+      "explanation": "Das prächtige Treppenhaus liegt im mittleren Flügel des Schlosses.",
+      "source": "https://www.unesco.de/staette/schloesser-augustusburg-und-falkenlust-in-bruehl/"
+    },
+    {
+      "question": "In welchem Stil gestaltete Dominikus Zimmermann die Wieskirche in Bayern?",
+      "answer": "Rokoko",
+      "distractors": ["Gotik", "Romanik", "Jugendstil"],
+      "explanation": "Die Wallfahrtskirche entstand ab 1745. Sie ist ein besonders gut erhaltenes Beispiel für das bayerische Rokoko.",
+      "source": "https://www.unesco.de/staette/wallfahrtskirche-die-wies/"
+    },
+    {
+      "question": "Welches Haus steht im Park an der Ilm in Weimar?",
+      "answer": "Das Römische Haus",
+      "distractors": ["Das Chinesische Haus", "Das Ägyptische Haus", "Das Gotische Haus"],
+      "explanation": "Der Park gehört mit dem Römischen Haus zum Welterbe „Klassisches Weimar“.",
+      "source": "https://www.unesco.de/staette/klassisches-weimar/"
+    },
+    {
+      "question": "Für wen entstand die Bundesschule des Bauhauses in Bernau bei Berlin?",
+      "answer": "Für Gewerkschaftsmitglieder",
+      "distractors": ["Für Priester", "Für Offiziersanwärter", "Für angehende Diplomaten"],
+      "explanation": "Der Allgemeine Deutsche Gewerkschaftsbund wollte seinen Mitgliedern hier Bildung und Erholung bieten.",
+      "source": "https://www.bauhaus-denkmal-bernau.de/bundesschule.html"
+    },
+    {
+      "question": "Welche Göttin dreht sich auf der Kuppel von Schloss Charlottenburg in Berlin?",
+      "answer": "Fortuna",
+      "distractors": ["Diana", "Venus", "Minerva"],
+      "explanation": "Die goldene Glücksgöttin steht auf einer Kugel und dreht sich um die eigene Achse.",
+      "source": "https://www.visitberlin.de/de/schloss-charlottenburg-berlin"
+    },
+    {
+      "question": "In welcher Farbe leuchten die Glasfenster im Neubau der Berliner Gedächtniskirche?",
+      "answer": "Blau",
+      "distractors": ["Grün", "Rot", "Gelb"],
+      "explanation": "Die hohen blauen Fenster tauchen den Kirchenraum neben der alten Ruine in ein besonderes Licht.",
+      "source": "https://www.visitberlin.de/de/kaiser-wilhelm-gedaechtnis-kirche"
+    },
+    {
+      "question": "Was dreht sich im Berliner Fernsehturm um die eigene Achse?",
+      "answer": "Das Restaurant",
+      "distractors": ["Die Antenne", "Die Aussichtsplattform", "Das Treppenhaus"],
+      "explanation": "Eine Runde im Restaurant „Sphere“ dauert etwa eine halbe Stunde.",
+      "source": "https://tv-turm.de/faqs/"
+    },
+    {
+      "question": "Wie heißt die öffentlich zugängliche Aussichtsplattform der Elbphilharmonie?",
+      "answer": "Plaza",
+      "distractors": ["Forum", "Atrium", "Panorama"],
+      "explanation": "Sie liegt zwischen dem alten Kaispeicher und dem neuen gläsernen Aufbau.",
+      "source": "https://www.elbphilharmonie.de/media/filer_public/33/82/33826487-3f82-4743-a568-506f0ac1973c/faq_elbphilharmonie_plaza.pdf#page=1"
+    },
+    {
+      "question": "Was wünscht die lateinische Inschrift an der Außenseite des Lübecker Holstentors der Stadt?",
+      "answer": "Eintracht im Innern und Frieden nach außen",
+      "distractors": ["Reichtum durch Handel und Schifffahrt", "Schutz vor Sturm und Hochwasser", "Starke Mauern und wachsame Bürger"],
+      "explanation": "Der vergoldete Spruch über der Durchfahrt stammt aus dem Jahr 1871.",
+      "source": "https://museum-holstentor.de/digital-story-holstentor"
+    },
+    {
+      "question": "Nach wessen Plänen wurde die Grotte im Großen Garten von Hannover-Herrenhausen ab 2001 neu gestaltet?",
+      "answer": "Niki de Saint Phalle",
+      "distractors": ["Louise Bourgeois", "Frida Kahlo", "Yayoi Kusama"],
+      "explanation": "Die drei Räume dienten früher als kühler Rückzugsort. Die Neugestaltung dauerte bis 2003.",
+      "source": "https://herrenhaeuser-gaerten.hannover.de/Herrenhausen-erleben/Grotte/Die-Entstehung-des-Kunstwerks"
+    },
+    {
+      "question": "Welche Tiere tragen die polnische Krone auf dem Kronentor des Dresdner Zwingers?",
+      "answer": "Adler",
+      "distractors": ["Löwen", "Schwäne", "Pferde"],
+      "explanation": "Vier Adler halten die Krone über dem barocken Torbogen.",
+      "source": "https://www.skd.museum/fileadmin/userfiles/Bildung_und_Vermittlung/Themenreihen/Digital/Stadtblicke__3_.pdf#page=4"
+    },
+    {
+      "question": "Wie nennen die Berliner die goldene Figur auf der Siegessäule?",
+      "answer": "Goldelse",
+      "distractors": ["Goldmarie", "Goldlotte", "Goldkäthe"],
+      "explanation": "Die Siegessäule mit der „Goldelse“ steht am Großen Stern im Tiergarten.",
+      "source": "https://www.visitberlin.de/de/siegessaeule-berlin"
+    },
+    {
+      "question": "Wem sollte der Alte Elbtunnel in Hamburg vor allem den Arbeitsweg erleichtern?",
+      "answer": "Hafen- und Werftarbeitern",
+      "distractors": ["Fischern auf hoher See", "Bergleuten", "Eisenbahnern am Hauptbahnhof"],
+      "explanation": "Der Tunnel verbindet seit 1911 die Landungsbrücken mit Steinwerder.",
+      "source": "https://www.hamburg.de/tourismus/sehenswuerdigkeiten/alter-elbtunnel-298708"
+    },
+    {
+      "question": "Wozu diente die „Wasserkunst“ auf dem Marktplatz von Wismar bis 1897?",
+      "answer": "Zur Versorgung mit Trinkwasser",
+      "distractors": ["Zur Messung des Meeresspiegels", "Zum Antrieb einer Getreidemühle", "Zur Reinigung von Meerwasser"],
+      "explanation": "Das Gebäude sieht aus wie ein Pavillon. Von hier aus bekam die Stadt ihr Trinkwasser.",
+      "source": "https://www.wismar.de/tourismus/wasserkunst%3B"
+    },
+    {
+      "question": "Warum liegt ein Teil der Mauer des Heidelberger Krautturms bis heute im Schlossgraben?",
+      "answer": "Französische Truppen sprengten den Turm",
+      "distractors": ["Ein Erdbeben ließ den Turm einstürzen", "Ein Blitzeinschlag traf den Turm", "Ein Erdrutsch riss die Mauer mit"],
+      "explanation": "Die Sprengung im Pfälzischen Erbfolgekrieg gab dem Krautturm den Beinamen „Gesprengter Turm“.",
+      "source": "https://www.schloss-heidelberg.de/erlebnis-schloss-garten/schloss-garten/gebaeude/ludwigsbau/"
+    },
+    {
+      "question": "Welchen Teil der Zeche Zollverein in Essen nennt man „Doppelbock“?",
+      "answer": "Das Fördergerüst über Schacht XII",
+      "distractors": ["Zwei verbundene Kohlewagen", "Die Zwillingsschornsteine der Kokerei", "Eine doppelte Dampfmaschine"],
+      "explanation": "Das stählerne Gerüst über dem Schacht ist zum Wahrzeichen der Zeche geworden.",
+      "source": "https://www.zollverein.de/app/uploads/2022/03/Zollverein-Magazin-1-2022.pdf#page=10"
+    },
+    {
+      "question": "Für welche Sammlung entstand das Antiquarium der Münchner Residenz?",
+      "answer": "Antike Skulpturen",
+      "distractors": ["Historische Waffen", "Seltene Musikinstrumente", "Alte Landkarten"],
+      "explanation": "Der Saal für die Skulpturen des Herzogs wurde von 1568 bis 1571 gebaut.",
+      "source": "https://www.residenz-muenchen.de/deutsch/residenz/bau.htm"
+    },
+    {
+      "question": "Welches antike Bauwerk diente als Vorbild für die Walhalla bei Regensburg?",
+      "answer": "Der Parthenon in Athen",
+      "distractors": ["Das Kolosseum in Rom", "Der Leuchtturm von Alexandria", "Die Porta Nigra in Trier"],
+      "explanation": "Leo von Klenze nahm sich den griechischen Tempel zum Vorbild. Im Inneren erinnern Büsten und Tafeln an bedeutende Menschen.",
+      "source": "https://www.schloesser.bayern.de/deutsch/schloss/objekte/walhalla.htm"
+    },
+    {
+      "question": "Welche Oper Richard Wagners lieferte das Vorbild für die Venusgrotte bei Schloss Linderhof?",
+      "answer": "Tannhäuser",
+      "distractors": ["Lohengrin", "Parsifal", "Der fliegende Holländer"],
+      "explanation": "Die künstliche Tropfsteinhöhle orientiert sich an Wagners Beschreibung des Bühnenbilds im ersten Akt.",
+      "source": "https://www.schlosslinderhof.de/deutsch/grotte/index.htm"
+    },
+    {
+      "question": "Warum stehen in der Befreiungshalle in Kelheim genau 34 Siegesgöttinnen?",
+      "answer": "Sie stehen für 34 deutsche Staaten",
+      "distractors": ["Sie erinnern an 34 Feldherren", "Sie zählen 34 Kriegsjahre", "Sie erinnern an 34 Schlachten"],
+      "explanation": "Die Zahl bezieht sich auf die deutschen Staaten zur Bauzeit. Auf den Schilden der Figuren stehen Namen von Schlachten.",
+      "source": "https://schloesser.bayern.de/deutsch/presse/archiv13/kelheim/stele_fm.htm"
+    },
+    {
+      "question": "Welcher Gott steht auf dem Sonnentempel der Eremitage in Bayreuth?",
+      "answer": "Apoll",
+      "distractors": ["Mars", "Merkur", "Neptun"],
+      "explanation": "Zu Füßen des Sonnengottes liegt eine Darstellung der Welt aus Erde, Luft und Wasser.",
+      "source": "https://www.bayreuth-wilhelmine.de/deutsch/kinder/mitmachen/Entdeckerheft_Eremitage-Park.pdf#page=8"
+    },
+    {
+      "question": "An welches Fahrgeschäft erinnert die begehbare Skulptur „Tiger & Turtle“ in Duisburg?",
+      "answer": "An eine Achterbahn",
+      "distractors": ["An ein Riesenrad", "An ein Kettenkarussell", "An eine Schiffschaukel"],
+      "explanation": "Treppen winden sich durch das Stahlgerüst. Die Strecke hat sogar einen Looping.",
+      "source": "https://www.duisburgkontor.de/fileadmin/content/user_upload/PI_Duin_TigerTurtle-160707.pdf#page=1"
+    },
+    {
+      "question": "Wie nutzt man den stillgelegten Gasometer in Oberhausen heute?",
+      "answer": "Als Ausstellungshalle",
+      "distractors": ["Als Schwimmstadion", "Als Parkhaus", "Als Wasserturm"],
+      "explanation": "Nach der Stilllegung 1988 drohte dem Gasspeicher der Abriss. Der Umbau machte ihn zu einem Ort für große Ausstellungen.",
+      "source": "https://www.gasometer.de/de/der-gasometer/wandel"
+    },
+    {
+      "question": "Wie hoch ist das Völkerschlachtdenkmal in Leipzig?",
+      "answer": "91 Meter",
+      "distractors": ["31 Meter", "61 Meter", "151 Meter"],
+      "explanation": "Das Denkmal erinnert an den Sieg der Verbündeten über Napoleon im Oktober 1813.",
+      "source": "https://www.mdr.de/kultur/ausflug-tipps/leipzig-sehenswuerdigkeiten-sightseeing-highlights-106.html"
+    },
+    {
+      "question": "Aus welchem Material bestehen die Fliesen des Dresdner Fürstenzugs?",
+      "answer": "Meißner Porzellan",
+      "distractors": ["Böhmisches Glas", "Sächsischer Sandstein", "Schwarzer Schiefer"],
+      "explanation": "Rund 25.000 Porzellanfliesen bilden zusammen das Wandbild.",
+      "source": "https://www.dresden.de/media/tourismus/erleben/sport-und-bewegung/Joggingflyer_Dresden_DML-BY-NC.pdf#page=2"
+    },
+    {
+      "question": "Wozu diente die mittelalterliche Mikwe in der Erfurter Altstadt?",
+      "answer": "Als rituelles jüdisches Bad",
+      "distractors": ["Als öffentlicher Brunnen", "Als unterirdischer Getreidespeicher", "Als Färberei für Stoffe"],
+      "explanation": "Gemeinsam mit der Alten Synagoge und dem Steinernen Haus gehört die Mikwe zum jüdischen Welterbe in Erfurt.",
+      "source": "https://www.unesco.de/staette/juedisch-mittelalterliches-erbe-in-erfurt/"
+    },
+    {
+      "question": "Welcher Baustoff prägt die gotischen Kirchen der Hansestädte Stralsund und Wismar?",
+      "answer": "Backstein",
+      "distractors": ["Marmor", "Granit", "Schiefer"],
+      "explanation": "Die Backsteingotik verbreitete sich im Mittelalter rund um die Ostsee.",
+      "source": "https://www.unesco.de/staette/altstaedte-von-stralsund-und-wismar/"
+    },
+    {
+      "question": "In welchem römischen Bauwerk in Trier sah das Publikum Gladiatorenkämpfe?",
+      "answer": "Im Amphitheater",
+      "distractors": ["In den Kaiserthermen", "In der Konstantin-Basilika", "In der Porta Nigra"],
+      "explanation": "Heute zeigen Erlebnisführungen im Amphitheater, wie hart das Leben in der Arena war.",
+      "source": "https://www.trier-info.de/sehenswuerdigkeiten/amphitheater"
+    },
+    {
+      "question": "Welche Form hat das steinerne Grabmal auf dem Karlsruher Marktplatz?",
+      "answer": "Eine Pyramide",
+      "distractors": ["Ein Obelisk", "Eine Kugel", "Ein Triumphbogen"],
+      "explanation": "Die erste Pyramide bestand aus Holz. 1825 entstand die steinerne Fassung an der Stelle der früheren Konkordienkirche.",
+      "source": "https://www.karlsruhe-erleben.de/attraktion/marktplatz-mit-pyramide-2289fb7a87"
+    },
+    {
+      "question": "Wer entwarf die berühmten blauen Kirchenfenster von St. Stephan in Mainz?",
+      "answer": "Marc Chagall",
+      "distractors": ["Gerhard Richter", "Pablo Picasso", "Paul Klee"],
+      "explanation": "St. Stephan ist die einzige Kirche in Deutschland, für die Chagall Fenster gestaltete.",
+      "source": "https://www.mainz.de/medien/internet/downloads/Magenza-Broschuere-deutsch-2023.pdf#page=11"
+    },
+    {
+      "question": "Welche Klosterruine bei Greifswald wurde durch Gemälde von Caspar David Friedrich bekannt?",
+      "answer": "Eldena",
+      "distractors": ["Chorin", "Hude", "Paulinzella"],
+      "explanation": "Friedrich kam in Greifswald zur Welt. Er machte die Ruine des ehemaligen Zisterzienserklosters zu einem Motiv der Romantik.",
+      "source": "https://www.greifswald.de/de/mein-greifswald/denkmal/kirchen-und-kloester/klosterruine-eldena/"
+    },
+    {
+      "question": "Für welchen Film nach einem Roman von Umberto Eco diente Kloster Eberbach als Kulisse?",
+      "answer": "Der Name der Rose",
+      "distractors": ["Das Parfum", "Der Medicus", "Die Päpstin"],
+      "explanation": "Für die Verfilmung suchte das Team Mitte der 1980er-Jahre ein passendes Kloster und fand es im Rheingau.",
+      "source": "https://kloster-eberbach.de/de/das-kloster/kloster-eberbach-als-drehort"
+    },
+    {
+      "question": "Was macht die „Handexemplare“ der Märchenbücher in der GRIMMWELT Kassel besonders?",
+      "answer": "Handschriftliche Korrekturen der Brüder Grimm",
+      "distractors": ["Einbände aus reinem Gold", "Zeichnungen der ersten Leser", "Texte in Blindenschrift"],
+      "explanation": "Die Brüder notierten Änderungen in ihren eigenen Büchern. Diese Exemplare zählen seit 2005 zum Weltdokumentenerbe.",
+      "source": "https://www.grimmwelt.de/de/journal/die-kinder-und-hausmaerchen"
+    },
+    {
+      "question": "Welche Architektin entwarf das Wissenschaftszentrum phaeno in Wolfsburg?",
+      "answer": "Zaha Hadid",
+      "distractors": ["Lina Bo Bardi", "Eileen Gray", "Kazuyo Sejima"],
+      "explanation": "Zaha Hadid gewann im Jahr 2000 den Architekturwettbewerb für das Gebäude.",
+      "source": "https://www.phaeno.de/magazin/in-memoriam-zahahadid/"
+    },
+    {
+      "question": "Woran orientiert sich die Weltreise durch das Klimahaus Bremerhaven?",
+      "answer": "An einem Längengrad",
+      "distractors": ["Am Äquator", "Am nördlichen Polarkreis", "An der internationalen Datumsgrenze"],
+      "explanation": "Die Reise folgt dem Längengrad von Bremerhaven. Unterwegs erleben die Gäste unter anderem die Kälte der Antarktis.",
+      "source": "https://www.klimahaus-bremerhaven.de/die-reise/"
+    },
+    {
+      "question": "Wer ist auf der obersten Weinbergterrasse von Schloss Sanssouci begraben?",
+      "answer": "Friedrich der Große",
+      "distractors": ["Wilhelm I.", "Friedrich Wilhelm IV.", "Friedrich Wilhelm I."],
+      "explanation": "Der preußische König ist direkt neben seinem Potsdamer Schloss begraben.",
+      "source": "https://www.spsg.de/schloesser-gaerten/objekt/schloss-sanssouci"
     }
   ]
 }

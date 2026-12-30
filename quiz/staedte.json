@@ -280,6 +280,286 @@
       "distractors": ["Vom gerösteten Hopfen", "Von Wacholderbeeren", "Vom geräucherten Salz"],
       "explanation": "In der Brauerei Schlenkerla trocknet das Malz über einem offenen Holzfeuer.",
       "source": "https://www.bamberg.info/gastronomie/rauchbierbrauerei_schlenkerla-259/"
+    },
+    {
+      "question": "In welcher Stadt findet man in der Innenstadt Adressen wie „A 1“ oder „L 1“?",
+      "answer": "Mannheim",
+      "distractors": ["Karlsruhe", "Darmstadt", "Heidelberg"],
+      "explanation": "Die Mannheimer Innenstadt ist wie ein Schachbrett angelegt. Buchstaben und Zahlen kennzeichnen die Häuserblöcke, die hier Quadrate heißen.",
+      "source": "https://www.visit-mannheim.de/erleben-entdecken/quadratestadt"
+    },
+    {
+      "question": "Was machen frisch Promovierte in Göttingen traditionell mit der Brunnenfigur Gänseliesel?",
+      "answer": "Sie geben ihr einen Kuss",
+      "distractors": ["Sie ziehen ihr einen Mantel an", "Sie wiegen die Figur", "Sie tragen sie durch die Stadt"],
+      "explanation": "Nach der Doktorprüfung klettern viele auf den Brunnen am Markt, um das Gänseliesel zu küssen.",
+      "source": "https://www.goettingen-tourismus.de/magazin/gaenseliesel-goettingen/"
+    },
+    {
+      "question": "Wie viele verschiedene Kräuter gehören in die traditionelle Frankfurter Grüne Soße?",
+      "answer": "Sieben",
+      "distractors": ["Drei", "Fünf", "Neun"],
+      "explanation": "Zu den sieben Kräutern gehören unter anderem Borretsch, Sauerampfer und Pimpernelle. In Frankfurt sagt man auch „Grie Soß“.",
+      "source": "https://frankfurt.de/frankfurt-entdecken-und-erleben/stadtportrait/frankfurt-kulinarisch/gruene-sosse"
+    },
+    {
+      "question": "In welcher sächsischen Stadt lief der Trabant bei den Sachsenring-Automobilwerken vom Band?",
+      "answer": "Zwickau",
+      "distractors": ["Dresden", "Chemnitz", "Leipzig"],
+      "explanation": "In Zwickau begann die Serienproduktion des Kleinwagens unter der Bezeichnung P 50. Bekannter wurde er als „Trabi“.",
+      "source": "https://www.zwickau.de/de/tourismus/portraet/stadtgeschichte/stadtchronik/20.php"
+    },
+    {
+      "question": "Welche deutsche Stadt trug 2025 den Titel „Kulturhauptstadt Europas“?",
+      "answer": "Chemnitz",
+      "distractors": ["Halle an der Saale", "Nürnberg", "Mannheim"],
+      "explanation": "Chemnitz gestaltete das Kulturhauptstadtjahr gemeinsam mit vielen Gemeinden der umliegenden Region.",
+      "source": "https://www.chemnitz.de/de/kultur/kulturhauptstadt-2025"
+    },
+    {
+      "question": "Was bekommt man in Nürnberg, wenn man „Drei im Weggla“ bestellt?",
+      "answer": "Drei Bratwürste im Brötchen",
+      "distractors": ["Drei Brezeln mit Butter", "Drei Kartoffelklöße mit Soße", "Drei Lebkuchen in einer Tüte"],
+      "explanation": "Die Nürnberger Rostbratwürste sind so klein, dass gleich drei in ein aufgeschnittenes Brötchen passen.",
+      "source": "https://www.nuernberg.de/internet/stadtportal/geniessen_und_ausgehen_typisch.html"
+    },
+    {
+      "question": "Welche Jahreszeit soll der traditionelle Zapust-Umzug in Cottbus vertreiben?",
+      "answer": "Den Winter",
+      "distractors": ["Den Frühling", "Den Sommer", "Den Herbst"],
+      "explanation": "Der Umzug gehört zur sorbischen Fastnacht. Mit viel Lärm ziehen die Gruppen durch die Stadt.",
+      "source": "https://cottbus.de/pressemitteilung/cottbuser-ob-empfaengt-zapust-umzug-im-rathaus/"
+    },
+    {
+      "question": "Worauf bewegen sich die Darsteller im Bochumer Musical „Starlight Express“ über die Bühne?",
+      "answer": "Auf Rollschuhen",
+      "distractors": ["Auf Fahrrädern", "Auf Stelzen", "Auf Schlittschuhen"],
+      "explanation": "Die Darsteller spielen Züge und rollen auf Bahnen mitten durch die Zuschauerreihen.",
+      "source": "https://www.bochum-tourismus.de/bochum-entdecken/theater-und-buehnen/starlight-express.html"
+    },
+    {
+      "question": "In welcher Stadt ist der 8. August wegen des Hohen Friedensfestes ein gesetzlicher Feiertag?",
+      "answer": "Augsburg",
+      "distractors": ["Nürnberg", "Münster", "Osnabrück"],
+      "explanation": "Die Augsburger Protestanten feierten das Fest erstmals 1650. Der Feiertag gilt nur im Stadtgebiet von Augsburg.",
+      "source": "https://www.augsburg.de/kultur/friedensstadt-augsburg/hohes-friedensfest"
+    },
+    {
+      "question": "Welchem Wirtschaftszweig verdankt Pforzheim den Beinamen „Goldstadt“?",
+      "answer": "Der Schmuckherstellung",
+      "distractors": ["Dem Kohlebergbau", "Der Glasherstellung", "Dem Getreidehandel"],
+      "explanation": "In Pforzheim hat das Goldschmiedehandwerk eine lange Tradition. Das Schmuckmuseum zeigt Stücke aus vielen Epochen.",
+      "source": "https://www.pforzheim.de/leichte-sprache/die-stadt-pforzheim.html"
+    },
+    {
+      "question": "Welcher Komponist ließ das Festspielhaus auf dem Grünen Hügel in Bayreuth bauen?",
+      "answer": "Richard Wagner",
+      "distractors": ["Wolfgang Amadeus Mozart", "Giuseppe Verdi", "Richard Strauss"],
+      "explanation": "Bei den Bayreuther Festspielen stehen Wagners Werke auf dem Programm, darunter „Parsifal“ und „Lohengrin“.",
+      "source": "https://www.bayreuth-tourismus.de/musikfestivals/richard-wagner-festspiele/"
+    },
+    {
+      "question": "Welche Bäume verwandeln die Heerstraße in der Bonner Altstadt im Frühling in einen rosa Blütentunnel?",
+      "answer": "Kirschbäume",
+      "distractors": ["Apfelbäume", "Magnolien", "Kastanien"],
+      "explanation": "Zur Kirschblüte bilden die Baumkronen in der Heerstraße und der Breiten Straße ein rosa Dach.",
+      "source": "https://www.bonn.de/kirschbluete"
+    },
+    {
+      "question": "Wozu diente der Studentenkarzer der Universität Heidelberg?",
+      "answer": "Als Gefängnis für Studenten",
+      "distractors": ["Als Wohnung für Professoren", "Als Lager für Bücher", "Als Raum für mündliche Prüfungen"],
+      "explanation": "Die Universität durfte früher selbst über ihre Mitglieder richten. Wer gegen die Regeln verstieß, konnte im Karzer landen.",
+      "source": "https://www.heicollections.uni-heidelberg.de/de/museen-sammlungen/studentenkarzer"
+    },
+    {
+      "question": "Was trägt das bekannte Ost-Berliner Ampelmännchen auf dem Kopf?",
+      "answer": "Einen Hut",
+      "distractors": ["Eine Krone", "Einen Helm", "Eine Schirmmütze"],
+      "explanation": "Der Hut und die breite Figur sollten dafür sorgen, dass Fußgänger das Ampelsignal gut erkennen können.",
+      "source": "https://www.visitberlin.de/de/ampelmann-shop"
+    },
+    {
+      "question": "Was sind die „Schneeballen“ aus Rothenburg ob der Tauber?",
+      "answer": "Ein rundes Gebäck aus Mürbeteig",
+      "distractors": ["Kleine Klöße aus Kartoffeln", "Eiskugeln mit Sahne", "Weiße Pralinen aus Marzipan"],
+      "explanation": "Die Bäckereien in Rothenburg bieten das kugelförmige Gebäck auch mit Schokolade an.",
+      "source": "https://www.rothenburg.de/erleben/einkaufen/verschenken"
+    },
+    {
+      "question": "Welche Stadt ließ für die Bundesgartenschau 2011 eine Seilbahn über den Rhein bauen?",
+      "answer": "Koblenz",
+      "distractors": ["Bonn", "Düsseldorf", "Mainz"],
+      "explanation": "Die Gondeln verbinden die Rheinanlagen von Koblenz mit der Festung Ehrenbreitstein auf der anderen Flussseite.",
+      "source": "https://www.visit-koblenz.de/sehenswuerdigkeiten/seilbahn"
+    },
+    {
+      "question": "Welches Gemüse steht bei einer traditionellen Oldenburger Kohlfahrt im Mittelpunkt?",
+      "answer": "Grünkohl",
+      "distractors": ["Rotkohl", "Blumenkohl", "Rosenkohl"],
+      "explanation": "Nach einer Tour mit dem Bollerwagen gibt es oft Grünkohl mit einer geräucherten Wurst namens Pinkel.",
+      "source": "https://business.oldenburg-tourismus.de/presse/pressemitteilungen/gruenkohl-kohlfahrt-und-tradition"
+    },
+    {
+      "question": "Welches Ereignis aus dem Jahr 1475 spielen die Menschen in Landshut regelmäßig nach?",
+      "answer": "Eine Fürstenhochzeit",
+      "distractors": ["Eine Kaiserkrönung", "Die Gründung der Stadt", "Eine Belagerung der Burg"],
+      "explanation": "Herzog Georg heiratete damals die polnische Königstochter Hedwig. Seit 1903 stellen die Landshuter das Fest nach.",
+      "source": "https://www.landshuter-hochzeit.de/"
+    },
+    {
+      "question": "Welche Messe findet im Frühjahr zusammen mit dem Lesefest „Leipzig liest“ statt?",
+      "answer": "Die Leipziger Buchmesse",
+      "distractors": ["Die Leipziger Modellbaumesse", "Die Leipziger Reisemesse", "Die Leipziger Denkmalmesse"],
+      "explanation": "Verlage stellen ihre neuen Bücher auf dem Messegelände vor. Gleichzeitig gibt es zahlreiche Lesungen in der Stadt.",
+      "source": "https://www.leipzig.travel/event/leipziger-buchmesse-manga-comic-con-und-literaturfestival-leipzig-liest"
+    },
+    {
+      "question": "Welche Stadt im Ruhrgebiet trug 2017 den Titel „Grüne Hauptstadt Europas“?",
+      "answer": "Essen",
+      "distractors": ["Bochum", "Dortmund", "Oberhausen"],
+      "explanation": "Nach Hamburg war Essen die zweite deutsche Stadt, die von der Europäischen Kommission für ihren Umweltschutz ausgezeichnet wurde.",
+      "source": "https://www.essen.de/dasistessen/international/internationale_projekte/european_green_capital_.de.html"
+    },
+    {
+      "question": "Was meinen die Stuttgarter, wenn sie von ihren „Stäffele“ sprechen?",
+      "answer": "Treppen am Hang",
+      "distractors": ["Kleine Straßenbahnen", "Brunnen auf Plätzen", "Weinkeller unter der Stadt"],
+      "explanation": "Die Treppen führten früher zu den Weinbergen an den Hängen des Stuttgarter Talkessels. Heute verbinden sie viele Wohnstraßen.",
+      "source": "https://www.stuttgart-tourist.de/a-stuttgarter-staeffele"
+    },
+    {
+      "question": "In welcher Stadt steht das Fritz-Walter-Stadion auf dem Betzenberg?",
+      "answer": "Kaiserslautern",
+      "distractors": ["Saarbrücken", "Karlsruhe", "Mainz"],
+      "explanation": "Der 1. FC Kaiserslautern trägt seine Heimspiele auf dem „Betze“ aus. Bei der Fußball-WM 2006 fanden dort fünf Spiele statt.",
+      "source": "https://www.kaiserslautern.de/tourismus_freizeit_kultur/tourismus/sehenswertes/bauten_denkmaeler_brunnen/fritz_walter_stadion/"
+    },
+    {
+      "question": "In welcher brandenburgischen Stadt kann man im Optikpark eine riesige Brille und Zerrspiegel entdecken?",
+      "answer": "Rathenow",
+      "distractors": ["Frankfurt an der Oder", "Oranienburg", "Cottbus"],
+      "explanation": "Der Park erinnert an die Geschichte der Optik in Rathenow. Dort steht auch ein großes, denkmalgeschütztes Fernrohr.",
+      "source": "https://www.rathenow.de/kultur-tourismus/sehenswertes/qr-code-infopunkte/optikpark/"
+    },
+    {
+      "question": "Welche Zutat gibt dem berühmten Lübecker Marzipan seinen typischen Geschmack?",
+      "answer": "Mandeln",
+      "distractors": ["Haselnüsse", "Walnüsse", "Kokosraspeln"],
+      "explanation": "Marzipan wird aus Mandeln und Zucker hergestellt. In der Lübecker Altstadt gibt es sogar einen Marzipan-Salon.",
+      "source": "https://www.luebeck-tourismus.de/altstadt/gastro/cafe-niederegger-lrcjkh74"
+    },
+    {
+      "question": "Welches Handwerk übten die Halloren in Halle an der Saale aus?",
+      "answer": "Sie siedeten Salz",
+      "distractors": ["Sie gossen Glocken", "Sie gerbten Leder", "Sie schliffen Glas"],
+      "explanation": "Die Halloren gewannen Salz aus salzhaltigem Wasser. Vom Hallmarkt aus gelangte es über Handelswege in viele Regionen.",
+      "source": "https://halle.de/kultur-tourismus/stadtgeschichte/salzstadt"
+    },
+    {
+      "question": "In welcher Stadt im Ruhrgebiet liegt der größte Binnenhafen der Welt?",
+      "answer": "Duisburg",
+      "distractors": ["Dortmund", "Essen", "Gelsenkirchen"],
+      "explanation": "Im Duisburger Hafen wechseln Waren zwischen Schiffen, Zügen und Lastwagen. Ein Binnenhafen liegt im Landesinneren.",
+      "source": "https://duisport.de/unternehmen/"
+    },
+    {
+      "question": "Was befand sich früher auf dem Gelände des Freiburger Stadtteils Vauban?",
+      "answer": "Eine französische Kaserne",
+      "distractors": ["Ein Steinkohlebergwerk", "Ein Flughafen", "Ein Rangierbahnhof"],
+      "explanation": "Nach dem Abzug der französischen Streitkräfte entstand auf dem Kasernengelände ein neues Wohnviertel.",
+      "source": "https://www.freiburg.de/pb/%2CLde_DE/208732.html"
+    },
+    {
+      "question": "Was hielt die beiden Magdeburger Halbkugeln zusammen, nachdem Otto von Guericke die Luft herausgepumpt hatte?",
+      "answer": "Der äußere Luftdruck",
+      "distractors": ["Ein starker Magnet", "Eine Schicht Klebstoff", "Ein Gewinde im Inneren"],
+      "explanation": "Die Luft von außen drückte die Hälften so fest zusammen, dass selbst Pferde sie nicht auseinanderziehen konnten.",
+      "source": "https://www.magdeburg.de/B%C3%BCrger-Stadt/System/Otto-von-Guericke-Denkmal.php?FID=557.199.1&KatID=1.104&La=1&ModID=9&NavID=37.657&TypSel=1.104&object=tx%2C37.6876.1"
+    },
+    {
+      "question": "Welchem Gemüse ist der große Weimarer Markt im Oktober gewidmet?",
+      "answer": "Der Zwiebel",
+      "distractors": ["Dem Kürbis", "Dem Spargel", "Der Kartoffel"],
+      "explanation": "Beim Weimarer Zwiebelmarkt feiern die Menschen drei Tage lang in der Innenstadt.",
+      "source": "https://www.weimar.de/kultur/veranstaltungen/maerkte-und-feste/zwiebelmarkt/"
+    },
+    {
+      "question": "Welches hochdeutsche Wort steckt im Namen des Bremer Altstadtviertels „Schnoor“?",
+      "answer": "Schnur",
+      "distractors": ["Schneider", "Schnee", "Schoner"],
+      "explanation": "„Schnoor“ ist das niederdeutsche Wort für Schnur. Die kleinen Häuser stehen dort dicht an dicht wie aufgereihte Perlen.",
+      "source": "https://www.bremen.de/tourismus/sehenswuerdigkeiten/schnoor"
+    },
+    {
+      "question": "In welcher Stadt findet das internationale Reitturnier CHIO in der Soers statt?",
+      "answer": "Aachen",
+      "distractors": ["Münster", "Dortmund", "Düsseldorf"],
+      "explanation": "Die Soers liegt im Norden von Aachen. Dort treffen sich jedes Jahr Pferdesportler aus vielen Ländern.",
+      "source": "https://www.aachen.de/in-aachen-leben/stadtbezirke-und-viertel/laurensberg/"
+    },
+    {
+      "question": "Welches Fach studierten Jacob und Wilhelm Grimm an der Universität Marburg?",
+      "answer": "Rechtswissenschaft",
+      "distractors": ["Medizin", "Geschichte", "Mathematik"],
+      "explanation": "Die Brüder schrieben sich 1802 und 1803 für das Jurastudium ein. In Marburg wohnten sie gemeinsam in der Wendelgasse.",
+      "source": "https://www.uni-marburg.de/de/uniarchiv/inhalte-pdf/grimmiger-ort.pdf/%40%40download/file/Grimmiger%20Ort.pdf#page=1"
+    },
+    {
+      "question": "Welche sonst oft verborgenen Orte öffnen sich in Quedlinburg an den Adventswochenenden für Besucher?",
+      "answer": "Historische Innenhöfe",
+      "distractors": ["Unterirdische Bergwerke", "Alte Wassertürme", "Private Dachgärten"],
+      "explanation": "Bei „Advent in den Höfen“ öffnen die Bewohner der Altstadt ihre Tore und schmücken die Höfe für Weihnachten.",
+      "source": "https://adventsstadt.quedlinburg-info.de/advent-in-den-hoefen"
+    },
+    {
+      "question": "Was liegt auf dem Roggenbrötchen, wenn man in einem Kölner Brauhaus einen „Halven Hahn“ bestellt?",
+      "answer": "Käse",
+      "distractors": ["Gebratenes Hähnchen", "Roher Schinken", "Eingelegter Hering"],
+      "explanation": "Zum „Halven Hahn“ gehören ein Röggelchen und eine dicke Scheibe Gouda. Dazu gibt es oft Zwiebeln und Senf.",
+      "source": "https://www.koeln.de/tourismus/ll/9-dinge-die-man-in-koeln-gegessen-haben-sollte/"
+    },
+    {
+      "question": "Welche Stadt liegt am weitesten östlich in Deutschland?",
+      "answer": "Görlitz",
+      "distractors": ["Frankfurt an der Oder", "Cottbus", "Bautzen"],
+      "explanation": "Görlitz liegt direkt an der polnischen Grenze. Durch die Stadt verläuft der 15. östliche Längengrad.",
+      "source": "https://www.goerlitz.de/uploads/Stadtumbau/2025-07_seko_westl_gruenderzeit_mit_anlagen.pdf#page=10"
+    },
+    {
+      "question": "In welcher Stadt steht das Limesmuseum auf dem Gelände eines großen römischen Reiterkastells?",
+      "answer": "Aalen",
+      "distractors": ["Trier", "Regensburg", "Augsburg"],
+      "explanation": "In Aalen waren römische Reitersoldaten stationiert. Das Museum zeigt unter anderem Fundstücke aus der Ausgrabung des Kastells.",
+      "source": "https://www.aalen.de/limesmuseum.37631.htm"
+    },
+    {
+      "question": "Welche Stadt im Thüringer Wald ist regelmäßig Gastgeberin des Biathlon-Weltcups?",
+      "answer": "Oberhof",
+      "distractors": ["Oberstdorf", "Oberwiesenthal", "Winterberg"],
+      "explanation": "Im Wintersportort Oberhof treten Sportler im Skilanglauf und Schießen gegeneinander an. Diese Kombination heißt Biathlon.",
+      "source": "https://www.oberhof.de/Veranstaltungen/biathlon-weltcup"
+    },
+    {
+      "question": "Wie finden Besucher in Hannover auf dem „Roten Faden“ von einer Sehenswürdigkeit zur nächsten?",
+      "answer": "Sie folgen einer Linie auf dem Boden",
+      "distractors": ["Sie folgen roten Laternen", "Sie fahren mit einem roten Bus", "Sie folgen Pfeilen an Hauswänden"],
+      "explanation": "Eine aufgemalte rote Linie führt auf rund 4,2 Kilometern an 36 Sehenswürdigkeiten vorbei.",
+      "source": "https://www.visit-hannover.com/Kultur-Sehensw%C3%BCrdigkeiten/Stadttouren/Der-Rote-Faden-Hannover/Der-Rote-Faden"
+    },
+    {
+      "question": "Für wen ließ Friedrich Wilhelm I. das Holländische Viertel in Potsdam errichten?",
+      "answer": "Für Handwerker aus den Niederlanden",
+      "distractors": ["Für Kaufleute aus England", "Für Studenten aus Frankreich", "Für Musiker aus Italien"],
+      "explanation": "Der König wollte Fachkräfte nach Potsdam holen. Häuser im vertrauten Baustil sollten ihnen die Eingewöhnung erleichtern.",
+      "source": "https://www.potsdamtourismus.de/poi/hollaendisches-viertel-ein-stueck-holland-in-brandenburg"
+    },
+    {
+      "question": "Welchen Preis erhält der beste Film im Wettbewerb der Berlinale?",
+      "answer": "Den Goldenen Bären",
+      "distractors": ["Die Goldene Palme", "Den Goldenen Löwen", "Den Goldenen Leoparden"],
+      "explanation": "Beim Berliner Filmfestival vergibt die Jury neben dem Goldenen Bären auch Silberne Bären für einzelne Leistungen.",
+      "source": "https://www.berlin.de/kino/filmfestivals/2021144-2020379-berlinale.html"
     }
   ]
 }
