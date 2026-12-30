@@ -213,7 +213,6 @@ function renderQuestion({ entry, prompt, expected }, answer) {
   const before = $("#beforeWord");
   const meaning = $("#meaning");
 
-  $(".landscape").classList.toggle("house", entry.topic === "Haus");
   $("#topic").textContent = topicLabel(entry.topic);
   $("#topicIcon").setAttribute("href", "#" + (topicIcons[entry.topic] ?? "book"));
   $("#wordType").hidden = isQuiz;
