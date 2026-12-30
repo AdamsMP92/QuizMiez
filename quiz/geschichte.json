@@ -140,6 +140,146 @@
       "distractors": ["Die Gründung der Bundesrepublik", "Den Fall der Berliner Mauer", "Die erste Bundestagswahl"],
       "explanation": "Am 3. Oktober 1990 wurde Deutschland wiedervereinigt. Berlin wurde die Hauptstadt des vereinten Landes.",
       "source": "https://www.bundesregierung.de/breg-de/schwerpunkte/deutsche-einheit/die-einheit-ist-wirklichkeit-432814"
+    },
+    {
+      "question": "Wer krönte Karl den Großen im Jahr 800 zum Kaiser?",
+      "answer": "Papst Leo III.",
+      "distractors": ["Papst Gregor VII.", "Papst Urban II.", "Papst Innozenz III."],
+      "explanation": "Die Krönung fand am Weihnachtstag in Rom statt.",
+      "source": "https://www.aachenerdom.de/ort-der-geschichte/karl-der-grosse/"
+    },
+    {
+      "question": "Welche Frage regelte die Goldene Bulle von 1356?",
+      "answer": "Wie ein König gewählt wird",
+      "distractors": ["Wie Städte Zölle erheben", "Wie Bauern Land erben", "Wie Klöster Äbte wählen"],
+      "explanation": "Kaiser Karl IV. wollte mit diesen Regeln Streit um die Thronfolge verhindern.",
+      "source": "https://www.unesco.de/staette/goldene-bulle/"
+    },
+    {
+      "question": "In welcher Stadt wurde 1386 die älteste Universität im heutigen Deutschland gegründet?",
+      "answer": "Heidelberg",
+      "distractors": ["Leipzig", "Freiburg im Breisgau", "Tübingen"],
+      "explanation": "Die Universität Heidelberg trägt auch den Namen „Ruperto Carola“.",
+      "source": "https://www.uni-heidelberg.de/de/universitaet/geschichte"
+    },
+    {
+      "question": "Wer stellte 1525 in Memmingen die Forderungen der „Zwölf Artikel“ auf?",
+      "answer": "Bauern",
+      "distractors": ["Kaufleute", "Bischöfe", "Bergleute"],
+      "explanation": "Vertreter der Bauern aus Süddeutschland forderten unter anderem ein Ende der Leibeigenschaft.",
+      "source": "https://www.bpb.de/mediathek/audio/572453/dtdp-audio-500-jahre-bauernkrieg/"
+    },
+    {
+      "question": "Welches Reich endete 1806, als Franz II. die Kaiserkrone niederlegte?",
+      "answer": "Das Heilige Römische Reich",
+      "distractors": ["Das Deutsche Kaiserreich", "Das Kaiserreich Österreich", "Das Russische Kaiserreich"],
+      "explanation": "Kurz zuvor hatten sich 16 Fürsten unter dem Schutz Napoleons zum Rheinbund zusammengeschlossen.",
+      "source": "https://www.dhm.de/mediathek/der-rhein-von-basel-bis-koblenz/chronologie-der-deutsch-franzoesischen-geschichte/freiburg-rheinbund-d/"
+    },
+    {
+      "question": "In welcher Stadt tagte die Bundesversammlung des 1815 gegründeten Deutschen Bundes?",
+      "answer": "Frankfurt am Main",
+      "distractors": ["Wien", "Berlin", "München"],
+      "explanation": "Die Vertreter der Mitgliedstaaten berieten unter dem Vorsitz Österreichs.",
+      "source": "https://www.dhm.de/lemo/kapitel/vormaerz-und-revolution/wiener-kongress/bundesakte"
+    },
+    {
+      "question": "Wie hieß die Dampflokomotive, die 1835 von Nürnberg nach Fürth fuhr?",
+      "answer": "Adler",
+      "distractors": ["Falke", "Blitz", "Pfeil"],
+      "explanation": "Die Lok kam in Einzelteilen nach Nürnberg. Dort wurde sie für die erste Fahrt zusammengebaut.",
+      "source": "https://dbmuseum.de/nuernberg/fahrzeuge/adler"
+    },
+    {
+      "question": "Warum heißt das Jahr 1888 in Deutschland „Dreikaiserjahr“?",
+      "answer": "Drei Kaiser regierten nacheinander",
+      "distractors": ["Drei Kaiser gründeten ein Bündnis", "Drei Kaiser teilten sich die Macht", "Drei Kaiser wurden gemeinsam gekrönt"],
+      "explanation": "Auf Wilhelm I. folgte Friedrich III. Nach nur 99 Tagen übernahm Wilhelm II. den Thron.",
+      "source": "https://www.dhm.de/lemo/bestand/objekt/tragbare-medaille-auf-das-dreikaiserjahr-1888"
+    },
+    {
+      "question": "Wo wurde am 11. November 1918 der Waffenstillstand von Compiègne unterzeichnet?",
+      "answer": "In einem Eisenbahnwagen",
+      "distractors": ["In einem Schloss", "Auf einem Schiff", "In einem Rathaus"],
+      "explanation": "Der Wagen stand in einem Wald in Frankreich. Noch am selben Tag endeten die Kämpfe an der Westfront.",
+      "source": "https://www.dhm.de/lemo/kapitel/erster-weltkrieg/kriegsverlauf/waffenstillstand-1918"
+    },
+    {
+      "question": "Wo beriet die Nationalversammlung 1919 über die Weimarer Verfassung?",
+      "answer": "Im Nationaltheater",
+      "distractors": ["Im Stadtschloss", "Im Rathaus", "In der Stadtkirche"],
+      "explanation": "Die Abgeordneten tagten zunächst in Weimar. Später zogen sie nach Berlin.",
+      "source": "https://www.dhm.de/lemo/kapitel/weimarer-republik/innenpolitik/nationalversammlung"
+    },
+    {
+      "question": "Was verbrannten Studenten am 10. Mai 1933 auf dem Berliner Opernplatz?",
+      "answer": "Bücher",
+      "distractors": ["Wahlurnen", "Geldscheine", "Reisepässe"],
+      "explanation": "Die Nationalsozialisten wollten verhindern, dass die Menschen diese Bücher lasen.",
+      "source": "https://www.dhm.de/lemo/kapitel/ns-regime/etablierung-der-ns-herrschaft/buecherverbrennung"
+    },
+    {
+      "question": "Wer verübte am 20. Juli 1944 das Attentat auf Adolf Hitler?",
+      "answer": "Claus Schenk Graf von Stauffenberg",
+      "distractors": ["Georg Elser", "Dietrich Bonhoeffer", "Hans Scholl"],
+      "explanation": "Das Attentat war Teil eines Versuchs, die nationalsozialistische Diktatur zu stürzen. Hitler überlebte.",
+      "source": "https://www.gedenkstaette-ploetzensee.de/hinrichtungen-in-ploetzensee/der-20-juli-1944"
+    },
+    {
+      "question": "In welcher Stadt begann 1945 der Prozess gegen die Hauptkriegsverbrecher des NS-Regimes?",
+      "answer": "Nürnberg",
+      "distractors": ["Hamburg", "München", "Berlin"],
+      "explanation": "Der Internationale Militärgerichtshof verhandelte im Saal 600 des Nürnberger Justizpalastes.",
+      "source": "https://museen.nuernberg.de/memorium-nuernberger-prozesse/dauerausstellung/schwurgerichtssaal"
+    },
+    {
+      "question": "In welchem Jahr kam es in der DDR zum Volksaufstand vom 17. Juni?",
+      "answer": "1953",
+      "distractors": ["1949", "1961", "1968"],
+      "explanation": "Rund eine Million Menschen gingen auf die Straße. Die sowjetische Armee half, den Aufstand niederzuschlagen.",
+      "source": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-gruenderjahre/weg-nach-osten/17-juni-1953-volksaufstand.html"
+    },
+    {
+      "question": "Gegen welches Land gewann Deutschland 1954 das Finale der Fußball-WM in Bern?",
+      "answer": "Ungarn",
+      "distractors": ["Brasilien", "Österreich", "Uruguay"],
+      "explanation": "Helmut Rahn schoss das entscheidende Tor zum 3:2 für die deutsche Mannschaft.",
+      "source": "https://datencenter.dfb.de/datencenter/weltmeisterschaft/1954-in-der-schweiz/finale/deutschland-ungarn-136877"
+    },
+    {
+      "question": "Mit welchem Land schloss die Bundesrepublik 1955 ein Abkommen zur Anwerbung von Arbeitskräften?",
+      "answer": "Italien",
+      "distractors": ["Spanien", "Griechenland", "Türkei"],
+      "explanation": "Mit Spanien und Griechenland folgten solche Abkommen 1960, mit der Türkei 1961.",
+      "source": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-modernisierung/bundesrepublik-im-wandel/gastarbeiter"
+    },
+    {
+      "question": "Welches Land unterzeichnete 1963 mit der Bundesrepublik den Élysée-Vertrag?",
+      "answer": "Frankreich",
+      "distractors": ["Belgien", "Italien", "Luxemburg"],
+      "explanation": "Konrad Adenauer und Charles de Gaulle wollten die Freundschaft zwischen beiden Ländern stärken.",
+      "source": "https://www.bundesregierung.de/breg-de/service/fragen-und-anworten/elysee-vertrag-1569908"
+    },
+    {
+      "question": "In welche Organisation wurden die Bundesrepublik und die DDR 1973 gemeinsam aufgenommen?",
+      "answer": "Die Vereinten Nationen",
+      "distractors": ["Die NATO", "Den Europarat", "Die Europäische Gemeinschaft"],
+      "explanation": "Der Beitritt beider deutscher Staaten am 18. September war ein Ergebnis der Entspannungspolitik.",
+      "source": "https://www.bundesregierung.de/breg-de/aktuelles/charta-vereinte-nationen-2355452"
+    },
+    {
+      "question": "Wofür steht die „Vier“ im Zwei-plus-Vier-Vertrag von 1990?",
+      "answer": "Für die vier Siegermächte",
+      "distractors": ["Für die vier Berliner Sektoren", "Für vier Bundesländer", "Für vier politische Parteien"],
+      "explanation": "In Moskau unterschrieben die Außenminister der beiden deutschen Staaten und der vier Siegermächte.",
+      "source": "https://www.bundesregierung.de/breg-de/schwerpunkte/deutsche-einheit/unterzeichnung-des-2-4-vertrags-432842"
+    },
+    {
+      "question": "Seit wann gibt es in Deutschland Euro-Scheine und Euro-Münzen?",
+      "answer": "Seit 2002",
+      "distractors": ["Seit 1990", "Seit 1999", "Seit 2004"],
+      "explanation": "Am 1. Januar 2002 führten zwölf Länder gleichzeitig das Euro-Bargeld ein.",
+      "source": "https://www.bundesbank.de/resource/blob/672692/02cdebf6a0d77f671872c2bde8f624fe/mL/2002-01-02-bargeldumstellung-download.pdf#page=1"
     }
   ]
 }

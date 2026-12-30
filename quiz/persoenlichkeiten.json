@@ -140,6 +140,146 @@
       "distractors": ["Ursula von der Leyen", "Andrea Nahles", "Hannelore Kraft"],
       "explanation": "Sie führte eine Große Koalition aus CDU, CSU und SPD.",
       "source": "https://www.bundestag.de/dokumente/textarchiv/wahlperioden-16-205348"
+    },
+    {
+      "question": "Wer malte 1502 den berühmten „Feldhasen“?",
+      "answer": "Albrecht Dürer",
+      "distractors": ["Lucas Cranach der Ältere", "Hans Holbein der Jüngere", "Matthias Grünewald"],
+      "explanation": "Das Bild zeigt einen ruhenden Hasen mit aufgestellten Ohren. Es gehört zur Sammlung der Albertina in Wien.",
+      "source": "https://sammlungenonline.albertina.at/objects/39222/feldhase"
+    },
+    {
+      "question": "Welche Künstlerin entwarf 1924 das Plakat „Nie wieder Krieg“?",
+      "answer": "Käthe Kollwitz",
+      "distractors": ["Gabriele Münter", "Hannah Höch", "Lotte Laserstein"],
+      "explanation": "Kollwitz gestaltete das Plakat für die Sozialistische Arbeiterjugend in Leipzig.",
+      "source": "https://www.kollwitz.de/sammlung/plakate/kn-205"
+    },
+    {
+      "question": "Welchen Roman hob die Jury besonders hervor, als Thomas Mann 1929 den Literaturnobelpreis erhielt?",
+      "answer": "Buddenbrooks",
+      "distractors": ["Der Zauberberg", "Doktor Faustus", "Königliche Hoheit"],
+      "explanation": "„Buddenbrooks“ erschien 1901 in zwei Bänden. Zunächst wollten Thomas und sein Bruder Heinrich den Roman gemeinsam schreiben.",
+      "source": "https://www.dhm.de/lemo/biografie/thomas-mann"
+    },
+    {
+      "question": "In welcher Stadt hatte Friedrich Schillers Drama „Die Räuber“ 1782 Premiere?",
+      "answer": "Mannheim",
+      "distractors": ["Leipzig", "Weimar", "Stuttgart"],
+      "explanation": "Schiller war bei der ersten Aufführung im Mannheimer Nationaltheater selbst dabei.",
+      "source": "https://www.schillerstadt-marbach.de/schiller-mayer-co/friedrich-schiller/sein-leben/"
+    },
+    {
+      "question": "Was beschreiben die drei Gesetze des Astronomen Johannes Kepler?",
+      "answer": "Die Bewegung der Planeten",
+      "distractors": ["Die Entstehung der Sterne", "Die Farben des Lichts", "Die Phasen des Mondes"],
+      "explanation": "Kepler untersuchte besonders genau, wie sich der Mars um die Sonne bewegt.",
+      "source": "https://www.leifiphysik.de/mechanik/gravitationsgesetz-und-feld/aufgabe/herleitung-des-3-keplerschen-gesetzes-fuer-kreisbahnen"
+    },
+    {
+      "question": "Welcher Naturforscher reiste 1799 mit Aimé Bonpland nach Südamerika?",
+      "answer": "Alexander von Humboldt",
+      "distractors": ["Georg Forster", "Alfred Wegener", "Carl Friedrich Gauß"],
+      "explanation": "Die Forschungsreise der beiden dauerte bis 1804. Sie hatten viele Messinstrumente dabei.",
+      "source": "https://www.avhumboldt.de/?p=198"
+    },
+    {
+      "question": "Womit gelang Otto Lilienthal 1891 bei Derwitz ein Flug über etwa 15 Meter?",
+      "answer": "Mit einem Gleitflugzeug",
+      "distractors": ["Mit einem Heißluftballon", "Mit einem Luftschiff", "Mit einem Hubschrauber"],
+      "explanation": "Das Fluggerät ist nach dem Ort des Versuchs als „Derwitzer Apparat“ bekannt.",
+      "source": "https://www.lilienthal-museum.de/wpu-fliegen/flugapparate.html"
+    },
+    {
+      "question": "Was stellte Konrad Zuse 1941 in Berlin unter dem Namen „Z3“ vor?",
+      "answer": "Einen Computer",
+      "distractors": ["Eine Filmkamera", "Ein Radio", "Ein Motorrad"],
+      "explanation": "Die Z3 war eine Rechenmaschine, für die man Programme schreiben konnte.",
+      "source": "https://www.hnf.de/das-hnf/presse/pressemitteilungen/ansicht/artikel/nachbau-des-ersten-computers-im-heinz-nixdorf-museumsforum.html"
+    },
+    {
+      "question": "Welcher Physiker stellte 1900 ein neues Gesetz zur Wärmestrahlung vor?",
+      "answer": "Max Planck",
+      "distractors": ["Heinrich Hertz", "Max von Laue", "Gustav Kirchhoff"],
+      "explanation": "Plancks Arbeit führte zur Vorstellung, dass Energie in kleinen Paketen abgegeben wird. Sie heißen Quanten.",
+      "source": "https://www.mpg.de/19247064/max-planck"
+    },
+    {
+      "question": "In welchem Land wurde die Schriftstellerin Herta Müller geboren?",
+      "answer": "Rumänien",
+      "distractors": ["Ungarn", "Österreich", "Deutschland"],
+      "explanation": "Müller stammt aus dem rumänischen Banat. 2009 erhielt sie den Literaturnobelpreis.",
+      "source": "https://www.goethe.de/ins/co/de/m/bib/aut/hml.html"
+    },
+    {
+      "question": "Wer gründete im Mittelalter ein Kloster auf dem Rupertsberg?",
+      "answer": "Hildegard von Bingen",
+      "distractors": ["Hrotsvit von Gandersheim", "Mechthild von Magdeburg", "Elisabeth von Thüringen"],
+      "explanation": "Hildegard erwarb das Gelände bei Bingen und baute dort mit ihren Ordensschwestern ein Kloster.",
+      "source": "https://abtei-st-hildegard.de/wirkungsstaetten-im-ueberblick/"
+    },
+    {
+      "question": "Wofür setzte sich die Juristin Elisabeth Selbert im Parlamentarischen Rat ein?",
+      "answer": "Gleiche Rechte für Frauen und Männer",
+      "distractors": ["Ein Wahlrecht ab 16 Jahren", "Die Direktwahl des Bundespräsidenten", "Eine gemeinsame europäische Währung"],
+      "explanation": "Auf ihre Initiative steht im Grundgesetz der Satz „Männer und Frauen sind gleichberechtigt.“",
+      "source": "https://www.bundestag.de/parlament/geschichte/75jahre/koepfe/selbert-956228"
+    },
+    {
+      "question": "Wer wurde 1949 zum ersten Bundespräsidenten gewählt?",
+      "answer": "Theodor Heuss",
+      "distractors": ["Heinrich Lübke", "Gustav Heinemann", "Walter Scheel"],
+      "explanation": "Die erste Bundesversammlung wählte Heuss am 12. September 1949.",
+      "source": "https://www.bundestag.de/parlament/aufgaben/bundesversammlung/1bundesversammlung-485168"
+    },
+    {
+      "question": "Wie viele Formel-1-Weltmeistertitel gewann Michael Schumacher als Fahrer?",
+      "answer": "Sieben",
+      "distractors": ["Drei", "Vier", "Sechs"],
+      "explanation": "Im August 2004 sicherte sich Schumacher seinen siebten Titel.",
+      "source": "https://www.michael-schumacher.de/de/saison/9/2004"
+    },
+    {
+      "question": "Mit welchem Team wurde Dirk Nowitzki 2011 NBA-Meister?",
+      "answer": "Dallas Mavericks",
+      "distractors": ["Chicago Bulls", "Los Angeles Lakers", "Miami Heat"],
+      "explanation": "Nowitzki war der erste deutsche Basketballspieler, der die NBA-Meisterschaft gewann.",
+      "source": "https://www.deutschland.de/de/topic/leben/sport-freizeit/basketball-star-dirk-nowitzki"
+    },
+    {
+      "question": "In welcher Sportart wurde Birgit Prinz 2003 und 2007 Weltmeisterin?",
+      "answer": "Fußball",
+      "distractors": ["Handball", "Volleyball", "Basketball"],
+      "explanation": "Den ersten WM-Titel gewann Prinz in den USA, den zweiten in China.",
+      "source": "https://datencenter.dfb.de/datencenter/personen/birgit-prinz/spielerin"
+    },
+    {
+      "question": "Bei welchen Winterspielen gewann die Biathletin Magdalena Neuner zweimal Gold?",
+      "answer": "Vancouver 2010",
+      "distractors": ["Turin 2006", "Sotschi 2014", "Salt Lake City 2002"],
+      "explanation": "In Vancouver holte Neuner Gold in der Verfolgung und im Massenstart.",
+      "source": "https://www.teamdeutschland.de/news/details/magdalena-neuner-mit-doppel-gold-2010-in-vancouver"
+    },
+    {
+      "question": "Wer spielte die Titelrolle im Film „Lola rennt“?",
+      "answer": "Franka Potente",
+      "distractors": ["Nina Hoss", "Heike Makatsch", "Katja Riemann"],
+      "explanation": "Als Lola hat sie nur 20 Minuten Zeit, um 100.000 Mark zu besorgen.",
+      "source": "https://www.filmportal.de/film/lola-rennt_5eaa6761762f44d6bbc15718c87b9795"
+    },
+    {
+      "question": "Welche Tierform hatte das berühmte Nadelkissen von Margarete Steiff?",
+      "answer": "Elefant",
+      "distractors": ["Bär", "Hase", "Dackel"],
+      "explanation": "Mit diesem kleinen Elefanten aus Stoff begann die Geschichte der Firma Steiff.",
+      "source": "https://corporate.steiff.com/de/unternehmen/historie/"
+    },
+    {
+      "question": "Für welches Getränk entwarf Marianne Brandt das Kännchen „MT 49“?",
+      "answer": "Tee",
+      "distractors": ["Kaffee", "Kakao", "Glühwein"],
+      "explanation": "Brandt entwarf das Kännchen für Tee-Extrakt 1924 in der Metallwerkstatt des Bauhauses.",
+      "source": "https://bauhauskooperation.de/wissen/das-bauhaus/werke/metall/tee-extraktkaennchen-mt-49"
     }
   ]
 }

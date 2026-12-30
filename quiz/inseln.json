@@ -140,6 +140,146 @@
       "distractors": ["Starnberger See", "Ammersee", "Tegernsee"],
       "explanation": "Neben dem Kloster gibt es auf der Fraueninsel auch Töpfereien und Fischereibetriebe.",
       "source": "https://www.chiemsee-alpenland.de/entdecken/chiemsee/fraueninsel"
+    },
+    {
+      "question": "Wovor sollte der Turm auf der Insel Neuwerk die Schiffe ursprünglich schützen?",
+      "answer": "Vor Piraten",
+      "distractors": ["Vor Treibeis", "Vor Sandbänken", "Vor Nebel"],
+      "explanation": "Der heutige Leuchtturm war zuerst ein Wehrturm zum Schutz des Handels an der Elbmündung.",
+      "source": "https://www.hamburg.de/tourismus/sehenswuerdigkeiten/leuchtturm-neuwerk-303228"
+    },
+    {
+      "question": "In welchem See liegt die Roseninsel bei Feldafing?",
+      "answer": "Starnberger See",
+      "distractors": ["Ammersee", "Chiemsee", "Tegernsee"],
+      "explanation": "König Maximilian II. ließ auf der Roseninsel das sogenannte Casino bauen.",
+      "source": "https://www.schloesser.bayern.de/deutsch/Schloss/objekte/feldafin.htm"
+    },
+    {
+      "question": "Welcher Tätigkeit verdankt die Krautinsel im Chiemsee ihren Namen?",
+      "answer": "Dem Gemüseanbau",
+      "distractors": ["Dem Fischfang", "Der Schafzucht", "Dem Weinanbau"],
+      "explanation": "Früher bauten Nonnen auf der heute unbewohnten Insel Gemüse an.",
+      "source": "https://www.chiemsee-alpenland.de/entdecken/alle-sehenswuerdigkeiten/chiemsee-das-bayerische-meer-aec21ba940"
+    },
+    {
+      "question": "Wie gelangen Besucher vom Berliner Havelufer auf die Pfaueninsel?",
+      "answer": "Mit einer Fähre",
+      "distractors": ["Über eine Fußgängerbrücke", "Mit einer Seilbahn", "Durch einen Tunnel"],
+      "explanation": "Die Überfahrt zur Insel mit dem kleinen Schloss dauert nur wenige Minuten.",
+      "source": "https://www.berlin.de/tourismus/dampferfahrten/faehren/1828176-1824660-faehre-zur-pfaueninsel.html"
+    },
+    {
+      "question": "Welche Tiere bekommen auf der Helgoländer Düne von November bis Januar ihre Jungen?",
+      "answer": "Kegelrobben",
+      "distractors": ["Seehunde", "Schweinswale", "Fischotter"],
+      "explanation": "In diesen Wintermonaten ist auf der Düne auch die Paarungszeit der Kegelrobben.",
+      "source": "https://www.helgoland.de/tours/naturlehrpfad-auf-der-duene/"
+    },
+    {
+      "question": "Wie heißt die Landspitze auf Sylt, an der Deutschlands nördlichster Punkt liegt?",
+      "answer": "Ellenbogen",
+      "distractors": ["Kap Arkona", "Hörnum-Odde", "Darßer Ort"],
+      "explanation": "Vom Ellenbogen bei List aus kann man bis nach Dänemark schauen.",
+      "source": "https://www.sylt.de/tour/grosse-ellenbogen-runde"
+    },
+    {
+      "question": "Welche der sieben bewohnten Ostfriesischen Inseln hat die kleinste Fläche?",
+      "answer": "Baltrum",
+      "distractors": ["Juist", "Langeoog", "Wangerooge"],
+      "explanation": "Baltrum ist etwa fünf Kilometer lang und knapp eineinhalb Kilometer breit.",
+      "source": "https://www.baltrum.de/informieren/insel-und-natur/"
+    },
+    {
+      "question": "Welches Bauwerk steht als Wahrzeichen von Langeoog auf der Kaapdüne?",
+      "answer": "Ein Wasserturm",
+      "distractors": ["Ein Leuchtturm", "Eine Windmühle", "Ein Glockenturm"],
+      "explanation": "Der Wasserturm dient heute nicht mehr der Wasserversorgung der Insel.",
+      "source": "https://www.langeoog.de/beitraege/der-wasserturm-auf-langeoog"
+    },
+    {
+      "question": "Wohin fährt die Borkumer Kleinbahn vom Bahnhof im Ort?",
+      "answer": "Zum Fährhafen",
+      "distractors": ["Zum Flugplatz", "Zum Nordstrand", "Zum Alten Leuchtturm"],
+      "explanation": "Auf dem Weg zum Hafen hält die Inselbahn noch am Jakob-van-Dyken-Weg.",
+      "source": "https://www.borkumer-kleinbahn.de/mehr-info/faq"
+    },
+    {
+      "question": "Welche Tiere bekommen in der Forschungsstation auf der Greifswalder Oie kleine Ringe?",
+      "answer": "Vögel",
+      "distractors": ["Fledermäuse", "Fische", "Robben"],
+      "explanation": "Bei der Beringung arbeitet das Team mit der Zentrale auf der Insel Hiddensee zusammen.",
+      "source": "https://www.jordsand.de/schutzgebiete/greifswalder-oie/"
+    },
+    {
+      "question": "Mit welchem Thema beschäftigt sich die internationale Akademie auf der Insel Vilm?",
+      "answer": "Naturschutz",
+      "distractors": ["Schiffbau", "Archäologie", "Musik"],
+      "explanation": "Die Akademie gehört zum Bundesamt für Naturschutz und liegt südlich von Rügen.",
+      "source": "https://www.bfn.de/vilm-ruegen"
+    },
+    {
+      "question": "Was verbindet die Insel Ummanz seit 1901 mit Rügen?",
+      "answer": "Eine Brücke",
+      "distractors": ["Ein Eisenbahndamm", "Ein Tunnel", "Eine Seilbahn"],
+      "explanation": "Vor dem Bau der Brücke erreichte man Ummanz nur mit einer Fähre.",
+      "source": "https://www.ruegen.de/vor-ort/inselorte-regionen/ummanz"
+    },
+    {
+      "question": "Auf welcher Ostseeinsel liegt das Wasservogelreservat Wallnau?",
+      "answer": "Fehmarn",
+      "distractors": ["Poel", "Rügen", "Usedom"],
+      "explanation": "Im Frühling und Herbst finden viele Zugvögel in Wallnau Nahrung für ihre Reise.",
+      "source": "https://www.nabu.de/presse/pressemitteilungen/50-jahre-250-vogelarten-und-mehr-als-3000-freiwillige"
+    },
+    {
+      "question": "Was ist der „Rasende Roland“ auf Rügen?",
+      "answer": "Eine Schmalspurbahn",
+      "distractors": ["Ein Schnellboot", "Ein Inselbus", "Eine Sommerrodelbahn"],
+      "explanation": "Die Dampflok zieht den Zug mit höchstens 30 Kilometern pro Stunde über die Insel.",
+      "source": "https://www.ruegen.de/vor-ort/inselhighlights/ruegensche-baederbahn"
+    },
+    {
+      "question": "Mit welchem Land teilt sich Deutschland die Insel Usedom?",
+      "answer": "Polen",
+      "distractors": ["Dänemark", "Schweden", "Niederlande"],
+      "explanation": "Auf der Strandpromenade kann man von Bansin bis ins polnische Swinemünde spazieren.",
+      "source": "https://usedom.de/die-insel/besonderheiten"
+    },
+    {
+      "question": "Auf welcher Insel tagte 1948 der Verfassungskonvent zur Vorbereitung des Grundgesetzes?",
+      "answer": "Herreninsel",
+      "distractors": ["Fraueninsel", "Roseninsel", "Mainau"],
+      "explanation": "Im ehemaligen Kloster auf der Herreninsel erinnert heute ein Museum an die Beratungen.",
+      "source": "https://www.schloesser.bayern.de/deutsch/Schloss/objekte/hch_as.htm"
+    },
+    {
+      "question": "Wie heißen die künstlichen Hügel, auf denen die Häuser der Hallig Hooge stehen?",
+      "answer": "Warften",
+      "distractors": ["Priele", "Buhnen", "Dünen"],
+      "explanation": "Wenn die Nordsee die Hallig überflutet, ragen die Warften meist noch aus dem Wasser.",
+      "source": "https://hooge.de/hooger-halligleben/was-ist-eine-hallig/"
+    },
+    {
+      "question": "In welche Richtung leuchtet der Turm „Memmertfeuer“ auf Juist?",
+      "answer": "Der Länge nach über die Insel",
+      "distractors": ["Auf das offene Meer", "Zur Hafeneinfahrt", "Senkrecht in den Himmel"],
+      "explanation": "Das Licht soll Schiffen nicht als Orientierung dienen und leuchtet deshalb entlang der Insel.",
+      "source": "https://www.juist.de/auf-der-insel/poi/detail/leuchtturm-memmertfeuer"
+    },
+    {
+      "question": "Zu welcher Berliner Insel führt die Abteibrücke am Treptower Park?",
+      "answer": "Insel der Jugend",
+      "distractors": ["Pfaueninsel", "Museumsinsel", "Schwanenwerder"],
+      "explanation": "In die Abteibrücke sind blaue Steine in Herzform eingelassen.",
+      "source": "https://www.berlin.de/ba-treptow-koepenick/ueber-den-bezirk/sehenswertes/artikel.1634007.php"
+    },
+    {
+      "question": "Welche Aufgabe hat die Person, die im Sommer allein auf der Insel Trischen lebt?",
+      "answer": "Vögel beobachten",
+      "distractors": ["Einen Leuchtturm betreuen", "Schafe hüten", "Einen Hafen verwalten"],
+      "explanation": "Wer die Vögel auf Trischen betreut, lebt in einer kleinen Holzhütte auf Stelzen.",
+      "source": "https://schleswig-holstein.nabu.de/natur-erleben-in-sh/schutzgebiete/schutzgebiete-an-der-nordsee/trischen"
     }
   ]
 }

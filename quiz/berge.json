@@ -140,6 +140,146 @@
       "distractors": ["Kleinwalsertal", "Lechtal", "Oytal"],
       "explanation": "Die beiden Stege der Plattform kreuzen sich wie ein X. Das Höllental liegt rund 1.000 Meter tiefer.",
       "source": "https://zugspitze.de/de/Unsere-Bergwelten/Highlights/AlpspiX"
+    },
+    {
+      "question": "An welchem See startet die Seilbahn Zugspitze auf der bayerischen Seite?",
+      "answer": "Am Eibsee",
+      "distractors": ["Am Walchensee", "Am Tegernsee", "Am Schliersee"],
+      "explanation": "Die Talstation liegt zwischen dem Eibsee und dem Bahnhof der Zahnradbahn. Die Fahrt zum Gipfel dauert etwa zehn Minuten.",
+      "source": "https://zugspitze.de/de/Unsere-Bergwelten/Incentives-Tagungen-Konferenzen/Bergbahnuebersicht"
+    },
+    {
+      "question": "Wie heißt der höchste Berg von Rheinland-Pfalz?",
+      "answer": "Erbeskopf",
+      "distractors": ["Idarkopf", "Kahlheid", "Donnersberg"],
+      "explanation": "Der Erbeskopf im Hunsrück ist 816 Meter hoch. Auf dem Gipfel steht die Skulptur „Windklang“.",
+      "source": "https://www.visitmosel.de/tour/hunsrueck-radweg"
+    },
+    {
+      "question": "Auf welchen Harzgipfel kann man mit einer historischen Dampflok fahren?",
+      "answer": "Brocken",
+      "distractors": ["Wurmberg", "Bocksberg", "Großer Knollen"],
+      "explanation": "Die Brockenbahn fährt auf schmalen Gleisen durch den Nationalpark Harz. Ihr höchster Bahnhof liegt 1.125 Meter über dem Meer.",
+      "source": "https://www.hsb-wr.de/brockenbahn/"
+    },
+    {
+      "question": "Welches Metall fanden Menschen 1168 bei der heutigen Stadt Freiberg im Erzgebirge?",
+      "answer": "Silber",
+      "distractors": ["Gold", "Kupfer", "Zinn"],
+      "explanation": "Der Fund lockte viele Bergleute an. Rund um die Silberminen wuchs die Stadt Freiberg.",
+      "source": "https://www.unesco.de/staette/montanregion-erzgebirgekrusnohori/"
+    },
+    {
+      "question": "Welcher See liegt direkt unterhalb der Hornisgrinde im Schwarzwald?",
+      "answer": "Mummelsee",
+      "distractors": ["Titisee", "Schluchsee", "Feldsee"],
+      "explanation": "Über dem Mummelsee steht der 23 Meter hohe Hornisgrindeturm. Seine Steine stammen aus der Umgebung.",
+      "source": "https://www.schwarzwald-tourismus.info/attraktionen/seebach-die-hornisgrinde-bf7407b4fe"
+    },
+    {
+      "question": "Aus welchem Gestein besteht das große Blockmeer auf dem Lusen im Bayerischen Wald?",
+      "answer": "Granit",
+      "distractors": ["Kalkstein", "Sandstein", "Schiefer"],
+      "explanation": "Frost sprengte den Granit in große Blöcke. Sie bedecken heute mehr als 200.000 Quadratmeter am Gipfel.",
+      "source": "https://www.lfu.bayern.de/geologie/bayerns_schoenste_geotope/32/index.htm"
+    },
+    {
+      "question": "Wozu dienen die vier Beobachtungsplattformen auf der Hohen Geba in der Rhön?",
+      "answer": "Zum Beobachten der Sterne",
+      "distractors": ["Zum Zählen von Zugvögeln", "Zur Überwachung von Waldbränden", "Zur Messung der Schneehöhe"],
+      "explanation": "Weit entfernt von hellen Städten bleibt der Nachthimmel dunkel. Auf vier Plattformen können Besucher ihre Teleskope aufstellen.",
+      "source": "https://www.rhoen.info/w/opendata/poi/astronomischer-beobachtungsplatz-hohe-geba"
+    },
+    {
+      "question": "In welcher Landschaft ist der Wilseder Berg mit 169 Metern die höchste Erhebung?",
+      "answer": "Lüneburger Heide",
+      "distractors": ["Mecklenburgische Seenplatte", "Münsterland", "Spreewald"],
+      "explanation": "Der Wilseder Berg liegt mitten in einem autofreien Naturschutzgebiet. Auf den Gipfel gelangt man zum Beispiel zu Fuß.",
+      "source": "https://www.lueneburger-heide.de/natur/sehenswuerdigkeiten/1049/wilseder-berg-wilsede.html"
+    },
+    {
+      "question": "Wer war der Watzmann einer alten Berchtesgadener Sage zufolge?",
+      "answer": "Ein grausamer König",
+      "distractors": ["Ein armer Hirte", "Ein mutiger Bergmann", "Ein reicher Kaufmann"],
+      "explanation": "Der Sage nach verwandelten sich der König, seine Frau und ihre sieben Kinder in die Gipfel des Watzmanns.",
+      "source": "https://www.berchtesgaden.de/region/berge/watzmann/watzmannsage"
+    },
+    {
+      "question": "Welcher Berg ist der höchste im Thüringer Wald?",
+      "answer": "Großer Beerberg",
+      "distractors": ["Schneekopf", "Großer Inselsberg", "Großer Finsterberg"],
+      "explanation": "Auf dem Großen Beerberg liegt ein Hochmoor. In der Nähe verläuft der Rennsteig.",
+      "source": "https://www.naturpark-thueringer-wald.de/seite/547098/schneekopf.html"
+    },
+    {
+      "question": "An welche Form erinnern die Kelchsteine bei Oybin im Zittauer Gebirge?",
+      "answer": "An große Pilze",
+      "distractors": ["An spitze Nadeln", "An hohe Torbögen", "An runde Kugeln"],
+      "explanation": "Wind und Wetter haben den Sandstein über Jahrtausende geformt. Unten sind die Felsen schmaler als oben.",
+      "source": "https://www.sachsen-tourismus.de/reiseziele/nationale-naturlandschaften/naturpark-zittauer-gebirge"
+    },
+    {
+      "question": "Wie sieht das Naturinformationszentrum an der Bergstation der Karwendelbahn aus?",
+      "answer": "Wie ein riesiges Fernrohr",
+      "distractors": ["Wie ein aufgeschlagenes Buch", "Wie eine große Muschel", "Wie eine umgedrehte Pyramide"],
+      "explanation": "Das Gebäude ragt über die Felskante hinaus. Durch das große Fenster blickt man hinunter ins Isartal bei Mittenwald.",
+      "source": "https://www.karwendelbahn.de/attraktionen/natur-informationszentrum/"
+    },
+    {
+      "question": "Welche Form hat die große Stahlskulptur auf der Halde Beckstraße in Bottrop?",
+      "answer": "Eine dreiseitige Pyramide",
+      "distractors": ["Eine Kugel", "Ein Würfel", "Ein Zylinder"],
+      "explanation": "Die begehbare Skulptur auf dem künstlichen Berg heißt Tetraeder. Ihre vier Flächen sind Dreiecke.",
+      "source": "https://www.ruhr-tourismus.de/poi/tetraeder-bottrop/"
+    },
+    {
+      "question": "Auf welchen Gipfel fährt die Seilbahn von Braunlage im Harz?",
+      "answer": "Wurmberg",
+      "distractors": ["Bocksberg", "Brocken", "Ravensberg"],
+      "explanation": "Die Kabinen bringen Fahrgäste auf 971 Meter Höhe. Der Wurmberg ist der höchste Berg Niedersachsens.",
+      "source": "https://www.braunlage.de/unsere-region/braunlage/wurmberg"
+    },
+    {
+      "question": "Auf welchem Vulkanberg bei Singen liegt eine große Festungsruine?",
+      "answer": "Hohentwiel",
+      "distractors": ["Kaiserstuhl", "Drachenfels", "Großer Ölberg"],
+      "explanation": "Die Festung Hohentwiel stand hoch über der Stadt Singen. Heute kann man ihre Mauern auf dem Vulkanfelsen erkunden.",
+      "source": "https://www.festungsruine-hohentwiel.de/besuchsinformation/leichte-sprache"
+    },
+    {
+      "question": "Welcher Wanderweg im Elbsandsteingebirge folgt den Spuren von Künstlern wie Caspar David Friedrich?",
+      "answer": "Malerweg",
+      "distractors": ["Harzer Hexen-Stieg", "Westweg", "Rothaarsteig"],
+      "explanation": "Die Felsen und Schluchten der Sächsischen Schweiz zogen viele Künstler an. Sie hielten die Landschaft in Zeichnungen und Gemälden fest.",
+      "source": "https://www.saechsische-schweiz.de/malerweg/kunst-geschichte"
+    },
+    {
+      "question": "Was ist an einigen Gondeln der Seilbahn zum Hexentanzplatz bei Thale besonders?",
+      "answer": "Sie haben einen Glasboden",
+      "distractors": ["Sie haben zwei Stockwerke", "Sie drehen sich im Kreis", "Sie haben ein offenes Dach"],
+      "explanation": "Durch den Boden schaut man direkt hinunter ins Bodetal. Wer das lieber vermeidet, kann auch eine Gondel mit undurchsichtigem Boden nehmen.",
+      "source": "https://www.harzinfo.de/erlebnisse/poi/kabinenbahn-zum-hexentanzplatz"
+    },
+    {
+      "question": "Was ist das „Backöfele“ auf dem Schneeberg im Fichtelgebirge?",
+      "answer": "Ein Aussichtsturm",
+      "distractors": ["Eine Schutzhütte", "Ein alter Kalkofen", "Eine Felshöhle"],
+      "explanation": "Vom „Backöfele“ reicht der Blick bei guter Sicht bis zum Thüringer Wald und ins Erzgebirge.",
+      "source": "https://naturpark-fichtelgebirge.org/entdecken/die-felsgipfel/schneeberg/"
+    },
+    {
+      "question": "Welche Forschungseinrichtung steht auf dem Gipfel des Wendelsteins in den bayerischen Alpen?",
+      "answer": "Eine Sternwarte",
+      "distractors": ["Ein Windkanal", "Ein Labor für Gletscherforschung", "Eine Station für Vogelberingung"],
+      "explanation": "Anfangs untersuchten Forschende dort die Sonne. Heute beobachten sie mit einem großen Spiegelteleskop den Nachthimmel.",
+      "source": "https://www.wendelsteinbahn.de/sternwarte-am-wendelstein"
+    },
+    {
+      "question": "In welchem Mittelgebirge liegt das Felsenmeer am Felsberg bei Lautertal?",
+      "answer": "Odenwald",
+      "distractors": ["Spessart", "Taunus", "Vogelsberg"],
+      "explanation": "Zwischen den Felsen liegen noch bearbeitete Steine. Eine dieser Steinsäulen ist mehr als neun Meter lang.",
+      "source": "https://www.hlnug.de/themen/geologie/geotope/geologisch-intersseante-orte/felsenmeer-bei-lautertal-odenwald"
     }
   ]
 }
