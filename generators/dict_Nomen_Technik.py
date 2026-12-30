@@ -100,7 +100,57 @@ words = {
     'the device setting': 'die Geräteeinstellung',
     'the user account': 'das Benutzerkonto',
     'the data': 'die Daten',
-    'the interface': 'die Schnittstelle'
+    'the interface': 'die Schnittstelle',
+
+    # Werkzeug
+    'the workbench': 'die Werkbank',
+    'the bench vise': 'der Schraubstock',
+    'the torque wrench': 'der Drehmomentschlüssel',
+    'the cordless screwdriver': 'der Akkuschrauber',
+    'the drill bit': 'der Bohrer',
+    'the saw': 'die Säge',
+    'the chisel': 'der Meißel',
+    'the angle grinder': 'der Winkelschleifer',
+
+    # Kfz
+    'the spark plug': 'die Zündkerze',
+    'the alternator': 'die Lichtmaschine',
+    'the clutch': 'die Kupplung',
+    'the brake pad': 'der Bremsbelag',
+    'the shock absorber': 'der Stoßdämpfer',
+    'the tire pressure': 'der Reifendruck',
+    'the windshield wiper': 'der Scheibenwischer',
+    'the car jack': 'der Wagenheber',
+
+    # Baustelle
+    'the excavator': 'der Bagger',
+    'the concrete mixer': 'der Betonmischer',
+    'the wheelbarrow': 'die Schubkarre',
+    'the scaffolding': 'das Gerüst',
+    'the hard hat': 'der Schutzhelm',
+    'the reinforced concrete': 'der Stahlbeton',
+    'the brick': 'der Ziegelstein',
+    'the mortar': 'der Mörtel',
+
+    # Elektrik
+    'the electric circuit': 'der Stromkreis',
+    'the short circuit': 'der Kurzschluss',
+    'the fuse': 'die Sicherung',
+    'the voltage': 'die Spannung',
+    'the alternating current': 'der Wechselstrom',
+    'the direct current': 'der Gleichstrom',
+    'the multimeter': 'das Multimeter',
+    'the soldering iron': 'der Lötkolben',
+
+    # Mechanik
+    'the lever': 'der Hebel',
+    'the gear wheel': 'das Zahnrad',
+    'the ball bearing': 'das Kugellager',
+    'the piston': 'der Kolben',
+    'the coil spring': 'die Schraubenfeder',
+    'the screw thread': 'das Gewinde',
+    'the friction': 'die Reibung',
+    'the torque': 'das Drehmoment',
 }
 
 df = pd.DataFrame.from_dict(

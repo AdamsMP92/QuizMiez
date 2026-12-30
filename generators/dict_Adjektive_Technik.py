@@ -20,7 +20,57 @@ words = {
     'offline': 'offline',
     'technical': 'technisch',
     'useful': 'nützlich',
-    'complicated': 'kompliziert'
+    'complicated': 'kompliziert',
+
+    # Werkzeug
+    'blunt': 'stumpf',
+    'serrated': 'gezahnt',
+    'pointed': 'spitz',
+    'adjustable': 'verstellbar',
+    'non-slip': 'rutschfest',
+    'ergonomic': 'ergonomisch',
+    'foldable': 'klappbar',
+    'hardened': 'gehärtet',
+
+    # Kfz
+    'roadworthy': 'verkehrssicher',
+    'fuel-efficient': 'kraftstoffsparend',
+    'diesel-powered': 'dieselbetrieben',
+    'air-cooled': 'luftgekühlt',
+    'tubeless': 'schlauchlos',
+    'rusty': 'rostig',
+    'dented': 'verbeult',
+    'overheated': 'überhitzt',
+
+    # Baustelle
+    'load-bearing': 'tragend',
+    'reinforced': 'verstärkt',
+    'waterproof': 'wasserdicht',
+    'weatherproof': 'wetterfest',
+    'fire-resistant': 'feuerbeständig',
+    'prefabricated': 'vorgefertigt',
+    'horizontal': 'waagerecht',
+    'vertical': 'senkrecht',
+
+    # Elektrik
+    'conductive': 'leitfähig',
+    'insulated': 'isoliert',
+    'grounded': 'geerdet',
+    'rechargeable': 'wiederaufladbar',
+    'battery-powered': 'batteriebetrieben',
+    'single-phase': 'einphasig',
+    'three-phase': 'dreiphasig',
+    'dimmable': 'dimmbar',
+
+    # Mechanik
+    'mechanical': 'mechanisch',
+    'hydraulic': 'hydraulisch',
+    'pneumatic': 'pneumatisch',
+    'rigid': 'starr',
+    'elastic': 'elastisch',
+    'lubricated': 'geschmiert',
+    'wear-resistant': 'verschleißfest',
+    'low-friction': 'reibungsarm',
 }
 
 df = pd.DataFrame.from_dict(

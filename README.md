@@ -11,14 +11,14 @@ garantiert.
 
 ## Aktueller Umfang
 
-Das Dictionary enthält aktuell 78 Vokabellisten mit insgesamt 3984 Einträgen:
+Das Dictionary enthält aktuell 78 Vokabellisten mit insgesamt 4104 Einträgen:
 
 | Wortart | Listen | Einträge |
 | --- | ---: | ---: |
-| Nomen mit Artikel | 26 | 2338 |
-| Verben | 26 | 833 |
-| Adjektive | 26 | 813 |
-| Gesamt | 78 | 3984 |
+| Nomen mit Artikel | 26 | 2378 |
+| Verben | 26 | 873 |
+| Adjektive | 26 | 853 |
+| Gesamt | 78 | 4104 |
 
 ## Themen
 
@@ -66,8 +66,11 @@ Alle Wortarten sind nach diesen Themen organisiert:
 | Hobbys | 100 | 20 | 20 | 140 |
 | Medien | 100 | 20 | 20 | 140 |
 | Natur | 100 | 20 | 20 | 140 |
-| Technik | 100 | 20 | 20 | 140 |
+| Technik | 140 | 60 | 60 | 260 |
 | Stadt | 100 | 40 | 40 | 180 |
+
+Zum Thema Technik gehören auch Werkzeuge, Kraftfahrzeuge, Baustellen, Elektrik
+und Mechanik.
 
 **Berufssprache**
 
