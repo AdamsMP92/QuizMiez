@@ -182,7 +182,7 @@ lassen sich Thema und Länge für jeden Modus getrennt einstellen.
 - **[Deutschlandquiz](https://adamsmp92.github.io/german_dictionary/#deutschlandquiz)** –
   Eine von vier Antworten anklicken oder mit den Tasten 1 bis 4 auswählen.
   Nach jeder Antwort erscheinen die Lösung, eine kurze Erklärung und ein
-  Quellenlink. Die erste Runde mischt zehn Fragen aus den vier Kategorien.
+  Quellenlink. Die erste Runde zieht zehn Fragen aus allen acht Kategorien.
   Unter **Runde anpassen** lassen sich eine einzelne Kategorie und die
   Anzahl der Fragen wählen.
 
@@ -195,9 +195,17 @@ Beim Schreiben und bei den Karteikarten sind auch Wortart und Sprachrichtung
 wählbar. Beim Moduswechsel bleibt jede Runde bis zum Neuladen der Seite erhalten.
 Am Ende lassen sich Fehler gezielt wiederholen.
 
-Das Deutschlandquiz umfasst 80 Fragen. Die Listen für [Bundesländer](docs/quiz/bundeslaender.json),
-[Städte](docs/quiz/staedte.json), [Flüsse](docs/quiz/fluesse.json) und
-[Persönlichkeiten](docs/quiz/persoenlichkeiten.json) enthalten jeweils 20 Fragen.
+Das Deutschlandquiz umfasst 160 Fragen in acht Listen mit je 20 Fragen.
+
+- [Bundesländer](docs/quiz/bundeslaender.json)
+- [Städte](docs/quiz/staedte.json)
+- [Flüsse](docs/quiz/fluesse.json)
+- [Persönlichkeiten](docs/quiz/persoenlichkeiten.json)
+- [Inseln](docs/quiz/inseln.json)
+- [Berge](docs/quiz/berge.json)
+- [Sehenswürdigkeiten](docs/quiz/sehenswuerdigkeiten.json)
+- [Deutsche Geschichte](docs/quiz/geschichte.json)
+
 Jede Frage hat eine Lösung (`answer`), drei falsche Antworten (`distractors`),
 eine Erklärung (`explanation`) und eine Quelle (`source`). Die Website lädt die
 Listen direkt aus `docs/quiz/` und mischt die Antwortmöglichkeiten für jede Runde neu.

@@ -1,0 +1,145 @@
+{
+  "category": "Sehenswürdigkeiten",
+  "questions": [
+    {
+      "question": "Welcher König ließ Schloss Neuschwanstein bauen?",
+      "answer": "Ludwig II.",
+      "distractors": ["Ludwig I.", "Friedrich II.", "Maximilian I. Joseph"],
+      "explanation": "Auf Wunsch von Ludwig II. bekam das Schloss einen besonders großen Thronsaal.",
+      "source": "https://www.neuschwanstein.de/deutsch/schloss/bauges.htm"
+    },
+    {
+      "question": "Wie heißen die kleinen Wasserläufe in den Gassen der Freiburger Altstadt?",
+      "answer": "Bächle",
+      "distractors": ["Grachten", "Fleete", "Priele"],
+      "explanation": "Durch die Freiburger Bächle fließt Wasser aus dem Fluss Dreisam.",
+      "source": "https://visit.freiburg.de/freiburger-baechle"
+    },
+    {
+      "question": "Was leitet in der Kuppel des Berliner Reichstagsgebäudes Tageslicht in den Plenarsaal?",
+      "answer": "Spiegel",
+      "distractors": ["Linsen", "Prismen", "Glasfasern"],
+      "explanation": "Die Spiegel bilden zusammen einen großen Trichter über dem Saal.",
+      "source": "https://www.bundestag.de/besuche/architektur/reichstag/kuppel"
+    },
+    {
+      "question": "Welche Häuser prägen die Altstadt von Quedlinburg?",
+      "answer": "Fachwerkhäuser",
+      "distractors": ["Reetdachhäuser", "Hochhäuser", "Blockhäuser"],
+      "explanation": "Mehr als 1.300 Fachwerkhäuser aus sechs Jahrhunderten sind hier erhalten.",
+      "source": "https://www.unesco.de/staette/stiftskirche-schloss-und-altstadt-von-quedlinburg/"
+    },
+    {
+      "question": "Wofür ist die Grube Messel in Hessen berühmt?",
+      "answer": "Für Fossilien",
+      "distractors": ["Für Höhlenmalereien", "Für Goldschätze", "Für römische Mosaike"],
+      "explanation": "In der Grube fand man sogar Überreste von Urpferden.",
+      "source": "https://www.unesco.de/staette/fossillagerstaette-grube-messel/"
+    },
+    {
+      "question": "Welche Figur steht hoch über den Wasserspielen im Bergpark Wilhelmshöhe in Kassel?",
+      "answer": "Herkules",
+      "distractors": ["Neptun", "Apollo", "Atlas"],
+      "explanation": "Unter der Statue fließt das Wasser über Felsen und Steintreppen den Berg hinab.",
+      "source": "https://www.unesco.de/staette/bergpark-wilhelmshoehe/"
+    },
+    {
+      "question": "Womit bewegen die Fährleute im Spreewald ihre Kähne traditionell fort?",
+      "answer": "Mit langen Holzstangen",
+      "distractors": ["Mit breiten Paddeln", "Mit kleinen Segeln", "Mit Schaufelrädern"],
+      "explanation": "Die lange Stange zum Schieben des Kahns heißt im Spreewald „Rudel“.",
+      "source": "https://willkommen.spreewald.de/de/spreewald/streaming/detail/POI/DAMASSpreewaldPoi_11381/grosser-spreewaldhafen-luebbenau"
+    },
+    {
+      "question": "Was stellten die Hochöfen der Völklinger Hütte im Saarland her?",
+      "answer": "Roheisen",
+      "distractors": ["Glas", "Porzellan", "Zement"],
+      "explanation": "Auf dem Gelände kann man den Weg vom Eisenerz bis zum fertigen Roheisen nachvollziehen.",
+      "source": "https://www.unesco.de/staette/voelklinger-huette/"
+    },
+    {
+      "question": "In welcher Region verbindet die Basteibrücke hohe Felsen miteinander?",
+      "answer": "In der Sächsischen Schweiz",
+      "distractors": ["Im Harz", "Im Schwarzwald", "In der Eifel"],
+      "explanation": "Die Steinbrücke von 1851 führt über eine rund 40 Meter tiefe Schlucht.",
+      "source": "https://www.saechsische-schweiz.de/ausflugsziele/bastei"
+    },
+    {
+      "question": "Welcher Orden gründete das Kloster Maulbronn?",
+      "answer": "Die Zisterzienser",
+      "distractors": ["Die Franziskaner", "Die Dominikaner", "Die Jesuiten"],
+      "explanation": "Die Mönche legten Teiche und Kanäle an, um das Kloster mit Wasser zu versorgen.",
+      "source": "https://www.unesco.de/staette/klosteranlage-maulbronn/"
+    },
+    {
+      "question": "Wozu dienten die großen Gebäude der Hamburger Speicherstadt ursprünglich?",
+      "answer": "Zur Lagerung von Waren",
+      "distractors": ["Zum Bau von Schiffen", "Zur Herstellung von Seilen", "Zur Unterbringung von Seeleuten"],
+      "explanation": "Die Lagerhäuser stehen auf Holzpfählen und sind durch Straßen und Kanäle verbunden.",
+      "source": "https://www.unesco.de/staette/speicherstadt-und-kontorhausviertel-mit-chilehaus/"
+    },
+    {
+      "question": "Welches Gas treibt den Kaltwassergeysir in Andernach an?",
+      "answer": "Kohlendioxid",
+      "distractors": ["Sauerstoff", "Wasserstoff", "Helium"],
+      "explanation": "Das Gas stammt aus Magma tief unter der Eifel. Es steigt durch Risse im Gestein auf.",
+      "source": "https://www.geysir-andernach.de/geysir/funktionsweise/"
+    },
+    {
+      "question": "Woran erinnert die Form des Zuschauerraums im Markgräflichen Opernhaus Bayreuth?",
+      "answer": "An eine Glocke",
+      "distractors": ["An einen Stern", "An ein Dreieck", "An ein Quadrat"],
+      "explanation": "Rund um den Zuschauerraum liegen mehrere Reihen von Logen aus Holz.",
+      "source": "https://www.unesco.de/staette/markgraefliches-opernhaus-bayreuth/"
+    },
+    {
+      "question": "Wie heißt der Schlossgeist, der in Schwerin sein Unwesen treiben soll?",
+      "answer": "Petermännchen",
+      "distractors": ["Rübezahl", "Heinzelmännchen", "Till Eulenspiegel"],
+      "explanation": "Der Sage nach wacht das Petermännchen über das Schweriner Schloss und vertreibt Diebe.",
+      "source": "https://www.landtag-mv.de/fileadmin/Publikationen/Publikationen_Aktuell/Das_Schweriner_Maerchenschloss-komprimiert.pdf#page=34"
+    },
+    {
+      "question": "Welche Tiere rasten jedes Jahr zu Millionen im Wattenmeer?",
+      "answer": "Zugvögel",
+      "distractors": ["Seehunde", "Kegelrobben", "Schweinswale"],
+      "explanation": "Jedes Jahr ziehen etwa zehn bis zwölf Millionen Vögel durch das Gebiet.",
+      "source": "https://www.unesco.de/staette/wattenmeer/"
+    },
+    {
+      "question": "Wer malte das große Deckenbild im Treppenhaus der Würzburger Residenz?",
+      "answer": "Giovanni Battista Tiepolo",
+      "distractors": ["Michelangelo", "Peter Paul Rubens", "Leonardo da Vinci"],
+      "explanation": "Der Künstler aus Venedig malte auch die Bilder an den Wänden des Kaisersaals.",
+      "source": "https://www.unesco.de/staette/residenz-wuerzburg-mit-hofgarten-und-residenzplatz/"
+    },
+    {
+      "question": "In welchem Wald liegen die Externsteine?",
+      "answer": "Im Teutoburger Wald",
+      "distractors": ["Im Bayerischen Wald", "Im Thüringer Wald", "Im Pfälzerwald"],
+      "explanation": "Die markanten Felsen entstanden, als sich Schichten aus Sandstein aufrichteten.",
+      "source": "https://www.externsteine-info.de/wissenswertes/"
+    },
+    {
+      "question": "Wofür steht die Rolandstatue auf dem Bremer Marktplatz?",
+      "answer": "Für die Rechte der Stadt",
+      "distractors": ["Für die Macht des Kaisers", "Für die Gründung des Hafens", "Für den Sieg in einer Seeschlacht"],
+      "explanation": "Seit 1404 erinnert der steinerne Roland an die Freiheiten der Stadt Bremen.",
+      "source": "https://www.unesco.de/staette/rathaus-und-roland-in-bremen/"
+    },
+    {
+      "question": "Welche Anlage am Rammelsberg bei Goslar war über 1.000 Jahre in Betrieb?",
+      "answer": "Ein Bergwerk",
+      "distractors": ["Eine Saline", "Eine Glashütte", "Eine Münzstätte"],
+      "explanation": "Bis 1988 bauten Bergleute am Rammelsberg Erze ab.",
+      "source": "https://www.unesco.de/staette/bergwerk-rammelsberg-altstadt-von-goslar-und-oberharzer-wasserwirtschaft/"
+    },
+    {
+      "question": "Welches Land war das Vorbild für die Landschaftsgärten im Gartenreich Dessau-Wörlitz?",
+      "answer": "England",
+      "distractors": ["Frankreich", "Italien", "Spanien"],
+      "explanation": "Schon im 18. Jahrhundert war der Garten für alle frei zugänglich.",
+      "source": "https://www.unesco.de/staette/gartenreich-dessau-woerlitz"
+    }
+  ]
+}

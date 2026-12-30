@@ -1,0 +1,145 @@
+{
+  "category": "Deutsche Geschichte",
+  "questions": [
+    {
+      "question": "Wie heißt die römische Grenzanlage, die durch Teile des heutigen Deutschlands verlief?",
+      "answer": "Limes",
+      "distractors": ["Forum", "Aquädukt", "Kolosseum"],
+      "explanation": "Am Limes sicherten die Römer ihre Grenze unter anderem mit Wachtürmen und Kastellen.",
+      "source": "https://www.unesco.de/staette/grenzen-des-roemischen-reiches/"
+    },
+    {
+      "question": "Wo wurde Otto der Große im Jahr 962 zum Kaiser gekrönt?",
+      "answer": "Rom",
+      "distractors": ["Aachen", "Magdeburg", "Frankfurt am Main"],
+      "explanation": "Die Kaiserkrönung fand in Rom statt. Nördlich der Alpen hielt sich Otto oft in Magdeburg auf.",
+      "source": "https://www.magdeburg.de/B%C3%BCrger-Stadt/index.php?La=&NavID=37.367&moNavID=37.123&oNavID=37.367&object=tx%2C698.42610.1&soNavID=698.135.1"
+    },
+    {
+      "question": "Was war die Hanse im Mittelalter?",
+      "answer": "Ein Bund von Kaufleuten und Städten",
+      "distractors": ["Ein Orden von Rittern", "Ein Rat von Bischöfen", "Ein Bündnis von Fürsten"],
+      "explanation": "Die Kaufleute der Hanse handelten zum Beispiel mit Heringen, Salz und Tuch.",
+      "source": "https://erfolgsgeschichte.hansemuseum.eu/"
+    },
+    {
+      "question": "Mit wie vielen Thesen kritisierte Martin Luther 1517 den Ablasshandel?",
+      "answer": "95",
+      "distractors": ["10", "33", "99"],
+      "explanation": "Luther wollte eine Diskussion darüber anstoßen, dass die Kirche Ablassbriefe gegen Geld anbot.",
+      "source": "https://sfg.ekd.de/reformationstag/wissenswertes/martin_luther_biografie.html"
+    },
+    {
+      "question": "Welcher Krieg endete 1648 mit dem Westfälischen Frieden?",
+      "answer": "Der Dreißigjährige Krieg",
+      "distractors": ["Der Siebenjährige Krieg", "Der Hundertjährige Krieg", "Der Deutsche Bauernkrieg"],
+      "explanation": "In Münster und Osnabrück verhandelten Gesandte fünf Jahre lang über den Frieden.",
+      "source": "https://friedensstadt.osnabrueck.de/de/westfaelischer-frieden-1/350-und-375-jahre-westfaelischer-frieden/"
+    },
+    {
+      "question": "Welche drei Farben zeigten viele Fahnen beim Hambacher Fest 1832?",
+      "answer": "Schwarz-Rot-Gold",
+      "distractors": ["Schwarz-Weiß-Rot", "Blau-Weiß-Rot", "Schwarz-Gelb-Weiß"],
+      "explanation": "Schwarz-Rot-Gold stand damals für Freiheit und die Einheit Deutschlands.",
+      "source": "https://www.bundestag.de/services/glossar/bundesflagge-247354"
+    },
+    {
+      "question": "In welchem Gebäude traf sich 1848 die Frankfurter Nationalversammlung?",
+      "answer": "In der Paulskirche",
+      "distractors": ["Im Kaiserdom", "In der Alten Oper", "Im Goethe-Haus"],
+      "explanation": "Die Abgeordneten berieten dort über eine Verfassung für einen gemeinsamen deutschen Staat.",
+      "source": "https://www.bundestag.de/parlament/geschichte/parlamentarismus/1848"
+    },
+    {
+      "question": "In welchem Schloss wurde Wilhelm I. 1871 zum Deutschen Kaiser ausgerufen?",
+      "answer": "Versailles",
+      "distractors": ["Sanssouci", "Schönbrunn", "Charlottenburg"],
+      "explanation": "Am 18. Januar 1871 versammelten sich deutsche Fürsten und Militärs im Spiegelsaal von Versailles.",
+      "source": "https://www.dhm.de/lemo/kapitel/kaiserreich/reich/reichsgruendung"
+    },
+    {
+      "question": "Welche Versicherung für Arbeiter beschloss der Reichstag 1883?",
+      "answer": "Krankenversicherung",
+      "distractors": ["Unfallversicherung", "Rentenversicherung", "Arbeitslosenversicherung"],
+      "explanation": "Das Gesetz ging auf Otto von Bismarck zurück. Die Krankenkassen übernahmen Arztkosten und bezahlten Medikamente.",
+      "source": "https://www.dhm.de/lemo/kapitel/kaiserreich/innenpolitik/sozialgesetze"
+    },
+    {
+      "question": "Was rief Philipp Scheidemann am 9. November 1918 am Berliner Reichstag aus?",
+      "answer": "Die Republik",
+      "distractors": ["Das Kaiserreich", "Den Deutschen Bund", "Die Wiedervereinigung"],
+      "explanation": "Gegen 14 Uhr verkündete Scheidemann den Menschen vor dem Reichstag, dass Deutschland eine Republik sei.",
+      "source": "https://www.dhm.de/lemo/bestand/objekt/ba103392"
+    },
+    {
+      "question": "In welchem Jahr konnten Frauen in Deutschland erstmals ein nationales Parlament wählen?",
+      "answer": "1919",
+      "distractors": ["1848", "1871", "1949"],
+      "explanation": "Bei der Wahl zur Nationalversammlung im Januar 1919 konnten Frauen auch selbst kandidieren.",
+      "source": "https://www.bundestag.de/webarchiv/textarchiv/2019/kw47-frauenwahlrecht-669048"
+    },
+    {
+      "question": "Welche Währung half im November 1923, die deutsche Hyperinflation zu beenden?",
+      "answer": "Die Rentenmark",
+      "distractors": ["Die Deutsche Mark", "Der Taler", "Die Reichsmark"],
+      "explanation": "Eine Rentenmark entsprach damals einer Billion Mark der alten Währung.",
+      "source": "https://publikationen.bundesbank.de/publikationen-de/schule-bildung/geld-und-geldpolitik-921580?article=5-der-wert-stabilen-geldes-922608"
+    },
+    {
+      "question": "Wer ernannte Adolf Hitler am 30. Januar 1933 zum Reichskanzler?",
+      "answer": "Paul von Hindenburg",
+      "distractors": ["Friedrich Ebert", "Franz von Papen", "Kurt von Schleicher"],
+      "explanation": "Reichspräsident Hindenburgs Entscheidung ebnete den Weg für die nationalsozialistische Diktatur.",
+      "source": "https://www.dhm.de/lemo/kapitel/ns-regime/etablierung-der-ns-herrschaft/ernennung-hitlers-zum-reichskanzler"
+    },
+    {
+      "question": "Welches Land überfiel das nationalsozialistische Deutschland am 1. September 1939?",
+      "answer": "Polen",
+      "distractors": ["Frankreich", "Norwegen", "Die Sowjetunion"],
+      "explanation": "Mit dem deutschen Überfall auf Polen begann der Zweite Weltkrieg in Europa.",
+      "source": "https://www.dhm.de/pressemitteilung/beginn-des-zweiten-weltkriegs-der-deutsche-ueberfall-auf-polen-am-1-september-1939/"
+    },
+    {
+      "question": "Wann ist in Deutschland der Tag des Gedenkens an die Opfer des Nationalsozialismus?",
+      "answer": "Am 27. Januar",
+      "distractors": ["Am 23. Mai", "Am 17. Juni", "Am 3. Oktober"],
+      "explanation": "Am 27. Januar 1945 befreiten Soldaten der Roten Armee die Überlebenden des Lagers Auschwitz.",
+      "source": "https://www.bundestag.de/resource/blob/491694/9d688645b4ef3201515bb480733086e9/Tag-des-Gedenkens-an-die-Opfer-des-Nationalsozialismus.pdf#page=1"
+    },
+    {
+      "question": "Was endete in Europa am 8. Mai 1945?",
+      "answer": "Der Zweite Weltkrieg",
+      "distractors": ["Der Erste Weltkrieg", "Die Berliner Blockade", "Der Kalte Krieg"],
+      "explanation": "An diesem Tag trat die bedingungslose Kapitulation der deutschen Wehrmacht in Kraft.",
+      "source": "https://www.bundestag.de/resource/blob/693818/Der-8-Mai-1945-75-Jahre.pdf#page=1"
+    },
+    {
+      "question": "Wie versorgten die Westalliierten West-Berlin während der Blockade 1948 und 1949?",
+      "answer": "Mit Flugzeugen",
+      "distractors": ["Mit Güterzügen", "Mit Lastwagen", "Mit Frachtschiffen"],
+      "explanation": "Über die Berliner Luftbrücke kamen unter anderem Lebensmittel, Medikamente und Kohle in die Stadt.",
+      "source": "https://www.berlin.de/sehenswuerdigkeiten/4859718-3558930-luftbrueckendenkmal.html"
+    },
+    {
+      "question": "Wie heißt die Verfassung der Bundesrepublik Deutschland, die 1949 verkündet wurde?",
+      "answer": "Grundgesetz",
+      "distractors": ["Reichsverfassung", "Einigungsvertrag", "Bürgerliches Gesetzbuch"],
+      "explanation": "Der Parlamentarische Rat verkündete das Grundgesetz am 23. Mai 1949 in Bonn.",
+      "source": "https://www.bundestag.de/parlament/aufgaben/rechtsgrundlagen/grundgesetz/"
+    },
+    {
+      "question": "An welchem Tag fiel die Berliner Mauer?",
+      "answer": "Am 9. November 1989",
+      "distractors": ["Am 13. August 1961", "Am 17. Juni 1953", "Am 3. Oktober 1990"],
+      "explanation": "Seit August 1961 trennte die Mauer Ost- und West-Berlin. Im November 1989 öffneten sich die Grenzübergänge.",
+      "source": "https://www.berlin.de/museum-treptow-koepenick/aktuelles/veranstaltungen/artikel.1679425.php"
+    },
+    {
+      "question": "An welches Ereignis erinnert der Tag der Deutschen Einheit am 3. Oktober?",
+      "answer": "Die Wiedervereinigung Deutschlands",
+      "distractors": ["Die Gründung der Bundesrepublik", "Den Fall der Berliner Mauer", "Die erste Bundestagswahl"],
+      "explanation": "Am 3. Oktober 1990 wurde Deutschland wiedervereinigt. Berlin wurde die Hauptstadt des vereinten Landes.",
+      "source": "https://www.bundesregierung.de/breg-de/schwerpunkte/deutsche-einheit/die-einheit-ist-wirklichkeit-432814"
+    }
+  ]
+}

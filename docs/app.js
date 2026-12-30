@@ -21,6 +21,7 @@ const topicLabel = (topic) => topicNames[topic] ?? topic;
 const topicIcons = {
   Haus: "house", Natur: "leaf", Stadt: "city",
   Bundesländer: "pin", Städte: "city", Flüsse: "waves", Persönlichkeiten: "person",
+  Inseln: "lighthouse", Berge: "mountains", Sehenswürdigkeiten: "landmark", "Deutsche Geschichte": "history",
 };
 const wordTypes = { Nomen: "Nomen", Verben: "Verb", Adjektive: "Adjektiv" };
 const defaults = {

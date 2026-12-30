@@ -1,0 +1,145 @@
+{
+  "category": "Berge",
+  "questions": [
+    {
+      "question": "Wie heißt der höchste Berg Deutschlands?",
+      "answer": "Zugspitze",
+      "distractors": ["Watzmann", "Hochkalter", "Nebelhorn"],
+      "explanation": "Die Zugspitze ist 2.962 Meter hoch. Bei klarer Sicht kann man von dort bis nach Italien schauen.",
+      "source": "https://zugspitze.de/de/Unsere-Bergwelten/Die-Gebiete/Zugspitze"
+    },
+    {
+      "question": "In welchem Gebirge liegt der Brocken?",
+      "answer": "Harz",
+      "distractors": ["Schwarzwald", "Erzgebirge", "Taunus"],
+      "explanation": "Der höchste Berg Norddeutschlands liegt im Nationalpark Harz. Sein Gipfel ragt über die natürliche Waldgrenze hinaus.",
+      "source": "https://www.nationalpark-harz.de/erleben/brocken"
+    },
+    {
+      "question": "Welcher See liegt am Fuß der Watzmann-Ostwand?",
+      "answer": "Königssee",
+      "distractors": ["Chiemsee", "Tegernsee", "Eibsee"],
+      "explanation": "Vom Königssee bis zur Südspitze des Watzmanns ragt die Felswand rund 1.800 Meter auf.",
+      "source": "https://www.berchtesgaden.de/pois/die-watzmann-ostwand"
+    },
+    {
+      "question": "Welcher Sport hat auf der Wasserkuppe in der Rhön ein eigenes Museum?",
+      "answer": "Segelfliegen",
+      "distractors": ["Skispringen", "Klettern", "Mountainbiken"],
+      "explanation": "Auf der Wasserkuppe zeigt das Deutsche Segelflugmuseum auch die Geschichte des Modellflugs.",
+      "source": "https://www.rhoen.info/w/opendata/trail/wasserkuppenrundweg-gersfeld-rhoen"
+    },
+    {
+      "question": "Wie hoch ist der Feldberg im Schwarzwald?",
+      "answer": "1.493 Meter",
+      "distractors": ["893 Meter", "1.093 Meter", "1.893 Meter"],
+      "explanation": "Der Feldberg ist der höchste Berg Deutschlands außerhalb der Alpen.",
+      "source": "https://www.hochschwarzwald.de/attraktionen/der-feldberg-d620c10d2a"
+    },
+    {
+      "question": "Welche Bahn fährt von Königswinter auf den Drachenfels?",
+      "answer": "Eine Zahnradbahn",
+      "distractors": ["Eine Schwebebahn", "Eine Standseilbahn", "Eine Gondelbahn"],
+      "explanation": "Seit 1883 fährt die Zahnradbahn vom Rheintal hinauf ins Siebengebirge.",
+      "source": "https://www.drachenfelsbahn.de/"
+    },
+    {
+      "question": "Welcher Berg im Erzgebirge ist der höchste in Sachsen?",
+      "answer": "Fichtelberg",
+      "distractors": ["Auersberg", "Kahleberg", "Pöhlberg"],
+      "explanation": "Der Fichtelberg bei Oberwiesenthal ist 1.215 Meter hoch.",
+      "source": "https://www.erzgebirge-tourismus.de/footernavigation/inhaltsseiten/presse-neu/das-erzgebirge-im-ueberblick/erzgebirgs-abc"
+    },
+    {
+      "question": "Was für ein Berg ist der Lilienstein in der Sächsischen Schweiz?",
+      "answer": "Ein Tafelberg",
+      "distractors": ["Ein Vulkankegel", "Eine Felspyramide", "Ein runder Hügel"],
+      "explanation": "Wie bei einem Tisch ist die Oberseite des Berges flach. Der Lilienstein liegt in einer Elbschleife bei Königstein.",
+      "source": "https://www.saechsische-schweiz.de/ausflugsziele/lilienstein-berg"
+    },
+    {
+      "question": "Welcher Berg trägt den Beinamen „König des Bayerischen Waldes“?",
+      "answer": "Großer Arber",
+      "distractors": ["Großer Rachel", "Lusen", "Dreisesselberg"],
+      "explanation": "Der Große Arber überragt mit 1.456 Metern alle anderen Berge des Bayerischen Waldes.",
+      "source": "https://www.arber.de/sommer/der-koenig-des-waldes/"
+    },
+    {
+      "question": "Wie heißt der Wanderweg, der über den Kamm des Thüringer Waldes führt?",
+      "answer": "Rennsteig",
+      "distractors": ["Rothaarsteig", "Rheinsteig", "Goldsteig"],
+      "explanation": "Der Rennsteig verbindet Hörschel an der Werra mit Blankenstein an der Saale.",
+      "source": "https://www.rennsteig.de/?lang=de"
+    },
+    {
+      "question": "Wie ist die Hohe Acht in der Eifel entstanden?",
+      "answer": "Durch einen Vulkan",
+      "distractors": ["Durch einen Gletscher", "Durch einen Meteoriteneinschlag", "Durch den Bergbau"],
+      "explanation": "Der alte Vulkan ist mit 747 Metern der höchste Berg der Eifel.",
+      "source": "https://www.eifel.info/pois/hohe-acht-mit-kaiser-wilhelm-turm"
+    },
+    {
+      "question": "In welchem Mittelgebirge fand man die Eiszeitfigur „Löwenmensch“?",
+      "answer": "Schwäbische Alb",
+      "distractors": ["Fränkische Alb", "Eifel", "Rhön"],
+      "explanation": "Die Figur aus einer Höhle im Lonetal hat einen menschlichen Körper und den Kopf eines Höhlenlöwen.",
+      "source": "https://www.schwaebischealb.de/region/unesco/welterbe-hoehlen-eiszeitkunst"
+    },
+    {
+      "question": "Welcher Turm ist das Wahrzeichen des Großen Feldbergs im Taunus?",
+      "answer": "Ein Fernmeldeturm",
+      "distractors": ["Ein Wasserturm", "Ein Kirchturm", "Ein Burgturm"],
+      "explanation": "Der weithin sichtbare Turm steht seit 1937 auf dem höchsten Berg des Taunus.",
+      "source": "https://www.taunus.info/poi/grosser-feldberg"
+    },
+    {
+      "question": "In welchem Gebirge liegt die Kalmit bei Maikammer?",
+      "answer": "Pfälzerwald",
+      "distractors": ["Odenwald", "Spessart", "Hunsrück"],
+      "explanation": "Die Kalmit ist mit 673 Metern der höchste Berg des Pfälzerwaldes.",
+      "source": "https://www.pfalz.de/de/sehenswuerdigkeit/maikammer"
+    },
+    {
+      "question": "Welches Denkmal steht auf der Grotenburg im Teutoburger Wald?",
+      "answer": "Hermannsdenkmal",
+      "distractors": ["Niederwalddenkmal", "Kyffhäuserdenkmal", "Völkerschlachtdenkmal"],
+      "explanation": "Das Hermannsdenkmal steht im Wald über dem Detmolder Stadtteil Hiddesen.",
+      "source": "https://www.hermannsdenkmal.de/hermann-erleben/"
+    },
+    {
+      "question": "Von welchem Ort im Allgäu fährt eine Seilbahn auf das Nebelhorn?",
+      "answer": "Oberstdorf",
+      "distractors": ["Füssen", "Oberstaufen", "Pfronten"],
+      "explanation": "Vom 2.224 Meter hohen Nebelhorn aus kann man bei guter Sicht rund 400 Gipfel sehen.",
+      "source": "https://www.ok-bergbahnen.com/berge/nebelhorn/"
+    },
+    {
+      "question": "Auf welchem Berg im Sauerland steht die Wetterwarte beim Astenturm?",
+      "answer": "Kahler Asten",
+      "distractors": ["Langenberg", "Ettelsberg", "Kahlenberg"],
+      "explanation": "Bei gutem Wetter reicht die Aussicht vom Kahlen Asten bis zur Wasserkuppe in der Rhön.",
+      "source": "https://www.sauerland.com/de/neusta-pois/kahler-asten"
+    },
+    {
+      "question": "Woraus entstand der Berliner Teufelsberg nach dem Zweiten Weltkrieg?",
+      "answer": "Aus Trümmerschutt",
+      "distractors": ["Aus Sand aus der Spree", "Aus Erde vom U-Bahn-Bau", "Aus Abfällen des Bergbaus"],
+      "explanation": "Lastwagen brachten die Trümmer aus der zerstörten Stadt hierher. Später entstand auf dem Berg eine Abhörstation.",
+      "source": "https://www.visitberlin.de/de/teufelsberg"
+    },
+    {
+      "question": "Welche Vögel beobachtet der Zwerg in der Sage vom Kaiser im Kyffhäuser?",
+      "answer": "Raben",
+      "distractors": ["Adler", "Störche", "Eulen"],
+      "explanation": "Alle hundert Jahre schickt Kaiser Barbarossa den Zwerg los, um nach den Raben zu sehen.",
+      "source": "https://www.kyffhaeuser-denkmal.de/mein-denkmal/barbarossasage/"
+    },
+    {
+      "question": "In welches Tal blickt man von der Aussichtsplattform AlpspiX hinunter?",
+      "answer": "Höllental",
+      "distractors": ["Kleinwalsertal", "Lechtal", "Oytal"],
+      "explanation": "Die beiden Stege der Plattform kreuzen sich wie ein X. Das Höllental liegt rund 1.000 Meter tiefer.",
+      "source": "https://zugspitze.de/de/Unsere-Bergwelten/Highlights/AlpspiX"
+    }
+  ]
+}
