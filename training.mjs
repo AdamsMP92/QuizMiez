@@ -1,6 +1,9 @@
 const nounWithArticle = /^(der|die|das)\s+(\S.*)$/i;
 
-export const quizFiles = ["bundeslaender", "staedte", "fluesse", "persoenlichkeiten"];
+export const quizFiles = [
+  "bundeslaender", "staedte", "fluesse", "persoenlichkeiten",
+  "inseln", "berge", "sehenswuerdigkeiten", "geschichte",
+];
 
 export function quizEntries(lists) {
   return lists.flatMap(({ category, questions }) =>

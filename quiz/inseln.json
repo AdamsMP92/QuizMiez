@@ -1,0 +1,145 @@
+{
+  "category": "Inseln",
+  "questions": [
+    {
+      "question": "Auf welcher Insel steht der rote Felsen „Lange Anna“?",
+      "answer": "Helgoland",
+      "distractors": ["Sylt", "Amrum", "Föhr"],
+      "explanation": "Die Lange Anna ist ein 47 Meter hoher Felsen aus rotem Sandstein.",
+      "source": "https://www.helgoland.de/adressen/lange-anna/"
+    },
+    {
+      "question": "Wie kommen Autos über den Hindenburgdamm nach Sylt?",
+      "answer": "Mit dem Autozug",
+      "distractors": ["Über eine Autobahn", "Durch einen Straßentunnel", "Über eine Landstraße"],
+      "explanation": "Der Zug bringt die Autos über den Damm bis nach Westerland.",
+      "source": "https://www.sylt.de/anreise-mobilitaet"
+    },
+    {
+      "question": "Was ist der Kniepsand auf Amrum?",
+      "answer": "Eine Sandbank",
+      "distractors": ["Eine Wanderdüne", "Eine Steilküste", "Ein Sandsteinfelsen"],
+      "explanation": "Die Sandbank ist etwa 15 Kilometer lang und schließt direkt an die Insel an.",
+      "source": "https://www.amrum.de/der-kniepsand"
+    },
+    {
+      "question": "Wie heißt die einzige Stadt auf Föhr?",
+      "answer": "Wyk",
+      "distractors": ["Westerland", "Burg", "Wismar"],
+      "explanation": "Wyk hat einen Hafen und einen langen Sandstrand mit Blick auf die Halligen.",
+      "source": "https://www.foehr.de/wyk"
+    },
+    {
+      "question": "Von welchem Gebäude auf Pellworm sieht man aus 37 Metern Höhe das Wattenmeer?",
+      "answer": "Vom Leuchtturm",
+      "distractors": ["Vom Rathaus", "Von der Windmühle", "Vom Wasserturm"],
+      "explanation": "Die Plattform des Leuchtturms ist der höchste öffentlich zugängliche Punkt der Insel.",
+      "source": "https://www.pellworm.de/aktivitaeten/leuchtturm"
+    },
+    {
+      "question": "Wie viele der Ostfriesischen Inseln sind dauerhaft bewohnt?",
+      "answer": "Sieben",
+      "distractors": ["Fünf", "Neun", "Zwölf"],
+      "explanation": "Die Reihe der sieben bewohnten Inseln reicht von Borkum im Westen bis Wangerooge im Osten.",
+      "source": "https://www.ostfriesland.travel/orte/regionen-und-orte/ostfriesische-inseln"
+    },
+    {
+      "question": "Von welchem Hafen auf dem Festland fährt die Fähre nach Wangerooge?",
+      "answer": "Harlesiel",
+      "distractors": ["Norddeich", "Emden", "Neuharlingersiel"],
+      "explanation": "Bei der Überfahrt von Harlesiel durch das Wattenmeer kann man manchmal Seehunde sehen.",
+      "source": "https://www.wangerooge.de/anreise-auf-die-nordseeinsel"
+    },
+    {
+      "question": "Was zieht den Wagen der historischen Museumsbahn auf Spiekeroog?",
+      "answer": "Ein Pferd",
+      "distractors": ["Eine Dampflok", "Ein Traktor", "Eine Diesellok"],
+      "explanation": "Die historische Strecke der Pferdebahn führt vom alten Bahnhof zum Westend der Insel.",
+      "source": "https://www.spiekeroog.de/museumspferdebahn"
+    },
+    {
+      "question": "Welche Insel wurde 1797 zum ersten deutschen Nordseebad?",
+      "answer": "Norderney",
+      "distractors": ["Baltrum", "Borkum", "Langeoog"],
+      "explanation": "Ein Nordseebad ist ein Urlaubsort an der Nordsee, an dem Gäste im Meer baden können.",
+      "source": "https://www.norderney.de/informationen"
+    },
+    {
+      "question": "Wie spricht man den Namen der Insel Juist aus?",
+      "answer": "Jüst",
+      "distractors": ["Ju-ist", "Joist", "Jaust"],
+      "explanation": "Bei Juist spricht man die beiden Buchstaben „ui“ zusammen wie ein „ü“ aus.",
+      "source": "https://www.juist.de/auf-der-insel/die-insel-juist"
+    },
+    {
+      "question": "Welchen Spitznamen hat die Brücke zwischen Fehmarn und dem Festland?",
+      "answer": "Kleiderbügel",
+      "distractors": ["Flaschenöffner", "Hufeisen", "Regenschirm"],
+      "explanation": "Der große Bogen der Fehmarnsundbrücke erinnert an einen Kleiderbügel.",
+      "source": "https://www.fehmarn.de/poi/fehmarnsundbruecke"
+    },
+    {
+      "question": "Auf welcher Insel liegen die drei Kaiserbäder Ahlbeck, Heringsdorf und Bansin?",
+      "answer": "Usedom",
+      "distractors": ["Rügen", "Fehmarn", "Poel"],
+      "explanation": "In Ahlbeck kann man noch heute über die historische Seebrücke spazieren.",
+      "source": "https://www.kaiserbaeder-auf-usedom.de/die-kaiserbaeder/"
+    },
+    {
+      "question": "Aus welchem Gestein besteht der weiße Königsstuhl auf Rügen?",
+      "answer": "Kreide",
+      "distractors": ["Granit", "Marmor", "Sandstein"],
+      "explanation": "Der Königsstuhl gehört zu den Kreidefelsen im Nationalpark Jasmund.",
+      "source": "https://www.ruegen.de/vor-ort/inselorte-regionen/halbinseljasmundaufruegen0"
+    },
+    {
+      "question": "Auf welcher Ostseeinsel steht der Leuchtturm Dornbusch?",
+      "answer": "Hiddensee",
+      "distractors": ["Fehmarn", "Usedom", "Poel"],
+      "explanation": "Bei klarer Sicht erkennt man vom Turm aus sogar die dänische Insel Møn.",
+      "source": "https://www.seebad-hiddensee.de/hiddensee_allgemein/leuchttuerme/"
+    },
+    {
+      "question": "Wie heißt der Hauptort der Insel Poel?",
+      "answer": "Kirchdorf",
+      "distractors": ["Timmendorf", "Gollwitz", "Schwarzer Busch"],
+      "explanation": "Kirchdorf verdankt seinen Namen der alten Backsteinkirche im Ort.",
+      "source": "https://www.poel.de/urlaubsorte/kirchdorf"
+    },
+    {
+      "question": "Welche Insel im Bodensee ist als „Blumeninsel“ bekannt?",
+      "answer": "Mainau",
+      "distractors": ["Reichenau", "Lindau", "Werd"],
+      "explanation": "Im Palmenhaus der Mainau wachsen neben Palmen auch Orangenbäume.",
+      "source": "https://www.mainau.de/de/sehenswuerdigkeiten/palmenhaus"
+    },
+    {
+      "question": "Welche Klosterinsel im Bodensee gehört seit 2000 zum UNESCO-Weltkulturerbe?",
+      "answer": "Reichenau",
+      "distractors": ["Mainau", "Lindau", "Werd"],
+      "explanation": "Auf der Reichenau stehen drei Kirchen aus der Zeit der Romanik.",
+      "source": "https://www.reichenau-tourismus.de/de/erleben/unesco-welterbe"
+    },
+    {
+      "question": "Welches Tier steht als Steinfigur an der Hafeneinfahrt der Insel Lindau?",
+      "answer": "Ein Löwe",
+      "distractors": ["Ein Adler", "Ein Bär", "Ein Schwan"],
+      "explanation": "Der sechs Meter hohe Löwe blickt über den Bodensee.",
+      "source": "https://www.lindau.de/addresses/lindauer-hafeneinfahrt/"
+    },
+    {
+      "question": "Welches Schloss war das Vorbild für das Neue Schloss auf der Herreninsel?",
+      "answer": "Versailles",
+      "distractors": ["Schönbrunn", "Sanssouci", "Windsor"],
+      "explanation": "König Ludwig II. von Bayern ließ auf der Herreninsel sein eigenes Versailles bauen.",
+      "source": "https://www.herrenchiemsee.de/deutsch/n_schloss/index.htm"
+    },
+    {
+      "question": "In welchem See liegt die Fraueninsel mit dem Kloster Frauenwörth?",
+      "answer": "Chiemsee",
+      "distractors": ["Starnberger See", "Ammersee", "Tegernsee"],
+      "explanation": "Neben dem Kloster gibt es auf der Fraueninsel auch Töpfereien und Fischereibetriebe.",
+      "source": "https://www.chiemsee-alpenland.de/entdecken/chiemsee/fraueninsel"
+    }
+  ]
+}
