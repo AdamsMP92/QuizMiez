@@ -2,6 +2,7 @@
   color-scheme: light;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
   --display: Georgia, "Times New Roman", serif;
+  --progress: #6051bf;
   --good: #146742;
   --bad: #a53a1a;
   --shadow: 0 15px 42px -20px #24362838, 0 1px 4px #182b2414;
@@ -26,48 +27,50 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-body[data-mode="article"] {
-  --ground: #f8f4e9;
-  --ink: #392719;
-  --brand: #ac411c;
-}
-
 body[data-mode="cards"] {
-  --ground: #eae9ff;
-  --ink: #24234f;
-  --brand: #4a40b8;
-  --accent: #ffce79;
   background-image: radial-gradient(color-mix(in srgb, var(--brand) 15%, transparent) 0.9px, transparent 1px);
   background-size: 18px 18px;
 }
 
-body[data-mode="cards"][data-color="salbei"] {
+body[data-color="lavendel"] {
+  --ground: #eae9ff;
+  --ink: #24234f;
+  --brand: #4a40b8;
+  --accent: #ffce79;
+}
+
+body[data-color="salbei"] {
   --ground: #e4f2e7;
   --ink: #183c33;
   --brand: #18684f;
   --accent: #ecc481;
 }
 
-body[data-mode="cards"][data-color="himmelblau"] {
+body[data-color="himmelblau"] {
   --ground: #e4f2ff;
   --ink: #173450;
   --brand: #1c6099;
   --accent: #88d9cc;
 }
 
-body[data-mode="cards"][data-color="pfirsich"] {
+body[data-color="pfirsich"] {
   --ground: #ffeddd;
   --ink: #4b291a;
   --brand: #ad461b;
   --accent: #ffcd72;
+  --sky: #fff3db;
 }
 
-body[data-mode="cards"][data-color="rose"] {
+body[data-color="rose"] {
   --ground: #fce7ed;
   --ink: #502035;
   --brand: #a12e5f;
   --accent: #dfabef;
 }
+
+/* Keep the original paper tones of the illustrated exercises. */
+body[data-mode="write"][data-color="salbei"] { --ground: #f5f5ee; }
+body[data-mode="article"][data-color="pfirsich"] { --ground: #f8f4e9; }
 
 * { box-sizing: border-box; }
 [hidden], .symbols { display: none !important; }
@@ -195,7 +198,7 @@ h1 svg { width: 39px; color: var(--brand); }
 main {
   width: min(90%, 940px);
   margin: auto;
-  padding-block: clamp(24px, 5vh, 68px) clamp(36px, 10vh, 140px);
+  padding-block: clamp(24px, 5vh, 68px) clamp(30px, 6vh, 85px);
 }
 
 footer {
@@ -228,13 +231,13 @@ footer {
   flex: 1;
   border-radius: 5px;
 }
-#progress .current { background-color: var(--brand); }
+#progress .current { background-color: var(--progress); }
 #progress .hit { background-color: var(--good); }
 #progress .miss { background-color: #db774f; }
 #progress.continuous {
   height: 7px;
   border-radius: 5px;
-  background: linear-gradient(to right, var(--brand) var(--done), var(--line) var(--done));
+  background: linear-gradient(to right, var(--progress) var(--done), var(--line) var(--done));
 }
 
 /* The written exercise */
@@ -317,7 +320,7 @@ footer {
 #tools, #feedback:not(:empty) { min-height: 64px; }
 #tools { justify-content: space-between; flex-wrap: wrap; }
 #characters button {
-  background: #f3f5ef;
+  background: color-mix(in srgb, var(--ground) 70%, white);
   min-height: 34px;
   width: 36px;
   font-size: 1rem;
@@ -340,7 +343,7 @@ footer {
 #writeActions .primary { flex-basis: 54%; }
 
 /* A quiet stack of flashcards, without a scene. */
-[data-mode="cards"] main { max-width: 720px; padding-bottom: clamp(30px, 6vh, 85px); }
+[data-mode="cards"] main { max-width: 720px; }
 [data-mode="cards"] .deck {
   width: 84%;
   margin: 46px auto 0;
@@ -375,11 +378,12 @@ footer {
   transform: rotate(-2.5deg);
 }
 
-#flashActions { justify-content: center; }
+#flashActions { justify-content: center; flex-wrap: wrap; }
 #flashActions button { border-radius: 28px; }
 #flip::after { content: ""; position: absolute; inset: 0; border-radius: var(--radius); }
 #flip:active { transform: none; }
 
+/* Shared color selection */
 #colors {
   display: flex;
   align-items: center;
@@ -387,12 +391,13 @@ footer {
   color: var(--quiet);
   border: 0;
   padding: 0;
-  margin: 50px auto 0;
+  margin: 24px auto 0;
   font-size: 0.9rem;
   font-weight: 600;
   min-width: 0;
 }
 
+[data-mode="cards"] #colors { margin-top: 44px; }
 #colors > span { margin-right: 10px; }
 #colors label { display: grid; place-items: center; width: 44px; height: 44px; cursor: pointer; }
 #colors input {
@@ -426,13 +431,13 @@ footer {
 
 /* Article quiz */
 [data-mode="article"] #panel {
-  background: #fff3db url("illustrations/stadt.svg") center bottom / 100% auto no-repeat;
+  background: var(--sky, color-mix(in srgb, var(--ground) 60%, white)) url("illustrations/stadt.svg") center bottom / 100% auto no-repeat;
   overflow: hidden;
 }
 
 [data-mode="article"] .exercise { text-align: center; min-height: 449px; padding: 32px 16% 64px; }
 [data-mode="article"] .metadata { justify-content: center; }
-[data-mode="article"] .tag { background: #ffe4b9; }
+[data-mode="article"] .tag { background: color-mix(in srgb, var(--brand) 15%, white); }
 [data-mode="article"] .question { margin: 16px 0 28px; }
 [data-mode="article"] #beforeWord { font-size: 1rem; }
 [data-mode="article"] #word.blank::before {
@@ -457,7 +462,7 @@ footer {
   font-size: 1.5rem;
   font-weight: 730;
 }
-#articles button:hover:enabled { background: #ffdfb1; }
+#articles button:hover:enabled { background: var(--soft); }
 #articles button:active:enabled { transform: translateY(3px); box-shadow: 0 1px 0 var(--ink); }
 #articles kbd { position: absolute; top: 6px; left: 10px; font: 600 0.72rem system-ui; color: var(--quiet); }
 #articles .correct { background: #cbf4d8; color: var(--good); }
@@ -509,7 +514,8 @@ dialog::backdrop { background: rgb(12 27 22 / 35%); }
   .topbar { padding-block: 20px 10px; }
   [data-mode] main { padding-block: 20px 32px; }
   [data-mode="cards"] .deck { margin-top: 40px; }
-  #colors { margin-top: 36px; }
+  [data-mode="cards"] #colors { margin-top: 36px; }
+  [data-mode="article"] .exercise { min-height: 420px; padding-block: 24px 40px; }
   footer { padding-block: 8px 18px; }
 }
 
@@ -564,7 +570,7 @@ dialog::backdrop { background: rgb(12 27 22 / 35%); }
   [data-mode="cards"] .deck { width: 91%; margin-top: 34px; }
   [data-mode="cards"] .exercise { min-height: 350px; padding: 24px 19px; }
   #flashActions button { padding-inline: 14px; gap: 6px; font-size: 0.88rem; }
-  #colors { margin-top: 39px; }
+  [data-mode="cards"] #colors { margin-top: 39px; }
   [data-mode="article"] .exercise { padding: 30px 4% 64px; }
   #articles { width: min(94%, 395px); gap: 10px; }
   #articles button { min-height: 62px; font-size: 1.35rem; }

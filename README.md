@@ -175,11 +175,15 @@ lassen sich Thema und Länge für jeden Modus getrennt einstellen.
 - **Schreiben** – Übersetzung eintippen und mit Enter prüfen. Bei deutschen
   Nomen gehört der Artikel zur Antwort. Ein zweites Enter führt zur nächsten
   Frage.
-- **Karteikarten** – Karte umdrehen und mit „Gewusst“ oder „Noch mal“ bewerten.
-  Unter dem Stapel stehen fünf Farben zur Wahl. Der Browser speichert die
-  Farbauswahl lokal, sofern er das Speichern erlaubt.
+- **Karteikarten** – Karte umdrehen und mit „Nicht Gewusst“ oder „Gewusst“
+  bewerten. Nicht gewusste Karten lassen sich am Ende der Runde wiederholen.
 - **Artikelquiz** – Bei Nomen den passenden Artikel anklicken oder die Tasten
   1 (der), 2 (die) und 3 (das) verwenden.
+
+Unter der Aufgabe stehen in jedem Modus fünf Designfarben zur Wahl. Die
+Auswahl gilt für alle drei Modi. Der Browser speichert sie lokal, sofern er
+das Speichern erlaubt. Bei bis zu 20 Aufgaben zeigt der violette Balken die
+aktuelle Frage an. Grün steht für richtige Antworten, Orange für Fehler.
 
 Beim Schreiben und bei den Karteikarten sind auch Wortart und Sprachrichtung
 wählbar. Beim Moduswechsel bleibt jede Runde bis zum Neuladen der Seite erhalten.

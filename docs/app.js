@@ -10,7 +10,8 @@ const wordTypeSelect = $("#wordTypeSelect");
 const directionSelect = $("#directionSelect");
 const countInput = $("#countInput");
 const colors = document.querySelectorAll("#colors input");
-const colorKey = "vokabeltrainer.kartenfarbe";
+const colorKey = "vokabeltrainer.farbe";
+const defaultColors = { write: "salbei", cards: "lavendel", article: "pfirsich" };
 
 const topicNames = { Behoerden: "Behörden", Gefuehle: "Gefühle", Koerper: "Körper" };
 const topicLabel = (topic) => topicNames[topic] ?? topic;
@@ -24,31 +25,35 @@ const defaults = {
 
 let dictionary;
 let mode = "write";
+let preferredColor;
 const rounds = {};
 let round;
 
-function setColor(value) {
-  document.body.dataset.color = value;
+function applyColor() {
+  const color = preferredColor ?? defaultColors[mode];
+  document.body.dataset.color = color;
+  for (const input of colors) input.checked = input.value === color;
   document.querySelector('meta[name="theme-color"]').content =
     getComputedStyle(document.body).backgroundColor;
 }
 
 function restoreColor() {
-  let saved;
   try {
-    saved = localStorage.getItem(colorKey);
+    const saved = localStorage.getItem(colorKey) ?? localStorage.getItem("vokabeltrainer.kartenfarbe");
+    if ([...colors].some((input) => input.value === saved)) preferredColor = saved;
   } catch {
     // Training also works when the browser blocks storage.
   }
-  const selected = [...colors].find((color) => color.value === saved) ?? colors[0];
-  selected.checked = true;
-  setColor(selected.value);
+  applyColor();
 }
 
-$("#colors").addEventListener("change", (event) => {
-  setColor(event.target.value);
+// Selecting the current mode's default explicitly also makes it the shared color.
+$("#colors").addEventListener("click", (event) => {
+  if (!event.target.matches("input")) return;
+  preferredColor = event.target.value;
+  applyColor();
   try {
-    localStorage.setItem(colorKey, event.target.value);
+    localStorage.setItem(colorKey, preferredColor);
   } catch {
     // The chosen color still applies to the current session.
   }
@@ -70,8 +75,7 @@ function selectMode(nextMode) {
   for (const button of modes) {
     button.setAttribute("aria-pressed", String(button.value === mode));
   }
-  $("#colors").hidden = mode !== "cards";
-  setColor(document.body.dataset.color);
+  applyColor();
 
   // Each mode keeps its current question, including an unfinished answer.
   if (rounds[mode]) {
@@ -238,7 +242,7 @@ function render() {
   if (mode === "article") renderArticles(question.expected, answer);
   if (mode === "cards") {
     $("#flip").hidden = round.flipped;
-    $("#again").hidden = !round.flipped;
+    $("#unknown").hidden = !round.flipped;
     $("#known").hidden = !round.flipped;
   }
   renderFeedback(question, answer);
@@ -356,7 +360,7 @@ $("#flip").addEventListener("click", () => {
   render();
   $("#known").focus();
 });
-$("#again").addEventListener("click", () => grade("", false));
+$("#unknown").addEventListener("click", () => grade("", false));
 $("#known").addEventListener("click", () => grade("", true));
 for (const button of articles) {
   button.addEventListener("click", () => grade(button.value));
@@ -396,6 +400,7 @@ async function init() {
 
   selectMode("write");
   $("#loading").hidden = true;
+  $("#colors").hidden = false;
   $("#configure").disabled = false;
   for (const button of modes) button.disabled = false;
 }
