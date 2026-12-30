@@ -1,5 +1,5 @@
-import { checkAnswer, makeQuestions, poolFor, quizEntries, quizFiles, shortcutDigit } from "./training.mjs?v=2302bc1c26351c0e40d6c18227f9d19c9cd4683b";
-import { checkMathAnswer, makeMathQuestions } from "./math.mjs?v=2302bc1c26351c0e40d6c18227f9d19c9cd4683b";
+import { checkAnswer, makeQuestions, poolFor, quizEntries, quizFiles, shortcutDigit } from "./training.mjs?v=d63e8bb1a34f1438339e79e3717f3694b20b65d5";
+import { checkMathAnswer, makeMathQuestions } from "./math.mjs?v=d63e8bb1a34f1438339e79e3717f3694b20b65d5";
 
 const $ = (selector) => document.querySelector(selector);
 const modes = document.querySelectorAll("#modes button");
@@ -109,7 +109,7 @@ function switchMath(operation, kind) {
 
 async function loadQuiz() {
   const lists = await Promise.all(quizFiles.map(async (name) => {
-    const response = await fetch(`quiz/${name}.json?v=2302bc1c26351c0e40d6c18227f9d19c9cd4683b`);
+    const response = await fetch(`quiz/${name}.json?v=d63e8bb1a34f1438339e79e3717f3694b20b65d5`);
     if (!response.ok) throw new Error(name + " · HTTP " + response.status);
     return response.json();
   }));
@@ -712,7 +712,7 @@ $("#reload").addEventListener("click", () => {
 async function init() {
   restoreColor();
   $("#loadText").textContent = "Wörter werden geladen …";
-  const response = await fetch("dictionary.json?v=2302bc1c26351c0e40d6c18227f9d19c9cd4683b");
+  const response = await fetch("dictionary.json?v=d63e8bb1a34f1438339e79e3717f3694b20b65d5");
   if (!response.ok) throw new Error("Wörterbuch · HTTP " + response.status);
   dictionary = await response.json();
   if (!dictionary.entries?.length) throw new Error("Das Wörterbuch ist leer.");

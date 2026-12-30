@@ -1,6 +1,6 @@
 {
   "generatedFrom": "csv-files",
-  "total": 3984,
+  "total": 4104,
   "wordTypes": [
     "Nomen",
     "Verben",
@@ -199,10 +199,10 @@
     {
       "name": "Technik",
       "counts": {
-        "Nomen": 100,
-        "Verben": 20,
-        "Adjektive": 20,
-        "Gesamt": 140
+        "Nomen": 140,
+        "Verben": 60,
+        "Adjektive": 60,
+        "Gesamt": 260
       }
     },
     {
@@ -5190,6 +5190,286 @@
       "wordType": "Adjektive",
       "english": "complicated",
       "german": "kompliziert",
+      "source": "dict_Adjektive_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Adjektive",
+      "english": "blunt",
+      "german": "stumpf",
+      "source": "dict_Adjektive_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Adjektive",
+      "english": "serrated",
+      "german": "gezahnt",
+      "source": "dict_Adjektive_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Adjektive",
+      "english": "pointed",
+      "german": "spitz",
+      "source": "dict_Adjektive_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Adjektive",
+      "english": "adjustable",
+      "german": "verstellbar",
+      "source": "dict_Adjektive_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Adjektive",
+      "english": "non-slip",
+      "german": "rutschfest",
+      "source": "dict_Adjektive_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Adjektive",
+      "english": "ergonomic",
+      "german": "ergonomisch",
+      "source": "dict_Adjektive_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Adjektive",
+      "english": "foldable",
+      "german": "klappbar",
+      "source": "dict_Adjektive_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Adjektive",
+      "english": "hardened",
+      "german": "gehärtet",
+      "source": "dict_Adjektive_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Adjektive",
+      "english": "roadworthy",
+      "german": "verkehrssicher",
+      "source": "dict_Adjektive_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Adjektive",
+      "english": "fuel-efficient",
+      "german": "kraftstoffsparend",
+      "source": "dict_Adjektive_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Adjektive",
+      "english": "diesel-powered",
+      "german": "dieselbetrieben",
+      "source": "dict_Adjektive_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Adjektive",
+      "english": "air-cooled",
+      "german": "luftgekühlt",
+      "source": "dict_Adjektive_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Adjektive",
+      "english": "tubeless",
+      "german": "schlauchlos",
+      "source": "dict_Adjektive_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Adjektive",
+      "english": "rusty",
+      "german": "rostig",
+      "source": "dict_Adjektive_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Adjektive",
+      "english": "dented",
+      "german": "verbeult",
+      "source": "dict_Adjektive_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Adjektive",
+      "english": "overheated",
+      "german": "überhitzt",
+      "source": "dict_Adjektive_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Adjektive",
+      "english": "load-bearing",
+      "german": "tragend",
+      "source": "dict_Adjektive_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Adjektive",
+      "english": "reinforced",
+      "german": "verstärkt",
+      "source": "dict_Adjektive_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Adjektive",
+      "english": "waterproof",
+      "german": "wasserdicht",
+      "source": "dict_Adjektive_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Adjektive",
+      "english": "weatherproof",
+      "german": "wetterfest",
+      "source": "dict_Adjektive_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Adjektive",
+      "english": "fire-resistant",
+      "german": "feuerbeständig",
+      "source": "dict_Adjektive_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Adjektive",
+      "english": "prefabricated",
+      "german": "vorgefertigt",
+      "source": "dict_Adjektive_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Adjektive",
+      "english": "horizontal",
+      "german": "waagerecht",
+      "source": "dict_Adjektive_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Adjektive",
+      "english": "vertical",
+      "german": "senkrecht",
+      "source": "dict_Adjektive_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Adjektive",
+      "english": "conductive",
+      "german": "leitfähig",
+      "source": "dict_Adjektive_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Adjektive",
+      "english": "insulated",
+      "german": "isoliert",
+      "source": "dict_Adjektive_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Adjektive",
+      "english": "grounded",
+      "german": "geerdet",
+      "source": "dict_Adjektive_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Adjektive",
+      "english": "rechargeable",
+      "german": "wiederaufladbar",
+      "source": "dict_Adjektive_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Adjektive",
+      "english": "battery-powered",
+      "german": "batteriebetrieben",
+      "source": "dict_Adjektive_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Adjektive",
+      "english": "single-phase",
+      "german": "einphasig",
+      "source": "dict_Adjektive_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Adjektive",
+      "english": "three-phase",
+      "german": "dreiphasig",
+      "source": "dict_Adjektive_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Adjektive",
+      "english": "dimmable",
+      "german": "dimmbar",
+      "source": "dict_Adjektive_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Adjektive",
+      "english": "mechanical",
+      "german": "mechanisch",
+      "source": "dict_Adjektive_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Adjektive",
+      "english": "hydraulic",
+      "german": "hydraulisch",
+      "source": "dict_Adjektive_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Adjektive",
+      "english": "pneumatic",
+      "german": "pneumatisch",
+      "source": "dict_Adjektive_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Adjektive",
+      "english": "rigid",
+      "german": "starr",
+      "source": "dict_Adjektive_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Adjektive",
+      "english": "elastic",
+      "german": "elastisch",
+      "source": "dict_Adjektive_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Adjektive",
+      "english": "lubricated",
+      "german": "geschmiert",
+      "source": "dict_Adjektive_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Adjektive",
+      "english": "wear-resistant",
+      "german": "verschleißfest",
+      "source": "dict_Adjektive_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Adjektive",
+      "english": "low-friction",
+      "german": "reibungsarm",
       "source": "dict_Adjektive_Technik.csv"
     },
     {
@@ -20551,6 +20831,286 @@
       "source": "dict_Nomen_Technik.csv"
     },
     {
+      "topic": "Technik",
+      "wordType": "Nomen",
+      "english": "the workbench",
+      "german": "die Werkbank",
+      "source": "dict_Nomen_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Nomen",
+      "english": "the bench vise",
+      "german": "der Schraubstock",
+      "source": "dict_Nomen_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Nomen",
+      "english": "the torque wrench",
+      "german": "der Drehmomentschlüssel",
+      "source": "dict_Nomen_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Nomen",
+      "english": "the cordless screwdriver",
+      "german": "der Akkuschrauber",
+      "source": "dict_Nomen_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Nomen",
+      "english": "the drill bit",
+      "german": "der Bohrer",
+      "source": "dict_Nomen_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Nomen",
+      "english": "the saw",
+      "german": "die Säge",
+      "source": "dict_Nomen_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Nomen",
+      "english": "the chisel",
+      "german": "der Meißel",
+      "source": "dict_Nomen_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Nomen",
+      "english": "the angle grinder",
+      "german": "der Winkelschleifer",
+      "source": "dict_Nomen_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Nomen",
+      "english": "the spark plug",
+      "german": "die Zündkerze",
+      "source": "dict_Nomen_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Nomen",
+      "english": "the alternator",
+      "german": "die Lichtmaschine",
+      "source": "dict_Nomen_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Nomen",
+      "english": "the clutch",
+      "german": "die Kupplung",
+      "source": "dict_Nomen_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Nomen",
+      "english": "the brake pad",
+      "german": "der Bremsbelag",
+      "source": "dict_Nomen_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Nomen",
+      "english": "the shock absorber",
+      "german": "der Stoßdämpfer",
+      "source": "dict_Nomen_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Nomen",
+      "english": "the tire pressure",
+      "german": "der Reifendruck",
+      "source": "dict_Nomen_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Nomen",
+      "english": "the windshield wiper",
+      "german": "der Scheibenwischer",
+      "source": "dict_Nomen_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Nomen",
+      "english": "the car jack",
+      "german": "der Wagenheber",
+      "source": "dict_Nomen_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Nomen",
+      "english": "the excavator",
+      "german": "der Bagger",
+      "source": "dict_Nomen_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Nomen",
+      "english": "the concrete mixer",
+      "german": "der Betonmischer",
+      "source": "dict_Nomen_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Nomen",
+      "english": "the wheelbarrow",
+      "german": "die Schubkarre",
+      "source": "dict_Nomen_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Nomen",
+      "english": "the scaffolding",
+      "german": "das Gerüst",
+      "source": "dict_Nomen_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Nomen",
+      "english": "the hard hat",
+      "german": "der Schutzhelm",
+      "source": "dict_Nomen_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Nomen",
+      "english": "the reinforced concrete",
+      "german": "der Stahlbeton",
+      "source": "dict_Nomen_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Nomen",
+      "english": "the brick",
+      "german": "der Ziegelstein",
+      "source": "dict_Nomen_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Nomen",
+      "english": "the mortar",
+      "german": "der Mörtel",
+      "source": "dict_Nomen_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Nomen",
+      "english": "the electric circuit",
+      "german": "der Stromkreis",
+      "source": "dict_Nomen_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Nomen",
+      "english": "the short circuit",
+      "german": "der Kurzschluss",
+      "source": "dict_Nomen_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Nomen",
+      "english": "the fuse",
+      "german": "die Sicherung",
+      "source": "dict_Nomen_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Nomen",
+      "english": "the voltage",
+      "german": "die Spannung",
+      "source": "dict_Nomen_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Nomen",
+      "english": "the alternating current",
+      "german": "der Wechselstrom",
+      "source": "dict_Nomen_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Nomen",
+      "english": "the direct current",
+      "german": "der Gleichstrom",
+      "source": "dict_Nomen_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Nomen",
+      "english": "the multimeter",
+      "german": "das Multimeter",
+      "source": "dict_Nomen_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Nomen",
+      "english": "the soldering iron",
+      "german": "der Lötkolben",
+      "source": "dict_Nomen_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Nomen",
+      "english": "the lever",
+      "german": "der Hebel",
+      "source": "dict_Nomen_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Nomen",
+      "english": "the gear wheel",
+      "german": "das Zahnrad",
+      "source": "dict_Nomen_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Nomen",
+      "english": "the ball bearing",
+      "german": "das Kugellager",
+      "source": "dict_Nomen_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Nomen",
+      "english": "the piston",
+      "german": "der Kolben",
+      "source": "dict_Nomen_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Nomen",
+      "english": "the coil spring",
+      "german": "die Schraubenfeder",
+      "source": "dict_Nomen_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Nomen",
+      "english": "the screw thread",
+      "german": "das Gewinde",
+      "source": "dict_Nomen_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Nomen",
+      "english": "the friction",
+      "german": "die Reibung",
+      "source": "dict_Nomen_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Nomen",
+      "english": "the torque",
+      "german": "das Drehmoment",
+      "source": "dict_Nomen_Technik.csv"
+    },
+    {
       "topic": "Urlaub",
       "wordType": "Nomen",
       "english": "the vacation",
@@ -27387,6 +27947,286 @@
       "wordType": "Verben",
       "english": "to repair",
       "german": "reparieren",
+      "source": "dict_Verben_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Verben",
+      "english": "to saw",
+      "german": "sägen",
+      "source": "dict_Verben_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Verben",
+      "english": "to sharpen",
+      "german": "schärfen",
+      "source": "dict_Verben_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Verben",
+      "english": "to chisel",
+      "german": "meißeln",
+      "source": "dict_Verben_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Verben",
+      "english": "to cut to size",
+      "german": "zuschneiden",
+      "source": "dict_Verben_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Verben",
+      "english": "to deburr",
+      "german": "entgraten",
+      "source": "dict_Verben_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Verben",
+      "english": "to sand wood",
+      "german": "Holz schleifen",
+      "source": "dict_Verben_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Verben",
+      "english": "to clamp a workpiece",
+      "german": "ein Werkstück einspannen",
+      "source": "dict_Verben_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Verben",
+      "english": "to drive in a nail",
+      "german": "einen Nagel einschlagen",
+      "source": "dict_Verben_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Verben",
+      "english": "to refuel",
+      "german": "tanken",
+      "source": "dict_Verben_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Verben",
+      "english": "to steer",
+      "german": "lenken",
+      "source": "dict_Verben_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Verben",
+      "english": "to accelerate",
+      "german": "beschleunigen",
+      "source": "dict_Verben_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Verben",
+      "english": "to shift gears",
+      "german": "schalten",
+      "source": "dict_Verben_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Verben",
+      "english": "to tow a car",
+      "german": "ein Auto abschleppen",
+      "source": "dict_Verben_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Verben",
+      "english": "to change the oil",
+      "german": "das Öl wechseln",
+      "source": "dict_Verben_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Verben",
+      "english": "to inflate a tire",
+      "german": "einen Reifen aufpumpen",
+      "source": "dict_Verben_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Verben",
+      "english": "to jump-start a car",
+      "german": "einem Auto Starthilfe geben",
+      "source": "dict_Verben_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Verben",
+      "english": "to lay bricks",
+      "german": "mauern",
+      "source": "dict_Verben_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Verben",
+      "english": "to pave",
+      "german": "pflastern",
+      "source": "dict_Verben_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Verben",
+      "english": "to dig a trench",
+      "german": "einen Graben ausheben",
+      "source": "dict_Verben_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Verben",
+      "english": "to pour concrete",
+      "german": "Beton gießen",
+      "source": "dict_Verben_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Verben",
+      "english": "to erect scaffolding",
+      "german": "ein Gerüst aufbauen",
+      "source": "dict_Verben_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Verben",
+      "english": "to plaster a wall",
+      "german": "eine Wand verputzen",
+      "source": "dict_Verben_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Verben",
+      "english": "to lay tiles",
+      "german": "Fliesen verlegen",
+      "source": "dict_Verben_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Verben",
+      "english": "to demolish a building",
+      "german": "ein Gebäude abreißen",
+      "source": "dict_Verben_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Verben",
+      "english": "to solder",
+      "german": "löten",
+      "source": "dict_Verben_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Verben",
+      "english": "to wire",
+      "german": "verdrahten",
+      "source": "dict_Verben_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Verben",
+      "english": "to ground",
+      "german": "erden",
+      "source": "dict_Verben_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Verben",
+      "english": "to strip a wire",
+      "german": "einen Draht abisolieren",
+      "source": "dict_Verben_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Verben",
+      "english": "to insulate a cable",
+      "german": "ein Kabel isolieren",
+      "source": "dict_Verben_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Verben",
+      "english": "to replace a fuse",
+      "german": "eine Sicherung austauschen",
+      "source": "dict_Verben_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Verben",
+      "english": "to measure the voltage",
+      "german": "die Spannung messen",
+      "source": "dict_Verben_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Verben",
+      "english": "to close a circuit",
+      "german": "einen Stromkreis schließen",
+      "source": "dict_Verben_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Verben",
+      "english": "to weld",
+      "german": "schweißen",
+      "source": "dict_Verben_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Verben",
+      "english": "to mill",
+      "german": "fräsen",
+      "source": "dict_Verben_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Verben",
+      "english": "to rivet",
+      "german": "nieten",
+      "source": "dict_Verben_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Verben",
+      "english": "to bend metal",
+      "german": "Metall biegen",
+      "source": "dict_Verben_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Verben",
+      "english": "to tighten a screw",
+      "german": "eine Schraube festziehen",
+      "source": "dict_Verben_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Verben",
+      "english": "to loosen a nut",
+      "german": "eine Mutter lösen",
+      "source": "dict_Verben_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Verben",
+      "english": "to lubricate a bearing",
+      "german": "ein Lager schmieren",
+      "source": "dict_Verben_Technik.csv"
+    },
+    {
+      "topic": "Technik",
+      "wordType": "Verben",
+      "english": "to compress a spring",
+      "german": "eine Feder zusammendrücken",
       "source": "dict_Verben_Technik.csv"
     },
     {
