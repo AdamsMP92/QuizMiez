@@ -280,6 +280,286 @@
       "distractors": ["Kaffee", "Kakao", "Glühwein"],
       "explanation": "Brandt entwarf das Kännchen für Tee-Extrakt 1924 in der Metallwerkstatt des Bauhauses.",
       "source": "https://bauhauskooperation.de/wissen/das-bauhaus/werke/metall/tee-extraktkaennchen-mt-49"
+    },
+    {
+      "question": "Wie alt war Boris Becker bei seinem ersten Wimbledonsieg im Herreneinzel?",
+      "answer": "17 Jahre",
+      "distractors": ["15 Jahre", "19 Jahre", "21 Jahre"],
+      "explanation": "Becker gewann das Tennisturnier 1985 als erster Deutscher im Herreneinzel.",
+      "source": "https://www.hdg.de/lemo/biografie/boris-becker"
+    },
+    {
+      "question": "Wer schrieb den Roman „Das siebte Kreuz“?",
+      "answer": "Anna Seghers",
+      "distractors": ["Irmgard Keun", "Christa Wolf", "Ingeborg Bachmann"],
+      "explanation": "Anna Seghers lebte während der NS-Zeit zunächst in Frankreich und später in Mexiko im Exil.",
+      "source": "https://www.dhm.de/lemo/biografie/anna-seghers"
+    },
+    {
+      "question": "Was untersuchte der Physiker Klaus Hasselmann mit seinen Modellen, für die er 2021 den Nobelpreis erhielt?",
+      "answer": "Das Klima der Erde",
+      "distractors": ["Die Entstehung der Planeten", "Die Ausbreitung von Schall", "Das Magnetfeld der Sonne"],
+      "explanation": "Seine Modelle halfen dabei, natürliche Klimaschwankungen zu verstehen und die Erderwärmung vorherzusagen.",
+      "source": "https://www.mpg.de/preise/nobelpreis"
+    },
+    {
+      "question": "Unter welchem Künstlernamen wurde der Humorist Vicco von Bülow bekannt?",
+      "answer": "Loriot",
+      "distractors": ["Heinz Erhardt", "Karl Valentin", "Otto Waalkes"],
+      "explanation": "Loriot zeigte in seinen Sketchen oft, wie Menschen im Alltag aneinander vorbeireden.",
+      "source": "https://www.hdg.de/haus-der-geschichte/ausstellungen/loriot-die-hommage"
+    },
+    {
+      "question": "Wer sprach im Februar 1919 als erste Frau vor der Weimarer Nationalversammlung?",
+      "answer": "Marie Juchacz",
+      "distractors": ["Clara Zetkin", "Helene Weber", "Louise Schroeder"],
+      "explanation": "Die SPD-Abgeordnete hielt ihre Rede am 19. Februar, dem elften Sitzungstag der Versammlung.",
+      "source": "https://www.bundestag.de/webarchiv/textarchiv/2014/49494782_kw07_kalenderblatt_juchacz-215672"
+    },
+    {
+      "question": "In welchem Boot gewann Birgit Fischer acht olympische Goldmedaillen?",
+      "answer": "Im Kajak",
+      "distractors": ["Im Canadier", "Im Ruderachter", "Im Segelboot"],
+      "explanation": "Ihren ersten Olympiasieg feierte sie 1980 in Moskau, ihren letzten 2004 in Athen.",
+      "source": "https://www.hall-of-fame-sport.de/mitglieder/detail/birgit-fischer"
+    },
+    {
+      "question": "Welcher Architekt leitete 1927 die Planung der Stuttgarter Weißenhofsiedlung?",
+      "answer": "Ludwig Mies van der Rohe",
+      "distractors": ["Walter Gropius", "Bruno Taut", "Hans Scharoun"],
+      "explanation": "Die Siedlung war Teil der Ausstellung „Die Wohnung“. Mehrere Architekten zeigten dort neue Ideen für den Wohnungsbau.",
+      "source": "https://www.dhm.de/lemo/biografie/ludwig-mies-van-der-rohe"
+    },
+    {
+      "question": "Mit wem schrieb Karl Marx das „Manifest der Kommunistischen Partei“?",
+      "answer": "Friedrich Engels",
+      "distractors": ["Ferdinand Lassalle", "August Bebel", "Wilhelm Liebknecht"],
+      "explanation": "Die gemeinsame Schrift von Marx und Engels erschien im Februar 1848 in London.",
+      "source": "https://www.dhm.de/lemo/biografie/karl-marx"
+    },
+    {
+      "question": "In welchem Film spielte Hildegard Knef 1946 ihre erste Hauptrolle?",
+      "answer": "Die Mörder sind unter uns",
+      "distractors": ["Der dritte Mann", "Die Sünderin", "Die Brücke"],
+      "explanation": "In Wolfgang Staudtes Film spielt Knef eine Frau, die ein Konzentrationslager überlebt hat.",
+      "source": "https://www.hdg.de/lemo/biografie/hildegard-knef"
+    },
+    {
+      "question": "Welcher deutsche Schwimmer trug den Spitznamen „Albatros“?",
+      "answer": "Michael Groß",
+      "distractors": ["Mark Warnecke", "Paul Biedermann", "Florian Wellbrock"],
+      "explanation": "In Los Angeles gewann Groß 1984 Gold über 200 Meter Freistil und 100 Meter Schmetterling.",
+      "source": "https://www.hall-of-fame-sport.de/mitglieder/detail/michael-gross"
+    },
+    {
+      "question": "Welchen Beruf übte Alfred Döblin neben dem Schreiben aus?",
+      "answer": "Arzt",
+      "distractors": ["Architekt", "Rechtsanwalt", "Musiklehrer"],
+      "explanation": "Döblin arbeitete als Arzt und veröffentlichte 1929 seinen bekanntesten Roman „Berlin Alexanderplatz“.",
+      "source": "https://www.dhm.de/lemo/biografie/alfred-doeblin"
+    },
+    {
+      "question": "Welches Objekt im Zentrum der Milchstraße untersuchten Reinhard Genzel und Andrea Ghez?",
+      "answer": "Ein Schwarzes Loch",
+      "distractors": ["Ein Kometenschwarm", "Ein Doppelplanet", "Ein Weißer Zwerg"],
+      "explanation": "Genzel erhielt 2020 mit Andrea Ghez einen Teil des Physiknobelpreises für den Nachweis dieses extrem massereichen Objekts.",
+      "source": "https://www.mpg.de/preise/nobelpreis"
+    },
+    {
+      "question": "In welcher Sportart gewann Katarina Witt 1984 und 1988 olympisches Gold?",
+      "answer": "Eiskunstlauf",
+      "distractors": ["Eisschnelllauf", "Ski alpin", "Rennrodeln"],
+      "explanation": "Nach ihrem Sieg in Sarajevo verteidigte sie vier Jahre später in Calgary den Titel.",
+      "source": "https://www.hall-of-fame-sport.de/mitglieder/detail/Katarina-Witt"
+    },
+    {
+      "question": "Wer schrieb den 1929 erschienenen Antikriegsroman „Im Westen nichts Neues“?",
+      "answer": "Erich Maria Remarque",
+      "distractors": ["Arnold Zweig", "Ernst Jünger", "Hans Fallada"],
+      "explanation": "Remarque erzählt aus der Sicht eines jungen Deutschen, der sich 1914 freiwillig zum Kriegsdienst meldet.",
+      "source": "https://www.dhm.de/zeughauskino/vorfuehrung/im-westen-nichts-neues-679/"
+    },
+    {
+      "question": "Wo kaufte die Malerin Gabriele Münter 1909 ein Landhaus?",
+      "answer": "In Murnau am Staffelsee",
+      "distractors": ["In Prien am Chiemsee", "In Starnberg", "In Lindau"],
+      "explanation": "In Murnau entwickelte Münter einen Malstil mit leuchtenden Farben und kräftigen Umrissen.",
+      "source": "https://www.dhm.de/lemo/biografie/gabriele-muenter"
+    },
+    {
+      "question": "Mit welchem französischen Politiker teilte sich Gustav Stresemann 1926 den Friedensnobelpreis?",
+      "answer": "Aristide Briand",
+      "distractors": ["Georges Clemenceau", "Raymond Poincaré", "Robert Schuman"],
+      "explanation": "Die Außenminister wurden für ihre Arbeit an den Verträgen von Locarno ausgezeichnet.",
+      "source": "https://www.dhm.de/lemo/biografie/gustav-stresemann"
+    },
+    {
+      "question": "In welcher Disziplin wurde die 16-jährige Ulrike Meyfarth 1972 Olympiasiegerin?",
+      "answer": "Hochsprung",
+      "distractors": ["Weitsprung", "Speerwurf", "100-Meter-Lauf"],
+      "explanation": "In München übersprang sie 1,92 Meter und stellte damit den damaligen Weltrekord ein.",
+      "source": "https://www.hall-of-fame-sport.de/mitglieder/detail/Ulrike-Nasse-Meyfarth"
+    },
+    {
+      "question": "Welches Theater gründeten Bertolt Brecht und Helene Weigel nach ihrer Rückkehr aus dem Exil?",
+      "answer": "Das Berliner Ensemble",
+      "distractors": ["Die Schaubühne", "Das Deutsche Theater Berlin", "Die Volksbühne"],
+      "explanation": "Das Paar gründete das Ensemble im Ostteil Berlins. Brecht hatte zuvor mehrere Jahre in den USA gelebt.",
+      "source": "https://www.dhm.de/lemo/biografie/bertolt-brecht"
+    },
+    {
+      "question": "Für welche Entdeckung erhielt Otto Hahn den Chemienobelpreis für 1944?",
+      "answer": "Die Spaltung schwerer Atomkerne",
+      "distractors": ["Die Radioaktivität des Urans", "Das Elektron", "Die Höhenstrahlung"],
+      "explanation": "Die Entdeckung gelang 1938. Hahn hatte die Forschung an Uran gemeinsam mit Lise Meitner begonnen.",
+      "source": "https://www.mpg.de/preise/nobelpreis"
+    },
+    {
+      "question": "Welcher in Köln geborene Schriftsteller erhielt 1972 den Literaturnobelpreis?",
+      "answer": "Heinrich Böll",
+      "distractors": ["Günter Grass", "Martin Walser", "Siegfried Lenz"],
+      "explanation": "Böll wurde nach dem Zweiten Weltkrieg zunächst mit Kurzgeschichten bekannt.",
+      "source": "https://www.hdg.de/lemo/biografie/heinrich-boell"
+    },
+    {
+      "question": "Gegen wen gewann Max Schmeling 1930 den Weltmeistertitel im Schwergewichtsboxen?",
+      "answer": "Jack Sharkey",
+      "distractors": ["Joe Louis", "Max Baer", "Young Stribling"],
+      "explanation": "Ein Jahr später verteidigte Schmeling seinen Titel gegen Young Stribling.",
+      "source": "https://www.hall-of-fame-sport.de/mitglieder/detail/Max-Schmeling/"
+    },
+    {
+      "question": "Wer wurde 1972 als erste Frau Präsidentin des Deutschen Bundestages?",
+      "answer": "Annemarie Renger",
+      "distractors": ["Rita Süssmuth", "Käte Strobel", "Hildegard Hamm-Brücher"],
+      "explanation": "Am 13. Dezember 1972 wählten die Abgeordneten Renger an die Spitze des Parlaments.",
+      "source": "https://www.bundestag.de/dokumente/textarchiv/1972-12-13-renger-925248"
+    },
+    {
+      "question": "Welche Form wählte Else Lasker-Schüler 1912 für ihr Buch „Mein Herz“?",
+      "answer": "Einen Briefroman",
+      "distractors": ["Ein Theaterstück", "Einen Gedichtband", "Ein Märchenbuch"],
+      "explanation": "Die Dichterin schildert in Briefen das Leben der Berliner Künstlerinnen und Künstler.",
+      "source": "https://www.dhm.de/lemo/biografie/else-lasker-schueler"
+    },
+    {
+      "question": "Welche Vorgänge erforschte der Chemiker Gerhard Ertl, der 2007 den Nobelpreis erhielt?",
+      "answer": "Reaktionen an festen Oberflächen",
+      "distractors": ["Das Wachstum von Eiskristallen", "Die Spaltung von Atomkernen", "Die Entstehung von Blitzen"],
+      "explanation": "Seine Forschung erklärt unter anderem, wie Katalysatoren im Auto funktionieren.",
+      "source": "https://www.mpg.de/preise/nobelpreis"
+    },
+    {
+      "question": "Was verwendete Melitta Bentz aus dem Schulheft ihres Sohnes für ihren ersten Kaffeefilter?",
+      "answer": "Löschpapier",
+      "distractors": ["Den Pappumschlag", "Eine Heftklammer", "Ein Stück Millimeterpapier"],
+      "explanation": "Sie legte das saugfähige Blatt in einen Becher mit Löchern. Das Papier hielt den Kaffeesatz zurück.",
+      "source": "https://www.melitta.de/zubehoer/melitta-kaffeefilter/geschichte"
+    },
+    {
+      "question": "In welcher Stadt wurde Georg Friedrich Händels Oratorium „Der Messias“ 1742 uraufgeführt?",
+      "answer": "Dublin",
+      "distractors": ["London", "Halle an der Saale", "Hamburg"],
+      "explanation": "Der in Halle geborene Komponist stellte das Werk in einer Musikhalle in der Dubliner Fishamble Street vor.",
+      "source": "https://www.goethe.de/ins/ie/de/kul/sup/deutsche-spuren-in-irland/25701746.html"
+    },
+    {
+      "question": "Wer spielte in „Das Leben der Anderen“ den Stasi-Hauptmann Gerd Wiesler?",
+      "answer": "Ulrich Mühe",
+      "distractors": ["Sebastian Koch", "Ulrich Tukur", "Thomas Thieme"],
+      "explanation": "Für seine Darstellung erhielt Mühe den Bernhard Wicki Filmpreis.",
+      "source": "https://www.filmportal.de/nachrichten/bernhard-wicki-filmpreis-fuer-das-leben-der-anderen-und-ulrich-muehe"
+    },
+    {
+      "question": "Was konnte die mechanische Rechenmaschine von Gottfried Wilhelm Leibniz bereits im 17. Jahrhundert?",
+      "answer": "Alle vier Grundrechenarten ausführen",
+      "distractors": ["Gleichungen mit zwei Unbekannten lösen", "Zahlen als Wörter ausdrucken", "Geometrische Figuren zeichnen"],
+      "explanation": "Leibniz entwickelte um 1673 eine Maschine zum Addieren, Subtrahieren, Multiplizieren und Dividieren.",
+      "source": "https://www.uni-hannover.de/universitaet/profil/leibniz/leibnizausstellung/sonderausstellung-rechentechnik"
+    },
+    {
+      "question": "Was stehlen die grauen Herren den Menschen in Michael Endes Roman „Momo“?",
+      "answer": "Ihre Zeit",
+      "distractors": ["Ihre Erinnerungen", "Ihre Stimmen", "Ihre Träume"],
+      "explanation": "Momo kann besonders gut zuhören. Sie versucht, den Menschen das Gestohlene zurückzugeben.",
+      "source": "https://www.michaelende.de/buch/momo"
+    },
+    {
+      "question": "Für welchen Bereich war Elisabeth Schwarzhaupt als erste Bundesministerin zuständig?",
+      "answer": "Gesundheit",
+      "distractors": ["Justiz", "Bildung", "Familie"],
+      "explanation": "1961 übernahm Schwarzhaupt das Gesundheitsministerium. Damit gehörte erstmals eine Frau der Bundesregierung an.",
+      "source": "https://www.bundesregierung.de/breg-de/service/newsletter-und-abos/bulletin/rede-von-bundeskanzlerin-dr-angela-merkel-794956"
+    },
+    {
+      "question": "Wer malte das Bild „Wanderer über dem Nebelmeer“?",
+      "answer": "Caspar David Friedrich",
+      "distractors": ["Philipp Otto Runge", "Carl Spitzweg", "Adolph von Menzel"],
+      "explanation": "Der Mann auf dem Felsen wendet uns den Rücken zu. Mit ihm blicken wir über die neblige Landschaft.",
+      "source": "https://www.hamburger-kunsthalle.de/sites/default/files/2024-07/kritzelheft_2019_s1-7.pdf#page=7"
+    },
+    {
+      "question": "Wie bewegte sich Karl Drais 1817 auf seiner zweirädrigen Laufmaschine vorwärts?",
+      "answer": "Er stieß sich mit den Füßen vom Boden ab",
+      "distractors": ["Er trat in Pedale", "Er drehte eine Handkurbel", "Er zog an einem Seilzug"],
+      "explanation": "Drais konnte das Vorderrad lenken. Seine Laufmaschine war ein Vorläufer des Fahrrads.",
+      "source": "https://www.historisches-museum-bielefeld.de/2017/05/09/karl-von-drais-200-jahre-fahrrad/"
+    },
+    {
+      "question": "In welcher Stadt prägte die Choreografin Pina Bausch ab 1973 das Tanztheater?",
+      "answer": "Wuppertal",
+      "distractors": ["Stuttgart", "Dresden", "Hamburg"],
+      "explanation": "Bausch verband in ihren Inszenierungen Tanz und Schauspiel. Ihre Arbeit beeinflusste Theater in aller Welt.",
+      "source": "https://www.pina-bausch.de/de/2/das-tanztheater"
+    },
+    {
+      "question": "Wer erfand die Kinderbuchfigur Räuber Hotzenplotz?",
+      "answer": "Otfried Preußler",
+      "distractors": ["Michael Ende", "Paul Maar", "Janosch"],
+      "explanation": "Im ersten Band wollen Kasperl und Seppel den Räuber fangen, weil er Großmutters Kaffeemühle gestohlen hat.",
+      "source": "https://www.thienemann.de/produkt/kinderbuecher/zum-selberlesen/der-raeuber-hotzenplotz-1-der-raeuber-hotzenplotz-isbn-978-3-522-10590-3"
+    },
+    {
+      "question": "Welcher spätere Bundeskanzler organisierte 1962 Hilfe für die Menschen bei der Hamburger Sturmflut?",
+      "answer": "Helmut Schmidt",
+      "distractors": ["Willy Brandt", "Kurt Georg Kiesinger", "Helmut Kohl"],
+      "explanation": "Während der Flutkatastrophe koordinierte Schmidt die Rettungsmaßnahmen und informierte die Presse bei Laternenlicht.",
+      "source": "https://www.bundesregierung.de/breg-de/service/newsletter-und-abos/bulletin/rede-von-bundespraesident-dr-frank-walter-steinmeier-1587466"
+    },
+    {
+      "question": "Welches Prinzip kennzeichnet den von Rudolf Diesel entwickelten Motor?",
+      "answer": "Selbstzündung durch stark verdichtete Luft",
+      "distractors": ["Zündung durch einen elektrischen Funken", "Antrieb durch heißen Wasserdampf", "Antrieb durch ein rotierendes Magnetfeld"],
+      "explanation": "Durch das Verdichten wird die Luft so heiß, dass sich der eingespritzte Kraftstoff von selbst entzündet.",
+      "source": "https://www.dpma.de/docs/postergalerieneu/08_dieselmotor.pdf#page=1"
+    },
+    {
+      "question": "Welche Schauspielerin verkörperte in „Good Bye, Lenin!“ die Mutter, die den Mauerfall im Koma verpasst?",
+      "answer": "Katrin Sass",
+      "distractors": ["Hannelore Hoger", "Iris Berben", "Corinna Harfouch"],
+      "explanation": "Nach ihrem Erwachen spielt ihr der von Daniel Brühl verkörperte Sohn vor, dass die DDR weiterbesteht.",
+      "source": "https://www.filmportal.de/person/katrin-sass_6bcaa4a7b8a843babe16caec33ad2ef6"
+    },
+    {
+      "question": "Aus wie vielen Teilen besteht Richard Wagners „Ring des Nibelungen“?",
+      "answer": "Vier",
+      "distractors": ["Zwei", "Drei", "Fünf"],
+      "explanation": "„Siegfried“ ist der dritte Teil. Bei den ersten Bayreuther Festspielen 1876 wurde der ganze Zyklus aufgeführt.",
+      "source": "https://www.br-klassik.de/themen/bayreuther-festspiele/geschichte/biografie-richard-wagner-100.html"
+    },
+    {
+      "question": "Welcher Kinderbuchautor erfand das Sams mit seinen blauen Wunschpunkten?",
+      "answer": "Paul Maar",
+      "distractors": ["Erich Kästner", "James Krüss", "Max Kruse"],
+      "explanation": "Im ersten Band „Eine Woche voller Samstage“ begegnet Herr Taschenbier dem Sams.",
+      "source": "https://www.oetinger.de/special-das-sams/figuren"
+    },
+    {
+      "question": "Welcher Philosoph veröffentlichte 1781 die „Kritik der reinen Vernunft“?",
+      "answer": "Immanuel Kant",
+      "distractors": ["Georg Wilhelm Friedrich Hegel", "Johann Gottlieb Fichte", "Arthur Schopenhauer"],
+      "explanation": "Viele Leser fanden Kants Werk schwer verständlich. Deshalb erklärte er seine Gedanken später noch einmal in den „Prolegomena“.",
+      "source": "https://www.deutschlandfunk.de/von-koenigsberg-nach-kaliningrad-100.html"
     }
   ]
 }

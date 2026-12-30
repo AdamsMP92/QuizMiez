@@ -78,7 +78,7 @@ const categories = [
   "Bundesländer", "Städte", "Flüsse", "Persönlichkeiten",
   "Inseln", "Berge", "Sehenswürdigkeiten", "Deutsche Geschichte",
 ];
-const questionsPerCategory = 40;
+const questionsPerCategory = 80;
 const quizSettings = { mode: "germany", topic: "Alle", count: categories.length * questionsPerCategory };
 
 test("Each Deutschlandquiz question has four distinct choices and one correct answer", () => {

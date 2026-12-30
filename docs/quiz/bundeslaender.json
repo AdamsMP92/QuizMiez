@@ -280,6 +280,286 @@
       "distractors": ["Rheinland-Pfalz", "Hessen", "Saarland"],
       "explanation": "Am 25. April 1952 vereinigten sich Baden, Württemberg-Baden und Württemberg-Hohenzollern.",
       "source": "https://www.baden-wuerttemberg.de/de/unser-land/geschichte/entstehung-des-suedweststaats"
+    },
+    {
+      "question": "Welche Stadt ist die Landeshauptstadt von Bayern?",
+      "answer": "München",
+      "distractors": ["Nürnberg", "Augsburg", "Regensburg"],
+      "explanation": "In München sitzt die bayerische Staatsregierung. Dort findet auch das Oktoberfest statt.",
+      "source": "https://www.deutschland.de/de/topic/politik/deutschland-europa/laender"
+    },
+    {
+      "question": "Welche Blume erinnert im Wappen von Nordrhein-Westfalen an das Land Lippe?",
+      "answer": "Eine Rose",
+      "distractors": ["Eine Tulpe", "Eine Lilie", "Eine Nelke"],
+      "explanation": "Die rote Rose steht für Lippe. Daneben zeigt das Wappen den Rhein und das weiße Westfalenpferd.",
+      "source": "https://www.im.nrw/themen/verwaltung/beflaggung-und-wappen/landeswappen-und-siegel"
+    },
+    {
+      "question": "Wie lautet die Amtsbezeichnung des Regierungschefs im Land Berlin?",
+      "answer": "Regierender Bürgermeister",
+      "distractors": ["Erster Bürgermeister", "Ministerpräsident", "Oberbürgermeister"],
+      "explanation": "Der Regierende Bürgermeister leitet den Berliner Senat. So heißt die Landesregierung in Berlin.",
+      "source": "https://www.parlament-berlin.de/Lexikon/regierender-burgermeister"
+    },
+    {
+      "question": "An wie viele andere Bundesländer grenzt Niedersachsen?",
+      "answer": "An neun",
+      "distractors": ["An drei", "An fünf", "An sieben"],
+      "explanation": "Zu den neun Nachbarn gehören auch die Stadtstaaten Bremen und Hamburg. Im Westen grenzt Niedersachsen außerdem an die Niederlande.",
+      "source": "https://www.statistik.niedersachsen.de/startseite/themen/gebiet_flachennutzung/gebiet_niedersachsens/das-gebiet-niedersachsens-191889.html"
+    },
+    {
+      "question": "Was kommt in vielen Regionen Thüringens traditionell in die Mitte der Kartoffelklöße?",
+      "answer": "Geröstete Brotwürfel",
+      "distractors": ["Gekochte Eier", "Eingelegte Gurken", "Getrocknete Pflaumen"],
+      "explanation": "Für die Füllung schneidet man ein Brötchen in kleine Würfel und brät sie in Butter an.",
+      "source": "https://presse.thueringen-entdecken.de/w/imagetext-5-fakten-kloesse"
+    },
+    {
+      "question": "Zu welchem Bundesland gehört die Stadt Frankfurt an der Oder?",
+      "answer": "Brandenburg",
+      "distractors": ["Hessen", "Sachsen", "Sachsen-Anhalt"],
+      "explanation": "In Frankfurt an der Oder liegt die Europa-Universität Viadrina. Frankfurt am Main dagegen liegt in Hessen.",
+      "source": "https://www.deutschland.de/de/topic/politik/deutschland-europa/laender"
+    },
+    {
+      "question": "Wovon hängt ab, wie viele Stimmen ein Bundesland im Bundesrat hat?",
+      "answer": "Von der Einwohnerzahl",
+      "distractors": ["Von der Fläche", "Von der Zahl der Gemeinden", "Von der Größe des Landtags"],
+      "explanation": "Jedes Land hat mindestens drei Stimmen. Je nach Einwohnerzahl können es bis zu sechs sein.",
+      "source": "https://www.gesetze-im-internet.de/gg/art_51.html"
+    },
+    {
+      "question": "Warum nennen viele Bremerinnen und Bremer ihre Landesflagge „Speckflagge“?",
+      "answer": "Wegen der rot-weißen Streifen",
+      "distractors": ["Wegen eines abgebildeten Schweins", "Wegen ihrer dreieckigen Form", "Wegen des glänzenden Stoffes"],
+      "explanation": "Die abwechselnd roten und weißen Streifen erinnern an die Schichten einer Scheibe Speck.",
+      "source": "https://landesportal.bremen.de/bremer-landessymbole"
+    },
+    {
+      "question": "Wie heißt die Landeshauptstadt von Thüringen?",
+      "answer": "Erfurt",
+      "distractors": ["Weimar", "Jena", "Gera"],
+      "explanation": "Erfurt ist Sitz von Landtag und Landesregierung. Auch Weimar und Jena liegen in Thüringen.",
+      "source": "https://www.bpb.de/kurz-knapp/lexika/politiklexikon/18337/thueringen-th/"
+    },
+    {
+      "question": "Welches Tier ist auf dem hessischen Landeswappen rot und silbern gestreift?",
+      "answer": "Ein Löwe",
+      "distractors": ["Ein Hirsch", "Ein Adler", "Ein Pferd"],
+      "explanation": "Der Löwe steht auf blauem Grund. Seine Krallen sind golden.",
+      "source": "https://innen.hessen.de/Buerger-Staat/Hoheitszeichen/Das-Hessische-Landeswappen"
+    },
+    {
+      "question": "Welche beiden ausländischen Nachbarn hat das Saarland?",
+      "answer": "Frankreich und Luxemburg",
+      "distractors": ["Belgien und Luxemburg", "Frankreich und die Schweiz", "Belgien und die Niederlande"],
+      "explanation": "Im Süden und Südwesten liegt Frankreich, im Nordwesten Luxemburg. Das einzige benachbarte Bundesland ist Rheinland-Pfalz.",
+      "source": "https://www.heimatundwelt.de/kartenansicht.xtp?artId=978-3-14-100273-7&id=24582&kartennr=3&seite=13"
+    },
+    {
+      "question": "Welches Bundesland hat die geringste Bevölkerungsdichte in Deutschland?",
+      "answer": "Mecklenburg-Vorpommern",
+      "distractors": ["Sachsen", "Hessen", "Baden-Württemberg"],
+      "explanation": "In Mecklenburg-Vorpommern liegen zwischen den Orten oft weite Felder, Wälder und Seen. Das Land hat trotz seiner großen Fläche weniger Einwohner als Hamburg.",
+      "source": "https://www.deutschland.de/de/topic/politik/deutschland-europa/laender"
+    },
+    {
+      "question": "Welche beiden Farben hat die Landesflagge von Sachsen ohne Wappen?",
+      "answer": "Weiß und Grün",
+      "distractors": ["Weiß und Rot", "Schwarz und Gelb", "Blau und Weiß"],
+      "explanation": "Die weiß-grüne Flagge stammt noch aus der Zeit des Königreichs Sachsen. Der Freistaat übernahm sie 1918.",
+      "source": "https://www.freistaat.sachsen.de/wappen-und-flaggen-3916.html"
+    },
+    {
+      "question": "In welchem Bundesland liegt Dessau mit seinem berühmten Bauhausgebäude?",
+      "answer": "Sachsen-Anhalt",
+      "distractors": ["Sachsen", "Thüringen", "Brandenburg"],
+      "explanation": "Dessau gehört heute zur Stadt Dessau-Roßlau. Das Bauhausgebäude zählt seit 1996 zum UNESCO-Welterbe.",
+      "source": "https://lvwa.sachsen-anhalt.de/das-lvwa/kultur-denkmalschutz/denkmalschutz-unesco-weltkulturerbe/unesco-weltkulturerbe"
+    },
+    {
+      "question": "Für welches Getränk erließ Bayern 1516 in Ingolstadt eine berühmte Vorschrift zu den Zutaten?",
+      "answer": "Bier",
+      "distractors": ["Apfelwein", "Traubensaft", "Kräuterlikör"],
+      "explanation": "Die Vorschrift wurde als Reinheitsgebot bekannt. Sie prägt die bayerische Brautradition bis heute.",
+      "source": "https://www.ike.bayern.de/verzeichnis/000225/index.html"
+    },
+    {
+      "question": "In welchem Bundesland liegen die Bezirke Altona, Wandsbek und Harburg?",
+      "answer": "Hamburg",
+      "distractors": ["Bremen", "Berlin", "Schleswig-Holstein"],
+      "explanation": "Hamburg ist in sieben Bezirke gegliedert. Auch Bergedorf und Eimsbüttel zählen dazu.",
+      "source": "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/themen/bezirke-und-bezirksverwaltung"
+    },
+    {
+      "question": "Wie viele Löwen sieht man im kleinen Landeswappen von Baden-Württemberg?",
+      "answer": "Drei",
+      "distractors": ["Einen", "Zwei", "Vier"],
+      "explanation": "Die drei Löwen gehen auf das Wappen der Staufer zurück, die im Mittelalter über das Herzogtum Schwaben herrschten.",
+      "source": "https://www.baden-wuerttemberg.de/de/unser-land/landeswappen-und-hymnen/landeswappen"
+    },
+    {
+      "question": "Wie heißt die Landeshauptstadt von Schleswig-Holstein?",
+      "answer": "Kiel",
+      "distractors": ["Lübeck", "Flensburg", "Neumünster"],
+      "explanation": "Kiel liegt an der Ostsee. Die Stadt ist durch die Segelregatten der Kieler Woche bekannt.",
+      "source": "https://www.deutschland.de/de/topic/politik/deutschland-europa/laender"
+    },
+    {
+      "question": "Für welche drei Bundesländer ist der Mitteldeutsche Rundfunk zuständig?",
+      "answer": "Sachsen, Sachsen-Anhalt und Thüringen",
+      "distractors": ["Sachsen, Brandenburg und Berlin", "Hessen, Thüringen und Bayern", "Sachsen-Anhalt, Niedersachsen und Bremen"],
+      "explanation": "Der MDR ist die gemeinsame Rundfunkanstalt der drei Länder. Er gehört seit 1992 zur ARD.",
+      "source": "https://www.mdr.de/unternehmen/informationen/organisation/organisation-mitteldeutscher-rundfunk-100.html"
+    },
+    {
+      "question": "Wie viele der deutschen Bundesländer sind Stadtstaaten?",
+      "answer": "Drei",
+      "distractors": ["Zwei", "Vier", "Fünf"],
+      "explanation": "Berlin, Bremen und Hamburg sind die drei Stadtstaaten. Die übrigen 13 Bundesländer heißen Flächenländer.",
+      "source": "https://www.bpb.de/kurz-knapp/lexika/recht-a-z/324081/stadtstaaten/"
+    },
+    {
+      "question": "Was ist ein „Kluntje“ bei der Teezeremonie im niedersächsischen Ostfriesland?",
+      "answer": "Ein Stück Kandiszucker",
+      "distractors": ["Ein kleiner Teelöffel", "Ein Krug für die Sahne", "Ein Teesieb"],
+      "explanation": "Zuerst kommt der weiße Kandis in die Tasse. Dann gießt man den heißen Tee darüber und gibt etwas Sahne dazu.",
+      "source": "https://www.unesco.de/staette/ostfriesische-teekultur/"
+    },
+    {
+      "question": "In welchem Bundesland liegen alle drei SchUM-Städte Speyer, Worms und Mainz?",
+      "answer": "Rheinland-Pfalz",
+      "distractors": ["Hessen", "Baden-Württemberg", "Saarland"],
+      "explanation": "Die drei Städte waren wichtige Zentren jüdischen Lebens im Mittelalter. Ihre SchUM-Stätten gehören zum UNESCO-Welterbe.",
+      "source": "https://gdke.rlp.de/wer-wir-sind/sekretariat-fuer-das-welterbe/schum-staetten"
+    },
+    {
+      "question": "Welcher Vogel schmückt das Landeswappen von Brandenburg?",
+      "answer": "Ein roter Adler",
+      "distractors": ["Ein schwarzer Rabe", "Ein weißer Storch", "Ein goldener Falke"],
+      "explanation": "Der märkische Adler ist rot und steht auf weißem Grund. Rot und Weiß sind auch die Landesfarben.",
+      "source": "https://bravors.brandenburg.de/de/gesetze-212792"
+    },
+    {
+      "question": "In welcher Stadt tagt der Landtag des Saarlandes?",
+      "answer": "Saarbrücken",
+      "distractors": ["Saarlouis", "Völklingen", "Neunkirchen"],
+      "explanation": "Der Landtag hat seinen Sitz in der Landeshauptstadt Saarbrücken. Seine 51 Abgeordneten werden für fünf Jahre gewählt.",
+      "source": "https://www.deutschland.de/de/topic/politik/deutschland-europa/landesparlamente"
+    },
+    {
+      "question": "Welches Getränk schenkt man in hessischen Gaststätten traditionell aus einem Bembel aus?",
+      "answer": "Apfelwein",
+      "distractors": ["Weißbier", "Traubensaft", "Kirschwasser"],
+      "explanation": "Ein Bembel ist ein graublauer Tonkrug. Zum Apfelwein gehört oft ein Glas mit Rautenmuster, das „Gerippte“.",
+      "source": "https://www.hessen-tourismus.de/essen-trinken/hessische-spezialitaeten/apfelwein"
+    },
+    {
+      "question": "In welchem Bundesland liegt der Nationalpark Eifel?",
+      "answer": "Nordrhein-Westfalen",
+      "distractors": ["Rheinland-Pfalz", "Hessen", "Saarland"],
+      "explanation": "Die Eifel erstreckt sich über mehrere Regionen. Der Nationalpark liegt im Westen Nordrhein-Westfalens nahe der belgischen Grenze.",
+      "source": "https://www.nationalpark-eifel.de/gs/anreise-und-unterkunft/"
+    },
+    {
+      "question": "Welche besonderen Rechte hat ein Bundesland, weil es sich „Freistaat“ nennt?",
+      "answer": "Keine zusätzlichen Rechte",
+      "distractors": ["Ein Vetorecht im Bundesrat", "Ein eigenes Münzrecht", "Doppelt so viele Stimmen im Bundesrat"],
+      "explanation": "Die Bezeichnung hat historische Gründe. Bayern, Sachsen und Thüringen haben im Bund die gleichen Rechte wie die anderen Länder.",
+      "source": "https://www.deutschland.de/de/topic/politik/deutschland-europa/laender"
+    },
+    {
+      "question": "In welchem Bundesland liegt das als „Spielzeugdorf“ bekannte Seiffen?",
+      "answer": "Sachsen",
+      "distractors": ["Thüringen", "Bayern", "Brandenburg"],
+      "explanation": "Im sächsischen Erzgebirge fertigen Werkstätten in und um Seiffen Holzfiguren wie die berühmten Nussknacker.",
+      "source": "https://www.deutschland.de/de/topic/kultur/kuenste-architektur/entdecke-de-weihnachtliches-aus-dem-erzgebirge"
+    },
+    {
+      "question": "Welche Orte verbindet der Nord-Ostsee-Kanal in Schleswig-Holstein?",
+      "answer": "Brunsbüttel und Kiel",
+      "distractors": ["Flensburg und Husum", "Lübeck und Itzehoe", "Heide und Eckernförde"],
+      "explanation": "Der Kanal durchquert Schleswig-Holstein. Schiffe können dadurch die lange Fahrt um die dänische Halbinsel Jütland vermeiden.",
+      "source": "https://www.schleswig-holstein.de/DE/landesregierung/themen/verkehr-infrastruktur/nord-ostsee-kanal"
+    },
+    {
+      "question": "Wie heißt das Landesparlament von Berlin?",
+      "answer": "Abgeordnetenhaus",
+      "distractors": ["Bürgerschaft", "Stadtverordnetenversammlung", "Landesrat"],
+      "explanation": "Die gewählten Abgeordneten bilden das Abgeordnetenhaus. Die Landesregierung heißt dagegen Senat.",
+      "source": "https://www.bpb.de/kurz-knapp/lexika/recht-a-z/324081/stadtstaaten/"
+    },
+    {
+      "question": "Welcher See liegt in der Mecklenburgischen Seenplatte und ist der größte vollständig in Deutschland gelegene See?",
+      "answer": "Die Müritz",
+      "distractors": ["Der Chiemsee", "Der Bodensee", "Der Schweriner See"],
+      "explanation": "Die Müritz liegt in Mecklenburg-Vorpommern. Der größere Bodensee hat auch Ufer in Österreich und der Schweiz.",
+      "source": "https://www.auf-nach-mv.de/regionen/mecklenburgische-seenplatte"
+    },
+    {
+      "question": "Woraus bestehen die auffälligen Kugeln auf dem traditionellen Bollenhut aus dem Schwarzwald?",
+      "answer": "Aus Wolle",
+      "distractors": ["Aus Holz", "Aus Glas", "Aus Leder"],
+      "explanation": "Für die Gutacher Tracht näht man die Wollkugeln in Kreuzform auf einen Strohhut.",
+      "source": "https://www.schwarzwald-tourismus.info/schwarzwald/klassiker/bollenhut/die-geschichte-des-bollenhutes"
+    },
+    {
+      "question": "Wie viele Regierungsbezirke hat Bayern?",
+      "answer": "Sieben",
+      "distractors": ["Vier", "Fünf", "Neun"],
+      "explanation": "Schwaben ist einer der sieben Regierungsbezirke. Zu den anderen gehören zum Beispiel Oberbayern und Unterfranken.",
+      "source": "https://www.regierung-schwaben.bayern.de/ueber_uns/aufgabenstruktur/index.html"
+    },
+    {
+      "question": "Wie müssen die Vertreter eines Bundeslandes ihre Stimmen im Bundesrat abgeben?",
+      "answer": "Einheitlich",
+      "distractors": ["Nach Parteien getrennt", "In geheimer Einzelwahl", "Im jährlichen Wechsel"],
+      "explanation": "Die Stimmen eines Landes bilden einen Block. Es darf zum Beispiel nicht mit zwei Stimmen dafür und mit einer dagegen stimmen.",
+      "source": "https://www.gesetze-im-internet.de/gg/art_51.html"
+    },
+    {
+      "question": "Nach welchem Gemüse ist ein rund 260 Kilometer langer Radweg im brandenburgischen Spreewald benannt?",
+      "answer": "Nach der Gurke",
+      "distractors": ["Nach dem Spargel", "Nach der Zwiebel", "Nach dem Kürbis"],
+      "explanation": "Der Gurkenradweg führt durch den Spreewald. Unterwegs kann man die für die Region typischen eingelegten Gurken probieren.",
+      "source": "https://www.spreewald.de/aktivitaeten-karte/radfahren/gurkenradweg"
+    },
+    {
+      "question": "Wie heißen die oft kreisrunden, mit Wasser gefüllten Vulkantrichter in der rheinland-pfälzischen Vulkaneifel?",
+      "answer": "Maare",
+      "distractors": ["Fjorde", "Bodden", "Lagunen"],
+      "explanation": "Die blauen Maarseen werden auch „Augen der Eifel“ genannt. Ein Beispiel ist das Weinfelder Maar bei Daun.",
+      "source": "https://www.geopark-vulkaneifel.de/eifel/landschaft/maare-und-kraterseen?format=html"
+    },
+    {
+      "question": "In welchem Bundesland liegen die beiden Lutherstädte Eisleben und Wittenberg?",
+      "answer": "Sachsen-Anhalt",
+      "distractors": ["Sachsen", "Thüringen", "Brandenburg"],
+      "explanation": "In Eisleben wurde Martin Luther geboren. In Wittenberg lehrte er an der Universität und wirkte als Reformator.",
+      "source": "https://sachsen-anhalt-tourismus.de/dein-urlaub/kultur/unesco-welterbe"
+    },
+    {
+      "question": "Wie viele Bezirke hat das Land Berlin seit der Gebietsreform von 2001?",
+      "answer": "Zwölf",
+      "distractors": ["Acht", "Zehn", "Sechzehn"],
+      "explanation": "Bei der Reform wurden mehrere Bezirke zusammengelegt. So entstand zum Beispiel Friedrichshain-Kreuzberg.",
+      "source": "https://www.berlin.de/politische-bildung/politikportal/politik-in-berlin/hauptverwaltung-und-bezirksverwaltung/entstehung-und-entwicklung-der-bezirke/"
+    },
+    {
+      "question": "Wie nennt man das Prinzip, nach dem sich Bund und Länder in Deutschland staatliche Aufgaben teilen?",
+      "answer": "Föderalismus",
+      "distractors": ["Zentralismus", "Absolutismus", "Kolonialismus"],
+      "explanation": "In einem Bundesstaat haben die Länder eigene Zuständigkeiten. In Deutschland gehören etwa Kultur und Polizei dazu.",
+      "source": "https://www.bundesregierung.de/breg-de/schwerpunkte/was-bedeutet-eigentlich--449644"
+    },
+    {
+      "question": "Welches dieser Länder gehört zu den fünf sogenannten neuen Bundesländern, die 1990 zur Bundesrepublik kamen?",
+      "answer": "Thüringen",
+      "distractors": ["Saarland", "Schleswig-Holstein", "Rheinland-Pfalz"],
+      "explanation": "Neben Thüringen gehören Brandenburg, Mecklenburg-Vorpommern, Sachsen und Sachsen-Anhalt zu den fünf neuen Ländern.",
+      "source": "https://www.deutschland.de/de/topic/politik/deutschland-europa/laender"
     }
   ]
 }

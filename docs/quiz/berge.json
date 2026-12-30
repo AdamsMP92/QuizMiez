@@ -280,6 +280,286 @@
       "distractors": ["Spessart", "Taunus", "Vogelsberg"],
       "explanation": "Zwischen den Felsen liegen noch bearbeitete Steine. Eine dieser Steinsäulen ist mehr als neun Meter lang.",
       "source": "https://www.hlnug.de/themen/geologie/geotope/geologisch-intersseante-orte/felsenmeer-bei-lautertal-odenwald"
+    },
+    {
+      "question": "Was erwartet Wanderer auf der Luisenburg bei Wunsiedel im Fichtelgebirge?",
+      "answer": "Ein Felsenlabyrinth",
+      "distractors": ["Ein Vulkankrater", "Eine Eishöhle", "Ein Gletschersee"],
+      "explanation": "Zwischen den Granitblöcken schlängelt sich ein Weg durch das natürliche Labyrinth.",
+      "source": "https://naturpark-fichtelgebirge.org/entdecken/felsen-gesteine/"
+    },
+    {
+      "question": "Für welche Farbe ist der Granit vom Berg Kösseine im Fichtelgebirge bekannt?",
+      "answer": "Blau",
+      "distractors": ["Grün", "Schwarz", "Weiß"],
+      "explanation": "Granit aus dem Fichtelgebirge kann auch gelblich oder rötlich schimmern. Besonders bekannt ist die blaue Sorte von der Kösseine.",
+      "source": "https://naturpark-fichtelgebirge.org/entdecken/felsen-gesteine/"
+    },
+    {
+      "question": "Was versprechen die drei Prinzessinnen in der Sage vom Dreisesselberg den Prinzen für eine Heirat?",
+      "answer": "Je eine Krone",
+      "distractors": ["Je ein Schwert", "Je ein Pferd", "Je einen goldenen Ring"],
+      "explanation": "Die Prinzen wollen Könige werden. Sie bekommen die ersehnten Kronen, als sie der Heirat zustimmen.",
+      "source": "https://www.bayerischer-wald.de/aktivitaeten/kultur-termine/sagen-mythen/der-dreisesselberg-und-die-klagen-aus-dem-ploeckensteinsee"
+    },
+    {
+      "question": "Was formte das Becken des Rachelsees im Bayerischen Wald?",
+      "answer": "Ein Gletscher",
+      "distractors": ["Ein Vulkanausbruch", "Ein Meteoriteneinschlag", "Ein Erdrutsch"],
+      "explanation": "Am Fuß des Rachels führt ein Eiszeitlehrpfad zu dem ehemaligen Gletschersee.",
+      "source": "https://www.nationalpark-bayerischer-wald.bayern.de/service/downloads/doc/broschuere/fnbw_npbw_tourentipps.pdf#page=41"
+    },
+    {
+      "question": "Welcher ungewöhnliche Werkstoff prägt das Gipfelkreuz auf dem Reiseck im Bayerischen Wald?",
+      "answer": "Glas",
+      "distractors": ["Porzellan", "Kork", "Ton"],
+      "explanation": "Der Glaskünstler Ralph Wenzel entwarf das Kreuz. Von dort oben blickt man auf Furth im Wald.",
+      "source": "https://www.bayerischer-wald.de/attraktion/glaskreuz-am-reiseck-edc255c5e3"
+    },
+    {
+      "question": "Wozu gehörte der Aussichtsturm am Gipfelsteig auf dem Hohenbogen früher?",
+      "answer": "Zu einer Militäranlage",
+      "distractors": ["Zu einem Bergwerk", "Zu einer Sternwarte", "Zu einem Kloster"],
+      "explanation": "Der 75 Meter hohe Hauptturm der Anlage im Bayerischen Wald steht heute unter Denkmalschutz.",
+      "source": "https://www.bayerischer-wald.de/attraktion/aussichtsplattform-gipfelsteig-3505922415"
+    },
+    {
+      "question": "Welcher Offizier erreichte 1820 mit zwei Begleitern als Erster nachweislich den Gipfel der Zugspitze?",
+      "answer": "Joseph Naus",
+      "distractors": ["Ferdinand von Zeppelin", "Carl von Clausewitz", "August Neidhardt von Gneisenau"],
+      "explanation": "Der Vermessungsoffizier stieg mit seinem Gehilfen Maier und dem Bergführer Johann Georg Tauschl auf.",
+      "source": "https://www.alpenverein.de/artikel/klassiker-eisenzeit-zugspitze_8f8c43ff-8a51-4e30-aae0-b527f833106b"
+    },
+    {
+      "question": "Von welchem Gipfel führt ein kurzer Weg zur Aussichtsplattform „Königsblick“ über dem Königssee?",
+      "answer": "Jenner",
+      "distractors": ["Wendelstein", "Nebelhorn", "Zugspitze"],
+      "explanation": "Die Plattform liegt etwas unterhalb des Jenner-Gipfels. Von dort blickt man auf den See und den Watzmann.",
+      "source": "https://www.berchtesgaden.de/touren/der-koenigsblick"
+    },
+    {
+      "question": "Woran erinnert der gezackte Gipfelgrat der Kampenwand in den Chiemgauer Alpen?",
+      "answer": "An den Kamm eines Hahns",
+      "distractors": ["An das Geweih eines Hirsches", "An den Schnabel eines Adlers", "An den Rücken eines Wals"],
+      "explanation": "Die auffälligen Felszacken gaben dem Berg seinen Namen.",
+      "source": "https://www.br.de/radio/bayern2/sendungen/zeit-fuer-bayern/kampenwand-bayern-felsen-100.html"
+    },
+    {
+      "question": "Um die Freundschaft zwischen welchen Ländern geht es in der Ausstellung „Gipfeltreffen“ am Schaumberg im Saarland?",
+      "answer": "Deutschland und Frankreich",
+      "distractors": ["Deutschland und Dänemark", "Deutschland und Österreich", "Deutschland und Polen"],
+      "explanation": "In der Ausstellung bei Tholey erfahren die Besucher, wie sich die Beziehungen zwischen den Nachbarn entwickelten.",
+      "source": "https://www.tholey.de/wp-content/uploads/2019/03/19-0073-verae-ND-Flyer-Fuehrung-Gemeinde-Tholey_RZ.pdf#page=2"
+    },
+    {
+      "question": "Für welche großen Blütenfelder ist das Fellhorn bei Oberstdorf im Frühsommer bekannt?",
+      "answer": "Für seine Alpenrosen",
+      "distractors": ["Für seine Alpenveilchen", "Für seine Feuerlilien", "Für seinen Alpenmohn"],
+      "explanation": "Um die Mitte des Juni beginnt am Fellhorn die Blütezeit der roten Alpenrosen.",
+      "source": "https://www.oberstdorf.de/information/inspiration/naturschauspiel/"
+    },
+    {
+      "question": "Was steht auf dem höchsten Punkt des „Heiligen Berges“ von Andechs?",
+      "answer": "Eine Wallfahrtskirche",
+      "distractors": ["Eine Burgruine", "Ein Leuchtturm", "Ein Observatorium"],
+      "explanation": "Die Kirche mit ihrem Zwiebelturm liegt mehr als 700 Meter über dem Meer.",
+      "source": "https://www.andechs.de/wallfahrt-kirche/wallfahrtskirche.html"
+    },
+    {
+      "question": "Wie heißt die höchste natürliche Erhebung Hamburgs?",
+      "answer": "Hasselbrack",
+      "distractors": ["Wilseder Berg", "Bungsberg", "Kalkberg"],
+      "explanation": "Der Hasselbrack in den Harburger Bergen ist rund 116 Meter hoch.",
+      "source": "https://www.hamburg.de/leben-in-hamburg/bezirke-hamburg/bezirk-harburg-376242"
+    },
+    {
+      "question": "Welcher Berg ist die höchste Erhebung Schleswig-Holsteins?",
+      "answer": "Bungsberg",
+      "distractors": ["Aschberg", "Pilsberg", "Kalkberg"],
+      "explanation": "Auf dem Bungsberg ließ die Deutsche Bundespost in den 1970er-Jahren einen 179 Meter hohen Fernmeldeturm bauen.",
+      "source": "https://www.holsteinischeschweiz.de/poi/fernmeldeturm-am-bungsberg"
+    },
+    {
+      "question": "In welchem Gebirge liegt das Vorbild für den künstlichen Wasserfall am Berliner Kreuzberg?",
+      "answer": "Im Riesengebirge",
+      "distractors": ["Im Harz", "Im Schwarzwald", "Im Erzgebirge"],
+      "explanation": "Der Wasserfall im Viktoriapark ist dem Hainfall nachempfunden. Eine Pumpe versorgt ihn mit Wasser.",
+      "source": "https://www.visitberlin.de/de/viktoriapark"
+    },
+    {
+      "question": "Welche Wintersportanlage liegt gleich unter dem 32 Meter hohen Aussichtsturm in den Hügeln von Bad Freienwalde?",
+      "answer": "Eine Skisprunganlage",
+      "distractors": ["Eine Bobbahn", "Ein Eishockeystadion", "Eine Biathlonarena"],
+      "explanation": "161 Stufen führen auf den Schanzenturm über der Skiarena in Brandenburg.",
+      "source": "https://www.reiseland-brandenburg.de/poi/seenland-oder-spree/aussichtstuerme/schanzenturm/"
+    },
+    {
+      "question": "Wie heißt der Aufstieg am Felsentor „Kuhstall“ in der Sächsischen Schweiz?",
+      "answer": "Himmelsleiter",
+      "distractors": ["Teufelsstiege", "Hexentreppe", "Engelssteig"],
+      "explanation": "Oben reicht der Blick bis zu den Affensteinen und in den Kleinen Zschand.",
+      "source": "https://www.saechsische-schweiz.de/fileadmin/Mediendatenbank_Saechsische_Schweiz/PDF/wpdf_klickbar/Kuhstall__Rhdf-_Schoena.pdf#page=1"
+    },
+    {
+      "question": "Was kann man im Wehlgrund unterhalb der Bastei zwischen den Sandsteinfelsen erleben?",
+      "answer": "Theater unter freiem Himmel",
+      "distractors": ["Konzerte in einer Tropfsteinhöhle", "Eine Fahrt mit der Zahnradbahn", "Eine Führung durch ein Salzbergwerk"],
+      "explanation": "Die Felsenbühne Rathen liegt zwischen den Felsen Kleine Gans und Großer Wehrturm.",
+      "source": "https://events.saechsische-schweiz.de/ausflugsziele/felsenbuehne-rathen-100177371"
+    },
+    {
+      "question": "Wer soll sich der Legende nach in die Felsnadel „Barbarine“ am Pfaffenstein verwandelt haben?",
+      "answer": "Ein Mädchen",
+      "distractors": ["Ein verwunschener Ritter", "Ein schlafender Riese", "Ein verzauberter König"],
+      "explanation": "Die frei stehende Felsnadel in der Sächsischen Schweiz gilt der Sage nach als versteinerte junge Frau.",
+      "source": "https://blog.saechsische-schweiz.de/aktiv/wandern/elbsandsteingebirge-fruehlingserwachen/"
+    },
+    {
+      "question": "Was sammeln Wanderer für das Abzeichen „Harzer Wandernadel“?",
+      "answer": "Stempel",
+      "distractors": ["Bergkristalle", "Münzen", "Holzplättchen"],
+      "explanation": "Für das erste Abzeichen in Bronze braucht man acht Stempel von verschiedenen Stationen im Harz.",
+      "source": "https://www.harzinfo.de/erlebnisse/wandern/die-harzer-wandernadel"
+    },
+    {
+      "question": "Durch welches Hochmoor führt ein Bohlenweg nahe dem Start des Goethewegs von Torfhaus zum Brocken?",
+      "answer": "Großes Torfhausmoor",
+      "distractors": ["Schwarzes Moor", "Federseemoor", "Murnauer Moos"],
+      "explanation": "Kurz hinter Torfhaus erreicht man über Holzbohlen das Moor, das auch Radauer Born-Moor heißt.",
+      "source": "https://www.harzinfo.de/naturlandschaft-harz/nationalpark-harz"
+    },
+    {
+      "question": "Wessen Spur soll die Vertiefung im Fels der Rosstrappe im Harz sein?",
+      "answer": "Die eines Pferdes",
+      "distractors": ["Die eines Bären", "Die eines Wolfes", "Die eines Hirsches"],
+      "explanation": "Der Sage nach hinterließ das riesige Pferd der Prinzessin Brunhilde hier einen Hufabdruck.",
+      "source": "https://www.harzinfo.de/fileadmin/Mediendatenbank/Harzinfo/PDF/Prospekte/Reisezeit_2027.pdf#page=34"
+    },
+    {
+      "question": "Für welchen Transport wurde die „Güterbühne“ der Thüringer Bergbahn gebaut?",
+      "answer": "Für normalspurige Eisenbahnwagen",
+      "distractors": ["Für beladene Lastkähne", "Für Gondeln einer Seilbahn", "Für Schlitten einer Bobbahn"],
+      "explanation": "Die Standseilbahn kann einen Eisenbahnwagen mit einem Gesamtgewicht von bis zu 27 Tonnen befördern.",
+      "source": "https://www.thueringerbergbahn.com/ueberobs/bergbahn_1/funktionsweise/"
+    },
+    {
+      "question": "Worauf schrieb Goethe auf dem Kickelhahn bei Ilmenau die Verse „Über allen Gipfeln ist Ruh“?",
+      "answer": "Auf die Wand einer Jagdhütte",
+      "distractors": ["Auf die Rinde einer Buche", "Auf einen Grenzstein", "Auf eine Bank am Gipfel"],
+      "explanation": "Die kurze Dichtung stand auf den Holzbrettern der damaligen Hütte.",
+      "source": "https://www.ilmenau.de/de/freizeit/museen-und-ausstellungen/goethestadtmuseum/sonderausstellung/poesie-am-kickelhahn/"
+    },
+    {
+      "question": "Wer soll der Sage nach auf der Teufelskanzel am Kandel im Schwarzwald gefeiert haben?",
+      "answer": "Hexen",
+      "distractors": ["Zwerge", "Ritter", "Riesen"],
+      "explanation": "Der Sage nach ritten die Hexen von dort auf Besen und Schweinen ins Tal.",
+      "source": "https://www.zweitaelerland.de/beitragsarchiv/der-kandel-berg-der-kraefte/"
+    },
+    {
+      "question": "Welches Edelmetall aus dem Schauinsland brachte Freiburg das Geld für den Bau des Münsters?",
+      "answer": "Silber",
+      "distractors": ["Gold", "Platin", "Palladium"],
+      "explanation": "Der Silberbergbau machte die Stadt wohlhabend. Heute kann man Teile der Grube im Berg besichtigen.",
+      "source": "https://www.schauinsland.de/rollerstrecke/ueber-uns/"
+    },
+    {
+      "question": "Welche Burg steht auf dem dreigeteilten Felsen des Sonnenbergs bei Annweiler?",
+      "answer": "Burg Trifels",
+      "distractors": ["Burg Eltz", "Burg Hohenzollern", "Burg Altena"],
+      "explanation": "Vermutlich gab der geteilte Felsen der Burg ihren Namen. Hier war der englische König Richard Löwenherz gefangen.",
+      "source": "https://www.pfalz.de/de/burg-trifels-bei-annweiler"
+    },
+    {
+      "question": "Wer errichtete auf dem Donnersberg in der Pfalz eine Stadt mit einer etwa 8,5 Kilometer langen Mauer?",
+      "answer": "Die Kelten",
+      "distractors": ["Die Römer", "Die Franken", "Die Sachsen"],
+      "explanation": "Der heutige Ringwall entstand aus den Resten der Stadtmauer. Die Siedlung war eine der größten ihrer Art nördlich der Alpen.",
+      "source": "https://www.pfalz.de/de/sehenswuerdigkeit/keltischer-ringwall"
+    },
+    {
+      "question": "Welcher Gipfel ist mit 843 Metern der höchste in Nordrhein-Westfalen?",
+      "answer": "Langenberg",
+      "distractors": ["Kahler Asten", "Hopperkopf", "Hunau"],
+      "explanation": "Über den Langenberg führt der Rothaarsteig. Der Kahle Asten ist mit 842 Metern nur einen Meter niedriger.",
+      "source": "https://www.rothaarsteig.de/de/neusta-touren/rothaarsteig"
+    },
+    {
+      "question": "Welches Bauwerk steht seit 2002 auf dem Ettelsberg bei Willingen?",
+      "answer": "Der Hochheideturm",
+      "distractors": ["Der Astenturm", "Der Rhein-Weser-Turm", "Der Lörmecke-Turm"],
+      "explanation": "Der Turm ist schon von Weitem zu sehen. An seinem Fuß liegt ein Spielplatz.",
+      "source": "https://www.sauerland.com/de/neusta-pois/hochheideturm"
+    },
+    {
+      "question": "Welches Zeichen markiert den Hauptweg des Rothaarsteigs?",
+      "answer": "Ein liegendes weißes R auf Rot",
+      "distractors": ["Ein liegendes schwarzes R auf Gelb", "Ein weißes Kreuz auf Blau", "Ein grünes Dreieck auf Weiß"],
+      "explanation": "Der Hauptweg führt von Brilon nach Dillenburg. Die Zuwege tragen ein schwarzes R auf gelbem Grund.",
+      "source": "https://www.rothaarsteig.de/de/der-rothaarsteig/der-weg"
+    },
+    {
+      "question": "Welches Getränk stellen die Franziskaner auf dem Kreuzberg in der Rhön seit 1731 selbst her?",
+      "answer": "Bier",
+      "distractors": ["Wein", "Apfelmost", "Kräuterlikör"],
+      "explanation": "Das Kloster hat eine eigene Brauerei. In der Klosterschänke kehren Pilger und Wanderer ein.",
+      "source": "https://www.rhoen.info/w/opendata/poi/kloster-und-brauerei-kreuzberg"
+    },
+    {
+      "question": "Wie heißt der höchste Berg der Schwäbischen Alb?",
+      "answer": "Lemberg",
+      "distractors": ["Ipf", "Hohenstaufen", "Rechberg"],
+      "explanation": "Der Lemberg liegt bei Gosheim. Auf seinem Gipfel steht ein Aussichtsturm aus Stahl.",
+      "source": "https://www.schwaebischealb.de/rad/schwaebische-alb-radweg/top-tipp"
+    },
+    {
+      "question": "Was bezeichnet der Name „Albtrauf“?",
+      "answer": "Den steilen Nordrand der Schwäbischen Alb",
+      "distractors": ["Den höchsten Gipfel der Fränkischen Alb", "Ein Höhlensystem der Schwäbischen Alb", "Ein Tal im Südschwarzwald"],
+      "explanation": "Der Wanderweg Albsteig folgt dieser markanten Geländekante auf weiten Strecken.",
+      "source": "https://www.schwaebischealb.de/alb-entdecken/albtrauf/wandern-auf-dem-albsteig"
+    },
+    {
+      "question": "In welchem Mittelgebirge ist der 773 Meter hohe Taufstein der höchste Gipfel?",
+      "answer": "Vogelsberg",
+      "distractors": ["Taunus", "Spessart", "Westerwald"],
+      "explanation": "An den Nord- und Westhängen des Taufsteins liegt ein sogenanntes Blockmeer aus großen Steinen.",
+      "source": "https://www.geopark-vogelsberg.de/detail/id%3D6a7c2f1148db203301153a84"
+    },
+    {
+      "question": "Welcher Berg im Odenwald ist das Ziel des Lehrpfads „Weg der Kristalle“?",
+      "answer": "Katzenbuckel",
+      "distractors": ["Melibokus", "Felsberg", "Königstuhl"],
+      "explanation": "Der Lehrpfad erklärt die Gesteine des Katzenbuckels. Mit 626 Metern ist er der höchste Berg des Odenwaldes.",
+      "source": "https://geo-naturpark.net/kommune/waldbrunn/"
+    },
+    {
+      "question": "Wozu dient der stählerne Obelisk auf der Halde Hoheward im Ruhrgebiet?",
+      "answer": "Als Zeiger einer Sonnenuhr",
+      "distractors": ["Als Mast einer Seilbahn", "Als Windmesser", "Als Sendemast"],
+      "explanation": "Der Schatten der Kugel an der Spitze zeigt bei Sonnenschein die Ortszeit an.",
+      "source": "https://www.hoheward.rvr.ruhr/der-landschaftspark/horizontastronomie/"
+    },
+    {
+      "question": "Auf welchem Berg im Siebengebirge diente ein Hotel als Gästehaus der Bundesregierung?",
+      "answer": "Petersberg",
+      "distractors": ["Drachenfels", "Großer Ölberg", "Löwenburg"],
+      "explanation": "Im Berghotel bei Königswinter wohnten zahlreiche Staatsgäste der Bundesrepublik.",
+      "source": "https://buergerbeteiligung.koenigswinter.de/de/stadtinfo.html"
+    },
+    {
+      "question": "Welches Naturereignis veränderte vor rund 3.500 Jahren den Eibsee unterhalb der Zugspitze?",
+      "answer": "Ein Bergsturz",
+      "distractors": ["Ein Vulkanausbruch", "Ein Meteoriteneinschlag", "Ein Gletschervorstoß"],
+      "explanation": "Eine gewaltige Masse aus Fels und Geröll stürzte in den mittleren und östlichen Teil des Sees.",
+      "source": "https://www.grainau.de/eibsee/"
+    },
+    {
+      "question": "In wessen unterirdisches Reich führt der Sage nach ein Teich am Hohen Meißner in Hessen?",
+      "answer": "In das Reich von Frau Holle",
+      "distractors": ["In das Reich von Rübezahl", "In das Reich von König Laurin", "In das Reich von Kaiser Barbarossa"],
+      "explanation": "Der Teich liegt auf der Ostseite des Berges in 620 Metern Höhe. Er soll der Sage nach unendlich tief sein.",
+      "source": "https://www.naturparkfrauholle.land/fileadmin/user_upload/downloads/Frau_Holle/Themenbroschuere_Frau_Holle_2023_Download_01.pdf#page=6"
     }
   ]
 }

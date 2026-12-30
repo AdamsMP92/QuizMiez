@@ -280,6 +280,286 @@
       "distractors": ["Einen Leuchtturm betreuen", "Schafe hüten", "Einen Hafen verwalten"],
       "explanation": "Wer die Vögel auf Trischen betreut, lebt in einer kleinen Holzhütte auf Stelzen.",
       "source": "https://schleswig-holstein.nabu.de/natur-erleben-in-sh/schutzgebiete/schutzgebiete-an-der-nordsee/trischen"
+    },
+    {
+      "question": "Auf welcher Insel liegt der Hammersee, der größte Süßwassersee der Ostfriesischen Inseln?",
+      "answer": "Juist",
+      "distractors": ["Langeoog", "Borkum", "Baltrum"],
+      "explanation": "Bei einer Sturmflut riss das Meer Juist hier entzwei. Später entstand an der Stelle der See.",
+      "source": "https://www.ostfriesland.travel/sehenswuerdigkeiten/sehenswuerdigkeit/sehenswuerdigkeit/100049406--hammersee"
+    },
+    {
+      "question": "Woraus bauten Walfänger auf Borkum einen ungewöhnlichen Zaun?",
+      "answer": "Aus Kieferknochen von Walen",
+      "distractors": ["Aus den Masten alter Schiffe", "Aus den Rippen von Robben", "Aus getrocknetem Seetang"],
+      "explanation": "Die Walfänger stellten die großen Knochen dicht nebeneinander auf. So schützten sie ihre Grundstücke vor dem Wind.",
+      "source": "https://www.borkum.de/blog/walkinnladenzaun/"
+    },
+    {
+      "question": "Welchen Zweck hatte der „Bummert“ auf Baltrum ursprünglich?",
+      "answer": "Er war ein Zollhaus",
+      "distractors": ["Er war eine Schule", "Er war ein Rettungsbootshaus", "Er war ein Gasthof"],
+      "explanation": "Das ostfriesische Doppelhaus entstand um 1855. Heute befindet sich dort das Inselmuseum.",
+      "source": "https://www.baltrum.de/informieren/insel-und-natur/geschichte-und-tradition/"
+    },
+    {
+      "question": "Welche Sängerin lehnt auf Langeoog als Bronzefigur an einer Laterne?",
+      "answer": "Lale Andersen",
+      "distractors": ["Hildegard Knef", "Marlene Dietrich", "Hanne Haller"],
+      "explanation": "Die Sängerin von „Lili Marleen“ verbrachte viele Sommer auf der Insel.",
+      "source": "https://www.langeoog.de/sehenswuerdigkeiten/lale-andersen-denkmal"
+    },
+    {
+      "question": "Was trägt in einem Museum auf Spiekeroog kuriose Fantasienamen?",
+      "answer": "Muschelschalen und Schneckengehäuse",
+      "distractors": ["Alte Fischerboote", "Figuren aus Treibholz", "Ausgestopfte Seevögel"],
+      "explanation": "Die Namen regen dazu an, in den Formen der Schalen und Gehäuse vertraute Dinge zu entdecken.",
+      "source": "https://www.spiekeroog.de/kurioses-muschelmuseum"
+    },
+    {
+      "question": "Wie wird der Westturm auf Wangerooge heute genutzt?",
+      "answer": "Als Jugendherberge",
+      "distractors": ["Als Kloster", "Als Wetterstation", "Als Luxushotel"],
+      "explanation": "Wer in der Jugendherberge übernachtet, wohnt im Westen der Nordseeinsel nahe dem Neuen Leuchtturm.",
+      "source": "https://www.wangerooge.de/kurzurlaub-im-herbst-und-winter-auf-der-nordseeinsel"
+    },
+    {
+      "question": "Wie heißt das Besucherzentrum zum Wattenmeer am Hafen von Norderney?",
+      "answer": "Watt Welten",
+      "distractors": ["Watt Forum", "Watt Wunder", "Watt Labor"],
+      "explanation": "In der Ausstellung lassen sich kleine Wattbewohner aus der Nähe beobachten. Das Zentrum bietet auch Wattwanderungen an.",
+      "source": "https://www.norderney.de/poi/sehenswuerdigkeit/museum-kunst/100055693-watt-welten-unesco-weltnaturerbe-wattenmeer-besucherzentrum-norderney"
+    },
+    {
+      "question": "Zu welcher Tageszeit kann man auf Helgoland den Lummensprung besonders gut beobachten?",
+      "answer": "Am späten Abend",
+      "distractors": ["Bei Sonnenaufgang", "Am frühen Vormittag", "Um die Mittagszeit"],
+      "explanation": "Die jungen Trottellummen springen meist zwischen 22 Uhr und 23.30 Uhr vom Brutfelsen.",
+      "source": "https://www.helgoland.de/voegel/"
+    },
+    {
+      "question": "Womit gelangt man auf Helgoland vom Unterland ins Oberland, ohne Treppen zu steigen?",
+      "answer": "Mit einem Fahrstuhl",
+      "distractors": ["Mit einer Zahnradbahn", "Mit einer Seilbahn", "Mit einem Sessellift"],
+      "explanation": "Ein öffentlicher Aufzug verbindet die beiden unterschiedlich hoch gelegenen Teile der Insel.",
+      "source": "https://www.helgoland.de/mobil-vor-ort/"
+    },
+    {
+      "question": "Welche Farbe steckt im Namen der Steilküste zwischen Kampen und Wenningstedt auf Sylt?",
+      "answer": "Rot",
+      "distractors": ["Weiß", "Schwarz", "Gelb"],
+      "explanation": "Das Rote Kliff erstreckt sich über rund vier Kilometer. Im Licht der untergehenden Sonne leuchtet es besonders kräftig.",
+      "source": "https://www.sylt.de/poi/rotes-kliff-kampen"
+    },
+    {
+      "question": "Wie heißt die höchste Erhebung auf Sylt?",
+      "answer": "Uwe-Düne",
+      "distractors": ["Dornbusch", "Bakenberg", "Streckelsberg"],
+      "explanation": "Die 52,5 Meter hohe Düne in Kampen ist nach dem Sylter Uwe Jens Lornsen benannt.",
+      "source": "https://www.sylt.de/poi/uweduene"
+    },
+    {
+      "question": "Wo findet man die „sprechenden Grabsteine“ von Amrum?",
+      "answer": "In Nebel",
+      "distractors": ["In Norddorf", "In Wittdün", "In Steenodde"],
+      "explanation": "Die historischen Steine stehen auf dem alten Friedhof an der St.-Clemens-Kirche.",
+      "source": "https://www.amrum.de/themenweg-wattenmeer"
+    },
+    {
+      "question": "Was steht auf dem Außengelände des Friesen-Museums in Wyk auf Föhr?",
+      "answer": "Das älteste erhaltene Haus der Insel",
+      "distractors": ["Der erste Leuchtturm der Insel", "Ein Wikingerschiff in Originalgröße", "Ein ehemaliger Fährbahnhof"],
+      "explanation": "Das Haus stammt aus dem Jahr 1617. Im Museum erfährt man auch viel über die Seefahrt der Friesen.",
+      "source": "https://www.foehr.de/friesen-museum"
+    },
+    {
+      "question": "Was bedeutet „Landunter“ auf den Halligen?",
+      "answer": "Das Meer überschwemmt die Hallig",
+      "distractors": ["Der Meeresboden fällt trocken", "Eine Sandbank wächst an die Hallig heran", "Der Schlick sinkt auf den Meeresgrund"],
+      "explanation": "Besonders im Winter kann das Wasser die flachen Wiesen der Halligen mehrmals überfluten.",
+      "source": "https://halligen.de/halligleben/halligleben-heute/landunter"
+    },
+    {
+      "question": "Von welchem Hafen auf dem Festland legt die Fähre zur Hallig Langeneß ab?",
+      "answer": "Schlüttsiel",
+      "distractors": ["Dagebüll", "Büsum", "Norddeich"],
+      "explanation": "Von Schlüttsiel führt die Fahrt durch das Wattenmeer. Die Fährverbindung besteht das ganze Jahr.",
+      "source": "https://halligen.de/halligwelt/halligen-erleben/hallig-langeness"
+    },
+    {
+      "question": "Was fährt auf Schienen über den Damm zur Hallig Nordstrandischmoor?",
+      "answer": "Eine Lorenbahn",
+      "distractors": ["Eine Straßenbahn", "Eine Standseilbahn", "Eine Zahnradbahn"],
+      "explanation": "Die kleinen Schienenfahrzeuge verbinden die Hallig mit dem Beltringharder Koog auf dem Festland.",
+      "source": "https://halligen.de/halligwelt/halligen-erleben/hallig-nordstrandischmoor"
+    },
+    {
+      "question": "Wie hieß die große Insel, zu der Pellworm, Nordstrand und Nordstrandischmoor einst gehörten?",
+      "answer": "Strand",
+      "distractors": ["Föhr", "Amrum", "Sylt"],
+      "explanation": "Die Burchardiflut von 1634 zerriss die Insel Strand. Teile davon blieben als kleinere Landflächen erhalten.",
+      "source": "https://halligen.de/halligwelt/halligen-erleben/hallig-nordstrandischmoor"
+    },
+    {
+      "question": "An welchen Gitarristen erinnert ein Gedenkstein bei Flügge auf Fehmarn?",
+      "answer": "Jimi Hendrix",
+      "distractors": ["Eric Clapton", "Carlos Santana", "Keith Richards"],
+      "explanation": "Beim Love-and-Peace-Festival auf Fehmarn im September 1970 gab Hendrix sein letztes großes Freiluftkonzert.",
+      "source": "https://www.fehmarn.de/poi/jimi-hendrix-gedenkstein"
+    },
+    {
+      "question": "Welchen dänischen Hafen erreicht die Fähre von Puttgarden auf Fehmarn?",
+      "answer": "Rødby",
+      "distractors": ["Gedser", "Esbjerg", "Hirtshals"],
+      "explanation": "Die Verbindung von Puttgarden nach Rødby ist ein Teil der sogenannten Vogelfluglinie.",
+      "source": "https://www.scandlines.de/inspiration/danemark/60-jahre-jubilaum-scandlines-vogelfluglinie/"
+    },
+    {
+      "question": "Welche Tiere fing man früher in den Vogelkojen auf Föhr?",
+      "answer": "Wildenten",
+      "distractors": ["Wildgänse", "Austernfischer", "Seeschwalben"],
+      "explanation": "Für den Entenfang legten die Insulaner besondere Anlagen an. Eine davon ist die Boldixumer Vogelkoje.",
+      "source": "https://www.foehr.de/ausflugstipps"
+    },
+    {
+      "question": "Wozu diente der Schinkelturm am Kap Arkona auf Rügen ursprünglich?",
+      "answer": "Als Leuchtturm",
+      "distractors": ["Als Wasserturm", "Als Kirchturm", "Als Förderturm"],
+      "explanation": "Der Turm entstand im 19. Jahrhundert. Heute kann man dort sogar heiraten.",
+      "source": "https://kap-arkona.de/faq"
+    },
+    {
+      "question": "Welches Schloss steht auf dem Tempelberg auf Rügen?",
+      "answer": "Jagdschloss Granitz",
+      "distractors": ["Schloss Schwerin", "Schloss Güstrow", "Schloss Ludwigslust"],
+      "explanation": "Vom Turm des Jagdschlosses reicht der Blick weit über die Insel. Eine Wendeltreppe führt nach oben.",
+      "source": "https://www.ruegen.de/fileadmin/Mediendatenbank/Puplikationen/jagdschloss-granitz-ruegen-flyer.pdf#page=2"
+    },
+    {
+      "question": "Wo auf Usedom zeigt ein Museum die Geschichte der militärischen Versuchsstellen im Zweiten Weltkrieg?",
+      "answer": "In Peenemünde",
+      "distractors": ["In Bansin", "In Zinnowitz", "In Ahlbeck"],
+      "explanation": "Das Historisch-Technische Museum erzählt von der Entwicklung neuer Waffen und vom Leben der Menschen, die dort arbeiteten.",
+      "source": "https://usedom.de/die-insel/geschichte-und-traditionen/historisch-technisches-museum-peenemuende"
+    },
+    {
+      "question": "Wie lang ist die Seebrücke von Heringsdorf auf Usedom ungefähr?",
+      "answer": "Einen halben Kilometer",
+      "distractors": ["Hundert Meter", "Zweihundert Meter", "Einen ganzen Kilometer"],
+      "explanation": "Die Seebrücke misst 508 Meter. Auf ihr liegen auch Geschäfte.",
+      "source": "https://www.kaiserbaeder-auf-usedom.de/geschichte-der-kaiserbaeder/"
+    },
+    {
+      "question": "Welcher Schriftsteller verbrachte viele Sommer im Haus Seedorn auf Hiddensee?",
+      "answer": "Gerhart Hauptmann",
+      "distractors": ["Thomas Mann", "Erich Kästner", "Theodor Fontane"],
+      "explanation": "Hauptmann kaufte das Haus im Ort Kloster. Seine Wohn- und Arbeitsräume kann man heute besichtigen.",
+      "source": "https://www.hiddensee.m-vp.de/kloster/entdecken/gerhart-hauptmann-haus-kloster-insel-hiddensee/"
+    },
+    {
+      "question": "Welcher Seeräuber steht im Mittelpunkt der Festspiele in Ralswiek auf Rügen?",
+      "answer": "Klaus Störtebeker",
+      "distractors": ["Francis Drake", "Henry Morgan", "Blackbeard"],
+      "explanation": "Auf der Naturbühne in Ralswiek werden jeden Sommer Abenteuer von Klaus Störtebeker aufgeführt.",
+      "source": "https://www.stoertebeker.de/de/"
+    },
+    {
+      "question": "Womit sind die Dächer der traditionellen Häuser im Fischerdorf Vitt auf Rügen gedeckt?",
+      "answer": "Mit Reet",
+      "distractors": ["Mit Schiefer", "Mit Kupferblech", "Mit Holzschindeln"],
+      "explanation": "Reet besteht aus getrocknetem Schilf. In Vitt findet man diese Dächer nahe dem Kap Arkona.",
+      "source": "https://kap-arkona.de/faq"
+    },
+    {
+      "question": "Welche Haiart kann man im Meereszentrum auf Fehmarn beobachten?",
+      "answer": "Zitronenhaie",
+      "distractors": ["Weiße Haie", "Walhaie", "Grönlandhaie"],
+      "explanation": "Neben Zitronenhaien schwimmen dort auch Sandtigerhaie und Ammenhaie.",
+      "source": "https://www.fehmarn.de/poi/meereszentrum-fehmarn-burg"
+    },
+    {
+      "question": "Seit welchem Jahrhundert weist der Leuchtturm in Timmendorf auf Poel Schiffen den Weg?",
+      "answer": "Seit dem 19. Jahrhundert",
+      "distractors": ["Seit dem 16. Jahrhundert", "Seit dem 18. Jahrhundert", "Seit dem 20. Jahrhundert"],
+      "explanation": "Das Leuchtfeuer ist seit 1871 in Betrieb. Im Jahr 1931 erhöhte man den Turm um fast vier Meter.",
+      "source": "https://www.insel-poel.de/pdf/2026-prospekt.pdf#page=23"
+    },
+    {
+      "question": "Welche tropischen Tiere fliegen auf der Insel Mainau frei durch ein besonders warmes und feuchtes Schauhaus?",
+      "answer": "Schmetterlinge",
+      "distractors": ["Kolibris", "Papageien", "Flughunde"],
+      "explanation": "Bei 25 bis 30 Grad können Gäste dort Falter aus Amerika, Afrika und Asien beobachten.",
+      "source": "https://www.mainau.de/de/sehenswuerdigkeiten/schmetterlingshaus"
+    },
+    {
+      "question": "Wofür nutzen viele landwirtschaftliche Betriebe auf der Insel Reichenau das milde Klima des Bodensees?",
+      "answer": "Für den Gemüseanbau",
+      "distractors": ["Für den Anbau von Reis", "Für den Hopfenanbau", "Für den Anbau von Tabak"],
+      "explanation": "Das Wasser des Bodensees gleicht Temperaturschwankungen aus. So gedeihen hier unter anderem Salate und Kohlrabi.",
+      "source": "https://www.reichenau-tourismus.de/attraktion/reichenau-gemuese-0817799733"
+    },
+    {
+      "question": "In welchem Gewässer liegt die Festungsinsel Wilhelmstein?",
+      "answer": "Im Steinhuder Meer",
+      "distractors": ["Im Dümmer", "Im Zwischenahner Meer", "Im Maschsee"],
+      "explanation": "Die Insel erreicht man mit dem Boot. In der Festung waren zeitweise auch Gefangene untergebracht.",
+      "source": "https://www.steinhuder-meer.de/meer-erleben/kultur-erleben/insel-wilhelmstein"
+    },
+    {
+      "question": "Welche Tiere beobachtet man mit Kameras auf dem Dachboden des Neuen Schlosses Herrenchiemsee?",
+      "answer": "Fledermäuse",
+      "distractors": ["Schleiereulen", "Siebenschläfer", "Turmfalken"],
+      "explanation": "Die Kameras zeigen das Leben der Fledermäuse, ohne dass Gäste den Dachboden betreten und die Tiere stören.",
+      "source": "https://herrenchiemsee.de/deutsch/tourist/fleder.htm"
+    },
+    {
+      "question": "Welche Süßigkeit formen die Nonnen auf der Fraueninsel im Chiemsee mit traditionellen Holzformen?",
+      "answer": "Marzipan",
+      "distractors": ["Lebkuchen", "Butterkaramell", "Pfefferminzbonbons"],
+      "explanation": "Die Nonnen fertigen die Figuren von Hand. Verkauft wird das Marzipan im Klosterladen.",
+      "source": "https://www.chiemsee-alpenland.de/entdecken/essen-trinken"
+    },
+    {
+      "question": "Wie sollte das Schloss auf der Berliner Pfaueninsel schon bei seiner Fertigstellung aussehen?",
+      "answer": "Wie eine Ruine",
+      "distractors": ["Wie eine Pyramide", "Wie ein Bauernhof", "Wie eine Pagode"],
+      "explanation": "Friedrich Wilhelm II. ließ ein Fachwerkgebäude mit Holzverkleidung bauen, das an ein verfallenes römisches Landhaus erinnert.",
+      "source": "https://www.spsg.de/schloesser-gaerten/objekt/schloss-pfaueninsel"
+    },
+    {
+      "question": "Was verbirgt sich hinter dem Namen „Casino“ auf der Roseninsel bei Feldafing?",
+      "answer": "Eine königliche Villa",
+      "distractors": ["Eine Spielbank", "Ein Tanzlokal", "Ein Bootshaus"],
+      "explanation": "König Maximilian II. von Bayern ließ die Villa zwischen 1851 und 1853 errichten.",
+      "source": "https://www.schloesser.bayern.de/deutsch/Schloss/objekte/feldafin.htm"
+    },
+    {
+      "question": "Welche Filme drehte man in einer früheren Munitionsfabrik auf der Berliner Insel Eiswerder?",
+      "answer": "Edgar-Wallace-Krimis",
+      "distractors": ["Karl-May-Western mit Winnetou", "Die Bergfilme von Luis Trenker", "Die „Sissi“-Filme mit Romy Schneider"],
+      "explanation": "In den alten Industriehallen auf Eiswerder richtete die Filmgesellschaft CCC ihre Studios ein.",
+      "source": "https://www.berlin.de/tourismus/inseln/10383532-6228302-eiswerder.html"
+    },
+    {
+      "question": "Welches Museum liegt auf der Museumsinsel in München?",
+      "answer": "Das Deutsche Museum",
+      "distractors": ["Die Alte Pinakothek", "Das BMW Museum", "Das Bayerische Nationalmuseum"],
+      "explanation": "Die Insel liegt mitten in München. Der Eingang zum Deutschen Museum befindet sich an der Corneliusbrücke.",
+      "source": "https://www.deutsches-museum.de/museumsinsel/besuch/anfahrt-und-lageplan"
+    },
+    {
+      "question": "In welchem Berliner See liegt die Insel Valentinswerder?",
+      "answer": "Im Tegeler See",
+      "distractors": ["Im Großen Müggelsee", "Im Schlachtensee", "Im Großen Wannsee"],
+      "explanation": "Im Norden Berlins bilden Valentinswerder, Reiswerder und weitere Inseln eine Inselgruppe.",
+      "source": "https://www.berlin.de/tourismus/insidertipps/berlin-fuer-romantiker/6228311-3973231-valentinswerder.html"
+    },
+    {
+      "question": "Warum verbrachte König Friedrich VI. 1825 ungeplant eine Nacht auf der Hallig Hooge?",
+      "answer": "Ein Sturm verhinderte die Weiterfahrt",
+      "distractors": ["Ein Schaden am Schiff verzögerte die Abfahrt", "Eine Erkrankung zwang ihn zur Rast", "Seine Mannschaft wartete auf Verstärkung"],
+      "explanation": "Auf der Hanswarft fand der König eine Unterkunft. Die Stube, in der er übernachtete, heißt seitdem „Königspesel“.",
+      "source": "https://hooge.de/documents/51/hooge-2025-online-einzelseiten.pdf#page=21"
     }
   ]
 }

@@ -232,7 +232,7 @@ die Seite neu lädst.
 
 ### Deutschlandquiz
 
-Das Deutschlandquiz umfasst 320 Fragen in acht Listen mit je 40 Fragen.
+Das Deutschlandquiz umfasst 640 Fragen in acht Listen mit je 80 Fragen.
 
 - [Bundesländer](docs/quiz/bundeslaender.json)
 - [Städte](docs/quiz/staedte.json)

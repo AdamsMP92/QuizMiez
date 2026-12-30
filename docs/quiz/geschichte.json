@@ -280,6 +280,286 @@
       "distractors": ["Seit 1990", "Seit 1999", "Seit 2004"],
       "explanation": "Am 1. Januar 2002 führten zwölf Länder gleichzeitig das Euro-Bargeld ein.",
       "source": "https://www.bundesbank.de/resource/blob/672692/02cdebf6a0d77f671872c2bde8f624fe/mL/2002-01-02-bargeldumstellung-download.pdf#page=1"
+    },
+    {
+      "question": "Wer führte die germanischen Krieger in der Varusschlacht im Jahr 9 nach Christus an?",
+      "answer": "Arminius",
+      "distractors": ["Ariovist", "Marbod", "Alarich"],
+      "explanation": "Der Cherusker Arminius lockte drei römische Legionen in einen Hinterhalt.",
+      "source": "https://www.kalkriese-varusschlacht.de/schulen/unterrichtsmaterial-2.html"
+    },
+    {
+      "question": "Aus welcher Stadt kam 321 die Bitte an Kaiser Konstantin, Juden in den Stadtrat aufnehmen zu dürfen?",
+      "answer": "Köln",
+      "distractors": ["Trier", "Augsburg", "Mainz"],
+      "explanation": "Das Schreiben des Kaisers ist ein früher Beleg für jüdisches Leben im heutigen Deutschland.",
+      "source": "https://www.stadt-koeln.de/leben-in-koeln/kultur/historisches-archiv-mit-rheinischem-bildarchiv/1700-jahre-juedisches-leben-koeln-dem-rheinland"
+    },
+    {
+      "question": "In wie viele Teilreiche wurde das Frankenreich 843 im Vertrag von Verdun aufgeteilt?",
+      "answer": "Drei",
+      "distractors": ["Zwei", "Vier", "Fünf"],
+      "explanation": "Es entstanden das Westfrankenreich, das Mittelreich und das Ostfrankenreich.",
+      "source": "https://www.dhm.de/mediathek/web/full/der-rhein-von-basel-bis-koblenz/chronologie-der-deutsch-franzoesischen-geschichte/strassburger-eide/"
+    },
+    {
+      "question": "Warum reiste König Heinrich IV. im Winter 1077 nach Canossa?",
+      "answer": "Er wollte den Kirchenbann aufheben lassen",
+      "distractors": ["Er wollte sich zum Kaiser krönen lassen", "Er wollte eine Universität gründen", "Er wollte einen Kreuzzug beginnen"],
+      "explanation": "Papst Gregor VII. hatte Heinrich aus der Kirche ausgeschlossen. Die Fürsten drohten dem König mit der Absetzung.",
+      "source": "https://www.deutschlandmuseum.de/geschichte/kalender/1077-01-25-investiturstreit-zwischen-koenig-und-papst/"
+    },
+    {
+      "question": "Worum stritten Kaiser und Papst im Investiturstreit, der 1122 mit dem Wormser Konkordat endete?",
+      "answer": "Um die Einsetzung von Bischöfen",
+      "distractors": ["Um die Wahl des Kaisers", "Um die Sprache der Bibel", "Um die Finanzierung von Kreuzzügen"],
+      "explanation": "Heinrich V. verzichtete darauf, Bischöfen bei der Amtseinsetzung Ring und Stab zu überreichen.",
+      "source": "https://www.deutschlandfunk.de/wormser-konkordat-investiturstreit-100.html"
+    },
+    {
+      "question": "Unter welchem Beinamen ist der Stauferkaiser Friedrich I. bekannt?",
+      "answer": "Barbarossa",
+      "distractors": ["Der Große", "Der Fromme", "Der Löwe"],
+      "explanation": "Friedrich wurde 1152 in Frankfurt am Main zum König gewählt. Sein Vorgänger Konrad III. war sein Onkel.",
+      "source": "https://www.planet-wissen.de/geschichte/mittelalter/die_staufer/index.html"
+    },
+    {
+      "question": "Was für ein Werk war der mittelalterliche „Sachsenspiegel“ von Eike von Repgow?",
+      "answer": "Ein Rechtsbuch",
+      "distractors": ["Eine Liedersammlung", "Eine Weltkarte", "Ein Arzneibuch"],
+      "explanation": "Eike von Repgow hielt darin Regeln zum Landrecht und zum Lehnrecht fest.",
+      "source": "https://www.deutsche-digitale-bibliothek.de/item/LHRGFK5LWITM4VIQDSIBBRJEHENMHP37"
+    },
+    {
+      "question": "Was sollte der „Ewige Landfriede“ von 1495 verhindern?",
+      "answer": "Bewaffnete Fehden",
+      "distractors": ["Den Handel mit fremden Städten", "Die Gründung neuer Klöster", "Reisen in andere Fürstentümer"],
+      "explanation": "Der Reichstag in Worms wollte erreichen, dass Streitigkeiten vor Gericht geklärt werden.",
+      "source": "https://www.dhm.de/archiv/ausstellungen/burg-und-herrschaft/das_neue_recht.html"
+    },
+    {
+      "question": "In welcher Stadt weigerte sich Martin Luther 1521 vor dem Reichstag, seine Schriften zu widerrufen?",
+      "answer": "In Worms",
+      "distractors": ["In Augsburg", "In Speyer", "In Regensburg"],
+      "explanation": "Auf dem Rückweg ließ ihn der sächsische Kurfürst heimlich auf die Wartburg bringen.",
+      "source": "https://www.deutschlandmuseum.de/geschichte/kalender/1521-04-18-hier-stehe-ich-ich-kann-nicht-anders-gott-helfe-mir-amen/"
+    },
+    {
+      "question": "Welches Bekenntnis erkannte der Augsburger Religionsfrieden von 1555 neben dem katholischen an?",
+      "answer": "Das lutherische",
+      "distractors": ["Das reformierte", "Das anglikanische", "Das griechisch-orthodoxe"],
+      "explanation": "Die Vereinbarung sollte das Zusammenleben von Katholiken und Lutheranern im Reich regeln.",
+      "source": "https://kunstsammlungen-museen.augsburg.de/maximilianmuseum"
+    },
+    {
+      "question": "Welches Ereignis in Böhmen löste 1618 den Dreißigjährigen Krieg aus?",
+      "answer": "Der Prager Fenstersturz",
+      "distractors": ["Die Schlacht am Weißen Berg", "Der Prager Frieden", "Die Ermordung Wallensteins"],
+      "explanation": "Protestantische Adlige warfen Vertreter des katholischen Herrschers aus einem Fenster der Prager Burg.",
+      "source": "https://www.deutschlandfunk.de/vor-400-jahren-der-zweite-prager-fenstersturz-100.html"
+    },
+    {
+      "question": "Wem bot der Große Kurfürst 1685 mit dem Edikt von Potsdam Schutz in Brandenburg an?",
+      "answer": "Den Hugenotten",
+      "distractors": ["Den Waldensern", "Den Salzburger Protestanten", "Den böhmischen Brüdern"],
+      "explanation": "Die Hugenotten wurden in Frankreich wegen ihres protestantischen Glaubens verfolgt.",
+      "source": "https://www.landtag.brandenburg.de/de/altes_potsdamer_stadtschloss/27760"
+    },
+    {
+      "question": "Welche Nutzpflanze sollten preußische Bauern auf Anordnung Friedrichs des Großen verstärkt anbauen?",
+      "answer": "Kartoffeln",
+      "distractors": ["Zuckerrüben", "Sonnenblumen", "Reis"],
+      "explanation": "Der König ließ sich sogar in jährlichen Tabellen berichten, wie der Anbau vorankam.",
+      "source": "https://www.spsg.de/blog/article/2017/08/17/kartoffeln-am-grab-zum-tod-friedrichs-des-grossen-in-sanssouci-am-17-august-1786/"
+    },
+    {
+      "question": "Wessen Armee unterlag 1813 in der Völkerschlacht bei Leipzig?",
+      "answer": "Die Armee Napoleons I.",
+      "distractors": ["Die Armee Friedrichs des Großen", "Die Armee Napoleons III.", "Die Armee Ludwigs XIV."],
+      "explanation": "Vom 16. bis zum 19. Oktober kämpften dort Truppen aus Österreich, Preußen, Russland und Schweden gegen den französischen Kaiser.",
+      "source": "https://www.dhm.de/lemo/rueckblick/voelkerschlacht-bei-leipzig"
+    },
+    {
+      "question": "Welcher Zusammenschluss sollte ab 1834 den Handel zwischen deutschen Staaten erleichtern?",
+      "answer": "Der Deutsche Zollverein",
+      "distractors": ["Der Deutsche Bund", "Der Rheinbund", "Der Norddeutsche Bund"],
+      "explanation": "Der Zollverein verband zunächst 21 Staaten zu einem gemeinsamen Wirtschaftsraum.",
+      "source": "https://www.dhm.de/lemo/jahreschronik/1834"
+    },
+    {
+      "question": "Welcher preußische König lehnte 1849 die Kaiserkrone der Frankfurter Nationalversammlung ab?",
+      "answer": "Friedrich Wilhelm IV.",
+      "distractors": ["Friedrich Wilhelm III.", "Wilhelm I.", "Friedrich II."],
+      "explanation": "Eine Gruppe von Abgeordneten bot ihm die Krone im Berliner Schloss an. Der König verwies auf die fehlende Zustimmung der Fürsten.",
+      "source": "https://www.dhm.de/lemo/jahreschronik/1849"
+    },
+    {
+      "question": "Welche beiden Großmächte kämpften 1866 bei Königgrätz um die Vorherrschaft in Deutschland?",
+      "answer": "Preußen und Österreich",
+      "distractors": ["Preußen und Frankreich", "Österreich und Russland", "Frankreich und Österreich"],
+      "explanation": "Der preußische Sieg entschied den Deutschen Krieg von 1866.",
+      "source": "https://www.dhm.de/lemo/rueckblick/rueckblick-schlacht-bei-koeniggraetz"
+    },
+    {
+      "question": "In welcher Stadt schlossen sich 1875 zwei Arbeiterparteien zur Sozialistischen Arbeiterpartei Deutschlands zusammen?",
+      "answer": "Gotha",
+      "distractors": ["Eisenach", "Erfurt", "Leipzig"],
+      "explanation": "Der Allgemeine Deutsche Arbeiterverein und die Sozialdemokratische Arbeiterpartei einigten sich dort auf ein gemeinsames Programm.",
+      "source": "https://www.dhm.de/lemo/kapitel/kaiserreich/innenpolitik/sozialistische-arbeiterpartei-deutschlands-sap"
+    },
+    {
+      "question": "In welchem heutigen Land verübten deutsche Kolonialtruppen ab 1904 den Völkermord an den Herero und Nama?",
+      "answer": "Namibia",
+      "distractors": ["Kamerun", "Tansania", "Togo"],
+      "explanation": "Die Kolonie hieß damals Deutsch-Südwestafrika. Deutsche Siedler hatten zuvor viele Menschen von ihrem Land vertrieben.",
+      "source": "https://www.bpb.de/kurz-knapp/taegliche-dosis-politik/582067/gedenken-an-herero-und-nama/"
+    },
+    {
+      "question": "Welches Attentat löste 1914 die Julikrise vor dem Ersten Weltkrieg aus?",
+      "answer": "Das Attentat auf Franz Ferdinand",
+      "distractors": ["Das Attentat auf Wilhelm I.", "Das Attentat auf Alexander II.", "Das Attentat auf Franz Joseph I."],
+      "explanation": "In Sarajevo wurden der österreichisch-ungarische Thronfolger und seine Frau erschossen. Wenige Wochen später begann der Krieg.",
+      "source": "https://www.dhm.de/lemo/jahreschronik/1914"
+    },
+    {
+      "question": "Welches Gebiet musste Deutschland laut dem Versailler Vertrag von 1919 an Frankreich abtreten?",
+      "answer": "Elsass-Lothringen",
+      "distractors": ["Schleswig", "Westpreußen", "Oberschlesien"],
+      "explanation": "Im Westen kam Elsass-Lothringen zu Frankreich. Im Osten erhielt Polen unter anderem große Teile Westpreußens.",
+      "source": "https://www.dhm.de/lemo/kapitel/weimarer-republik/aussenpolitik/versailles"
+    },
+    {
+      "question": "Welcher Reichspräsident unterzeichnete 1919 die Weimarer Verfassung?",
+      "answer": "Friedrich Ebert",
+      "distractors": ["Paul von Hindenburg", "Gustav Stresemann", "Philipp Scheidemann"],
+      "explanation": "Ebert unterzeichnete die Verfassung im August 1919. Sie garantierte den Bürgerinnen und Bürgern wichtige Freiheitsrechte.",
+      "source": "https://www.dhm.de/archiv/ausstellungen/verfassung/1919.html"
+    },
+    {
+      "question": "Wie protestierten im März 1920 Millionen Beschäftigte gegen den Kapp-Putsch?",
+      "answer": "Mit einem Generalstreik",
+      "distractors": ["Mit einer Volksabstimmung", "Mit einem Wahlboykott", "Mit einem Steuerstreik"],
+      "explanation": "Die Arbeitsniederlegung legte in Berlin unter anderem den Verkehr und die Nachrichtenverbindungen lahm.",
+      "source": "https://www.dhm.de/lemo/kapitel/weimarer-republik/innenpolitik/generalstreik-1920"
+    },
+    {
+      "question": "Welches Industriegebiet besetzten französische und belgische Truppen im Januar 1923?",
+      "answer": "Das Ruhrgebiet",
+      "distractors": ["Das Saargebiet", "Das Erzgebirge", "Das Mansfelder Land"],
+      "explanation": "Als Anlass diente ein Rückstand bei Lieferungen, die Deutschland als Entschädigung für den Ersten Weltkrieg leisten musste.",
+      "source": "https://www.dhm.de/lemo/kapitel/weimarer-republik/aussenpolitik/ruhrbesetzung-1923"
+    },
+    {
+      "question": "Welches Medium startete 1923 im Berliner Vox-Haus mit einem regelmäßigen Programm?",
+      "answer": "Das Radio",
+      "distractors": ["Das Fernsehen", "Der Videotext", "Die Kinowochenschau"],
+      "explanation": "Im Oktober 1923 sendete das Vox-Haus das erste offizielle Rundfunkprogramm in Deutschland.",
+      "source": "https://www.bpb.de/die-bpb/presse/pressemitteilungen/518879/neues-zeitbild-100-jahre-radio-in-deutschland/"
+    },
+    {
+      "question": "Welche Partei stimmte im Reichstag im März 1933 als einzige gegen das Ermächtigungsgesetz?",
+      "answer": "Die SPD",
+      "distractors": ["Die Zentrumspartei", "Die Bayerische Volkspartei", "Die Deutschnationale Volkspartei"],
+      "explanation": "Die 94 anwesenden SPD-Abgeordneten stimmten gegen das Gesetz. Es erlaubte der Regierung, ohne Zustimmung des Parlaments Gesetze zu erlassen.",
+      "source": "https://www.dhm.de/lemo/kapitel/ns-regime/etablierung-der-ns-herrschaft/ermaechtigungsgesetz"
+    },
+    {
+      "question": "Wie heißen die Gesetze, mit denen das NS-Regime 1935 Juden grundlegende Bürgerrechte entzog?",
+      "answer": "Nürnberger Gesetze",
+      "distractors": ["Karlsbader Beschlüsse", "Sozialistengesetze", "Notstandsgesetze"],
+      "explanation": "Zu den Nürnberger Gesetzen gehörte das Reichsbürgergesetz. Es grenzte jüdische Menschen aus der politischen Gemeinschaft aus.",
+      "source": "https://www.dhm.de/lemo/kapitel/ns-regime/ausgrenzung-und-verfolgung/nuernberger-gesetze-1935"
+    },
+    {
+      "question": "Welches Land nahm bei den Kindertransporten 1938 und 1939 die meisten Kinder auf?",
+      "answer": "Großbritannien",
+      "distractors": ["Schweden", "Die Schweiz", "Die Niederlande"],
+      "explanation": "Mehr als die Hälfte der vor der NS-Verfolgung geretteten Kinder kam nach Großbritannien. Viele sahen ihre Eltern nie wieder.",
+      "source": "https://www.jmberlin.de/kindertransport-in-familiensammlungen"
+    },
+    {
+      "question": "In welchem Schloss berieten die Siegermächte im Sommer 1945 auf der Potsdamer Konferenz?",
+      "answer": "Cecilienhof",
+      "distractors": ["Sanssouci", "Babelsberg", "Charlottenhof"],
+      "explanation": "Vertreter der USA, Großbritanniens und der Sowjetunion verhandelten dort über die Zukunft Deutschlands nach dem Krieg.",
+      "source": "https://www.spsg.de/schloesser-gaerten/objekt/schloss-cecilienhof"
+    },
+    {
+      "question": "Welche Währung führten die drei westlichen Besatzungszonen im Juni 1948 ein?",
+      "answer": "Die Deutsche Mark",
+      "distractors": ["Die Reichsmark", "Die Rentenmark", "Den Euro"],
+      "explanation": "Die Währungsreform fand noch vor der Gründung der Bundesrepublik statt. Auch in den Westsektoren Berlins wurde die D-Mark eingeführt.",
+      "source": "https://www.hdg.de/lemo/jahreschronik/1948"
+    },
+    {
+      "question": "Für welches Ministerium der DDR war „Stasi“ die gebräuchliche Kurzform?",
+      "answer": "Ministerium für Staatssicherheit",
+      "distractors": ["Ministerium für Staatsfinanzen", "Ministerium für nationale Verteidigung", "Ministerium des Innern"],
+      "explanation": "Das Ministerium wurde im Februar 1950 gegründet. Mit seiner Hilfe überwachte und verfolgte die SED politische Gegner.",
+      "source": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-gruenderjahre/weg-nach-osten/aufbau-des-mfs.html"
+    },
+    {
+      "question": "Welchem Militärbündnis trat die Bundesrepublik im Mai 1955 bei?",
+      "answer": "Der NATO",
+      "distractors": ["Dem Warschauer Pakt", "Der Entente", "Dem Dreibund"],
+      "explanation": "Im selben Monat unterzeichnete die DDR zusammen mit der Sowjetunion und weiteren Staaten den Warschauer Pakt.",
+      "source": "https://www.hdg.de/lemo/jahreschronik/1955"
+    },
+    {
+      "question": "Welcher US-Präsident beendete 1963 eine Rede mit den Worten „Ich bin ein Berliner“?",
+      "answer": "John F. Kennedy",
+      "distractors": ["Dwight D. Eisenhower", "Lyndon B. Johnson", "Richard Nixon"],
+      "explanation": "Die Rede am Rathaus Schöneberg sollte den Menschen in West-Berlin die Unterstützung der USA zeigen.",
+      "source": "https://www.hdg.de/lemo/jahreschronik/1963"
+    },
+    {
+      "question": "Was startete Willy Brandt 1967 symbolisch mit einem Knopfdruck?",
+      "answer": "Das Farbfernsehen in der Bundesrepublik",
+      "distractors": ["Das zweite deutsche Fernsehprogramm", "Den ersten deutschen Nachrichtensatelliten", "Den ersten deutschen Radiosender"],
+      "explanation": "Der Knopf war eine Attrappe. Im August 1967 begann in der Bundesrepublik das Fernsehen in Farbe.",
+      "source": "https://www.deutschlandfunk.de/brauchen-wir-hdtv-100.html"
+    },
+    {
+      "question": "Ab welchem Alter durfte man bei der Bundestagswahl 1972 erstmals seine Stimme abgeben?",
+      "answer": "Ab 18 Jahren",
+      "distractors": ["Ab 16 Jahren", "Ab 20 Jahren", "Ab 21 Jahren"],
+      "explanation": "Zuvor musste man mindestens 21 Jahre alt sein. Die Änderung des Grundgesetzes war bereits 1970 beschlossen worden.",
+      "source": "https://www.bundestag.de/dokumente/textarchiv/1972-06-09-wahlalter-897958"
+    },
+    {
+      "question": "Wie reagierte die Bundesregierung 1973 auf die Ölkrise?",
+      "answer": "Mit vier autofreien Sonntagen",
+      "distractors": ["Mit einer Woche ohne Zugverkehr", "Mit einem Nachtflugverbot für ein Jahr", "Mit kostenlosen Monatskarten für Busse"],
+      "explanation": "Die Regierung wollte Kraftstoff sparen. Für das Fahrverbot an den vier Sonntagen galten zahlreiche Ausnahmen.",
+      "source": "https://germanhistorydocs.org/de/zwei-deutsche-staaten-1961-1989/autofreier-sonntag-november-1973"
+    },
+    {
+      "question": "Wie endete das Spiel zwischen der DDR und der Bundesrepublik bei der Fußball-WM 1974?",
+      "answer": "1:0 für die DDR",
+      "distractors": ["1:0 für die Bundesrepublik", "0:0", "2:2"],
+      "explanation": "Jürgen Sparwasser erzielte in Hamburg den einzigen Treffer des Spiels.",
+      "source": "https://www.dfb.de/news/sparwasser-wird-75-der-mann-der-beckenbauer-und-co-schockte"
+    },
+    {
+      "question": "Welche Partei zog bei der Bundestagswahl 1983 erstmals in den Bundestag ein?",
+      "answer": "Die Grünen",
+      "distractors": ["Die FDP", "Die PDS", "Die Deutsche Partei"],
+      "explanation": "Mit 5,6 Prozent der Stimmen überwanden die Grünen die Fünfprozenthürde.",
+      "source": "https://www.hdg.de/lemo/jahreschronik/1983"
+    },
+    {
+      "question": "Welches Parlament wählten die Menschen in der DDR am 18. März 1990 erstmals frei?",
+      "answer": "Die Volkskammer",
+      "distractors": ["Den Bundestag", "Den Bundesrat", "Das Europäische Parlament"],
+      "explanation": "Zur Wahl der zehnten Volkskammer konnte jeder Wähler seine Stimme für eine Liste abgeben.",
+      "source": "https://www.bundestag.de/resource/blob/491858/0e0aac21ff7dc1b9a5751852da0add75/20-Jahre-Volkskammerwahl-vom-18-Maerz-1990.pdf#page=1"
+    },
+    {
+      "question": "Welche Stadt wählte der Bundestag im Juni 1991 zum künftigen Sitz der Bundesregierung?",
+      "answer": "Berlin",
+      "distractors": ["Bonn", "Frankfurt am Main", "Leipzig"],
+      "explanation": "Die Entscheidung fiel knapp aus. 338 Abgeordnete stimmten für Berlin, 320 dagegen.",
+      "source": "https://www.hdg.de/lemo/jahreschronik/1991"
     }
   ]
 }
