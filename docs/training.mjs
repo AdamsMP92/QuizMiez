@@ -1,8 +1,16 @@
 const nounWithArticle = /^(der|die|das)\s+(\S.*)$/i;
 
+export const quizFiles = ["bundeslaender", "staedte", "fluesse", "persoenlichkeiten"];
+
+export function quizEntries(lists) {
+  return lists.flatMap(({ category, questions }) =>
+    questions.map((question) => ({ ...question, topic: category })));
+}
+
 export function poolFor(entries, { mode, topic, wordType }) {
   return entries.filter((entry) => {
     if (topic !== "Alle" && entry.topic !== topic) return false;
+    if (mode === "germany") return true;
     if (mode === "article") {
       return entry.wordType === "Nomen" && nounWithArticle.test(entry.german);
     }
@@ -11,6 +19,10 @@ export function poolFor(entries, { mode, topic, wordType }) {
 }
 
 export function questionFor(entry, { mode, direction }) {
+  if (mode === "germany") {
+    const choices = shuffle([entry.answer, ...entry.distractors]);
+    return { entry, prompt: entry.question, expected: entry.answer, choices };
+  }
   if (mode === "article") {
     const [, article, noun] = entry.german.match(nounWithArticle);
     return { entry, prompt: noun, expected: article.toLowerCase() };
@@ -21,13 +33,17 @@ export function questionFor(entry, { mode, direction }) {
   return { entry, prompt: entry.english, expected: entry.german };
 }
 
-export function makeQuestions(pool, settings) {
-  const shuffled = [...pool];
+function shuffle(items) {
+  const shuffled = [...items];
   for (let i = shuffled.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));
     [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
   }
-  return shuffled.slice(0, settings.count).map((entry) => questionFor(entry, settings));
+  return shuffled;
+}
+
+export function makeQuestions(pool, settings) {
+  return shuffle(pool).slice(0, settings.count).map((entry) => questionFor(entry, settings));
 }
 
 function normalize(text) {

@@ -1,0 +1,145 @@
+{
+  "category": "Persönlichkeiten",
+  "questions": [
+    {
+      "question": "In welcher Stadt wurde Ludwig van Beethoven geboren?",
+      "answer": "Bonn",
+      "distractors": ["Leipzig", "Hamburg", "Dresden"],
+      "explanation": "Beethoven kam im Dezember 1770 in der Bonngasse 20 zur Welt.",
+      "source": "https://beethoven-rundgang.bonn.de/standorte-in-bonn/chronoskop-1-beethoven-haus.php?loc=de"
+    },
+    {
+      "question": "Wer schrieb die zweiteilige Tragödie „Faust“?",
+      "answer": "Johann Wolfgang von Goethe",
+      "distractors": ["Friedrich Schiller", "Heinrich von Kleist", "Georg Büchner"],
+      "explanation": "Der erste Teil erschien 1808, der zweite 1832.",
+      "source": "https://goethe.klassik-stiftung.de/de/objekt/knowledge-graph/work/8bdbd03fa506407aac7e40ddfc9d7ae0/"
+    },
+    {
+      "question": "Welche Pianistin war auf dem letzten deutschen 100-Mark-Schein zu sehen?",
+      "answer": "Clara Schumann",
+      "distractors": ["Fanny Hensel", "Sophie Menter", "Clara Haskil"],
+      "explanation": "Auf der Rückseite des Scheins war ein Konzertflügel abgebildet.",
+      "source": "https://www.bundesbank.de/de/aufgaben/bargeld/dm-banknoten-und-muenzen/dm-banknoten-599482"
+    },
+    {
+      "question": "Wer fuhr 1888 mit ihren beiden Söhnen im Motorwagen von Mannheim nach Pforzheim?",
+      "answer": "Bertha Benz",
+      "distractors": ["Clara Zetkin", "Margarete Steiff", "Käthe Kollwitz"],
+      "explanation": "Ihre Söhne Eugen und Richard waren damals 15 und 14 Jahre alt.",
+      "source": "https://group.mercedes-benz.com/unternehmen/tradition/geschichte/1885-1886.html"
+    },
+    {
+      "question": "Wen wählte der Bundestag 1949 zum ersten Bundeskanzler der Bundesrepublik Deutschland?",
+      "answer": "Konrad Adenauer",
+      "distractors": ["Ludwig Erhard", "Theodor Heuss", "Willy Brandt"],
+      "explanation": "Bei seiner Wahl am 15. September war Adenauer schon 73 Jahre alt.",
+      "source": "https://www.bundestag.de/dokumente/textarchiv/1949-09-15-adenauer-erster-bundeskanzler-1016592"
+    },
+    {
+      "question": "Wie hieß die Widerstandsgruppe von Sophie und Hans Scholl?",
+      "answer": "Weiße Rose",
+      "distractors": ["Kreisauer Kreis", "Rote Kapelle", "Edelweißpiraten"],
+      "explanation": "Die Geschwister verteilten 1943 an der Universität München Flugblätter gegen den Nationalsozialismus.",
+      "source": "https://www.weisse-rose-stiftung.de/widerstandsgruppe-weisse-rose/flugblaetter/"
+    },
+    {
+      "question": "Welche deutsche Tennisspielerin schaffte 1988 den „Golden Slam“?",
+      "answer": "Steffi Graf",
+      "distractors": ["Angelique Kerber", "Anke Huber", "Sabine Lisicki"],
+      "explanation": "Graf gewann in einem Jahr alle vier Grand-Slam-Turniere und olympisches Gold in Seoul.",
+      "source": "https://www.teamdeutschland.de/news/details/auf-den-spuren-von-steffi-graf"
+    },
+    {
+      "question": "Welcher Komponist wurde 1723 Thomaskantor in Leipzig?",
+      "answer": "Johann Sebastian Bach",
+      "distractors": ["Georg Friedrich Händel", "Georg Philipp Telemann", "Johann Pachelbel"],
+      "explanation": "Als Thomaskantor leitete Bach den Thomanerchor.",
+      "source": "https://thomanerchor.de/ueber-den-chor/thomaskantoren/"
+    },
+    {
+      "question": "Wohin reiste die Naturforscherin Maria Sibylla Merian 1699, um Insekten zu studieren?",
+      "answer": "Nach Surinam",
+      "distractors": ["Nach Indien", "Nach Mexiko", "Nach Australien"],
+      "explanation": "Merian hielt in ihren Zeichnungen fest, wie aus Raupen Schmetterlinge werden.",
+      "source": "https://www.deutschlandfunk.de/01-06-1699-maria-sibylla-merian-beginnt-ihre-forschungsreise-nach-surinam-dlf-6db034bc-100.html"
+    },
+    {
+      "question": "Welche beiden Brüder Grimm sammelten die „Kinder- und Hausmärchen“?",
+      "answer": "Jacob und Wilhelm",
+      "distractors": ["Friedrich und August", "Ludwig und Heinrich", "Karl und Ferdinand"],
+      "explanation": "Der erste Band ihrer Märchensammlung erschien 1812.",
+      "source": "https://www.grimmwelt.de/de/journal/die-kinder-und-hausmaerchen"
+    },
+    {
+      "question": "In welcher Stadt kniete Bundeskanzler Willy Brandt 1970 vor einem Denkmal nieder?",
+      "answer": "Warschau",
+      "distractors": ["Prag", "Berlin", "Budapest"],
+      "explanation": "Brandt gedachte der Opfer des Aufstands im Warschauer Ghetto.",
+      "source": "https://www.bundesregierung.de/breg-de/aktuelles/emop-fotoausstellung-2466172"
+    },
+    {
+      "question": "Auf welchem Gebiet erhielt Wilhelm Conrad Röntgen 1901 den Nobelpreis?",
+      "answer": "Physik",
+      "distractors": ["Chemie", "Medizin", "Literatur"],
+      "explanation": "Er entdeckte 1895 in Würzburg die später nach ihm benannten Strahlen.",
+      "source": "https://www.uni-wuerzburg.de/uniarchiv/persoenlichkeiten/nobelpreistraeger/"
+    },
+    {
+      "question": "In welchem Film spielte Marlene Dietrich die Sängerin Lola Lola?",
+      "answer": "Der blaue Engel",
+      "distractors": ["Metropolis", "Die Drei von der Tankstelle", "Der Kongress tanzt"],
+      "explanation": "Nach der deutschen Premiere 1930 reiste Dietrich in die USA.",
+      "source": "https://www.dhm.de/lemo/biografie/marlene-dietrich"
+    },
+    {
+      "question": "An welchen Insekten untersuchte Christiane Nüsslein-Volhard, wie sich Embryonen entwickeln?",
+      "answer": "An Taufliegen",
+      "distractors": ["An Honigbienen", "An Libellen", "An Marienkäfern"],
+      "explanation": "Für diese Forschung teilte sie sich 1995 den Nobelpreis für Medizin mit zwei Kollegen.",
+      "source": "https://www.mpg.de/10887980/christiane-nuesslein-volhard"
+    },
+    {
+      "question": "Welches Buch druckte Johannes Gutenberg im 15. Jahrhundert in Mainz?",
+      "answer": "Die Bibel",
+      "distractors": ["Das Nibelungenlied", "Die Göttliche Komödie", "Die Odyssee"],
+      "explanation": "Das Gutenberg-Museum in Mainz besitzt zwei Exemplare dieses Drucks.",
+      "source": "https://mainz.de/microsite/gutenberg-museum/Forschung_Sammlung_/Gutenberg_Bibeln"
+    },
+    {
+      "question": "Wer flog 1978 als erster Deutscher ins All?",
+      "answer": "Sigmund Jähn",
+      "distractors": ["Alexander Gerst", "Thomas Reiter", "Ulf Merbold"],
+      "explanation": "Bei diesem Flug umkreiste Jähn die Erde 125 Mal.",
+      "source": "https://www.dlr.de/de/forschung-und-transfer/projekte-und-missionen/deutsche-astronautinnen-astronauten/sigmund-jaehn"
+    },
+    {
+      "question": "Für welches Fach ist die Wissenschaftlerin Emmy Noether bekannt?",
+      "answer": "Mathematik",
+      "distractors": ["Medizin", "Geschichte", "Germanistik"],
+      "explanation": "1919 erhielt sie an der Universität Göttingen die Erlaubnis, Mathematik zu lehren.",
+      "source": "https://www.uni-goettingen.de/de/emmy-noether-1882-bis-1935/74993.html"
+    },
+    {
+      "question": "Wer schrieb das Kinderbuch „Emil und die Detektive“?",
+      "answer": "Erich Kästner",
+      "distractors": ["Michael Ende", "Otfried Preußler", "Paul Maar"],
+      "explanation": "Der Roman erschien 1929 und wurde schon zwei Jahre später verfilmt.",
+      "source": "https://www.dhm.de/zeughauskino/vorfuehrung/emil-und-die-detektive-9589/"
+    },
+    {
+      "question": "Welchen Effekt nennt die Begründung für Albert Einsteins Physiknobelpreis ausdrücklich?",
+      "answer": "Den photoelektrischen Effekt",
+      "distractors": ["Den Dopplereffekt", "Den Treibhauseffekt", "Den Hall-Effekt"],
+      "explanation": "Einstein erklärte 1905, wie Licht Elektronen aus einem Material lösen kann.",
+      "source": "https://www.mpg.de/preise/nobelpreis"
+    },
+    {
+      "question": "Wer wurde 2005 die erste Bundeskanzlerin Deutschlands?",
+      "answer": "Angela Merkel",
+      "distractors": ["Ursula von der Leyen", "Andrea Nahles", "Hannelore Kraft"],
+      "explanation": "Sie führte eine Große Koalition aus CDU, CSU und SPD.",
+      "source": "https://www.bundestag.de/dokumente/textarchiv/wahlperioden-16-205348"
+    }
+  ]
+}

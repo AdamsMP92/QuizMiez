@@ -179,16 +179,28 @@ lassen sich Thema und Länge für jeden Modus getrennt einstellen.
   bewerten. Nicht gewusste Karten lassen sich am Ende der Runde wiederholen.
 - **Artikelquiz** – Bei Nomen den passenden Artikel anklicken oder die Tasten
   1 (der), 2 (die) und 3 (das) verwenden.
+- **[Deutschlandquiz](https://adamsmp92.github.io/german_dictionary/#deutschlandquiz)** –
+  Eine von vier Antworten anklicken oder mit den Tasten 1 bis 4 auswählen.
+  Nach jeder Antwort erscheinen die Lösung, eine kurze Erklärung und ein
+  Quellenlink. Die erste Runde mischt zehn Fragen aus den vier Kategorien.
+  Unter **Runde anpassen** lassen sich eine einzelne Kategorie und die
+  Anzahl der Fragen wählen.
 
 Unter der Aufgabe stehen in jedem Modus fünf Designfarben zur Wahl. Die
-Auswahl gilt für alle drei Modi. Der Browser speichert sie lokal, sofern er
+Auswahl gilt für alle vier Modi. Der Browser speichert sie lokal, sofern er
 das Speichern erlaubt. Bei bis zu 20 Aufgaben zeigt der violette Balken die
 aktuelle Frage an. Grün steht für richtige Antworten, Orange für Fehler.
 
 Beim Schreiben und bei den Karteikarten sind auch Wortart und Sprachrichtung
 wählbar. Beim Moduswechsel bleibt jede Runde bis zum Neuladen der Seite erhalten.
-Am Ende lassen sich die fehlenden oder falsch beantworteten Wörter gezielt
-wiederholen.
+Am Ende lassen sich Fehler gezielt wiederholen.
+
+Das Deutschlandquiz umfasst 80 Fragen. Die Listen für [Bundesländer](docs/quiz/bundeslaender.json),
+[Städte](docs/quiz/staedte.json), [Flüsse](docs/quiz/fluesse.json) und
+[Persönlichkeiten](docs/quiz/persoenlichkeiten.json) enthalten jeweils 20 Fragen.
+Jede Frage hat eine Lösung (`answer`), drei falsche Antworten (`distractors`),
+eine Erklärung (`explanation`) und eine Quelle (`source`). Die Website lädt die
+Listen direkt aus `docs/quiz/` und mischt die Antwortmöglichkeiten für jede Runde neu.
 
 Die statische Web-App liegt in `docs/`. GitHub Pages veröffentlicht sie beim
 Push auf `main`. Mit diesem Befehl wird `docs/dictionary.json` aus den

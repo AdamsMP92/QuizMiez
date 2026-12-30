@@ -1,0 +1,145 @@
+{
+  "category": "Städte",
+  "questions": [
+    {
+      "question": "In welcher Hafenstadt wurde 2017 die Elbphilharmonie eröffnet?",
+      "answer": "Hamburg",
+      "distractors": ["Kiel", "Lübeck", "Rostock"],
+      "explanation": "Das Konzerthaus steht auf einem alten Lagerhaus für Waren wie Kakao und Tee.",
+      "source": "https://www.elbphilharmonie.de/de/die-haeuser"
+    },
+    {
+      "question": "Welche Tiere ziehen den Wagen auf dem Brandenburger Tor in Berlin?",
+      "answer": "Pferde",
+      "distractors": ["Löwen", "Hirsche", "Stiere"],
+      "explanation": "Die Skulptur mit den vier Pferden heißt Quadriga.",
+      "source": "https://www.berlin.de/sehenswuerdigkeiten/3560266-3558930-brandenburger-tor.html"
+    },
+    {
+      "question": "Wo findet das Münchner Oktoberfest statt?",
+      "answer": "Auf der Theresienwiese",
+      "distractors": ["Auf dem Marienplatz", "Im Olympiapark", "Im Englischen Garten"],
+      "explanation": "Von der Theresienwiese kommt der Spitzname „Wiesn“ für das Fest.",
+      "source": "https://www.oktoberfest.de/informationen/anreise/theresienwiese-muenchen-wo-ist-das-oktoberfest"
+    },
+    {
+      "question": "In welcher Stadt begann 1248 der Bau eines Doms, der erst 1880 fertig wurde?",
+      "answer": "Köln",
+      "distractors": ["Aachen", "Mainz", "Speyer"],
+      "explanation": "Die beiden Türme des Kölner Doms sind über 157 Meter hoch.",
+      "source": "https://www.koelner-dom.de/erleben/geschichte"
+    },
+    {
+      "question": "Welches Tier gehört neben Hund, Katze und Hahn zu den Bremer Stadtmusikanten?",
+      "answer": "Der Esel",
+      "distractors": ["Der Fuchs", "Der Wolf", "Der Bär"],
+      "explanation": "Am Bremer Rathaus erinnert eine Bronzestatue an die vier Tiere aus dem Märchen.",
+      "source": "https://www.bremen.de/tourismus/sehenswuerdigkeiten/bremer-stadtmusikanten"
+    },
+    {
+      "question": "In welcher Stadt wurde 2005 der Wiederaufbau der Frauenkirche abgeschlossen?",
+      "answer": "Dresden",
+      "distractors": ["München", "Nürnberg", "Meißen"],
+      "explanation": "Spenden aus vielen Ländern halfen beim Wiederaufbau der Kirche.",
+      "source": "https://www.frauenkirche-dresden.de/wiederaufbau"
+    },
+    {
+      "question": "Was war die Porta Nigra in Trier ursprünglich?",
+      "answer": "Ein Stadttor",
+      "distractors": ["Ein Tempel", "Ein Theater", "Ein Badehaus"],
+      "explanation": "Die Römer bauten das „Schwarze Tor“ im zweiten Jahrhundert.",
+      "source": "https://www.trier-info.de/sehenswuerdigkeiten/porta-nigra"
+    },
+    {
+      "question": "In welcher Stadt demonstrierten am 9. Oktober 1989 rund 70.000 Menschen friedlich?",
+      "answer": "Leipzig",
+      "distractors": ["Erfurt", "Halle (Saale)", "Potsdam"],
+      "explanation": "Bei dieser Montagsdemonstration riefen die Menschen „Keine Gewalt!“",
+      "source": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/192516/oktober-1989/"
+    },
+    {
+      "question": "Welches Verkehrsmittel ist das Wahrzeichen von Wuppertal?",
+      "answer": "Die Schwebebahn",
+      "distractors": ["Die Zahnradbahn", "Die U-Bahn", "Die Standseilbahn"],
+      "explanation": "Die Schwebebahn fährt schon seit 1901 durch Wuppertal.",
+      "source": "https://www.wuppertal.de/tourismus-freizeit/schwebebahn/schwebebahn.php?p=109223%2C22352%2C210001%2C161808"
+    },
+    {
+      "question": "In welcher Hansestadt steht das Holstentor?",
+      "answer": "Lübeck",
+      "distractors": ["Hamburg", "Bremen", "Wismar"],
+      "explanation": "Das Tor mit seinen beiden Türmen schützte früher den Westen der Stadt.",
+      "source": "https://www.luebeck.de/de/stadtleben/tourismus/luebeck/sehenswuerdigkeiten/stadttore/holstentor"
+    },
+    {
+      "question": "Was förderten die Bergleute der Zeche Zollverein in Essen?",
+      "answer": "Steinkohle",
+      "distractors": ["Eisenerz", "Steinsalz", "Kupfererz"],
+      "explanation": "Die Zeche war ein Bergwerk, in dem bis 1986 Kohle abgebaut wurde.",
+      "source": "https://www.zollverein.de/ueber-zollverein/geschichte/"
+    },
+    {
+      "question": "In welcher Stadt kam Johann Wolfgang Goethe zur Welt?",
+      "answer": "Frankfurt am Main",
+      "distractors": ["Leipzig", "Weimar", "Jena"],
+      "explanation": "Goethe wuchs mit seiner Schwester Cornelia im Haus am Großen Hirschgraben auf.",
+      "source": "https://freies-deutsches-hochstift.de/besuch/ausstellungen/-/frankfurter-goethe-haus-johann-wolfgang-von-goethe/234/"
+    },
+    {
+      "question": "Welches Schloss in Potsdam trägt einen französischen Namen, der „ohne Sorge“ bedeutet?",
+      "answer": "Sanssouci",
+      "distractors": ["Cecilienhof", "Babelsberg", "Charlottenhof"],
+      "explanation": "Friedrich der Große zog sich gern mit seinen Hunden nach Sanssouci zurück.",
+      "source": "https://www.spsg.de/schloesser-gaerten/objekt/schloss-sanssouci"
+    },
+    {
+      "question": "In welcher Stadt gründete Walter Gropius 1919 das Bauhaus?",
+      "answer": "Weimar",
+      "distractors": ["Dessau", "Berlin", "Stuttgart"],
+      "explanation": "Die Schule für Kunst und Gestaltung zog 1925 nach Dessau.",
+      "source": "https://www.bauhaus.de/entdecken/artikel/14-jahre-bauhaus-eine-chronologie-von-der-grundung-1919-bis-zur-schliessung-1933/"
+    },
+    {
+      "question": "Für welches Getränk war das Große Fass im Heidelberger Schloss bestimmt?",
+      "answer": "Wein",
+      "distractors": ["Bier", "Apfelsaft", "Wasser"],
+      "explanation": "Das Fass bot Platz für rund 220.000 Liter Wein.",
+      "source": "https://www.schloss-heidelberg.de/erlebnis-schloss-garten/schloss-garten/gebaeude/fassbau"
+    },
+    {
+      "question": "In welcher Stadt wurde Kaiser Karl der Große im Jahr 814 bestattet?",
+      "answer": "Aachen",
+      "distractors": ["Trier", "Regensburg", "Köln"],
+      "explanation": "Im Aachener Dom steht der Karlsschrein mit den Gebeinen des Kaisers.",
+      "source": "https://www.aachenerdom.de/ort-der-geschichte/karl-der-grosse/"
+    },
+    {
+      "question": "Was ist die Fuggerei in Augsburg?",
+      "answer": "Eine Wohnsiedlung",
+      "distractors": ["Eine Brauerei", "Eine Markthalle", "Eine Universität"],
+      "explanation": "Jakob Fugger stiftete die Siedlung 1521 für Menschen mit wenig Geld.",
+      "source": "https://www.fugger.de/fuggerei"
+    },
+    {
+      "question": "In welcher Stadt fand 1955 die erste documenta statt?",
+      "answer": "Kassel",
+      "distractors": ["Düsseldorf", "Münster", "Hannover"],
+      "explanation": "Der Künstler Arnold Bode organisierte die Kunstausstellung zur Bundesgartenschau.",
+      "source": "https://documenta.de/de/retrospective/documenta"
+    },
+    {
+      "question": "Wer eröffnet den Nürnberger Christkindlesmarkt von der Frauenkirche aus?",
+      "answer": "Das Christkind",
+      "distractors": ["Der Nikolaus", "Der Weihnachtsmann", "Der Oberbürgermeister"],
+      "explanation": "Am Freitag vor dem ersten Advent spricht das Christkind zu den Gästen auf dem Hauptmarkt.",
+      "source": "https://www.christkindlesmarkt.de/ihr-besuch/tipps/christkindles-blick-blick-vom-balkon-der-frauenkirche-1.14495386"
+    },
+    {
+      "question": "In welcher Stadt treffen sich zur Hanse Sail viele historische Segelschiffe?",
+      "answer": "Rostock",
+      "distractors": ["Kiel", "Flensburg", "Stralsund"],
+      "explanation": "Bei der Hanse Sail können Gäste sogar auf alten Segelschiffen mitfahren.",
+      "source": "https://www.hansesail.com/"
+    }
+  ]
+}

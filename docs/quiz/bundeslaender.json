@@ -1,0 +1,145 @@
+{
+  "category": "Bundesländer",
+  "questions": [
+    {
+      "question": "Wie viele Bundesländer hat Deutschland?",
+      "answer": "16",
+      "distractors": ["12", "14", "18"],
+      "explanation": "Bei der Wiedervereinigung 1990 kamen fünf Bundesländer hinzu. Seitdem sind es 16.",
+      "source": "https://www.deutschland.de/de/topic/politik/deutschland-europa/laender"
+    },
+    {
+      "question": "Welches Bundesland hat die größte Fläche?",
+      "answer": "Bayern",
+      "distractors": ["Niedersachsen", "Brandenburg", "Nordrhein-Westfalen"],
+      "explanation": "Bayern ist das größte Bundesland. Auf Platz zwei liegt Niedersachsen.",
+      "source": "https://www.deutschland.de/de/topic/politik/deutschland-europa/laender"
+    },
+    {
+      "question": "Welches Bundesland umschließt Berlin vollständig?",
+      "answer": "Brandenburg",
+      "distractors": ["Sachsen", "Mecklenburg-Vorpommern", "Sachsen-Anhalt"],
+      "explanation": "Berlin liegt mitten in Brandenburg, ist aber ein eigenes Bundesland.",
+      "source": "https://www.deutschland.de/de/topic/politik/deutschland-europa/laender"
+    },
+    {
+      "question": "In welchem Bundesland liegt der Schwarzwald?",
+      "answer": "Baden-Württemberg",
+      "distractors": ["Hessen", "Thüringen", "Bayern"],
+      "explanation": "Zu Baden-Württemberg gehören der Schwarzwald und ein großer Teil der Schwäbischen Alb.",
+      "source": "https://www.deutschland.de/de/topic/politik/deutschland-europa/laender"
+    },
+    {
+      "question": "Wie heißt die Landeshauptstadt von Hessen?",
+      "answer": "Wiesbaden",
+      "distractors": ["Frankfurt am Main", "Kassel", "Darmstadt"],
+      "explanation": "Wiesbaden ist für seine heißen Quellen bekannt. Das Wasser ist dort rund 67 Grad heiß.",
+      "source": "https://www.wiesbaden.de/leben-wohnen/umwelt-natur-klima/wasser/thermalquellen"
+    },
+    {
+      "question": "Welche Stadt gehört neben Bremen zum Bundesland Bremen?",
+      "answer": "Bremerhaven",
+      "distractors": ["Oldenburg", "Cuxhaven", "Wilhelmshaven"],
+      "explanation": "Der Stadtstaat besteht aus zwei Städten. Bremerhaven liegt rund 60 Kilometer nördlich von Bremen.",
+      "source": "https://landesportal.bremen.de/die-geografische-lage-bremens"
+    },
+    {
+      "question": "Welches Bundesland hat Küsten an Nordsee und Ostsee?",
+      "answer": "Schleswig-Holstein",
+      "distractors": ["Niedersachsen", "Mecklenburg-Vorpommern", "Bremen"],
+      "explanation": "Schleswig-Holstein liegt zwischen den beiden Meeren. Seine Hauptstadt ist Kiel.",
+      "source": "https://www.deutschland.de/de/topic/politik/deutschland-europa/laender"
+    },
+    {
+      "question": "Zu welchem Bundesland gehört die Insel Rügen?",
+      "answer": "Mecklenburg-Vorpommern",
+      "distractors": ["Schleswig-Holstein", "Niedersachsen", "Brandenburg"],
+      "explanation": "Rügen liegt vor der Küste Vorpommerns in der Ostsee.",
+      "source": "https://www.auf-nach-mv.de/inseln/ruegen"
+    },
+    {
+      "question": "Zu welchem Bundesland gehört die Nordseeinsel Borkum?",
+      "answer": "Niedersachsen",
+      "distractors": ["Bremen", "Hamburg", "Schleswig-Holstein"],
+      "explanation": "Niedersachsen reicht von der Nordseeinsel Borkum bis in den Harz.",
+      "source": "https://www.deutschland.de/de/topic/politik/deutschland-europa/laender"
+    },
+    {
+      "question": "Wie heißt die Landeshauptstadt von Nordrhein-Westfalen?",
+      "answer": "Düsseldorf",
+      "distractors": ["Köln", "Bonn", "Dortmund"],
+      "explanation": "Düsseldorf ist seit 1946 die Landeshauptstadt. Dort mündet die Düssel in den Rhein.",
+      "source": "https://www.duesseldorf.de/touristik/duesseldorf-vom-fischerdorf-zur-metropole"
+    },
+    {
+      "question": "Welches Bundesland trat 1957 der Bundesrepublik Deutschland bei?",
+      "answer": "Saarland",
+      "distractors": ["Hessen", "Sachsen", "Rheinland-Pfalz"],
+      "explanation": "Das Saarland mit seiner Hauptstadt Saarbrücken gehört seit 1957 zur Bundesrepublik.",
+      "source": "https://www.deutschland.de/de/topic/politik/deutschland-europa/laender"
+    },
+    {
+      "question": "Welches Bundesland trägt den Titel „Freie und Hansestadt“?",
+      "answer": "Hamburg",
+      "distractors": ["Berlin", "Schleswig-Holstein", "Mecklenburg-Vorpommern"],
+      "explanation": "Der vollständige Name lautet „Freie und Hansestadt Hamburg“. Der Titel erinnert an den Städtebund der Hanse.",
+      "source": "https://www.deutschland.de/de/topic/politik/deutschland-europa/laender"
+    },
+    {
+      "question": "Welche Landeshauptstadt wird auch „Elbflorenz“ genannt?",
+      "answer": "Dresden",
+      "distractors": ["Potsdam", "Erfurt", "Schwerin"],
+      "explanation": "Dresden, die Hauptstadt Sachsens, liegt an der Elbe und ist für seine Kunstschätze bekannt.",
+      "source": "https://www.deutschland.de/de/topic/politik/deutschland-europa/laender"
+    },
+    {
+      "question": "Von welchem Bundesland ist Magdeburg die Hauptstadt?",
+      "answer": "Sachsen-Anhalt",
+      "distractors": ["Sachsen", "Thüringen", "Brandenburg"],
+      "explanation": "Magdeburg ist die Hauptstadt von Sachsen-Anhalt. Die Hauptstadt von Sachsen heißt Dresden.",
+      "source": "https://www.deutschland.de/de/topic/politik/deutschland-europa/laender"
+    },
+    {
+      "question": "In welchem Bundesland steht die Wartburg bei Eisenach?",
+      "answer": "Thüringen",
+      "distractors": ["Hessen", "Sachsen", "Bayern"],
+      "explanation": "Auf der Wartburg in Thüringen übersetzte Martin Luther das Neue Testament ins Deutsche.",
+      "source": "https://www.unesco.de/staette/wartburg/"
+    },
+    {
+      "question": "Wie heißt die Landeshauptstadt von Rheinland-Pfalz?",
+      "answer": "Mainz",
+      "distractors": ["Trier", "Koblenz", "Kaiserslautern"],
+      "explanation": "Aus der Landeshauptstadt Mainz stammt Johannes Gutenberg, der in Europa den Buchdruck mit beweglichen Lettern entwickelte.",
+      "source": "https://mainz.de/angebote-entdecken/kultur/gutenberg-druckkunst/gutenberg/gutenberg"
+    },
+    {
+      "question": "Welche dieser Städte ist zugleich ein Bundesland?",
+      "answer": "Berlin",
+      "distractors": ["München", "Leipzig", "Köln"],
+      "explanation": "Berlin, Bremen und Hamburg sind die drei deutschen Stadtstaaten.",
+      "source": "https://www.deutschland.de/de/topic/politik/kommunalpolitik-in-deutschland"
+    },
+    {
+      "question": "Welches dieser Bundesländer nennt sich offiziell „Freistaat“?",
+      "answer": "Sachsen",
+      "distractors": ["Brandenburg", "Hessen", "Nordrhein-Westfalen"],
+      "explanation": "Drei Länder führen den Titel „Freistaat“ im Namen. Es sind Sachsen, Bayern und Thüringen.",
+      "source": "https://www.deutschland.de/de/topic/politik/deutschland-europa/laender"
+    },
+    {
+      "question": "Welches Tier zeigt das Landeswappen von Niedersachsen?",
+      "answer": "Ein Pferd",
+      "distractors": ["Ein Löwe", "Ein Bär", "Ein Adler"],
+      "explanation": "Auf dem roten Schild ist ein weißes Pferd zu sehen. Es wird auch Sachsenross genannt.",
+      "source": "https://www.stk.niedersachsen.de/download/73295/Staatssymbole.pdf#page=4"
+    },
+    {
+      "question": "Über welches Organ wirken die Bundesländer an der Gesetzgebung des Bundes mit?",
+      "answer": "Bundesrat",
+      "distractors": ["Bundestag", "Bundesversammlung", "Bundesverfassungsgericht"],
+      "explanation": "Im Bundesrat sitzen Mitglieder der Landesregierungen aller 16 Bundesländer.",
+      "source": "https://www.bundestag.de/services/glossar/bundesrat-245356"
+    }
+  ]
+}

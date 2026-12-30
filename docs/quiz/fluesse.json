@@ -1,0 +1,145 @@
+{
+  "category": "Flüsse",
+  "questions": [
+    {
+      "question": "Welchen Fluss überquert die Hohenzollernbrücke in Köln?",
+      "answer": "Rhein",
+      "distractors": ["Main", "Elbe", "Donau"],
+      "explanation": "Über die Brücke gelangt man zu Fuß vom Kölner Dom nach Deutz.",
+      "source": "https://willkommen.koelntourismus.de/sehenswuerdigkeiten/hohenzollernbruecke"
+    },
+    {
+      "question": "In welches Meer mündet die Elbe bei Cuxhaven?",
+      "answer": "Nordsee",
+      "distractors": ["Ostsee", "Schwarzes Meer", "Mittelmeer"],
+      "explanation": "Auf dem Weg zur Nordsee fließt die Elbe durch Dresden, Magdeburg und Hamburg.",
+      "source": "https://www.hamburg.de/tourismus/sehenswuerdigkeiten/elbe-298712"
+    },
+    {
+      "question": "Welcher Fluss fließt an der Berliner Museumsinsel vorbei?",
+      "answer": "Spree",
+      "distractors": ["Havel", "Oder", "Saale"],
+      "explanation": "Die Museumsinsel liegt zwischen der Spree und dem Kupfergraben.",
+      "source": "https://www.berlin.de/politische-bildung/bildungspraxis/lernorte/weitere-museen-und-ausstellungen/"
+    },
+    {
+      "question": "Welchen Fluss überquert man auf dem Eisernen Steg in Frankfurt?",
+      "answer": "Main",
+      "distractors": ["Rhein", "Oder", "Neckar"],
+      "explanation": "Die Fußgängerbrücke verbindet die Frankfurter Altstadt mit dem Stadtteil Sachsenhausen.",
+      "source": "https://frankfurt.de/frankfurt-entdecken-und-erleben/sehenswuerdigkeiten/aussichtspunkte/main-bruecken/eiserner-steg"
+    },
+    {
+      "question": "Welcher Alpenfluss fließt durch München?",
+      "answer": "Isar",
+      "distractors": ["Inn", "Lech", "Salzach"],
+      "explanation": "An der Kleinen Isar in München sind die Kiesbänke ein beliebter Treffpunkt.",
+      "source": "https://stadt.muenchen.de/dam/jcr%3Afdac8b46-fc8c-412d-b7a3-f5e175004850/Perspektiven_Isar.pdf#page=6"
+    },
+    {
+      "question": "Welcher Fluss fließt vom Schwarzwald bis zum Schwarzen Meer?",
+      "answer": "Donau",
+      "distractors": ["Rhein", "Elbe", "Weser"],
+      "explanation": "Auf ihrem Weg nach Osten fließt die Donau durch zehn Länder oder an ihren Grenzen entlang.",
+      "source": "https://www.donaueschingen.de/donauquelle"
+    },
+    {
+      "question": "Welcher Fluss entsteht in Hann. Münden aus Werra und Fulda?",
+      "answer": "Weser",
+      "distractors": ["Ems", "Lippe", "Ruhr"],
+      "explanation": "Auf der Flussinsel Tanzwerder zeigt der Weserstein, wo die Weser beginnt.",
+      "source": "https://hann.muenden-erlebnisregion.de/sehenswuerdigkeiten/weserstein"
+    },
+    {
+      "question": "In welcher Stadt mündet die Mosel in den Rhein?",
+      "answer": "Koblenz",
+      "distractors": ["Bonn", "Mainz", "Trier"],
+      "explanation": "Die Landspitze zwischen Mosel und Rhein heißt Deutsches Eck.",
+      "source": "https://www.visit-koblenz.de/sehenswuerdigkeiten/deutsches-eck"
+    },
+    {
+      "question": "Über welchen Fluss führt die Alte Brücke in Heidelberg?",
+      "answer": "Neckar",
+      "distractors": ["Main", "Rhein", "Mosel"],
+      "explanation": "Die Steinbrücke verbindet die Heidelberger Altstadt mit dem Stadtteil Neuenheim.",
+      "source": "https://www.neckarsteig.de/detail/id=679b3ea49ab3935e5d7d7c94"
+    },
+    {
+      "question": "Welcher Fluss bildet bei Mettlach eine berühmte Schleife?",
+      "answer": "Saar",
+      "distractors": ["Mosel", "Lahn", "Nahe"],
+      "explanation": "Vom Aussichtspunkt Cloef in Orscholz sieht man die Saarschleife von oben.",
+      "source": "https://www.mettlach-saarschleifenland.de/attraktion/saarschleife-mit-aussichtspunkt-cloef-c7edaeeee3"
+    },
+    {
+      "question": "Welcher Fluss trifft in Passau auf Donau und Inn?",
+      "answer": "Ilz",
+      "distractors": ["Isar", "Lech", "Naab"],
+      "explanation": "Das dunkle Wasser der Ilz kommt aus den Mooren des Bayerischen Waldes.",
+      "source": "https://www.passauer-land.de/attraktion/dreifluesseeck-45c54f270b"
+    },
+    {
+      "question": "In welchen Fluss mündet die Spree in Berlin-Spandau?",
+      "answer": "Havel",
+      "distractors": ["Elbe", "Saale", "Oder"],
+      "explanation": "Die Spree entspringt in Sachsen und fließt durch Brandenburg bis zur Havel in Berlin.",
+      "source": "https://www.berlin.de/tourismus/brandenburg/1166065-1098592-spreeradweg.html"
+    },
+    {
+      "question": "Welcher Fluss trennt Frankfurt in Brandenburg von der polnischen Stadt Słubice?",
+      "answer": "Oder",
+      "distractors": ["Neiße", "Main", "Weichsel"],
+      "explanation": "Über die Stadtbrücke gelangt man von Frankfurt (Oder) direkt nach Słubice.",
+      "source": "https://www.frankfurt-oder.de/Verwaltung-Stadtpolitik/Verwaltung/Internationale-Zusammenarbeit/Partnerst%C3%A4dte/Slubice/"
+    },
+    {
+      "question": "Welcher Fluss entspringt im Naturschutzgebiet Moosheide in der Senne?",
+      "answer": "Ems",
+      "distractors": ["Weser", "Ruhr", "Lippe"],
+      "explanation": "An den Quellen der Ems sickert das ganze Jahr über Wasser aus dem Boden.",
+      "source": "https://www.emsradweg.de/emsradweg/pois/emsquellen-und-besuchersteg.php"
+    },
+    {
+      "question": "In welcher Region entspringt die Ruhr?",
+      "answer": "Sauerland",
+      "distractors": ["Harz", "Schwarzwald", "Eifel"],
+      "explanation": "Die Ruhrquelle liegt in einem Wald bei Winterberg.",
+      "source": "https://www.winterberg.de/poi-detail/ruhrquelle-785"
+    },
+    {
+      "question": "Bei welcher Stadt mündet die Lippe in den Rhein?",
+      "answer": "Wesel",
+      "distractors": ["Köln", "Duisburg", "Düsseldorf"],
+      "explanation": "Von ihrer Quelle in Bad Lippspringe bis nach Wesel fließt die Lippe etwa 220 Kilometer.",
+      "source": "https://www.eglv.de/app/uploads/2022/12/20220812-Broschuere-Daten-und-Fakten_LV_EF_Ansicht.pdf#page=4"
+    },
+    {
+      "question": "Wo kommt das Donauwasser wieder ans Licht, das bei Immendingen im Boden versickert?",
+      "answer": "Am Aachtopf",
+      "distractors": ["Am Blautopf", "An der Neckarquelle", "An der Quelle der Iller"],
+      "explanation": "Das Wasser fließt durch unterirdische Spalten und Höhlen bis zum Aachtopf.",
+      "source": "https://www.immendingen.de/startseite/erleben/donauversinkung.html"
+    },
+    {
+      "question": "Wie heißt der berühmte Schieferfelsen am Rhein bei Sankt Goarshausen?",
+      "answer": "Loreley",
+      "distractors": ["Drachenfels", "Bastei", "Teufelsmauer"],
+      "explanation": "An dieser engen Stelle im Rhein waren die starke Strömung und Felsen im Wasser früher eine Gefahr für Schiffe.",
+      "source": "https://www.romantischer-rhein.de/a-loreley-felsen"
+    },
+    {
+      "question": "An welchem Fluss liegt der Hamburger Hafen?",
+      "answer": "Elbe",
+      "distractors": ["Weser", "Ems", "Trave"],
+      "explanation": "Von den Landungsbrücken aus kann man mit der Fähre über die Elbe fahren.",
+      "source": "https://www.hamburg.de/tourismus/hamburger-hafen"
+    },
+    {
+      "question": "Welcher Fluss umfließt die Peißnitzinsel in Halle?",
+      "answer": "Saale",
+      "distractors": ["Unstrut", "Mulde", "Weiße Elster"],
+      "explanation": "Einer der Flussarme an der Insel heißt Wilde Saale.",
+      "source": "https://lvwa.sachsen-anhalt.de/projekte/geocaching/saale-tour"
+    }
+  ]
+}

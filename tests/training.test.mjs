@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import test from "node:test";
-import { checkAnswer, makeQuestions, poolFor, questionFor } from "../docs/training.mjs";
+import { checkAnswer, makeQuestions, poolFor, questionFor, quizEntries, quizFiles } from "../docs/training.mjs";
 
 const key = { topic: "Haus", wordType: "Nomen", english: "the key", german: "der Schlüssel" };
 const open = { topic: "Haus", wordType: "Verben", english: "to open", german: "öffnen" };
@@ -50,4 +51,46 @@ test("A round samples without replacement and preserves the source pool", () => 
   assert.equal(questions.length, 2);
   assert.equal(new Set(questions.map((q) => q.entry)).size, 2);
   assert.deepEqual(makeQuestions([], settings), []);
+});
+
+const lists = quizFiles.map((name) =>
+  JSON.parse(readFileSync(new URL("../docs/quiz/" + name + ".json", import.meta.url), "utf8")));
+const quizSettings = { mode: "germany", topic: "Alle", count: 80 };
+
+test("Each Deutschlandquiz question has four distinct choices and one correct answer", () => {
+  const entries = quizEntries(lists);
+  assert.equal(new Set(entries.map((entry) => entry.question)).size, 80);
+  for (const entry of entries) {
+    const question = questionFor(entry, quizSettings);
+    const { choices, expected, prompt } = question;
+    assert.equal(prompt, entry.question);
+    assert.match(prompt, /\?$/);
+    assert.equal(expected, entry.answer);
+    assert.equal(choices.length, 4, prompt);
+    assert.equal(new Set(choices.map((s) => s.trim().normalize().toLowerCase())).size, 4, prompt);
+    assert.ok(choices.every((s) => s.trim()), prompt);
+    assert.deepEqual(choices.filter((s) => checkAnswer(question, s) === "correct"), [entry.answer], prompt);
+    assert.ok(entry.explanation.trim(), prompt);
+    assert.equal(new URL(entry.source).protocol, "https:", prompt);
+  }
+});
+
+test("Deutschlandquiz supports mixed rounds, category filters and retrying missed questions", () => {
+  assert.deepEqual(lists.map((list) => list.category), ["Bundesländer", "Städte", "Flüsse", "Persönlichkeiten"]);
+  const entries = quizEntries(lists);
+  const mixed = makeQuestions(poolFor(entries, quizSettings), quizSettings);
+  assert.equal(mixed.length, 80);
+  assert.equal(new Set(mixed.map((q) => q.prompt)).size, 80);
+  for (const { category } of lists) {
+    const options = { ...quizSettings, topic: category, count: 10 };
+    const pool = poolFor(entries, options);
+    assert.equal(pool.length, 20, category);
+    assert.ok(pool.every((entry) => entry.topic === category));
+    const questions = makeQuestions(pool, options);
+    assert.equal(questions.length, 10);
+    const [missed] = questions;
+    const [retry] = makeQuestions([missed.entry], options);
+    assert.equal(retry.prompt, missed.prompt);
+    assert.deepEqual(new Set(retry.choices), new Set(missed.choices));
+  }
 });

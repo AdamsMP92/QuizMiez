@@ -1,8 +1,11 @@
-import { checkAnswer, makeQuestions, poolFor } from "./training.mjs";
+import { checkAnswer, makeQuestions, poolFor, quizEntries, quizFiles } from "./training.mjs";
 
 const $ = (selector) => document.querySelector(selector);
 const modes = document.querySelectorAll("#modes button");
-const articles = [...document.querySelectorAll("#articles button")];
+const choiceButtons = {
+  article: [...document.querySelectorAll("#articles button")],
+  germany: [...document.querySelectorAll("#quizChoices button")],
+};
 const input = $("#answer");
 const settings = $("#settings");
 const topicSelect = $("#topicSelect");
@@ -11,19 +14,24 @@ const directionSelect = $("#directionSelect");
 const countInput = $("#countInput");
 const colors = document.querySelectorAll("#colors input");
 const colorKey = "vokabeltrainer.farbe";
-const defaultColors = { write: "salbei", cards: "lavendel", article: "pfirsich" };
+const defaultColors = { write: "salbei", cards: "lavendel", article: "pfirsich", germany: "himmelblau" };
 
 const topicNames = { Behoerden: "Behörden", Gefuehle: "Gefühle", Koerper: "Körper" };
 const topicLabel = (topic) => topicNames[topic] ?? topic;
-const topicIcons = { Haus: "house", Natur: "leaf", Stadt: "city" };
+const topicIcons = {
+  Haus: "house", Natur: "leaf", Stadt: "city",
+  Bundesländer: "pin", Städte: "city", Flüsse: "waves", Persönlichkeiten: "person",
+};
 const wordTypes = { Nomen: "Nomen", Verben: "Verb", Adjektive: "Adjektiv" };
 const defaults = {
   write: { topic: "Haus", wordType: "Alle" },
   cards: { topic: "Natur", wordType: "Nomen" },
   article: { topic: "Stadt", wordType: "Nomen" },
+  germany: { topic: "Alle", wordType: "Alle" },
 };
 
 let dictionary;
+let quiz;
 let mode = "write";
 let preferredColor;
 const rounds = {};
@@ -59,7 +67,11 @@ $("#colors").addEventListener("click", (event) => {
   }
 });
 
-function startRound(options, pool = poolFor(dictionary.entries, options)) {
+function availableEntries(options) {
+  return poolFor(options.mode === "germany" ? quiz.entries : dictionary.entries, options);
+}
+
+function startRound(options, pool = availableEntries(options)) {
   const questions = makeQuestions(pool, options);
   round = {
     options, questions, index: 0, answers: [], correct: 0,
@@ -69,7 +81,16 @@ function startRound(options, pool = poolFor(dictionary.entries, options)) {
   render();
 }
 
-function selectMode(nextMode) {
+async function loadQuiz() {
+  const lists = await Promise.all(quizFiles.map(async (name) => {
+    const response = await fetch("quiz/" + name + ".json");
+    if (!response.ok) throw new Error(name + " · HTTP " + response.status);
+    return response.json();
+  }));
+  return { entries: quizEntries(lists), categories: lists.map((list) => list.category) };
+}
+
+async function selectMode(nextMode) {
   mode = nextMode;
   document.body.dataset.mode = mode;
   for (const button of modes) {
@@ -77,13 +98,45 @@ function selectMode(nextMode) {
   }
   applyColor();
 
+  const isQuiz = mode === "germany";
+  $("#translationNote").hidden = isQuiz;
+  $("#quizNote").hidden = !isQuiz;
+  if (isQuiz && !quiz) {
+    $("#training").hidden = $("#results").hidden = true;
+    $("#configure").disabled = true;
+    $("#inventory").textContent = "";
+    $("#loading").hidden = false;
+    $("#reload").hidden = true;
+    $("#loadText").textContent = "Fragen werden geladen …";
+    const quizButton = $('#modes button[value="germany"]');
+    quizButton.disabled = true;
+    try {
+      quiz = await loadQuiz();
+    } catch (error) {
+      console.error(error);
+      if (mode === "germany") {
+        $("#loadText").textContent = "Die Quizfragen konnten nicht geladen werden.";
+        $("#reload").hidden = false;
+      }
+      return;
+    } finally {
+      quizButton.disabled = false;
+    }
+    if (mode !== "germany") return;
+  }
+  $("#loading").hidden = true;
+  $("#configure").disabled = false;
+  $("#inventory").textContent = isQuiz
+    ? quiz.entries.length + " Fragen · " + quiz.categories.length + " Kategorien"
+    : dictionary.total.toLocaleString("de-DE") + " Einträge · " + dictionary.topics.length + " Themen";
+
   // Each mode keeps its current question, including an unfinished answer.
   if (rounds[mode]) {
     round = rounds[mode];
     render();
   } else {
     const options = { mode, ...defaults[mode], direction: "en-de", count: 10 };
-    if (!poolFor(dictionary.entries, options).length) {
+    if (!availableEntries(options).length) {
       options.topic = "Alle";
       options.wordType = "Alle";
     }
@@ -102,22 +155,28 @@ function readOptions() {
 }
 
 function updateAvailable() {
-  const available = poolFor(dictionary.entries, readOptions()).length;
+  const available = availableEntries(readOptions()).length;
   countInput.max = available;
   if (countInput.valueAsNumber > available) countInput.value = available;
-  $("#available").textContent = available.toLocaleString("de-DE") +
-    (mode === "article" ? " Nomen mit Artikel verfügbar" : " Einträge verfügbar");
+  const unit = mode === "germany" ? "Fragen" : mode === "article" ? "Nomen mit Artikel" : "Einträge";
+  $("#available").textContent = available.toLocaleString("de-DE") + " " + unit + " verfügbar";
   $("#settingsForm button[type=submit]").disabled = !available;
 }
 
 function openSettings() {
   const { topic, wordType, direction, count } = round.options;
+  const isQuiz = mode === "germany";
+  $("#topicLabel").textContent = isQuiz ? "Kategorie" : "Thema";
+  $("#countLabel").textContent = isQuiz ? "Fragen pro Runde" : "Wörter pro Runde";
+  const topics = isQuiz ? quiz.categories : dictionary.topics.map((item) => item.name);
+  topicSelect.replaceChildren(new Option(isQuiz ? "Alle Kategorien" : "Alle Themen", "Alle"));
+  for (const name of topics) topicSelect.add(new Option(topicLabel(name), name));
   topicSelect.value = topic;
   wordTypeSelect.value = wordType;
   directionSelect.value = direction;
   countInput.value = count;
-  directionSelect.parentElement.hidden = mode === "article";
-  wordTypeSelect.parentElement.hidden = mode === "article";
+  directionSelect.parentElement.hidden = isQuiz || mode === "article";
+  wordTypeSelect.parentElement.hidden = isQuiz || mode === "article";
   updateAvailable();
   settings.showModal();
   topicSelect.focus();
@@ -126,7 +185,8 @@ function openSettings() {
 function renderStatus() {
   const total = round.questions.length;
   const cards = mode === "cards";
-  $("#position").textContent = (cards ? "Karte " : "Wort ") + (round.index + 1) + " von " + total;
+  const unit = mode === "germany" ? "Frage" : cards ? "Karte" : "Wort";
+  $("#position").textContent = unit + " " + (round.index + 1) + " von " + total;
   $("#score").textContent = round.correct + (cards ? " gewusst" : " richtig");
   const bar = $("#progress");
   bar.replaceChildren();
@@ -145,8 +205,9 @@ function renderStatus() {
 
 function renderQuestion({ entry, prompt, expected }, answer) {
   const article = mode === "article";
+  const isQuiz = mode === "germany";
   const reversed = round.options.direction === "de-en";
-  const german = article || (round.flipped !== reversed);
+  const german = isQuiz || article || (round.flipped !== reversed);
   const title = $("#word");
   const before = $("#beforeWord");
   const meaning = $("#meaning");
@@ -154,8 +215,9 @@ function renderQuestion({ entry, prompt, expected }, answer) {
   $(".landscape").classList.toggle("house", entry.topic === "Haus");
   $("#topic").textContent = topicLabel(entry.topic);
   $("#topicIcon").setAttribute("href", "#" + (topicIcons[entry.topic] ?? "book"));
-  $("#wordType").textContent = wordTypes[entry.wordType];
-  $("#direction").hidden = article;
+  $("#wordType").hidden = isQuiz;
+  $("#wordType").textContent = wordTypes[entry.wordType] ?? "";
+  $("#direction").hidden = isQuiz || article;
   $("#source").textContent = reversed ? "DE" : "EN";
   $("#target").textContent = reversed ? "EN" : "DE";
 
@@ -167,7 +229,7 @@ function renderQuestion({ entry, prompt, expected }, answer) {
   title.textContent = article && answer ? entry.german : round.flipped ? expected : prompt;
   title.lang = german ? "de" : "en";
   const length = article ? entry.german.length : title.textContent.length;
-  title.className = length > 17 ? "long" : length > 11 ? "medium" : "";
+  title.className = isQuiz ? "quiz" : length > 17 ? "long" : length > 11 ? "medium" : "";
   title.classList.toggle("blank", article && !answer);
 }
 
@@ -191,8 +253,12 @@ function renderWriting({ entry, expected }, answer) {
   $("#hint span").textContent = round.hint ? hint.charAt(0) + "…" : "Tipp";
 }
 
-function renderArticles(expected, answer) {
-  for (const button of articles) {
+function renderChoices({ choices, expected }, answer) {
+  for (const [index, button] of choiceButtons[mode].entries()) {
+    if (choices) {
+      button.value = choices[index];
+      button.querySelector("span").textContent = button.value;
+    }
     button.disabled = Boolean(answer);
     button.classList.toggle("correct", Boolean(answer) && button.value === expected);
     button.classList.toggle("wrong", Boolean(answer && !answer.correct && button.value === answer.given));
@@ -207,6 +273,19 @@ function renderFeedback(question, answer) {
 
   $("#next span").textContent = round.index + 1 === round.questions.length ? "Auswertung" : "Weiter";
   note.classList.toggle("correct", answer.correct);
+  if (mode === "germany") {
+    const line = document.createElement("span");
+    const verdict = document.createElement("strong");
+    verdict.textContent = answer.correct ? "Richtig!" : "Richtig wäre „" + question.expected + "“.";
+    const link = document.createElement("a");
+    link.href = question.entry.source;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    link.textContent = "Quelle ↗";
+    line.append(verdict, " " + question.entry.explanation + " ", link);
+    note.append(line);
+    return;
+  }
   if (mode === "article") {
     note.textContent = answer.correct ? "Richtig!" : "Hier passt „" + question.expected + "“.";
     return;
@@ -238,8 +317,9 @@ function render() {
   $("#answerForm").hidden = mode !== "write";
   $("#flashActions").hidden = mode !== "cards";
   $("#articles").hidden = mode !== "article";
+  $("#quizChoices").hidden = mode !== "germany";
   if (mode === "write") renderWriting(question, answer);
-  if (mode === "article") renderArticles(question.expected, answer);
+  if (choiceButtons[mode]) renderChoices(question, answer);
   if (mode === "cards") {
     $("#flip").hidden = round.flipped;
     $("#unknown").hidden = !round.flipped;
@@ -252,7 +332,13 @@ function focusExercise() {
   if ($("#training").hidden) $("#resultHeading").focus();
   else if (mode === "write") input.focus();
   else if (mode === "cards") $("#flip").focus();
-  else articles[0].focus();
+  else {
+    choiceButtons[mode][0].focus();
+    // On small screens the previous explanation may have scrolled the question out of view.
+    if (mode === "germany" && $("#training").getBoundingClientRect().top < 0) {
+      $("#training").scrollIntoView({ block: "start" });
+    }
+  }
 }
 
 function advance() {
@@ -298,7 +384,8 @@ function renderResults() {
     const solution = document.createElement("strong");
     const details = document.createElement("small");
     solution.textContent = mode === "article" ? entry.german : expected;
-    details.textContent = topicLabel(entry.topic) + " · " + wordTypes[entry.wordType];
+    details.textContent = topicLabel(entry.topic);
+    if (entry.wordType) details.textContent += " · " + wordTypes[entry.wordType];
     if (!cards) details.textContent += " · Deine Antwort „" + (given || "–") + "“";
     item.append((mode === "article" ? entry.english : prompt) + " → ", solution, details);
     return item;
@@ -362,13 +449,13 @@ $("#flip").addEventListener("click", () => {
 });
 $("#unknown").addEventListener("click", () => grade("", false));
 $("#known").addEventListener("click", () => grade("", true));
-for (const button of articles) {
+for (const button of Object.values(choiceButtons).flat()) {
   button.addEventListener("click", () => grade(button.value));
 }
 document.addEventListener("keydown", (event) => {
-  if (mode !== "article" || settings.open || $("#training").hidden || event.repeat ||
+  if (!choiceButtons[mode] || settings.open || $("#training").hidden || event.repeat ||
       event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
-  if (["1", "2", "3"].includes(event.key)) articles[Number(event.key) - 1].click();
+  choiceButtons[mode][Number(event.key) - 1]?.click();
 });
 
 $("#next").addEventListener("click", advance);
@@ -381,7 +468,7 @@ $("#restart").addEventListener("click", () => {
   startRound(round.options);
   focusExercise();
 });
-$("#reload").addEventListener("click", () => location.reload());
+$("#reload").addEventListener("click", () => mode === "germany" ? selectMode(mode) : location.reload());
 
 async function init() {
   restoreColor();
@@ -391,18 +478,12 @@ async function init() {
   dictionary = await response.json();
   if (!dictionary.entries?.length) throw new Error("Das Wörterbuch ist leer.");
 
-  const total = dictionary.total.toLocaleString("de-DE");
-  $("#inventory").textContent = total + " Einträge · " + dictionary.topics.length + " Themen";
-  topicSelect.add(new Option("Alle Themen", "Alle"));
-  for (const topic of dictionary.topics) topicSelect.add(new Option(topicLabel(topic.name), topic.name));
   wordTypeSelect.add(new Option("Alle Wortarten", "Alle"));
   for (const type of dictionary.wordTypes) wordTypeSelect.add(new Option(type, type));
 
-  selectMode("write");
-  $("#loading").hidden = true;
   $("#colors").hidden = false;
-  $("#configure").disabled = false;
   for (const button of modes) button.disabled = false;
+  await selectMode(location.hash === "#deutschlandquiz" ? "germany" : "write");
 }
 
 init().catch((error) => {
