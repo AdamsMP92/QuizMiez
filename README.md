@@ -175,8 +175,9 @@ lassen sich Thema und Länge für jeden Modus getrennt einstellen.
 - **Schreiben** – Übersetzung eintippen und mit Enter prüfen. Bei deutschen
   Nomen gehört der Artikel zur Antwort. Ein zweites Enter führt zur nächsten
   Frage.
-- **Karteikarten** – Karte umdrehen und mit „Nicht Gewusst“ oder „Gewusst“
-  bewerten. Nicht gewusste Karten lassen sich am Ende der Runde wiederholen.
+- **Karteikarten** – Mit **9** die Karte umdrehen. Danach mit **1** („Nicht
+  Gewusst“) oder **2** („Gewusst“) bewerten. Die nächste Karte erscheint
+  automatisch. Nicht gewusste Karten lassen sich am Ende der Runde wiederholen.
 - **Artikelquiz** – Bei Nomen den passenden Artikel anklicken oder die Tasten
   1 (der), 2 (die) und 3 (das) verwenden.
 - **[Deutschlandquiz](https://adamsmp92.github.io/german_dictionary/#deutschlandquiz)** –
@@ -185,6 +186,11 @@ lassen sich Thema und Länge für jeden Modus getrennt einstellen.
   Quellenlink. Die erste Runde zieht zehn Fragen aus allen acht Kategorien.
   Unter **Runde anpassen** lassen sich eine einzelne Kategorie und die
   Anzahl der Fragen wählen.
+
+Im Artikelquiz und Deutschlandquiz führt **9** nach der Antwort zur nächsten
+Frage und nach der letzten Antwort zur Auswertung. Die Zahlen auf den Tasten
+funktionieren auch mit einer Fernbedienung, wenn der Fernseher die Ziffern an
+den Browser weitergibt.
 
 Unter der Aufgabe stehen in jedem Modus fünf Designfarben zur Wahl. Die
 Auswahl gilt für alle vier Modi. Der Browser speichert sie lokal, sofern er

@@ -432,7 +432,7 @@ footer {
   border-radius: 15px;
   box-shadow: 0 2px 0 var(--line);
 }
-.choices kbd {
+button kbd {
   display: grid;
   place-items: center;
   flex: none;
@@ -443,6 +443,8 @@ footer {
   color: var(--brand);
   font: 680 0.9rem system-ui;
 }
+.primary kbd { background: white; }
+#next:not([aria-keyshortcuts]) kbd { display: none; }
 @media (hover: hover) {
   .choices button:enabled:hover { background: var(--soft); border-color: var(--brand); }
   .choices button:enabled:hover kbd { background: var(--brand); color: white; }
@@ -596,7 +598,7 @@ dialog::backdrop { background: rgb(12 27 22 / 35%); }
   [data-mode="germany"] .question { margin: 13px 0 20px; }
   #quizChoices { grid-template-columns: 1fr; }
   #quizChoices button { min-height: 50px; font-size: 0.97rem; padding: 8px 12px; gap: 11px; }
-  #quizChoices kbd { width: 27px; height: 27px; }
+  button kbd { width: 27px; height: 27px; }
   [data-mode="germany"] #feedback:not(:empty) { font-size: 0.9rem; padding: 16px 0; }
   :is([data-mode="article"], [data-mode="germany"]) #next { align-self: stretch; }
   #results { padding: 32px 19px 24px; }
@@ -604,7 +606,8 @@ dialog::backdrop { background: rgb(12 27 22 / 35%); }
 }
 
 @media (max-width: 530px) {
-  #articles kbd { display: none; }
+  #articles button { gap: 6px; padding-inline: 5px; }
+  #articles kbd, #flashActions kbd { width: 23px; height: 23px; border-radius: 7px; }
   #modes button { font-size: clamp(0.78rem, 3.65vw, 0.9rem); gap: 5px; }
   .fields { grid-template-columns: minmax(0, 1fr); gap: 12px; margin-block: 14px; }
   dialog { padding: 20px; }
@@ -616,9 +619,8 @@ dialog::backdrop { background: rgb(12 27 22 / 35%); }
   #configure { padding: 0; width: 44px; min-height: 44px; }
   #configure span { display: none; }
   .exercise { padding-inline: 16px; }
-  #flashActions .icon { display: none; }
   #flashActions { gap: 7px; }
-  #flashActions button { padding-inline: 12px; }
+  #flashActions button { padding-inline: 8px; }
   #characters { gap: 2px; }
   #hint { font-size: 0.8rem; gap: 2px; padding-inline: 1px; }
   #tools { gap: 4px; }

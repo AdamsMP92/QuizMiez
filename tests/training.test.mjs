@@ -1,12 +1,31 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import test from "node:test";
-import { checkAnswer, makeQuestions, poolFor, questionFor, quizEntries, quizFiles } from "../docs/training.mjs";
+import { checkAnswer, makeQuestions, poolFor, questionFor, quizEntries, quizFiles, shortcutDigit } from "../docs/training.mjs";
 
 const key = { topic: "Haus", wordType: "Nomen", english: "the key", german: "der Schlüssel" };
 const open = { topic: "Haus", wordType: "Verben", english: "to open", german: "öffnen" };
 const tree = { topic: "Natur", wordType: "Nomen", english: "the tree", german: "der Baum" };
 const settings = { mode: "write", topic: "Alle", wordType: "Alle", direction: "en-de", count: 2 };
+
+test("Number keys, numpad and remote codes give the same shortcut", () => {
+  for (const digit of ["1", "2", "3", "4", "9"]) {
+    assert.equal(shortcutDigit({ key: digit }), digit);
+    assert.equal(shortcutDigit({ key: "Unidentified", code: "Digit" + digit }), digit);
+    assert.equal(shortcutDigit({ code: "Numpad" + digit }), digit);
+    assert.equal(shortcutDigit({ keyCode: 48 + Number(digit) }), digit);
+    assert.equal(shortcutDigit({ keyCode: 96 + Number(digit) }), digit);
+  }
+});
+
+test("Shortcuts ignore held keys, modifiers, text composition and navigation keys", () => {
+  for (const flag of ["repeat", "altKey", "ctrlKey", "metaKey", "shiftKey", "isComposing", "defaultPrevented"]) {
+    assert.equal(shortcutDigit({ key: "9", [flag]: true }), undefined);
+  }
+  assert.equal(shortcutDigit({ key: "PageUp", code: "Numpad9" }), undefined);
+  assert.equal(shortcutDigit({ key: "ArrowRight", keyCode: 39 }), undefined);
+  assert.equal(shortcutDigit({ key: "Unidentified", keyCode: 13 }), undefined);
+});
 
 test("Topic and word type filters apply together", () => {
   const entries = [key, open, tree];

@@ -1,5 +1,20 @@
 const nounWithArticle = /^(der|die|das)\s+(\S.*)$/i;
 
+export function shortcutDigit(event) {
+  if (event.defaultPrevented || event.repeat || event.isComposing ||
+      event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+  if (event.key && event.key !== "Unidentified") {
+    return /^\d$/.test(event.key) ? event.key : undefined;
+  }
+
+  // Some TV browsers only report a physical key or a legacy key code.
+  const key = /^(?:Digit|Numpad)(\d)$/.exec(event.code);
+  if (key) return key[1];
+  const code = event.keyCode;
+  if (code >= 48 && code <= 57) return String(code - 48);
+  if (code >= 96 && code <= 105) return String(code - 96);
+}
+
 export const quizFiles = [
   "bundeslaender", "staedte", "fluesse", "persoenlichkeiten",
   "inseln", "berge", "sehenswuerdigkeiten", "geschichte",

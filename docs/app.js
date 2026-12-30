@@ -1,4 +1,4 @@
-import { checkAnswer, makeQuestions, poolFor, quizEntries, quizFiles } from "./training.mjs?v=local";
+import { checkAnswer, makeQuestions, poolFor, quizEntries, quizFiles, shortcutDigit } from "./training.mjs?v=local";
 
 const $ = (selector) => document.querySelector(selector);
 const modes = document.querySelectorAll("#modes button");
@@ -268,9 +268,12 @@ function renderChoices({ choices, expected }, answer) {
 function renderFeedback(question, answer) {
   const note = $("#feedback");
   note.replaceChildren();
-  $("#next").hidden = !answer;
+  const next = $("#next");
+  next.hidden = !answer;
   if (!answer) return;
 
+  if (choiceButtons[mode]) next.setAttribute("aria-keyshortcuts", "9");
+  else next.removeAttribute("aria-keyshortcuts");
   $("#next span").textContent = round.index + 1 === round.questions.length ? "Auswertung" : "Weiter";
   note.classList.toggle("correct", answer.correct);
   if (mode === "germany") {
@@ -453,9 +456,16 @@ for (const button of Object.values(choiceButtons).flat()) {
   button.addEventListener("click", () => grade(button.value));
 }
 document.addEventListener("keydown", (event) => {
-  if (!choiceButtons[mode] || settings.open || $("#training").hidden || event.repeat ||
-      event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
-  choiceButtons[mode][Number(event.key) - 1]?.click();
+  if (mode === "write" || settings.open || $("#training").hidden) return;
+  const digit = shortcutDigit(event);
+  if (!digit) return;
+  // Several modes share the same numbers. Only activate a visible, enabled action.
+  for (const button of document.querySelectorAll(`#training button[aria-keyshortcuts="${digit}"]:enabled`)) {
+    if (button.closest("[hidden]")) continue;
+    event.preventDefault();
+    button.click();
+    return;
+  }
 });
 
 $("#next").addEventListener("click", advance);
