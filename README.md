@@ -195,7 +195,7 @@ Beim Schreiben und bei den Karteikarten sind auch Wortart und Sprachrichtung
 wählbar. Beim Moduswechsel bleibt jede Runde bis zum Neuladen der Seite erhalten.
 Am Ende lassen sich Fehler gezielt wiederholen.
 
-Das Deutschlandquiz umfasst 160 Fragen in acht Listen mit je 20 Fragen.
+Das Deutschlandquiz umfasst 320 Fragen in acht Listen mit je 40 Fragen.
 
 - [Bundesländer](docs/quiz/bundeslaender.json)
 - [Städte](docs/quiz/staedte.json)

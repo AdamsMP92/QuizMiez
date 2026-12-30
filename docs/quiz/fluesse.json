@@ -140,6 +140,146 @@
       "distractors": ["Unstrut", "Mulde", "Weiße Elster"],
       "explanation": "Einer der Flussarme an der Insel heißt Wilde Saale.",
       "source": "https://lvwa.sachsen-anhalt.de/projekte/geocaching/saale-tour"
+    },
+    {
+      "question": "In welches Land kommt man von Kehl aus über die Rheinbrücke nach Straßburg?",
+      "answer": "Frankreich",
+      "distractors": ["Schweiz", "Niederlande", "Österreich"],
+      "explanation": "Seit der Gartenschau 2004 verbindet eine Brücke für Fußgänger und Radfahrer die beiden Rheinufer.",
+      "source": "https://www.visitstrasbourg.fr/de/entdecken/ausflugsideen-in-der-naehe/in-deutschland/f223012583_passerelle-des-deux-rives-kehl/"
+    },
+    {
+      "question": "In welchen Fluss mündet die Saar bei Konz?",
+      "answer": "Mosel",
+      "distractors": ["Rhein", "Nahe", "Lahn"],
+      "explanation": "Die Saar entspringt in Frankreich und fließt rund 280 Kilometer bis zur Mosel.",
+      "source": "https://www.konz.de/de/tourismus/sehenswertes/saarmuendung/"
+    },
+    {
+      "question": "Wie können Boote in Weilburg eine lange Schleife der Lahn abkürzen?",
+      "answer": "Durch einen Tunnel",
+      "distractors": ["Über eine Kanalbrücke", "Mit einem Schiffshebewerk", "Über einen See"],
+      "explanation": "Der 195 Meter lange Schiffstunnel führt unter dem Mühlberg hindurch.",
+      "source": "https://www.weilburg.de/kultur-tourismus/sehenswuerdigkeiten-ausflugsziele/sehenswerte-bauwerke/schiffstunnel"
+    },
+    {
+      "question": "Was wird bei niedrigem Wasserstand im Edersee bei Asel sichtbar?",
+      "answer": "Eine alte Brücke",
+      "distractors": ["Ein Kirchturm", "Eine Burg", "Ein Leuchtturm"],
+      "explanation": "Die Brücke mit vier Bögen führte über die Eder, bevor der Fluss aufgestaut wurde.",
+      "source": "https://www.edersee.com/entdecke-die-region/edersee-atlantis"
+    },
+    {
+      "question": "Welcher Fluss verbindet die Rostocker Innenstadt mit der Ostsee?",
+      "answer": "Warnow",
+      "distractors": ["Trave", "Peene", "Eider"],
+      "explanation": "Die Warnow erreicht im Rostocker Stadtteil Warnemünde das Meer.",
+      "source": "https://www.rostock.de/"
+    },
+    {
+      "question": "An welchem Fluss liegt der Lübecker Malerwinkel?",
+      "answer": "Trave",
+      "distractors": ["Eider", "Alster", "Weser"],
+      "explanation": "Vom Malerwinkel blickt man über die Trave auf die Lübecker Altstadt.",
+      "source": "https://www.luebeck-tourismus.de/altstadt/poi/malerwinkel"
+    },
+    {
+      "question": "Warum staute man die Alster im Mittelalter am heutigen Hamburger Jungfernstieg auf?",
+      "answer": "Um Mühlen anzutreiben",
+      "distractors": ["Um Felder zu bewässern", "Um einen Fischteich anzulegen", "Um die Stadt zu verteidigen"],
+      "explanation": "Ab 1235 hielt ein Damm das Wasser der Alster für die Mühlen zurück.",
+      "source": "https://www.hamburg.de/tourismus/sehenswuerdigkeiten/alster/alster-hamburg-300156"
+    },
+    {
+      "question": "Wie heißt die ehemalige Fischersiedlung an der Regnitz in Bamberg?",
+      "answer": "Klein Venedig",
+      "distractors": ["Klein Amsterdam", "Klein Paris", "Klein Hamburg"],
+      "explanation": "Am Fluss stehen dicht nebeneinander Fachwerkhäuser mit kleinen Gärten und Bootsanlegern.",
+      "source": "https://www.bamberg.info/poi/klein_venedig-4650/"
+    },
+    {
+      "question": "In welcher Stadt liegt der Lechfall?",
+      "answer": "Füssen",
+      "distractors": ["Augsburg", "Landsberg am Lech", "Schongau"],
+      "explanation": "Der Lech kommt aus Österreich und fließt über den Wasserfall in Füssen weiter nach Augsburg.",
+      "source": "https://www.fuessen.de/anderszeit/wasser/lech/"
+    },
+    {
+      "question": "Welcher Fluss entsteht in Fürth aus Rednitz und Pegnitz?",
+      "answer": "Regnitz",
+      "distractors": ["Main", "Altmühl", "Fränkische Saale"],
+      "explanation": "Die beiden Flüsse treffen sich nordwestlich der Fürther Altstadt.",
+      "source": "https://www.fuerth.de/kultur-freizeit/freizeit/"
+    },
+    {
+      "question": "In welchen Fluss mündet die Iller bei Ulm?",
+      "answer": "Donau",
+      "distractors": ["Lech", "Isar", "Neckar"],
+      "explanation": "Der Iller-Radweg führt von den Allgäuer Alpen bis zur Mündung in die Donau.",
+      "source": "https://www.allgaeu.de/draussen/rad/illerradweg"
+    },
+    {
+      "question": "In welchem Land entspringt die Isar?",
+      "answer": "Österreich",
+      "distractors": ["Deutschland", "Schweiz", "Italien"],
+      "explanation": "Das Quellgebiet der Isar liegt im Karwendel bei Scharnitz in Tirol.",
+      "source": "https://www.seefeld.com/de/isarursprung.html"
+    },
+    {
+      "question": "Welche beiden Flüsse bilden bei Donaueschingen die Donau?",
+      "answer": "Brigach und Breg",
+      "distractors": ["Kocher und Jagst", "Enz und Nagold", "Wutach und Gutach"],
+      "explanation": "Die Stelle am Stadtrand, an der Brigach und Breg zusammenfließen, heißt Donauursprung.",
+      "source": "https://www.donaueschingen.de/donauursprung"
+    },
+    {
+      "question": "Welcher Fluss fließt durch die Weltenburger Enge bei Kelheim?",
+      "answer": "Donau",
+      "distractors": ["Altmühl", "Inn", "Isar"],
+      "explanation": "Kurz vor der engen Schlucht passiert die Donau das Kloster Weltenburg.",
+      "source": "https://www.kelheim.de/ortsteile/"
+    },
+    {
+      "question": "Zu welchem Fluss gehört der Breitstrom unter der Erfurter Krämerbrücke?",
+      "answer": "Gera",
+      "distractors": ["Ilm", "Unstrut", "Saale"],
+      "explanation": "Die Häuser auf der Krämerbrücke bilden eine ganze Straße über diesem Arm der Gera.",
+      "source": "https://www.erfurt-tourismus.de/stadtfuehrungen/gruppenerlebnisse/brueckengeschichten-mit-herz-die-kraemerbruecke/"
+    },
+    {
+      "question": "Bei welcher Stadt mündet die Mulde in die Elbe?",
+      "answer": "Dessau-Roßlau",
+      "distractors": ["Dresden", "Magdeburg", "Meißen"],
+      "explanation": "Von der Vereinigung der Zwickauer und der Freiberger Mulde bei Sermuth sind es noch rund 120 Kilometer bis zur Elbe.",
+      "source": "https://www.leipzig.travel/erleben/wasserwandern-in-leipzig"
+    },
+    {
+      "question": "Was treibt die historische Fähre im Blütengrund bei Naumburg an?",
+      "answer": "Die Strömung des Flusses",
+      "distractors": ["Der Wind in einem Segel", "Ein Dieselmotor", "Ein Elektromotor"],
+      "explanation": "An der Mündung der Unstrut in die Saale lenkt der Fährmann die Fähre mit einem Ruder.",
+      "source": "https://www.saale-unstrut-tourismus.de/region/highlights/detail/faehre-bluetengrund/"
+    },
+    {
+      "question": "Welcher Fluss trennt Görlitz von der polnischen Stadt Zgorzelec?",
+      "answer": "Lausitzer Neiße",
+      "distractors": ["Oder", "Spree", "Weiße Elster"],
+      "explanation": "Seit 2004 verbindet eine Fußgängerbrücke über die Neiße die beiden Städte wieder.",
+      "source": "https://www.sachsen-tourismus.de/blog/goerlitz-entdecken"
+    },
+    {
+      "question": "Aus wie vielen Quellen in der Paderborner Innenstadt entspringt die Pader ungefähr?",
+      "answer": "Aus rund 200",
+      "distractors": ["Aus rund 5", "Aus rund 20", "Aus rund 50"],
+      "explanation": "Aus den mehr als 200 Quellen sprudeln zusammen im Schnitt etwa 5.000 Liter Wasser pro Sekunde.",
+      "source": "https://www.paderborn.de/microsite/hochstift/impressionen/Paderquellgebiet.php"
+    },
+    {
+      "question": "In welchem Gebirge entspringt die Elbe?",
+      "answer": "Riesengebirge",
+      "distractors": ["Erzgebirge", "Harz", "Bayerischer Wald"],
+      "explanation": "Auf der tschechischen Seite des Riesengebirges markiert ein Steinkreis den Beginn der Elbe.",
+      "source": "https://www.elberadweg.de/Poi/elbquelle-pramen-labe-riesengebirge/"
     }
   ]
 }

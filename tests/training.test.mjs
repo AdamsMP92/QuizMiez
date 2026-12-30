@@ -59,7 +59,8 @@ const categories = [
   "Bundesländer", "Städte", "Flüsse", "Persönlichkeiten",
   "Inseln", "Berge", "Sehenswürdigkeiten", "Deutsche Geschichte",
 ];
-const quizSettings = { mode: "germany", topic: "Alle", count: categories.length * 20 };
+const questionsPerCategory = 40;
+const quizSettings = { mode: "germany", topic: "Alle", count: categories.length * questionsPerCategory };
 
 test("Each Deutschlandquiz question has four distinct choices and one correct answer", () => {
   const entries = quizEntries(lists);
@@ -89,7 +90,7 @@ test("Deutschlandquiz supports mixed rounds, category filters and retrying misse
   for (const { category } of lists) {
     const options = { ...quizSettings, topic: category, count: 10 };
     const pool = poolFor(entries, options);
-    assert.equal(pool.length, 20, category);
+    assert.equal(pool.length, questionsPerCategory, category);
     assert.ok(pool.every((entry) => entry.topic === category));
     const questions = makeQuestions(pool, options);
     assert.equal(questions.length, 10);

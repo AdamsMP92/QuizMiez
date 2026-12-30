@@ -140,6 +140,146 @@
       "distractors": ["Bundestag", "Bundesversammlung", "Bundesverfassungsgericht"],
       "explanation": "Im Bundesrat sitzen Mitglieder der Landesregierungen aller 16 Bundesländer.",
       "source": "https://www.bundestag.de/services/glossar/bundesrat-245356"
+    },
+    {
+      "question": "In welchem Bundesland leben die meisten Menschen?",
+      "answer": "Nordrhein-Westfalen",
+      "distractors": ["Bayern", "Niedersachsen", "Baden-Württemberg"],
+      "explanation": "Rund um Rhein und Ruhr liegen viele große Städte dicht beieinander, etwa Düsseldorf, Duisburg und Essen.",
+      "source": "https://www.deutschland.de/de/topic/politik/deutschland-europa/laender"
+    },
+    {
+      "question": "Welche Farben haben die Rauten auf der bayerischen Flagge?",
+      "answer": "Weiß und Blau",
+      "distractors": ["Rot und Weiß", "Schwarz und Gelb", "Grün und Weiß"],
+      "explanation": "Bayern hat zwei offizielle Flaggen. Die eine zeigt Rauten, die andere zwei Streifen in denselben Farben.",
+      "source": "https://www.bayern.de/der-freistaat/"
+    },
+    {
+      "question": "Wie heißt die Landeshauptstadt von Baden-Württemberg?",
+      "answer": "Stuttgart",
+      "distractors": ["Karlsruhe", "Freiburg im Breisgau", "Mannheim"],
+      "explanation": "Stuttgart ist die Hauptstadt des Bundeslandes, das viele Menschen liebevoll „Ländle“ nennen.",
+      "source": "https://www.deutschland.de/de/topic/politik/deutschland-europa/laender"
+    },
+    {
+      "question": "Welches heutige Bundesland spielte in der Qualifikation zur Fußball-WM 1954 gegen die Bundesrepublik?",
+      "answer": "Saarland",
+      "distractors": ["Bayern", "Sachsen", "Hessen"],
+      "explanation": "Das Saarland hatte damals eine eigene Nationalmannschaft. Beide Spiele gewann der spätere Weltmeister aus der Bundesrepublik.",
+      "source": "https://www.deutschland.de/de/topic/politik/deutschland-europa/laender"
+    },
+    {
+      "question": "Wofür ist die sächsische Stadt Meißen seit 1710 berühmt?",
+      "answer": "Für Porzellan",
+      "distractors": ["Für Taschenuhren", "Für Spitzenstoffe", "Für Mundharmonikas"],
+      "explanation": "In Meißen entstand die erste Porzellanmanufaktur Europas. Porzellan war damals so kostbar, dass es „weißes Gold“ hieß.",
+      "source": "https://www.geschichte.sachsen.de/sachsen-im-wandel-5684.html"
+    },
+    {
+      "question": "Welches Bundesland hat eine Landgrenze mit Dänemark?",
+      "answer": "Schleswig-Holstein",
+      "distractors": ["Niedersachsen", "Hamburg", "Mecklenburg-Vorpommern"],
+      "explanation": "Im Norden Schleswig-Holsteins liegt der Kreis Schleswig-Flensburg. Die heutige Grenze zu Dänemark geht auf eine Abstimmung von 1920 zurück.",
+      "source": "https://www.schleswig-holstein.de/DE/landesportal/land-und-leute/kreise-kreisfreie-staedte/kreis-schleswig-flensburg"
+    },
+    {
+      "question": "Wie heißt das Landesparlament von Hamburg?",
+      "answer": "Bürgerschaft",
+      "distractors": ["Abgeordnetenhaus", "Landtag", "Senat"],
+      "explanation": "Die Bürgerschaft beschließt die Gesetze für Hamburg. Der Senat ist die Landesregierung.",
+      "source": "https://www.hamburgische-buergerschaft.de/unsere-arbeit/die-aufgaben"
+    },
+    {
+      "question": "In welchem heutigen Bundesland wurde die Himmelsscheibe von Nebra gefunden?",
+      "answer": "Sachsen-Anhalt",
+      "distractors": ["Sachsen", "Thüringen", "Brandenburg"],
+      "explanation": "Die Bronzescheibe lag rund 3.600 Jahre lang im Boden des Mittelbergs bei Nebra.",
+      "source": "https://www.unesco.de/staette/himmelsscheibe-von-nebra/"
+    },
+    {
+      "question": "Welches Bundesland ist flächenmäßig am kleinsten?",
+      "answer": "Bremen",
+      "distractors": ["Berlin", "Hamburg", "Saarland"],
+      "explanation": "Die beiden Teile des kleinsten Bundeslandes liegen an der Weser. Dazwischen liegt ein Stück Niedersachsen.",
+      "source": "https://landesportal.bremen.de/die-geografische-lage-bremens"
+    },
+    {
+      "question": "Welches Tier steht auf dem Berliner Landeswappen auf den Hinterbeinen?",
+      "answer": "Ein Bär",
+      "distractors": ["Ein Löwe", "Ein Pferd", "Ein Hirsch"],
+      "explanation": "Der schwarze Bär hat eine rote Zunge und rote Krallen. Über dem Wappenschild sitzt eine goldene Krone.",
+      "source": "https://www.berlin.de/sen/inneres/buerger-und-staat/verfassungs-und-verwaltungsrecht/hoheitszeichen/landeswappen/artikel.24365.php"
+    },
+    {
+      "question": "In welchem Bundesland liegt der Flughafen Frankfurt am Main?",
+      "answer": "Hessen",
+      "distractors": ["Brandenburg", "Rheinland-Pfalz", "Bayern"],
+      "explanation": "Frankfurt am Main liegt in Hessen. Das ähnlich klingende Frankfurt an der Oder liegt in Brandenburg.",
+      "source": "https://www.deutschland.de/de/topic/politik/deutschland-europa/laender"
+    },
+    {
+      "question": "Was gründete Friedrich Fröbel 1840 im thüringischen Bad Blankenburg?",
+      "answer": "Einen Kindergarten",
+      "distractors": ["Eine Musikhochschule", "Ein Kinderkrankenhaus", "Eine Jugendherberge"],
+      "explanation": "Fröbel gab der Einrichtung ihren Namen. Die Kinder sollten dort wie Pflanzen in einem Garten wachsen und gedeihen.",
+      "source": "https://bildung.thueringen.de/fileadmin/ministerium/publikationen/Arbeitsbericht_Landeselterntage_web.pdf#page=17"
+    },
+    {
+      "question": "Welches Bundesland hat seinen Landtag im Schweriner Schloss?",
+      "answer": "Mecklenburg-Vorpommern",
+      "distractors": ["Schleswig-Holstein", "Brandenburg", "Niedersachsen"],
+      "explanation": "Früher wohnten hier die Herzöge von Mecklenburg-Schwerin. Seit 1990 hat das Parlament des Landes dort seinen Sitz.",
+      "source": "https://www.landtag-mv.de/schloss"
+    },
+    {
+      "question": "In welchem Bundesland wird am meisten Wein erzeugt?",
+      "answer": "Rheinland-Pfalz",
+      "distractors": ["Baden-Württemberg", "Hessen", "Bayern"],
+      "explanation": "Ein großer Teil des deutschen Weins stammt aus Rheinland-Pfalz. Dort wachsen unter anderem Riesling und Silvaner.",
+      "source": "https://www.deutschland.de/de/topic/politik/deutschland-europa/laender"
+    },
+    {
+      "question": "Welche Stadt wurde 1946 Hauptstadt von Niedersachsen?",
+      "answer": "Hannover",
+      "distractors": ["Braunschweig", "Oldenburg", "Göttingen"],
+      "explanation": "Als das neue Land entstand, vereinte es die Länder Hannover, Braunschweig, Oldenburg und Schaumburg-Lippe.",
+      "source": "https://www.niedersachsen.de/startseite/land_leute/die_geschichte/geschichte_des_landes_niedersachsen/themen_ereignisse/-19880.html"
+    },
+    {
+      "question": "Welche Sprache liest man in der Lausitz neben Deutsch auf vielen Ortsschildern?",
+      "answer": "Sorbisch",
+      "distractors": ["Friesisch", "Dänisch", "Slowenisch"],
+      "explanation": "Die Lausitz liegt in Sachsen und Brandenburg. Sorbisch gehört wie Polnisch und Tschechisch zu den westslawischen Sprachen.",
+      "source": "https://www.sorben.sachsen.de/sorben.html"
+    },
+    {
+      "question": "In welcher Landeshauptstadt liegt der Filmstandort Babelsberg?",
+      "answer": "Potsdam",
+      "distractors": ["Schwerin", "Erfurt", "Dresden"],
+      "explanation": "Im Potsdamer Stadtteil Babelsberg in Brandenburg entstanden unter anderem Szenen der Serie „Babylon Berlin“.",
+      "source": "https://www.deutschland.de/de/topic/politik/deutschland-europa/laender"
+    },
+    {
+      "question": "Welche beiden Bundesländer haben ein Ufer am Bodensee?",
+      "answer": "Baden-Württemberg und Bayern",
+      "distractors": ["Bayern und Hessen", "Hessen und Rheinland-Pfalz", "Rheinland-Pfalz und Baden-Württemberg"],
+      "explanation": "Auch Österreich und die Schweiz grenzen an den See. Gemeinsam mit den beiden Bundesländern kümmern sie sich um den Gewässerschutz.",
+      "source": "https://www.igkb.org/die-ikgb/ueber-uns"
+    },
+    {
+      "question": "Wer entscheidet in Deutschland hauptsächlich darüber, wie das Schulwesen organisiert ist?",
+      "answer": "Die Bundesländer",
+      "distractors": ["Der Bundestag", "Die Europäische Kommission", "Die Landkreise"],
+      "explanation": "Jedes Bundesland kann sein Schulsystem selbst gestalten. Deshalb gibt es je nach Land unterschiedliche Schulformen.",
+      "source": "https://www.bpb.de/themen/bildung/dossier-bildung/174625/bildungsrecht-wie-die-verfassung-unser-schulwesen-mit-gestaltet/"
+    },
+    {
+      "question": "Welches Bundesland entstand 1952 durch den Zusammenschluss von drei Ländern im Südwesten?",
+      "answer": "Baden-Württemberg",
+      "distractors": ["Rheinland-Pfalz", "Hessen", "Saarland"],
+      "explanation": "Am 25. April 1952 vereinigten sich Baden, Württemberg-Baden und Württemberg-Hohenzollern.",
+      "source": "https://www.baden-wuerttemberg.de/de/unser-land/geschichte/entstehung-des-suedweststaats"
     }
   ]
 }

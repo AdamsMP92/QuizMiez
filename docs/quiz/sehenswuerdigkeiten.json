@@ -140,6 +140,146 @@
       "distractors": ["Frankreich", "Italien", "Spanien"],
       "explanation": "Schon im 18. Jahrhundert war der Garten für alle frei zugänglich.",
       "source": "https://www.unesco.de/staette/gartenreich-dessau-woerlitz"
+    },
+    {
+      "question": "Wie heißt der Modellflughafen im Hamburger Miniatur Wunderland?",
+      "answer": "Knuffingen Airport",
+      "distractors": ["Wunderland Airport", "Elbtal Airport", "Speicherstadt Airport"],
+      "explanation": "Der Flughafen für die kleinen Modellflugzeuge wurde im Mai 2011 eröffnet.",
+      "source": "https://www.miniatur-wunderland.de/wunderland-entdecken/technik/flughafen"
+    },
+    {
+      "question": "In welchem Nachbarland liegt ein Teil des Muskauer Parks?",
+      "answer": "Polen",
+      "distractors": ["Tschechien", "Österreich", "Dänemark"],
+      "explanation": "Fürst Pückler gestaltete den Park auf beiden Seiten der heutigen Grenze.",
+      "source": "https://www.unesco.de/staette/muskauer-park-park-muzakowski/"
+    },
+    {
+      "question": "In welcher Stadt zeigt das Technikmuseum eine Concorde und eine Tupolew Tu-144?",
+      "answer": "Sinsheim",
+      "distractors": ["Speyer", "Berlin", "München"],
+      "explanation": "Beide Passagierflugzeuge konnten schneller als der Schall fliegen.",
+      "source": "https://www.sinsheim.technik-museum.de/de/community/museumsgeschichten/koeniginnen-des-ueberschalls/"
+    },
+    {
+      "question": "Über wie viele Stufen fallen die Triberger Wasserfälle ins Tal?",
+      "answer": "Sieben",
+      "distractors": ["Drei", "Fünf", "Zwölf"],
+      "explanation": "Das Wasser der Gutach fällt dabei insgesamt 163 Meter in die Tiefe.",
+      "source": "https://www.triberg.de/stadt-triberg/leben-wohnen/natur-erlebnis/deutschlands-hoechste-wasserfaelle"
+    },
+    {
+      "question": "Welche Holzart gab dem Fagus-Werk in Alfeld seinen Namen?",
+      "answer": "Buche",
+      "distractors": ["Eiche", "Fichte", "Kiefer"],
+      "explanation": "Das Werk fertigte früher Schuhleisten aus Buchenholz, und „Fagus“ ist Latein für Buche.",
+      "source": "https://www.unesco.de/staette/fagus-werk-in-alfeld/"
+    },
+    {
+      "question": "In welchem Dom steht die berühmte Figur der Uta von Ballenstedt?",
+      "answer": "Im Naumburger Dom",
+      "distractors": ["Im Magdeburger Dom", "Im Erfurter Dom", "Im Bamberger Dom"],
+      "explanation": "Uta ist eine von zwölf lebensgroßen Stifterfiguren im Westchor.",
+      "source": "https://www.unesco.de/staette/naumburger-dom/"
+    },
+    {
+      "question": "Welchen Höhenunterschied überwinden Schiffe im Schiffshebewerk Niederfinow?",
+      "answer": "36 Meter",
+      "distractors": ["6 Meter", "16 Meter", "86 Meter"],
+      "explanation": "Die Fahrt im Hebewerk dauert für ein Frachtschiff nur wenige Minuten.",
+      "source": "https://www.reiseland-brandenburg.de/poi/barnimer-land/industriekultur/schiffshebewerke-niederfinow/"
+    },
+    {
+      "question": "Welche Burg war auf einem deutschen 500-Mark-Schein zu sehen?",
+      "answer": "Burg Eltz",
+      "distractors": ["Burg Hohenzollern", "Burg Rheinstein", "Burg Hoheneck"],
+      "explanation": "Die Abbildung auf dem Geldschein brachte ihr den Spitznamen „500-DM-Burg“ ein.",
+      "source": "https://burg-eltz.de/de/familie-eltz"
+    },
+    {
+      "question": "Wie kühlte man früher Fleisch in der Augsburger Stadtmetzgerei?",
+      "answer": "Mit Flusswasser",
+      "distractors": ["Mit Schnee aus den Alpen", "Mit Eis aus einem Gletscher", "Mit kalter Luft aus Höhlen"],
+      "explanation": "Wasser aus dem Lech kühlte das Fleisch und spülte Abfälle fort.",
+      "source": "https://www.unesco.de/staette/augsburger-wassermanagement-system/"
+    },
+    {
+      "question": "Welche Form bildet die Rakotzbrücke in Kromlau mit ihrem Spiegelbild?",
+      "answer": "Einen Kreis",
+      "distractors": ["Ein Herz", "Eine Raute", "Eine Acht"],
+      "explanation": "Bei ruhigem Wasser ergänzt die Spiegelung im See den halbrunden Brückenbogen.",
+      "source": "https://www.donaureisen.at/poi-detail/detail/rakotzbruecke"
+    },
+    {
+      "question": "Welcher Fund machte das Neandertal bei Mettmann 1856 berühmt?",
+      "answer": "Knochen eines Urmenschen",
+      "distractors": ["Ein römischer Goldschatz", "Ein vollständiges Mammut", "Höhlenmalereien"],
+      "explanation": "Arbeiter entdeckten die Knochen eines Neandertalers in der Feldhofer Grotte.",
+      "source": "https://neanderthal.de/de/unser-museum/ausstellung/fundgeschichte-neanderthaler"
+    },
+    {
+      "question": "Bei welcher Stadt liegt das ehemalige Kloster Corvey?",
+      "answer": "Höxter",
+      "distractors": ["Paderborn", "Detmold", "Hameln"],
+      "explanation": "Zum Kloster am Ufer der Weser gehörten auch eine Schule und eine Bibliothek.",
+      "source": "https://www.unesco.de/staette/karolingisches-westwerk-und-civitas-corvey/"
+    },
+    {
+      "question": "Was führt von der Plattform des Aussichtsturms am Baumwipfelpfad Bad Wildbad nach unten?",
+      "answer": "Eine Tunnelrutsche",
+      "distractors": ["Eine Seilbahn", "Eine Rolltreppe", "Eine Sommerrodelbahn"],
+      "explanation": "Die Rutsche durch den Turm ist 55 Meter lang.",
+      "source": "https://www.bad-wildbad.de/de/baumwipfelpfad/"
+    },
+    {
+      "question": "Wie viele historische Museumsgebäude gehören zum Welterbe Museumsinsel Berlin?",
+      "answer": "Fünf",
+      "distractors": ["Drei", "Sieben", "Neun"],
+      "explanation": "Das erste dieser Gebäude war das Alte Museum.",
+      "source": "https://www.unesco.de/staette/museumsinsel-berlin/"
+    },
+    {
+      "question": "Was sollte im Bunker Valentin in Bremen im Zweiten Weltkrieg gebaut werden?",
+      "answer": "U-Boote",
+      "distractors": ["Flugzeuge", "Panzer", "Lokomotiven"],
+      "explanation": "Beim Bau der Werft mussten von 1943 bis 1945 Tausende Menschen Zwangsarbeit leisten.",
+      "source": "https://www.denkort-bunker-valentin.de/?id=11"
+    },
+    {
+      "question": "Wo stehen die nachgebauten Pfahlhäuser des Museums in Unteruhldingen?",
+      "answer": "Am Bodensee",
+      "distractors": ["Am Chiemsee", "Am Ammersee", "Am Starnberger See"],
+      "explanation": "Die Holzhäuser zeigen, wie Menschen in der Steinzeit und Bronzezeit am Wasser lebten.",
+      "source": "https://www.pfahlbauten.de/"
+    },
+    {
+      "question": "Wie nennt man die Torhalle des Klosters Lorsch noch?",
+      "answer": "Königshalle",
+      "distractors": ["Ritterhalle", "Kaiserhalle", "Mönchshalle"],
+      "explanation": "Das Gebäude hat sein Aussehen aus der Zeit der Karolinger weitgehend bewahrt.",
+      "source": "https://www.unesco.de/staette/kloster-lorsch-und-altenmuenster/"
+    },
+    {
+      "question": "Welchen Kaiser zeigt das Reiterdenkmal am Deutschen Eck in Koblenz?",
+      "answer": "Wilhelm I.",
+      "distractors": ["Wilhelm II.", "Friedrich III.", "Karl den Großen"],
+      "explanation": "Wilhelm II. wählte den Standort für das Denkmal seines Großvaters aus.",
+      "source": "https://www.romantischer-rhein.de/a-deutsches-eck-mit-kaiserdenkmal"
+    },
+    {
+      "question": "Aus welchem Material besteht die berühmte Bernwardstür im Hildesheimer Dom?",
+      "answer": "Bronze",
+      "distractors": ["Eichenholz", "Eisen", "Silber"],
+      "explanation": "Auch die Bernwardssäule ist aus Bronze gefertigt.",
+      "source": "https://www.unesco.de/staette/mariendom-und-michaeliskirche-in-hildesheim/"
+    },
+    {
+      "question": "Woran erinnert das Saarpolygon in Ensdorf?",
+      "answer": "An den Steinkohlebergbau",
+      "distractors": ["An die Glasherstellung", "An den Weinbau", "An den Schiffbau"],
+      "explanation": "Das begehbare Denkmal aus Stahl ist 30 Meter hoch.",
+      "source": "https://www.urlaub.saarland/attraktion/bergehalde-ensdorf-mit-saarpolygon-54eb7e6dbb"
     }
   ]
 }

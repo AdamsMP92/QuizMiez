@@ -140,6 +140,146 @@
       "distractors": ["Kiel", "Flensburg", "Stralsund"],
       "explanation": "Bei der Hanse Sail können Gäste sogar auf alten Segelschiffen mitfahren.",
       "source": "https://www.hansesail.com/"
+    },
+    {
+      "question": "In welcher Stadt stehen auf der Krämerbrücke bewohnte Häuser?",
+      "answer": "Erfurt",
+      "distractors": ["Jena", "Eisenach", "Gera"],
+      "explanation": "Auf der Brücke gibt es auch kleine Geschäfte und Galerien.",
+      "source": "https://www.erfurt-tourismus.de/sehenswertes/kraemerbruecke"
+    },
+    {
+      "question": "Wie hoch ist der Turm des Ulmer Münsters ungefähr?",
+      "answer": "162 Meter",
+      "distractors": ["82 Meter", "122 Meter", "202 Meter"],
+      "explanation": "Der 1890 vollendete Turm ist genau 161,53 Meter hoch.",
+      "source": "https://www.ulm.de/global/datenpool/orte-und-einrichtungen/m%2Cn%2Co/m%C3%BCnster"
+    },
+    {
+      "question": "Welche bayerische Stadt liegt in einem großen Meteoritenkrater?",
+      "answer": "Nördlingen",
+      "distractors": ["Landshut", "Kempten", "Ingolstadt"],
+      "explanation": "Vor etwa 15 Millionen Jahren schlug dort ein Meteorit ein und hinterließ einen rund 25 Kilometer breiten Krater.",
+      "source": "https://www.noerdlingen.de/tourismus/noerdlingen-entdecken/fuer-kinder"
+    },
+    {
+      "question": "In welcher Stadt findet das traditionelle Stocherkahnrennen mit Kostümparade statt?",
+      "answer": "Tübingen",
+      "distractors": ["Konstanz", "Heilbronn", "Ulm"],
+      "explanation": "Vor dem Rennen auf dem Neckar zeigen die Teams ihre Verkleidungen.",
+      "source": "https://www.tuebingen-info.de/veranstaltungen/tuebinger-stocherkahnrennen-be17d361c0"
+    },
+    {
+      "question": "In welcher Stadt spielt die Sage vom Rattenfänger?",
+      "answer": "Hameln",
+      "distractors": ["Goslar", "Celle", "Hildesheim"],
+      "explanation": "Der Sage nach lockte der Rattenfänger mit seiner Musik auch die Kinder aus der Stadt.",
+      "source": "https://www.hameln.de/de/der-rattenfaenger/die-rattenfaengersage/die-sage-nach-den-bruedern-grimm"
+    },
+    {
+      "question": "Welcher Rohstoff wurde in Lüneburg mehr als 1.000 Jahre lang gewonnen?",
+      "answer": "Salz",
+      "distractors": ["Silber", "Zinn", "Kupfer"],
+      "explanation": "In der früheren Saline befindet sich heute das Deutsche Salzmuseum.",
+      "source": "https://www.salzmuseum.de/de/museum"
+    },
+    {
+      "question": "In welcher Stadt wurde zwischen 1934 und 1936 der Maschsee angelegt?",
+      "answer": "Hannover",
+      "distractors": ["Braunschweig", "Oldenburg", "Osnabrück"],
+      "explanation": "Heute ist der künstliche See ein beliebtes Ausflugsziel in der Stadt.",
+      "source": "https://www.hannover.de/Leben-in-der-Region-Hannover/Verwaltungen-Kommunen/Die-Verwaltung-der-Region-Hannover/Die-H%C3%B6rregion-Hannover/H%C3%B6ren-erleben/H%C3%B6rspazierg%C3%A4nge-und-Co/Maschsee-Geschichte-weiterdenken"
+    },
+    {
+      "question": "In welcher Stadt begann 1135 der Bau der Steinernen Brücke?",
+      "answer": "Regensburg",
+      "distractors": ["Passau", "Würzburg", "Bamberg"],
+      "explanation": "Früher bewachten drei Türme den Zugang zur Stadt über die Brücke.",
+      "source": "https://tourismus.regensburg.de/erleben-entdecken/sehenswuerdigkeiten-unesco-welterbe/steinerne-bruecke"
+    },
+    {
+      "question": "Was lagert in den beiden Türmen der Autostadt Wolfsburg?",
+      "answer": "Neuwagen",
+      "distractors": ["Ersatzteile", "Oldtimer", "Motoren"],
+      "explanation": "In den beiden Türmen ist zusammen Platz für bis zu 800 Autos.",
+      "source": "https://www.autostadt.de/erkunden/autotuerme"
+    },
+    {
+      "question": "In welcher Stadt steht das Deutsche Fußballmuseum?",
+      "answer": "Dortmund",
+      "distractors": ["Gelsenkirchen", "München", "Frankfurt am Main"],
+      "explanation": "Das Museum liegt direkt gegenüber dem Hauptbahnhof.",
+      "source": "https://www.fussballmuseum.de/museum/anfahrt"
+    },
+    {
+      "question": "In welcher Stadt öffnete 1926 das Zeiss-Planetarium im Prinzessinnengarten?",
+      "answer": "Jena",
+      "distractors": ["Erfurt", "Gotha", "Eisenach"],
+      "explanation": "Schon 1924 zeigte Zeiss auf einem Fabrikdach einen künstlichen Sternenhimmel.",
+      "source": "https://planetarium-jena.de/ueber-uns/geschichte/"
+    },
+    {
+      "question": "Wie heißt das Mainzelmännchen auf der Mainzer Fußgängerampel?",
+      "answer": "Det",
+      "distractors": ["Anton", "Berti", "Fritzchen"],
+      "explanation": "Bei Rot steht Det still, bei Grün macht er einen Schritt.",
+      "source": "https://mainz.de/angebote-entdecken/zu-gast-in-mainz/sehenswertes/Mainzelmaennchen-Ampel"
+    },
+    {
+      "question": "Für welche Süßigkeit ist die Schokoladenfabrik in Halle an der Saale bekannt?",
+      "answer": "Halloren Kugeln",
+      "distractors": ["Marzipankartoffeln", "Mozartkugeln", "Dominosteine"],
+      "explanation": "Die Form der Pralinen erinnert an die Silberknöpfe der Salzarbeiter aus Halle.",
+      "source": "https://www.halloren.de/ueber-halloren/die-halloren-story"
+    },
+    {
+      "question": "Welche Stadt lieferte die meisten Kulissen für den Film „Grand Budapest Hotel“?",
+      "answer": "Görlitz",
+      "distractors": ["Dresden", "Chemnitz", "Leipzig"],
+      "explanation": "Wegen der vielen Dreharbeiten trägt die Stadt den Spitznamen „Görliwood“.",
+      "source": "https://www.goerlitz.de/uploads/01-Tourismus-Dokumente/Broschueren_EGZ/Goerlitz-Magazin.pdf#page=22"
+    },
+    {
+      "question": "Welche Stadt heißt wegen ihres Straßenplans auch „Fächerstadt“?",
+      "answer": "Karlsruhe",
+      "distractors": ["Stuttgart", "Freiburg im Breisgau", "Mannheim"],
+      "explanation": "Die Straßen laufen wie die Stäbe eines Fächers am Schloss zusammen.",
+      "source": "https://www.karlsruhe-erleben.de/kunst-kultur/architektur"
+    },
+    {
+      "question": "Was kann man in den „Leezenboxen“ in Münster abstellen?",
+      "answer": "Fahrräder",
+      "distractors": ["Kinderwagen", "Reisekoffer", "Einkaufstaschen"],
+      "explanation": "Am Bahnhof Zentrum Nord gibt es dort sogar Platz für Lastenräder.",
+      "source": "https://www.stadt-muenster.de/verkehrsplanung/mit-dem-rad/parkmoeglichkeiten"
+    },
+    {
+      "question": "Welche Stadt nennt ihre Altstadt „die längste Theke der Welt“?",
+      "answer": "Düsseldorf",
+      "distractors": ["Köln", "Mainz", "Bonn"],
+      "explanation": "Dort liegen besonders viele Kneipen, Bars und Restaurants dicht beieinander.",
+      "source": "https://www.visitduesseldorf.de/erleben/sehenswertes/altstadt"
+    },
+    {
+      "question": "Welche Stadt ist für ihre Messer und Scheren als „Klingenstadt“ bekannt?",
+      "answer": "Solingen",
+      "distractors": ["Remscheid", "Wuppertal", "Hagen"],
+      "explanation": "Im Deutschen Klingenmuseum in Solingen sind auch Schwerter und Bestecke aus vielen Jahrhunderten zu sehen.",
+      "source": "https://www.erih.de/da-will-ich-hin/site/deutsche-klingenmuseum?tx_erihsites_erihmap%5BgetVars%5D%5Bregionalroute%5D=593"
+    },
+    {
+      "question": "In welcher Stadt zeigt das Haus der Geschichte die Dauerausstellung „Deutschland seit 1945“?",
+      "answer": "Bonn",
+      "distractors": ["Berlin", "Weimar", "Potsdam"],
+      "explanation": "Die Ausstellung erzählt von der deutschen Geschichte nach dem Zweiten Weltkrieg.",
+      "source": "https://www.hdg.de/haus-der-geschichte/ausstellungen"
+    },
+    {
+      "question": "Woher kommt der typische Geschmack des Bamberger Rauchbiers?",
+      "answer": "Vom geräucherten Malz",
+      "distractors": ["Vom gerösteten Hopfen", "Von Wacholderbeeren", "Vom geräucherten Salz"],
+      "explanation": "In der Brauerei Schlenkerla trocknet das Malz über einem offenen Holzfeuer.",
+      "source": "https://www.bamberg.info/gastronomie/rauchbierbrauerei_schlenkerla-259/"
     }
   ]
 }
