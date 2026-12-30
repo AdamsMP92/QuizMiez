@@ -53,6 +53,10 @@
           <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 5 6-2 6 2 6-2v16l-6 2-6-2-6 2ZM9 3v16m6-14v16"/></svg>
           Deutschlandquiz
         </button>
+        <button type="button" value="math" aria-pressed="false" disabled>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="3"/><path d="M8 7h8M8 12h3m-1.5-1.5v3M14 12h2M8 16l2.5 2.5m0-2.5L8 18.5m6-2H16m-2 2H16"/></svg>
+          Rechenquiz
+        </button>
       </nav>
       <button id="configure" class="outline" type="button" aria-label="Runde anpassen" aria-haspopup="dialog" disabled>
         <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h3m5 0h10M3 17h10m5 0h3"/><circle cx="8.5" cy="7" r="2.5"/><circle cx="15.5" cy="17" r="2.5"/></svg>
@@ -65,6 +69,34 @@
         <noscript>Bitte aktiviere JavaScript für den Vokabeltrainer.</noscript>
         <p id="loadText"></p>
         <button type="button" class="primary" id="reload" hidden>Erneut versuchen</button>
+      </div>
+
+      <div id="mathControls" hidden>
+        <div class="math-heading">
+          <h2>
+            <svg viewBox="0 0 42 38" width="38" height="35" aria-hidden="true">
+              <rect x="4" y="6" width="23" height="29" rx="5" transform="rotate(-13 15 20)" fill="currentColor" opacity=".36"/>
+              <g transform="rotate(10 25 18)">
+                <rect x="12" y="2" width="26" height="32" rx="5.5" fill="currentColor" stroke="var(--ground)" stroke-width="2"/>
+                <path d="M18 10h14m-14 8h5m-2.5-2.5v5M27 18h5m-14 6 4.5 4.5m0-4.5L18 28.5m9-2.2h5" stroke="white" stroke-width="1.85" stroke-linecap="round"/>
+              </g>
+            </svg>
+            Rechenquiz
+          </h2>
+          <label>
+            <select id="mathKind" aria-label="Zahlen in der Aufgabe">
+              <option value="integer">Mit ganzen Zahlen</option>
+              <option value="fraction">Mit Brüchen</option>
+            </select>
+            <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 6 5 5 5-5"/></svg>
+          </label>
+        </div>
+        <div id="operations" role="group" aria-label="Rechenart">
+          <button type="button" value="add"><span aria-hidden="true">+</span>Plus</button>
+          <button type="button" value="subtract"><span aria-hidden="true">−</span>Minus</button>
+          <button type="button" value="multiply"><span aria-hidden="true">×</span>Multiplizieren</button>
+          <button type="button" value="divide"><span aria-hidden="true">÷</span>Dividieren</button>
+        </div>
       </div>
 
       <section id="training" aria-label="Laufende Runde" hidden>
@@ -120,6 +152,26 @@
                     Prüfen
                     <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 5v8a2 2 0 0 1-2 2H4m5-5-5 5 5 5"/></svg>
                   </button>
+                </div>
+              </form>
+
+              <form id="mathForm" autocomplete="off" novalidate hidden>
+                <div class="equation">
+                  <div id="expression" role="img" aria-live="polite" aria-atomic="true"></div>
+                  <div class="math-answer" role="group" aria-label="Ergebnis">
+                    <input id="numerator" type="text" inputmode="numeric" spellcheck="false"
+                           aria-label="Zähler" placeholder="Zähler" enterkeyhint="next" />
+                    <div class="denominator">
+                      <input id="denominator" type="text" inputmode="numeric" spellcheck="false"
+                             aria-label="Nenner" placeholder="Nenner" enterkeyhint="done" />
+                    </div>
+                  </div>
+                </div>
+                <p id="mathError" role="alert"></p>
+                <div class="actions" id="mathActions">
+                  <button type="button" class="outline" id="sign" aria-label="Vorzeichen wechseln">±</button>
+                  <button type="button" class="outline" id="mathSkip">Weiß nicht</button>
+                  <button type="submit" class="primary">Prüfen <kbd aria-hidden="true">OK</kbd></button>
                 </div>
               </form>
 
@@ -185,6 +237,7 @@
       <span id="inventory"></span>
       <span id="translationNote">Lernmaterial ohne Gewähr für Vollständigkeit und Richtigkeit der Übersetzungen.</span>
       <span id="quizNote" hidden>Über „Runde anpassen“ kannst du eine Kategorie auswählen.</span>
+      <span id="mathNote" hidden></span>
     </footer>
 
     <dialog id="settings" aria-labelledby="settingsHeading">
@@ -202,6 +255,22 @@
             <select id="directionSelect">
               <option value="en-de">Englisch → Deutsch</option>
               <option value="de-en">Deutsch → Englisch</option>
+            </select>
+          </label>
+          <label hidden>Schwierigkeit
+            <select id="difficulty">
+              <option value="easy">Leicht</option>
+              <option value="medium">Mittel</option>
+              <option value="hard">Schwer</option>
+            </select>
+          </label>
+          <label hidden>Zahlenbereich
+            <select id="range">
+              <option value="10">Bis 10</option>
+              <option value="20">Bis 20</option>
+              <option value="50">Bis 50</option>
+              <option value="100">Bis 100</option>
+              <option value="1000">Bis 1.000</option>
             </select>
           </label>
           <label><span id="countLabel">Wörter pro Runde</span><input type="number" id="countInput" min="1" value="10" inputmode="numeric" required /></label>

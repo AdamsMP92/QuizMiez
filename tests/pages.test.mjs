@@ -11,7 +11,7 @@ test("The page, module imports and training data use the same release", () => {
     assert.ok(html.includes(`"${file}?v=${version}"`), file);
   }
   // The browser doesn't propagate an entry module's query string to its dependencies.
-  for (const file of ["./training.mjs", "dictionary.json", "quiz/${name}.json"]) {
+  for (const file of ["./training.mjs", "./math.mjs", "dictionary.json", "quiz/${name}.json"]) {
     assert.ok(app.includes(`${file}?v=${version}`), file);
   }
 });

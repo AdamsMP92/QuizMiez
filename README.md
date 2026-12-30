@@ -170,7 +170,7 @@ Variante für Python-Apps auf iPhone oder iPad gedacht. Dafür müssen nur
 ## Web-App
 
 Die Website öffnet direkt eine Runde mit zehn Wörtern. Über **Runde anpassen**
-lassen sich Thema und Länge für jeden Modus getrennt einstellen.
+lassen sich die Einstellungen und die Rundengröße für jeden Modus getrennt wählen.
 
 - **Schreiben** – Übersetzung eintippen und mit Enter prüfen. Bei deutschen
   Nomen gehört der Artikel zur Antwort. Ein zweites Enter führt zur nächsten
@@ -186,6 +186,9 @@ lassen sich Thema und Länge für jeden Modus getrennt einstellen.
   Quellenlink. Die erste Runde zieht zehn Fragen aus allen acht Kategorien.
   Unter **Runde anpassen** lassen sich eine einzelne Kategorie und die
   Anzahl der Fragen wählen.
+- **[Rechenquiz](https://adamsmp92.github.io/german_dictionary/#rechenquiz)** –
+  Plus, Minus, Multiplizieren oder Dividieren mit ganzen Zahlen oder Brüchen
+  üben. Jede neue Runde enthält zufällig erzeugte Aufgaben.
 
 Im Artikelquiz und Deutschlandquiz führt **9** nach der Antwort zur nächsten
 Frage und nach der letzten Antwort zur Auswertung. Die Zahlen auf den Tasten
@@ -193,13 +196,41 @@ funktionieren auch mit einer Fernbedienung, wenn der Fernseher die Ziffern an
 den Browser weitergibt.
 
 Unter der Aufgabe stehen in jedem Modus fünf Designfarben zur Wahl. Die
-Auswahl gilt für alle vier Modi. Der Browser speichert sie lokal, sofern er
+Auswahl gilt für alle fünf Modi. Der Browser speichert sie lokal, sofern er
 das Speichern erlaubt. Bei bis zu 20 Aufgaben zeigt der violette Balken die
 aktuelle Frage an. Grün steht für richtige Antworten, Orange für Fehler.
 
 Beim Schreiben und bei den Karteikarten sind auch Wortart und Sprachrichtung
 wählbar. Beim Moduswechsel bleibt jede Runde bis zum Neuladen der Seite erhalten.
 Am Ende lassen sich Fehler gezielt wiederholen.
+
+### Rechenquiz
+
+Die erste Runde startet mit zehn Divisionen im Zahlenbereich bis 10.
+Über **Runde anpassen** wählst du 1 bis 100 Aufgaben, die Schwierigkeit und
+den Zahlenbereich bis 10, 20, 50, 100 oder 1.000. Die Grenze gilt für den
+Betrag der vorgegebenen Zahlen bzw. Zähler. Ergebnisse dürfen größer sein.
+
+| Stufe | Ganze Zahlen | Brüche |
+| --- | --- | --- |
+| Leicht | Zweite Zahl bis 10, keine negativen Ergebnisse | Gleiche Nenner bis 10, keine negativen Ergebnisse |
+| Mittel | Beide Zahlen ab 2, negative Differenzen möglich | Verschiedene Nenner bis 12, negative Differenzen möglich |
+| Schwer | Mindestens eine negative Zahl | Verschiedene Nenner bis 20 und mindestens ein negativer Bruch |
+
+Beim Dividieren und bei allen Bruchaufgaben stehen Zähler und Nenner
+übereinander. Für ganze Ergebnisse gibst du unten eine **1** ein. Mit **±**
+wechselst du das Vorzeichen. **OK** oder **Enter** wechselt vom Zähler zum
+leeren Nenner und prüft anschließend die Antwort. Mit **↑** und **↓**
+wechselst du zwischen den Feldern. **9** ist während der Eingabe eine Ziffer
+und führt nach der Bewertung zur nächsten Aufgabe oder zur Auswertung.
+
+Gleichwertige Brüche wie 6/8 und 3/4 zählen als richtig. Du siehst nach
+der Bewertung die gekürzte Lösung. Dezimalzahlen und Nenner mit dem Wert
+null kannst du ohne Punktverlust korrigieren. Die Rechenarten und Zahlenarten
+behalten ihren Zwischenstand, bis du die Rundeneinstellungen änderst oder
+die Seite neu lädst.
+
+### Deutschlandquiz
 
 Das Deutschlandquiz umfasst 320 Fragen in acht Listen mit je 40 Fragen.
 
@@ -215,6 +246,8 @@ Das Deutschlandquiz umfasst 320 Fragen in acht Listen mit je 40 Fragen.
 Jede Frage hat eine Lösung (`answer`), drei falsche Antworten (`distractors`),
 eine Erklärung (`explanation`) und eine Quelle (`source`). Die Website lädt die
 Listen direkt aus `docs/quiz/` und mischt die Antwortmöglichkeiten für jede Runde neu.
+
+### Entwicklung und Veröffentlichung
 
 Die statische Web-App liegt in `docs/`. Beim Push auf `main` ersetzt der
 Pages-Workflow `?v=local` in `index.html` und `app.js` durch die Commit-ID.
