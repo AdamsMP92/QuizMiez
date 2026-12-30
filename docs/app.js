@@ -1,262 +1,407 @@
-const state = {
-  data: null,
-  pool: [],
-  questions: [],
-  currentIndex: 0,
-  answeredCount: 0,
-  correct: 0,
-  wrong: [],
-  answered: false,
+import { checkAnswer, makeQuestions, poolFor } from "./training.mjs";
+
+const $ = (selector) => document.querySelector(selector);
+const modes = document.querySelectorAll("#modes button");
+const articles = [...document.querySelectorAll("#articles button")];
+const input = $("#answer");
+const settings = $("#settings");
+const topicSelect = $("#topicSelect");
+const wordTypeSelect = $("#wordTypeSelect");
+const directionSelect = $("#directionSelect");
+const countInput = $("#countInput");
+const colors = document.querySelectorAll("#colors input");
+const colorKey = "vokabeltrainer.kartenfarbe";
+
+const topicNames = { Behoerden: "Behörden", Gefuehle: "Gefühle", Koerper: "Körper" };
+const topicLabel = (topic) => topicNames[topic] ?? topic;
+const topicIcons = { Haus: "house", Natur: "leaf", Stadt: "city" };
+const wordTypes = { Nomen: "Nomen", Verben: "Verb", Adjektive: "Adjektiv" };
+const defaults = {
+  write: { topic: "Haus", wordType: "Alle" },
+  cards: { topic: "Natur", wordType: "Nomen" },
+  article: { topic: "Stadt", wordType: "Nomen" },
 };
 
-const els = {
-  totalCount: document.querySelector("#totalCount"),
-  topicSelect: document.querySelector("#topicSelect"),
-  wordTypeSelect: document.querySelector("#wordTypeSelect"),
-  directionSelect: document.querySelector("#directionSelect"),
-  countLabel: document.querySelector("#countLabel"),
-  countInput: document.querySelector("#countInput"),
-  startButton: document.querySelector("#startButton"),
-  progressText: document.querySelector("#progressText"),
-  scoreText: document.querySelector("#scoreText"),
-  promptLabel: document.querySelector("#promptLabel"),
-  promptText: document.querySelector("#promptText"),
-  answerForm: document.querySelector("#answerForm"),
-  answerInput: document.querySelector("#answerInput"),
-  nextButton: document.querySelector("#nextButton"),
-  feedback: document.querySelector("#feedback"),
-  resultsSection: document.querySelector("#resultsSection"),
-  resultSummary: document.querySelector("#resultSummary"),
-  wrongList: document.querySelector("#wrongList"),
-  retryWrongButton: document.querySelector("#retryWrongButton"),
-};
+let dictionary;
+let mode = "write";
+const rounds = {};
+let round;
 
-function normalize(value) {
-  return String(value).trim().toLowerCase().replace(/\s+/g, " ");
+function setColor(value) {
+  document.body.dataset.color = value;
+  document.querySelector('meta[name="theme-color"]').content =
+    getComputedStyle(document.body).backgroundColor;
 }
 
-function shuffle(items) {
-  const copy = [...items];
-  for (let i = copy.length - 1; i > 0; i -= 1) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [copy[i], copy[j]] = [copy[j], copy[i]];
+function restoreColor() {
+  let saved;
+  try {
+    saved = localStorage.getItem(colorKey);
+  } catch {
+    // Training also works when the browser blocks storage.
   }
-  return copy;
+  const selected = [...colors].find((color) => color.value === saved) ?? colors[0];
+  selected.checked = true;
+  setColor(selected.value);
 }
 
-function option(value, label) {
-  const el = document.createElement("option");
-  el.value = value;
-  el.textContent = label;
-  return el;
-}
-
-function fillControls(data) {
-  els.totalCount.textContent = data.total.toLocaleString("de-DE");
-
-  els.topicSelect.append(option("Alle", `Alle Themen (${data.total})`));
-  data.topics.forEach((topic) => {
-    els.topicSelect.append(option(topic.name, `${topic.name} (${topic.counts.Gesamt})`));
-  });
-
-  els.wordTypeSelect.append(option("Alle", "Alle Wortarten"));
-  data.wordTypes.forEach((wordType) => {
-    const count = data.entries.filter((entry) => entry.wordType === wordType).length;
-    els.wordTypeSelect.append(option(wordType, `${wordType} (${count})`));
-  });
-
-  updateCountHint();
-}
-
-function currentPool() {
-  const topic = els.topicSelect.value;
-  const wordType = els.wordTypeSelect.value;
-  return state.data.entries.filter((entry) => {
-    const topicMatches = topic === "Alle" || entry.topic === topic;
-    const typeMatches = wordType === "Alle" || entry.wordType === wordType;
-    return topicMatches && typeMatches;
-  });
-}
-
-function updateCountHint() {
-  if (!state.data) {
-    return;
+$("#colors").addEventListener("change", (event) => {
+  setColor(event.target.value);
+  try {
+    localStorage.setItem(colorKey, event.target.value);
+  } catch {
+    // The chosen color still applies to the current session.
   }
+});
 
-  const available = currentPool().length;
-  els.countLabel.textContent = `Anzahl (max. ${available})`;
-  els.countInput.max = String(Math.max(available, 1));
+function startRound(options, pool = poolFor(dictionary.entries, options)) {
+  const questions = makeQuestions(pool, options);
+  round = {
+    options, questions, index: 0, answers: [], correct: 0,
+    draft: "", hint: false, flipped: false,
+  };
+  rounds[mode] = round;
+  render();
+}
 
-  const currentValue = Number.parseInt(els.countInput.value, 10) || 1;
-  if (available > 0 && currentValue > available) {
-    els.countInput.value = String(available);
+function selectMode(nextMode) {
+  mode = nextMode;
+  document.body.dataset.mode = mode;
+  for (const button of modes) {
+    button.setAttribute("aria-pressed", String(button.value === mode));
+  }
+  $("#colors").hidden = mode !== "cards";
+  setColor(document.body.dataset.color);
+
+  // Each mode keeps its current question, including an unfinished answer.
+  if (rounds[mode]) {
+    round = rounds[mode];
+    render();
+  } else {
+    const options = { mode, ...defaults[mode], direction: "en-de", count: 10 };
+    if (!poolFor(dictionary.entries, options).length) {
+      options.topic = "Alle";
+      options.wordType = "Alle";
+    }
+    startRound(options);
   }
 }
 
-function makeQuestion(entry) {
-  const direction = els.directionSelect.value;
-  if (direction === "de-en") {
-    return {
-      entry,
-      promptLabel: "Deutsch",
-      answerLabel: "English",
-      prompt: entry.german,
-      expected: entry.english,
-    };
-  }
+function readOptions() {
   return {
-    entry,
-    promptLabel: "English",
-    answerLabel: "Deutsch",
-    prompt: entry.english,
-    expected: entry.german,
+    mode,
+    topic: topicSelect.value,
+    wordType: wordTypeSelect.value,
+    direction: directionSelect.value,
+    count: countInput.valueAsNumber,
   };
 }
 
-function updateStatus() {
-  const total = state.questions.length;
-  const current = Math.min(state.currentIndex + 1, total);
-  els.progressText.textContent = total ? `${current} / ${total}` : "Bereit";
-  els.scoreText.textContent = `${state.correct} / ${state.answeredCount}`;
+function updateAvailable() {
+  const available = poolFor(dictionary.entries, readOptions()).length;
+  countInput.max = available;
+  if (countInput.valueAsNumber > available) countInput.value = available;
+  $("#available").textContent = available.toLocaleString("de-DE") +
+    (mode === "article" ? " Nomen mit Artikel verfügbar" : " Einträge verfügbar");
+  $("#settingsForm button[type=submit]").disabled = !available;
 }
 
-function showCurrentQuestion() {
-  if (state.currentIndex >= state.questions.length) {
-    finishQuiz();
-    return;
-  }
-
-  const question = state.questions[state.currentIndex];
-  els.promptLabel.textContent = `${question.promptLabel} · ${question.entry.wordType} / ${question.entry.topic}`;
-  els.promptText.textContent = question.prompt;
-  els.answerInput.value = "";
-  els.answerInput.placeholder = `${question.answerLabel} eingeben`;
-  els.answerInput.disabled = false;
-  els.nextButton.disabled = true;
-  els.feedback.hidden = true;
-  els.feedback.className = "feedback";
-  state.answered = false;
-  updateStatus();
-  els.answerInput.focus();
+function openSettings() {
+  const { topic, wordType, direction, count } = round.options;
+  topicSelect.value = topic;
+  wordTypeSelect.value = wordType;
+  directionSelect.value = direction;
+  countInput.value = count;
+  directionSelect.parentElement.hidden = mode === "article";
+  wordTypeSelect.parentElement.hidden = mode === "article";
+  updateAvailable();
+  settings.showModal();
+  topicSelect.focus();
 }
 
-function startQuiz(pool = null) {
-  const selected = pool || currentPool();
-  if (!selected.length) {
-    els.promptText.textContent = "Keine Einträge für diese Auswahl gefunden.";
+function renderStatus() {
+  const total = round.questions.length;
+  const cards = mode === "cards";
+  $("#position").textContent = (cards ? "Karte " : "Wort ") + (round.index + 1) + " von " + total;
+  $("#score").textContent = round.correct + (cards ? " gewusst" : " richtig");
+  const bar = $("#progress");
+  bar.replaceChildren();
+  bar.classList.toggle("continuous", total > 20);
+  if (total > 20) {
+    bar.style.setProperty("--done", (100 * round.answers.length / total) + "%");
     return;
   }
-
-  const requestedCount = Number.parseInt(els.countInput.value, 10) || 20;
-  const count = Math.max(1, Math.min(requestedCount, selected.length));
-  state.pool = selected;
-  state.questions = shuffle(selected).slice(0, count).map(makeQuestion);
-  state.currentIndex = 0;
-  state.answeredCount = 0;
-  state.correct = 0;
-  state.wrong = [];
-  state.answered = false;
-  els.resultsSection.hidden = true;
-  showCurrentQuestion();
+  for (let i = 0; i < total; i++) {
+    const segment = document.createElement("i");
+    if (round.answers[i]) segment.className = round.answers[i].correct ? "hit" : "miss";
+    else if (i === round.index) segment.className = "current";
+    bar.append(segment);
+  }
 }
 
-function submitAnswer(event) {
-  event.preventDefault();
-  if (!state.questions.length) {
-    startQuiz();
+function renderQuestion({ entry, prompt, expected }, answer) {
+  const article = mode === "article";
+  const reversed = round.options.direction === "de-en";
+  const german = article || (round.flipped !== reversed);
+  const title = $("#word");
+  const before = $("#beforeWord");
+  const meaning = $("#meaning");
+
+  $(".landscape").classList.toggle("house", entry.topic === "Haus");
+  $("#topic").textContent = topicLabel(entry.topic);
+  $("#topicIcon").setAttribute("href", "#" + (topicIcons[entry.topic] ?? "book"));
+  $("#wordType").textContent = wordTypes[entry.wordType];
+  $("#direction").hidden = article;
+  $("#source").textContent = reversed ? "DE" : "EN";
+  $("#target").textContent = reversed ? "EN" : "DE";
+
+  before.hidden = !(article || round.flipped);
+  before.textContent = article ? "Welcher Artikel passt?" : round.flipped ? prompt : "";
+  before.lang = article || reversed ? "de" : "en";
+  meaning.hidden = !article;
+  meaning.textContent = article ? entry.english : "";
+  title.textContent = article && answer ? entry.german : round.flipped ? expected : prompt;
+  title.lang = german ? "de" : "en";
+  const length = article ? entry.german.length : title.textContent.length;
+  title.className = length > 17 ? "long" : length > 11 ? "medium" : "";
+  title.classList.toggle("blank", article && !answer);
+}
+
+function renderWriting({ entry, expected }, answer) {
+  const german = round.options.direction === "en-de";
+  const noun = german && entry.wordType === "Nomen";
+  const label = german ? (noun ? "Deutsch mit Artikel" : "Auf Deutsch") : "Auf Englisch";
+  const hint = noun ? expected.replace(/^(der|die|das) /i, "") : expected.replace(/^(the|to) /i, "");
+  input.placeholder = answer && !round.draft ? "Keine Antwort" : label;
+  input.lang = german ? "de" : "en";
+  input.setAttribute("aria-label", "Deine Übersetzung · " + label);
+  input.value = round.draft;
+  input.readOnly = Boolean(answer);
+  input.required = !answer;
+  input.setCustomValidity("");
+  input.classList.toggle("correct", Boolean(answer?.correct));
+  $("#tools").hidden = Boolean(answer);
+  $("#writeActions").hidden = Boolean(answer);
+  $("#characters").hidden = !german;
+  $("#hint").disabled = round.hint;
+  $("#hint span").textContent = round.hint ? hint.charAt(0) + "…" : "Tipp";
+}
+
+function renderArticles(expected, answer) {
+  for (const button of articles) {
+    button.disabled = Boolean(answer);
+    button.classList.toggle("correct", Boolean(answer) && button.value === expected);
+    button.classList.toggle("wrong", Boolean(answer && !answer.correct && button.value === answer.given));
+  }
+}
+
+function renderFeedback(question, answer) {
+  const note = $("#feedback");
+  note.replaceChildren();
+  $("#next").hidden = !answer;
+  if (!answer) return;
+
+  $("#next span").textContent = round.index + 1 === round.questions.length ? "Auswertung" : "Weiter";
+  note.classList.toggle("correct", answer.correct);
+  if (mode === "article") {
+    note.textContent = answer.correct ? "Richtig!" : "Hier passt „" + question.expected + "“.";
+    return;
+  }
+  let message = "Die Lösung ist ";
+  if (answer.correct) message = "Richtig! ";
+  else if (answer.articleError) message = "Das Wort stimmt. Mit Artikel heißt es ";
+  else if (answer.given) message = "Richtig wäre ";
+  const line = document.createElement("span");
+  const solution = document.createElement("strong");
+  solution.lang = input.lang;
+  solution.textContent = question.expected;
+  line.append(message, solution);
+  note.append(line);
+}
+
+function render() {
+  const question = round.questions[round.index];
+  $("#training").hidden = !question;
+  $("#results").hidden = Boolean(question);
+  if (!question) {
+    renderResults();
     return;
   }
 
-  if (state.answered) {
-    goToNextQuestion();
-    return;
+  const answer = round.answers[round.index];
+  renderStatus();
+  renderQuestion(question, answer);
+  $("#answerForm").hidden = mode !== "write";
+  $("#flashActions").hidden = mode !== "cards";
+  $("#articles").hidden = mode !== "article";
+  if (mode === "write") renderWriting(question, answer);
+  if (mode === "article") renderArticles(question.expected, answer);
+  if (mode === "cards") {
+    $("#flip").hidden = round.flipped;
+    $("#again").hidden = !round.flipped;
+    $("#known").hidden = !round.flipped;
   }
+  renderFeedback(question, answer);
+}
 
-  const question = state.questions[state.currentIndex];
-  const given = els.answerInput.value;
-  const isCorrect = normalize(given) === normalize(question.expected);
+function focusExercise() {
+  if ($("#training").hidden) $("#resultHeading").focus();
+  else if (mode === "write") input.focus();
+  else if (mode === "cards") $("#flip").focus();
+  else articles[0].focus();
+}
 
-  if (isCorrect) {
-    state.correct += 1;
-    els.feedback.textContent = "Richtig.";
-    els.feedback.className = "feedback ok";
+function advance() {
+  if (!round.answers[round.index]) return;
+  round.index++;
+  round.draft = "";
+  round.hint = false;
+  round.flipped = false;
+  render();
+  focusExercise();
+}
+
+function grade(given, known) {
+  const question = round.questions[round.index];
+  if (!question || round.answers[round.index]) return;
+  const result = mode === "cards" ? null : checkAnswer(question, given);
+  const correct = mode === "cards" ? known : result === "correct";
+  round.answers.push({ question, correct, given, articleError: result === "article" });
+  if (correct) round.correct++;
+  if (mode === "cards") {
+    advance();
   } else {
-    state.wrong.push({ question, given });
-    els.feedback.textContent = `Falsch. Richtig wäre: ${question.expected}`;
-    els.feedback.className = "feedback wrong";
+    render();
+    $("#next").focus();
   }
-
-  els.feedback.hidden = false;
-  state.answered = true;
-  state.answeredCount += 1;
-  els.answerInput.disabled = true;
-  els.nextButton.disabled = false;
-  updateStatus();
-  els.answerInput.value = "";
-  els.answerInput.placeholder = "Weiter drücken";
 }
 
-function goToNextQuestion() {
-  if (!state.answered) {
-    return;
-  }
-
-  state.currentIndex += 1;
-  showCurrentQuestion();
-}
-
-function finishQuiz() {
-  const total = state.questions.length;
-  const wrong = state.wrong.length;
-  const percent = total ? Math.round((state.correct / total) * 100) : 0;
-
-  els.progressText.textContent = "Fertig";
-  els.scoreText.textContent = `${state.correct} / ${total}`;
-  els.promptLabel.textContent = "Auswertung";
-  els.promptText.textContent = `${percent}% richtig`;
-  els.answerInput.disabled = true;
-  els.nextButton.disabled = true;
-  els.feedback.hidden = true;
-  els.resultsSection.hidden = false;
-  els.resultSummary.innerHTML = `
-    <p><strong>${state.correct}</strong> richtig, <strong>${wrong}</strong> falsch, <strong>${total}</strong> gesamt.</p>
-  `;
-  els.wrongList.replaceChildren();
-
-  state.wrong.forEach(({ question, given }) => {
+function renderResults() {
+  const cards = mode === "cards";
+  const total = round.questions.length;
+  const missed = round.answers.filter((answer) => !answer.correct);
+  const percent = Math.round(round.correct * 100 / total);
+  $("#resultCount").textContent = round.correct + " von " + total;
+  $("#statistics").textContent = cards
+    ? percent + " % gewusst · " + missed.length + " zum Wiederholen"
+    : percent + " % richtig · " + missed.length + " falsch";
+  $("#retry").hidden = !missed.length;
+  $("#retry span").textContent = cards ? "Karten wiederholen" : "Fehler wiederholen";
+  $("#restart").className = missed.length ? "outline" : "primary";
+  $("#mistakes").replaceChildren(...missed.map(({ question, given }) => {
+    const { entry, prompt, expected } = question;
     const item = document.createElement("li");
-    item.innerHTML = `
-      <strong>${question.prompt}</strong><br />
-      <span>Richtig: ${question.expected}</span><br />
-      <span class="small">Deine Antwort: ${given || "leer"} · ${question.entry.wordType} / ${question.entry.topic}</span>
-    `;
-    els.wrongList.append(item);
-  });
-
-  els.retryWrongButton.disabled = state.wrong.length === 0;
+    const solution = document.createElement("strong");
+    const details = document.createElement("small");
+    solution.textContent = mode === "article" ? entry.german : expected;
+    details.textContent = topicLabel(entry.topic) + " · " + wordTypes[entry.wordType];
+    if (!cards) details.textContent += " · Deine Antwort „" + (given || "–") + "“";
+    item.append((mode === "article" ? entry.english : prompt) + " → ", solution, details);
+    return item;
+  }));
 }
 
-async function init() {
-  const response = await fetch("dictionary.json");
-  state.data = await response.json();
-  fillControls(state.data);
-  updateStatus();
+for (const button of modes) {
+  button.addEventListener("click", () => selectMode(button.value));
 }
-
-els.startButton.addEventListener("click", () => startQuiz());
-els.topicSelect.addEventListener("change", updateCountHint);
-els.wordTypeSelect.addEventListener("change", updateCountHint);
-els.answerForm.addEventListener("submit", submitAnswer);
-els.nextButton.addEventListener("click", goToNextQuestion);
-els.retryWrongButton.addEventListener("click", () => {
-  const pool = state.wrong.map(({ question }) => question.entry);
-  els.countInput.value = String(pool.length);
-  startQuiz(pool);
+$("#configure").addEventListener("click", openSettings);
+$("#close").addEventListener("click", () => settings.close());
+$("#cancel").addEventListener("click", () => settings.close());
+topicSelect.addEventListener("change", updateAvailable);
+wordTypeSelect.addEventListener("change", updateAvailable);
+$("#settingsForm").addEventListener("submit", (event) => {
+  event.preventDefault();
+  settings.close();
+  startRound(readOptions());
+  focusExercise();
 });
 
+input.addEventListener("input", () => {
+  round.draft = input.value;
+  input.setCustomValidity("");
+});
+$("#answerForm").addEventListener("submit", (event) => {
+  event.preventDefault();
+  if (round.answers[round.index]) return advance();
+  if (!input.value.trim()) {
+    input.setCustomValidity("Bitte gib eine Antwort ein.");
+    input.reportValidity();
+    return;
+  }
+  round.draft = input.value;
+  grade(input.value);
+});
+$("#skip").addEventListener("click", () => {
+  round.draft = "";
+  grade("");
+});
+$("#hint").addEventListener("click", () => {
+  round.hint = true;
+  renderWriting(round.questions[round.index]);
+  input.focus();
+});
+for (const button of document.querySelectorAll("#characters button")) {
+  button.addEventListener("mousedown", (event) => event.preventDefault());
+  button.addEventListener("click", () => {
+    if (input.value.length < input.maxLength || input.selectionStart !== input.selectionEnd) {
+      input.setRangeText(button.textContent, input.selectionStart, input.selectionEnd, "end");
+      input.dispatchEvent(new Event("input"));
+    }
+    input.focus();
+  });
+}
+
+$("#flip").addEventListener("click", () => {
+  round.flipped = true;
+  render();
+  $("#known").focus();
+});
+$("#again").addEventListener("click", () => grade("", false));
+$("#known").addEventListener("click", () => grade("", true));
+for (const button of articles) {
+  button.addEventListener("click", () => grade(button.value));
+}
+document.addEventListener("keydown", (event) => {
+  if (mode !== "article" || settings.open || $("#training").hidden || event.repeat ||
+      event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+  if (["1", "2", "3"].includes(event.key)) articles[Number(event.key) - 1].click();
+});
+
+$("#next").addEventListener("click", advance);
+$("#retry").addEventListener("click", () => {
+  const missed = round.answers.filter((a) => !a.correct).map((a) => a.question.entry);
+  startRound(round.options, missed);
+  focusExercise();
+});
+$("#restart").addEventListener("click", () => {
+  startRound(round.options);
+  focusExercise();
+});
+$("#reload").addEventListener("click", () => location.reload());
+
+async function init() {
+  restoreColor();
+  $("#loadText").textContent = "Wörter werden geladen …";
+  const response = await fetch("dictionary.json");
+  if (!response.ok) throw new Error("Wörterbuch · HTTP " + response.status);
+  dictionary = await response.json();
+  if (!dictionary.entries?.length) throw new Error("Das Wörterbuch ist leer.");
+
+  const total = dictionary.total.toLocaleString("de-DE");
+  $("#inventory").textContent = total + " Einträge · " + dictionary.topics.length + " Themen";
+  topicSelect.add(new Option("Alle Themen", "Alle"));
+  for (const topic of dictionary.topics) topicSelect.add(new Option(topicLabel(topic.name), topic.name));
+  wordTypeSelect.add(new Option("Alle Wortarten", "Alle"));
+  for (const type of dictionary.wordTypes) wordTypeSelect.add(new Option(type, type));
+
+  selectMode("write");
+  $("#loading").hidden = true;
+  $("#configure").disabled = false;
+  for (const button of modes) button.disabled = false;
+}
+
 init().catch((error) => {
-  els.promptText.textContent = "Dictionary konnte nicht geladen werden.";
-  els.feedback.hidden = false;
-  els.feedback.className = "feedback wrong";
-  els.feedback.textContent = error.message;
+  console.error(error);
+  $("#loadText").textContent = "Das Wörterbuch konnte nicht geladen werden.";
+  $("#reload").hidden = false;
 });

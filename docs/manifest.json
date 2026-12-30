@@ -1,9 +1,12 @@
 {
-  "name": "German Dictionary Trainer",
-  "short_name": "Dictionary",
+  "name": "Vokabeltrainer · Deutsch und Englisch",
+  "short_name": "Vokabeltrainer",
+  "lang": "de",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#f4f1e8",
-  "theme_color": "#24443a",
-  "icons": []
+  "background_color": "#f5f5ee",
+  "theme_color": "#f5f5ee",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
 }

@@ -169,8 +169,26 @@ Variante für Python-Apps auf iPhone oder iPad gedacht. Dafür müssen nur
 
 ## Web-App
 
-Die statische Web-App liegt in `docs/` und kann über GitHub Pages veröffentlicht
-werden. Die Datei `docs/dictionary.json` wird aus den CSV-Dateien erzeugt:
+Die Website öffnet direkt eine Runde mit zehn Wörtern. Über **Runde anpassen**
+lassen sich Thema und Länge für jeden Modus getrennt einstellen.
+
+- **Schreiben** – Übersetzung eintippen und mit Enter prüfen. Bei deutschen
+  Nomen gehört der Artikel zur Antwort. Ein zweites Enter führt zur nächsten
+  Frage.
+- **Karteikarten** – Karte umdrehen und mit „Gewusst“ oder „Noch mal“ bewerten.
+  Unter dem Stapel stehen fünf Farben zur Wahl. Der Browser speichert die
+  Farbauswahl lokal, sofern er das Speichern erlaubt.
+- **Artikelquiz** – Bei Nomen den passenden Artikel anklicken oder die Tasten
+  1 (der), 2 (die) und 3 (das) verwenden.
+
+Beim Schreiben und bei den Karteikarten sind auch Wortart und Sprachrichtung
+wählbar. Beim Moduswechsel bleibt jede Runde bis zum Neuladen der Seite erhalten.
+Am Ende lassen sich die fehlenden oder falsch beantworteten Wörter gezielt
+wiederholen.
+
+Die statische Web-App liegt in `docs/`. GitHub Pages veröffentlicht sie beim
+Push auf `main`. Mit diesem Befehl wird `docs/dictionary.json` aus den
+CSV-Dateien erzeugt.
 
 ```bash
 python3 build_web_dictionary.py
@@ -183,6 +201,12 @@ python3 -m http.server 8000 -d docs
 ```
 
 Dann `http://localhost:8000` im Browser öffnen.
+
+Die Tests für die Trainingslogik laufen mit Node.js ohne zusätzliche Pakete.
+
+```bash
+node --test --test-concurrency=1 tests/training.test.mjs
+```
 
 ## Prüfungsprogramm starten
 

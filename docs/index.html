@@ -3,87 +3,199 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#24443a" />
-    <title>German Dictionary Trainer</title>
+    <meta name="theme-color" content="#f5f5ee" />
+    <title>Vokabeltrainer · Deutsch und Englisch</title>
+    <link rel="icon" href="icon.svg" type="image/svg+xml" />
     <link rel="manifest" href="manifest.json" />
     <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="app.js"></script>
   </head>
-  <body>
-    <main class="app-shell">
-      <header class="app-header">
-        <div>
-          <p class="eyebrow">German Dictionary</p>
-          <h1>Vokabeltrainer</h1>
-          <p class="disclaimer">
-            Lernmaterial ohne Garantie auf Vollständigkeit oder fehlerfreie Übersetzungen.
-          </p>
-        </div>
-        <div class="summary" aria-live="polite">
-          <strong id="totalCount">-</strong>
-          <span>Einträge</span>
-        </div>
-      </header>
+  <body data-mode="write" data-color="lavendel">
+    <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+      <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+      <symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+      <symbol id="repeat" viewBox="0 0 24 24"><path d="M3 4v6h6M3 10a9 9 0 1 1 1 7"/></symbol>
+      <symbol id="book" viewBox="0 0 24 24"><path d="M3 4h6q3 0 3 3v14q0-3-3-3H3zM21 4h-6q-3 0-3 3v14q0-3 3-3h6z"/></symbol>
+      <symbol id="house" viewBox="0 0 24 24"><path d="M3 10 12 3l9 7v10H3zM10 20v-6h4v6"/></symbol>
+      <symbol id="leaf" viewBox="0 0 24 24"><path d="M4 20 15 9M6 18C-4 3 16 6 20 2c1 9-1 22-14 16Z"/></symbol>
+      <symbol id="city" viewBox="0 0 24 24"><path d="M2 21h20M4 20V4h10v16m0-10h6v10M8 8h2m-2 4h2m-2 4h2"/></symbol>
+    </svg>
 
-      <section class="controls" aria-label="Trainingsauswahl">
-        <label>
-          Thema
-          <select id="topicSelect"></select>
-        </label>
-        <label>
-          Wortart
-          <select id="wordTypeSelect"></select>
-        </label>
-        <label>
-          Richtung
-          <select id="directionSelect">
-            <option value="en-de">English -> Deutsch</option>
-            <option value="de-en">Deutsch -> English</option>
-          </select>
-        </label>
-        <label>
-          <span id="countLabel">Anzahl</span>
-          <input id="countInput" type="number" min="1" max="500" value="20" />
-        </label>
-        <button id="startButton" type="button">Start</button>
+    <header class="topbar">
+      <h1>
+        <svg viewBox="0 0 42 39" fill="none" aria-hidden="true">
+          <rect x="2" y="6" width="25" height="29" rx="5.5" transform="rotate(-13 14 20)" fill="currentColor" opacity=".42"/>
+          <rect x="11" y="3" width="27" height="32" rx="6" transform="rotate(10 24 19)" fill="currentColor" stroke="var(--ground)" stroke-width="2"/>
+          <path d="m18.7 14 12 2.1M17.9 19l8 1.4" stroke="white" stroke-width="2.6" stroke-linecap="round"/>
+        </svg>
+        Vokabeltrainer
+      </h1>
+      <nav aria-label="Trainingsmodus" id="modes">
+        <button type="button" value="write" aria-pressed="true" disabled>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m4 16 12-12a2.8 2.8 0 0 1 4 4L8 20l-5 1ZM14 6l4 4M13 21h8"/></svg>
+          Schreiben
+        </button>
+        <button type="button" value="cards" aria-pressed="false" disabled>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="6" width="14" height="15" rx="2"/><path d="M16 3H5a2 2 0 0 0-2 2v12m8-6h6m-6 4h4"/></svg>
+          Karteikarten
+        </button>
+        <button type="button" value="article" aria-pressed="false" disabled>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18 9 5l6 13M5 14h8m3-2 2 2 4-5"/></svg>
+          Artikelquiz
+        </button>
+      </nav>
+      <button id="configure" class="outline" type="button" aria-label="Runde anpassen" aria-haspopup="dialog" disabled>
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h3m5 0h10M3 17h10m5 0h3"/><circle cx="8.5" cy="7" r="2.5"/><circle cx="15.5" cy="17" r="2.5"/></svg>
+        <span>Runde anpassen</span>
+      </button>
+    </header>
+
+    <main>
+      <div id="loading" role="status">
+        <noscript>Bitte aktiviere JavaScript für den Vokabeltrainer.</noscript>
+        <p id="loadText"></p>
+        <button type="button" class="primary" id="reload" hidden>Erneut versuchen</button>
+      </div>
+
+      <section id="training" aria-label="Laufende Runde" hidden>
+        <div class="status">
+          <span id="position"></span>
+          <div id="progress" aria-hidden="true"></div>
+          <span class="score">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 2.6 2.6 5.5-5.5"/></svg>
+            <span id="score"></span>
+          </span>
+        </div>
+
+        <div class="deck">
+          <div id="panel" class="paper">
+            <div class="landscape" aria-hidden="true"></div>
+            <div class="exercise">
+              <div class="metadata">
+                <span class="tag">
+                  <svg class="icon" aria-hidden="true"><use id="topicIcon" href="#book"/></svg>
+                  <span id="topic"></span>
+                </span>
+                <span id="wordType"></span>
+                <span id="direction">
+                  <span id="source"></span>
+                  <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+                  <span id="target"></span>
+                </span>
+              </div>
+
+              <div class="question" aria-live="polite" aria-atomic="true">
+                <p id="beforeWord" hidden></p>
+                <h2 id="word"></h2>
+                <p id="meaning" lang="en" hidden></p>
+              </div>
+
+              <form id="answerForm" autocomplete="off" hidden>
+                <input id="answer" type="text" required autocapitalize="none" autocorrect="off"
+                       spellcheck="false" maxlength="160" enterkeyhint="done" />
+                <div id="tools">
+                  <div id="characters" role="group" aria-label="Sonderzeichen">
+                    <button type="button">ä</button>
+                    <button type="button">ö</button>
+                    <button type="button">ü</button>
+                    <button type="button">ß</button>
+                  </div>
+                  <button type="button" id="hint">
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 17c0-4-4-4-4-9a7 7 0 0 1 14 0c0 5-4 5-4 9ZM10 21h4"/></svg>
+                    <span aria-live="polite">Tipp</span>
+                  </button>
+                </div>
+                <div class="actions" id="writeActions">
+                  <button type="button" class="quiet" id="skip">Weiß nicht</button>
+                  <button type="submit" class="primary">
+                    Prüfen
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 5v8a2 2 0 0 1-2 2H4m5-5-5 5 5 5"/></svg>
+                  </button>
+                </div>
+              </form>
+
+              <div id="flashActions" class="actions" hidden>
+                <button type="button" id="flip" class="primary">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 10V6q0-2 2-2h10q2 0 2 2v4M5 14v4q0 2 2 2h10q2 0 2-2v-4M2 12h16m-3-3 3 3-3 3"/></svg>
+                  Karte umdrehen
+                </button>
+                <button type="button" id="again" class="outline" hidden>
+                  <svg class="icon" aria-hidden="true"><use href="#repeat"/></svg> Noch mal
+                </button>
+                <button type="button" id="known" class="primary" hidden>
+                  <svg class="icon" aria-hidden="true"><use href="#check"/></svg> Gewusst
+                </button>
+              </div>
+
+              <div id="articles" role="group" aria-label="Artikel auswählen" hidden>
+                <button type="button" value="der" aria-keyshortcuts="1"><kbd aria-hidden="true">1</kbd>der</button>
+                <button type="button" value="die" aria-keyshortcuts="2"><kbd aria-hidden="true">2</kbd>die</button>
+                <button type="button" value="das" aria-keyshortcuts="3"><kbd aria-hidden="true">3</kbd>das</button>
+              </div>
+              <p id="feedback" role="status"></p>
+              <button id="next" type="button" class="primary" hidden>
+                <span>Weiter</span> <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
       </section>
 
-      <section class="trainer" aria-live="polite">
-        <div class="status-row">
-          <span id="progressText">Bereit</span>
-          <span id="scoreText">0 / 0</span>
+      <section class="paper" id="results" aria-labelledby="resultHeading" hidden>
+        <h2 id="resultHeading" tabindex="-1">Runde geschafft!</h2>
+        <p id="resultCount"></p>
+        <p id="statistics"></p>
+        <div class="actions">
+          <button type="button" id="restart">Neue Runde</button>
+          <button type="button" id="retry" class="primary">
+            <svg class="icon" aria-hidden="true"><use href="#repeat"/></svg>
+            <span>Fehler wiederholen</span>
+          </button>
         </div>
-
-        <div class="prompt-area">
-          <p id="promptLabel">Frage</p>
-          <h2 id="promptText">Wähle eine Liste und starte den Test.</h2>
-        </div>
-
-        <form id="answerForm" class="answer-form">
-          <input
-            id="answerInput"
-            type="text"
-            autocomplete="off"
-            autocapitalize="none"
-            spellcheck="false"
-            placeholder="Antwort eingeben"
-          />
-          <button type="submit">Prüfen</button>
-          <button id="nextButton" type="button" disabled>Weiter</button>
-        </form>
-
-        <div id="feedback" class="feedback" hidden></div>
+        <ul id="mistakes"></ul>
       </section>
 
-      <section class="results" id="resultsSection" hidden>
-        <div class="results-header">
-          <h2>Auswertung</h2>
-          <button id="retryWrongButton" type="button">Fehler wiederholen</button>
-        </div>
-        <div id="resultSummary"></div>
-        <ul id="wrongList"></ul>
-      </section>
+      <fieldset id="colors" hidden>
+        <legend class="sr-only">Farbe der Karteikarten</legend>
+        <span aria-hidden="true">Farbe</span>
+        <label title="Lavendel"><input type="radio" name="color" value="lavendel" aria-label="Lavendel" checked /></label>
+        <label title="Salbei"><input type="radio" name="color" value="salbei" aria-label="Salbei" /></label>
+        <label title="Himmelblau"><input type="radio" name="color" value="himmelblau" aria-label="Himmelblau" /></label>
+        <label title="Pfirsich"><input type="radio" name="color" value="pfirsich" aria-label="Pfirsich" /></label>
+        <label title="Rosé"><input type="radio" name="color" value="rose" aria-label="Rosé" /></label>
+      </fieldset>
     </main>
 
-    <script src="app.js"></script>
+    <footer>
+      <span id="inventory"></span>
+      <span>Lernmaterial ohne Gewähr für Vollständigkeit und Richtigkeit der Übersetzungen.</span>
+    </footer>
+
+    <dialog id="settings" aria-labelledby="settingsHeading">
+      <form id="settingsForm">
+        <div class="dialog-heading">
+          <h2 id="settingsHeading">Runde anpassen</h2>
+          <button type="button" id="close" aria-label="Schließen">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14m0-14L5 19"/></svg>
+          </button>
+        </div>
+        <div class="fields">
+          <label>Thema<select id="topicSelect"></select></label>
+          <label>Wortart<select id="wordTypeSelect"></select></label>
+          <label>Richtung
+            <select id="directionSelect">
+              <option value="en-de">Englisch → Deutsch</option>
+              <option value="de-en">Deutsch → Englisch</option>
+            </select>
+          </label>
+          <label>Wörter pro Runde<input type="number" id="countInput" min="1" value="10" inputmode="numeric" required /></label>
+        </div>
+        <p id="available" role="status"></p>
+        <div class="actions">
+          <button type="button" class="quiet" id="cancel">Abbrechen</button>
+          <button class="primary" type="submit">Neu starten <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+        </div>
+      </form>
+    </dialog>
   </body>
 </html>
