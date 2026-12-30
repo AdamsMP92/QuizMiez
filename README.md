@@ -210,9 +210,11 @@ Jede Frage hat eine Lösung (`answer`), drei falsche Antworten (`distractors`),
 eine Erklärung (`explanation`) und eine Quelle (`source`). Die Website lädt die
 Listen direkt aus `docs/quiz/` und mischt die Antwortmöglichkeiten für jede Runde neu.
 
-Die statische Web-App liegt in `docs/`. GitHub Pages veröffentlicht sie beim
-Push auf `main`. Mit diesem Befehl wird `docs/dictionary.json` aus den
-CSV-Dateien erzeugt.
+Die statische Web-App liegt in `docs/`. Beim Push auf `main` ersetzt der
+Pages-Workflow `?v=local` in `index.html` und `app.js` durch die Commit-ID.
+So lädt der Browser nach einem Update die passenden Skripte, Stile und Daten.
+
+Mit diesem Befehl wird `docs/dictionary.json` aus den CSV-Dateien erzeugt.
 
 ```bash
 python3 build_web_dictionary.py
@@ -226,10 +228,10 @@ python3 -m http.server 8000 -d docs
 
 Dann `http://localhost:8000` im Browser öffnen.
 
-Die Tests für die Trainingslogik laufen mit Node.js ohne zusätzliche Pakete.
+Die Tests für die Trainingslogik und die Dateiversionen laufen mit Node.js ohne zusätzliche Pakete.
 
 ```bash
-node --test --test-concurrency=1 tests/training.test.mjs
+node --test --test-concurrency=1 tests/*.test.mjs
 ```
 
 ## Prüfungsprogramm starten

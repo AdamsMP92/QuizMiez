@@ -1,4 +1,4 @@
-import { checkAnswer, makeQuestions, poolFor, quizEntries, quizFiles } from "./training.mjs";
+import { checkAnswer, makeQuestions, poolFor, quizEntries, quizFiles } from "./training.mjs?v=local";
 
 const $ = (selector) => document.querySelector(selector);
 const modes = document.querySelectorAll("#modes button");
@@ -84,7 +84,7 @@ function startRound(options, pool = availableEntries(options)) {
 
 async function loadQuiz() {
   const lists = await Promise.all(quizFiles.map(async (name) => {
-    const response = await fetch("quiz/" + name + ".json");
+    const response = await fetch(`quiz/${name}.json?v=local`);
     if (!response.ok) throw new Error(name + " · HTTP " + response.status);
     return response.json();
   }));
@@ -393,7 +393,7 @@ function renderResults() {
 }
 
 for (const button of modes) {
-  button.addEventListener("click", () => selectMode(button.value));
+  button.addEventListener("click", () => selectMode(button.value).catch(showLoadError));
 }
 $("#configure").addEventListener("click", openSettings);
 $("#close").addEventListener("click", () => settings.close());
@@ -468,12 +468,15 @@ $("#restart").addEventListener("click", () => {
   startRound(round.options);
   focusExercise();
 });
-$("#reload").addEventListener("click", () => mode === "germany" ? selectMode(mode) : location.reload());
+$("#reload").addEventListener("click", () => {
+  if (mode === "germany" && !quiz) return selectMode(mode).catch(showLoadError);
+  location.reload();
+});
 
 async function init() {
   restoreColor();
   $("#loadText").textContent = "Wörter werden geladen …";
-  const response = await fetch("dictionary.json");
+  const response = await fetch("dictionary.json?v=local");
   if (!response.ok) throw new Error("Wörterbuch · HTTP " + response.status);
   dictionary = await response.json();
   if (!dictionary.entries?.length) throw new Error("Das Wörterbuch ist leer.");
@@ -486,8 +489,15 @@ async function init() {
   await selectMode(location.hash === "#deutschlandquiz" ? "germany" : "write");
 }
 
-init().catch((error) => {
+function showLoadError(error) {
   console.error(error);
-  $("#loadText").textContent = "Das Wörterbuch konnte nicht geladen werden.";
+  $("#training").hidden = $("#results").hidden = true;
+  $("#configure").disabled = true;
+  $("#loading").hidden = false;
+  $("#loadText").textContent = dictionary
+    ? "Die Aufgabe konnte nicht angezeigt werden. Bitte lade die Seite neu."
+    : "Das Wörterbuch konnte nicht geladen werden.";
   $("#reload").hidden = false;
-});
+}
+
+init().catch(showLoadError);

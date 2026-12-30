@@ -15,6 +15,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Version trainer files and test the release
+        run: |
+          sed -i "s/?v=local/?v=${GITHUB_SHA}/g" docs/index.html docs/app.js
+          PAGES_VERSION="$GITHUB_SHA" node --test --test-concurrency=1 tests/*.test.mjs
+
       - name: Deploy to GitHub Pages
         uses: peaceiris/actions-gh-pages@v3
         if: github.event_name == 'push'
