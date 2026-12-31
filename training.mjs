@@ -18,7 +18,7 @@ export function shortcutDigit(event) {
 export const quizFiles = [
   "bundeslaender", "staedte", "fluesse", "persoenlichkeiten",
   "inseln", "berge", "sehenswuerdigkeiten", "geschichte",
-  "europaeische_hauptstaedte",
+  "europaeische_hauptstaedte", "pflanzen_und_blumen",
 ];
 
 export function quizEntries(lists) {
