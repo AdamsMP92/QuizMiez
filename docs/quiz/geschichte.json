@@ -560,6 +560,356 @@
       "distractors": ["Bonn", "Frankfurt am Main", "Leipzig"],
       "explanation": "Die Entscheidung fiel knapp aus. 338 Abgeordnete stimmten für Berlin, 320 dagegen.",
       "source": "https://www.hdg.de/lemo/jahreschronik/1991"
+    },
+    {
+      "question": "In welcher Epoche der Urgeschichte blühte die keltische Kultur in Süddeutschland?",
+      "answer": "In der Eisenzeit",
+      "distractors": ["In der Altsteinzeit", "In der Jungsteinzeit", "In der Bronzezeit"],
+      "explanation": "Die Eisenzeit folgte auf die Bronzezeit. In Südwestdeutschland entstanden damals große keltische Siedlungen.",
+      "source": "https://www.keltenland-bw.de/news/das-keltische-herz-inmitten-europas/"
+    },
+    {
+      "question": "Was verband die verschiedenen keltischen Gruppen in Mitteleuropa?",
+      "answer": "Ähnliche Kunststile",
+      "distractors": ["Ein gemeinsamer König", "Eine gemeinsame Hauptstadt", "Ein einheitliches Gesetzbuch"],
+      "explanation": "Die Kelten bildeten viele einzelne Gemeinschaften. An Schmuck und anderen Fundstücken lassen sich über weite Entfernungen ähnliche Muster erkennen.",
+      "source": "https://www.keltenland-bw.de/news/das-keltische-herz-inmitten-europas/"
+    },
+    {
+      "question": "Welche Kultur folgte in der Eisenzeit auf die Hallstattkultur?",
+      "answer": "Die Latènekultur",
+      "distractors": ["Die Bandkeramikkultur", "Die Glockenbecherkultur", "Die Urnenfelderkultur"],
+      "explanation": "Die Latènekultur begann in Mitteleuropa um 450 vor Christus. Sie ist nach dem Fundort La Tène in der Schweiz benannt.",
+      "source": "https://www.keltenland-hessen.de/kelten-in-hessen/"
+    },
+    {
+      "question": "Welcher Fluss war für den Handel der Kelten auf der Heuneburg besonders wichtig?",
+      "answer": "Die Donau",
+      "distractors": ["Die Elbe", "Die Mosel", "Die Weser"],
+      "explanation": "An der Heuneburg lud man Waren von Karren auf Boote und umgekehrt. Über die Donau konnte man bis zum Schwarzen Meer gelangen.",
+      "source": "https://www.heuneburg-pyrene.de/wissenswert-amuesant/dossiers/donau-als-wasserstrasse"
+    },
+    {
+      "question": "Woraus bauten die Kelten um 600 vor Christus die weiße Mauer auf dem Steinsockel der Heuneburg?",
+      "answer": "Aus Lehmziegeln",
+      "distractors": ["Aus Marmorplatten", "Aus Eichenbalken", "Aus Schieferplatten"],
+      "explanation": "Die Mauer war weiß gekalkt und von Weitem zu sehen. Nach einem großen Brand ersetzte man sie durch eine Mauer aus Holz, Stein und Erde.",
+      "source": "https://www.heuneburg-pyrene.de/erlebnis-heuneburg/stadtanlage/plateau"
+    },
+    {
+      "question": "Was gewannen die Kelten im heutigen Bad Nauheim durch das Erhitzen von Quellwasser?",
+      "answer": "Salz",
+      "distractors": ["Zucker", "Zinn", "Schwefel"],
+      "explanation": "Das salzhaltige Wasser heißt Sole. Beim Sieden verdampft Wasser und das Salz bleibt zurück.",
+      "source": "https://www.keltenland-hessen.de/ausflugsziele/keltenpavillon-bad-nauheim/"
+    },
+    {
+      "question": "Was ist ein keltisches „Oppidum“ wie der Heidengraben auf der Schwäbischen Alb?",
+      "answer": "Eine große befestigte Siedlung",
+      "distractors": ["Ein unterirdisches Bergwerk", "Ein heiliger Hain", "Ein einzelner Grabhügel"],
+      "explanation": "Am Heidengraben schützten Wälle ein Gebiet von fast 17 Quadratkilometern. Ein Teil der Fläche diente wohl der Landwirtschaft.",
+      "source": "https://www.keltenland-bw.de/keltenland/der-heidengraben/"
+    },
+    {
+      "question": "Von welchen Tieren stammten acht der neun Trinkhörner im keltischen Grab von Hochdorf?",
+      "answer": "Von Auerochsen",
+      "distractors": ["Von Steinböcken", "Von Schafen", "Von Ziegen"],
+      "explanation": "Die acht Hörner waren mit Goldblech verziert. Das größte Trinkhorn bestand aus Eisen und fasste fünfeinhalb Liter.",
+      "source": "https://www.landesmuseum-stuttgart.de/sammlung/sammlung-online/dk-details/?dk_object_id=41034"
+    },
+    {
+      "question": "Woraus bestand der blank polierte Spiegel im keltischen Fürstinnengrab von Reinheim?",
+      "answer": "Aus Bronze",
+      "distractors": ["Aus Silber", "Aus Glas", "Aus Obsidian"],
+      "explanation": "Ein keltischer Handwerker fertigte den Spiegel nach griechischem Vorbild. Am Griff ist eine Frauenfigur mit zwei Gesichtern zu sehen.",
+      "source": "https://www.europaeischer-kulturpark.de/der-kulturpark/archaeologiepark/keltisches-fuerstinnengrab"
+    },
+    {
+      "question": "Welches Pflanzenmotiv schmückt die auffällige Kopfbedeckung der Keltenstatue vom Glauberg?",
+      "answer": "Mistelblätter",
+      "distractors": ["Ähren", "Weintrauben", "Tannenzapfen"],
+      "explanation": "Die sogenannte Blattkappe ist auf einer 1,86 Meter hohen Sandsteinfigur zu sehen. Auch im Grab am Glauberg fanden sich Reste einer solchen Kopfbedeckung.",
+      "source": "https://museum.keltenwelt-glauberg.de/mediathek/024-statue-eines-herrschers/"
+    },
+    {
+      "question": "Welches vergoldete Kunstwerk aus der Keltenstadt Manching war etwa 70 Zentimeter hoch?",
+      "answer": "Ein Bäumchen",
+      "distractors": ["Ein Pferd", "Ein Schiff", "Ein Turm"],
+      "explanation": "Eine hauchdünne Goldfolie bedeckte den hölzernen Stamm und die Blätter aus Bronze. Aus vielen kleinen Resten ließ sich die Form des Bäumchens rekonstruieren.",
+      "source": "https://www.museum-manching.de/dauerausstellung/objekt-des-monats/ein-traeumchen-von-einem-baeumchen"
+    },
+    {
+      "question": "Was sind die „Regenbogenschüsselchen“, die man etwa in der Keltenstadt Manching fand?",
+      "answer": "Gewölbte Goldmünzen",
+      "distractors": ["Bemalte Tonschalen", "Bunte Glasperlen", "Kleine Öllampen"],
+      "explanation": "Nach Gewittern entdeckten Menschen die glänzenden Münzen auf Äckern. So entstand die Sage, das Gold stamme vom Regenbogen.",
+      "source": "https://www.museum-manching.de/dauerausstellung/objekt-des-monats/vom-regenbogen-ins-portemonnaie"
+    },
+    {
+      "question": "Welche Schmuckstücke aus Glas fand man in der Keltenstadt Manching mehr als tausendmal?",
+      "answer": "Armringe",
+      "distractors": ["Gürtelschnallen", "Diademe", "Broschen"],
+      "explanation": "Von den meisten gläsernen Armringen blieben nur Bruchstücke erhalten. Die Kelten trugen auch bunte Glasperlen an Halsketten.",
+      "source": "https://museum-manching.de/dauerausstellung/objekt-des-monats/zum-dahinschmelzen"
+    },
+    {
+      "question": "Wobei half eine eiserne Pflugschar den keltischen Bauern?",
+      "answer": "Beim Lockern steiniger Böden",
+      "distractors": ["Beim Mahlen von Getreide", "Beim Scheren der Schafe", "Beim Dreschen von Ähren"],
+      "explanation": "Die Pflugschar verstärkte die Spitze des Pflugs. Damit konnten die Bauern auch harte Böden bearbeiten.",
+      "source": "https://www.keltenland-hessen.de/wp-content/uploads/2022/05/DT-8_Neuerungen-und-Erfindungen.pdf#page=1"
+    },
+    {
+      "question": "Aus welcher Pflanze gewannen die Kelten Fasern zum Weben von Stoffen?",
+      "answer": "Flachs",
+      "distractors": ["Dinkel", "Hirse", "Gerste"],
+      "explanation": "Flachs heißt auch Lein. Die Fasern stecken in den Stängeln der Pflanze und ließen sich wie Schafwolle zu Stoffen verarbeiten.",
+      "source": "https://www.keltenland-hessen.de/wp-content/uploads/2022/05/DT-8_Neuerungen-und-Erfindungen.pdf#page=1"
+    },
+    {
+      "question": "Welche dieser Zutaten konnten die Kelten in Mitteleuropa schon für einen Eintopf verwenden?",
+      "answer": "Linsen",
+      "distractors": ["Kartoffeln", "Tomaten", "Mais"],
+      "explanation": "Linsen gab es in Europa schon in der Steinzeit. Die anderen drei Pflanzen kamen erst viel später aus Amerika nach Europa.",
+      "source": "https://www.keltenland-hessen.de/wp-content/uploads/2022/05/DT-10_Ernaehrung.pdf#page=3"
+    },
+    {
+      "question": "Wo entdeckte man in Fellbach-Schmiden drei geschnitzte Tierfiguren aus keltischer Zeit?",
+      "answer": "In einem Brunnenschacht",
+      "distractors": ["In einem Töpferofen", "In einem Getreidespeicher", "In einer Grabkammer"],
+      "explanation": "Im 20 Meter tiefen Schacht lagen zwei Ziegenböcke und ein springender Hirsch. Alle drei Figuren waren aus Eichenholz geschnitzt.",
+      "source": "https://www.keltenland-bw.de/wissenswelt/"
+    },
+    {
+      "question": "Welcher römische Feldherr ließ 55 vor Christus eine Brücke über den Rhein bauen?",
+      "answer": "Julius Caesar",
+      "distractors": ["Pompeius", "Marcus Antonius", "Scipio Africanus"],
+      "explanation": "Caesar wollte mit seinem Heer den Rhein überqueren. Nach seinem eigenen Bericht brauchten die Soldaten für den Brückenbau nur zehn Tage.",
+      "source": "https://www.knielinger-museum.de/rheinuebergaenge/rekonstruktion-rheinbruecke/"
+    },
+    {
+      "question": "Welche heutige Stadt entwickelte sich aus der römischen Siedlung Augusta Vindelicum?",
+      "answer": "Augsburg",
+      "distractors": ["Kempten", "Passau", "Regensburg"],
+      "explanation": "Zur Zeit des Kaisers Augustus legten die Römer im heutigen Augsburg Militärlager an. Aus einer Siedlung vor einem dieser Lager wuchs die Stadt.",
+      "source": "https://kunstsammlungen-museen.augsburg.de/oberhausen-roemerfunde"
+    },
+    {
+      "question": "Welche Kaiserin setzte sich dafür ein, dass das heutige Köln zur römischen Kolonie wurde?",
+      "answer": "Agrippina die Jüngere",
+      "distractors": ["Livia Drusilla", "Faustina die Ältere", "Valeria Messalina"],
+      "explanation": "Agrippina kam im Jahr 15 nach Christus in der Siedlung der Ubier am Rhein zur Welt. Als ihr Geburtsort zur Kolonie wurde, floss ihr Name in den neuen Stadtnamen ein.",
+      "source": "https://www.roemisch-germanisches-museum.de/Agrippina-Kaiserin-aus-Koeln"
+    },
+    {
+      "question": "Welcher Kaiser verlieh der Siedlung beim heutigen Xanten das römische Stadtrecht?",
+      "answer": "Trajan",
+      "distractors": ["Augustus", "Nero", "Hadrian"],
+      "explanation": "Die Stadt erhielt den Namen Colonia Ulpia Traiana. Darin finden sich zwei Teile des Kaisernamens Marcus Ulpius Traianus wieder.",
+      "source": "https://www.roemer-tour.de/roemerspuren/deutschland/nordrhein-westfalen/xanten-colonia-ulpia-traiana/archaeologischer-park-xanten-apx/"
+    },
+    {
+      "question": "Zu welchem Fluss zeigte das Haupttor des römischen Legionslagers in Regensburg?",
+      "answer": "Zur Donau",
+      "distractors": ["Zum Rhein", "Zum Main", "Zur Isar"],
+      "explanation": "Das Tor hieß Porta Praetoria und lag an der Nordseite des Lagers. Teile davon kann man noch heute in Regensburg sehen.",
+      "source": "https://tourismus.regensburg.de/erleben-entdecken/kunst-kultur/document-porta-praetoria"
+    },
+    {
+      "question": "Wozu diente die heutige Konstantin-Basilika in Trier ursprünglich?",
+      "answer": "Als kaiserlicher Thronsaal",
+      "distractors": ["Als öffentliche Badehalle", "Als städtische Markthalle", "Als Getreidespeicher"],
+      "explanation": "Kaiser Konstantin der Große ließ den Saal um das Jahr 310 errichten. Der Boden war mit Marmor ausgelegt.",
+      "source": "https://www.trier-info.de/sehenswuerdigkeiten/konstantin-basilika"
+    },
+    {
+      "question": "Wie hieß der Platz, der im römischen Trier den Mittelpunkt des öffentlichen Lebens bildete?",
+      "answer": "Forum",
+      "distractors": ["Circus", "Aquädukt", "Kastell"],
+      "explanation": "Das Forum lag östlich der Moselbrücke. Die Straßen der Römerstadt Augusta Treverorum bildeten ein Muster wie auf einem Schachbrett.",
+      "source": "https://www.trier.de/leben-in-trier/stadtportrait/geschichte/ueberblick/7027.Treverer-und-Roemer---Die-Gruendung-der-Stadt.html"
+    },
+    {
+      "question": "Warum blieb das Holz der römischen Schiffe unter der Mainzer Innenstadt so gut erhalten?",
+      "answer": "Rheinschlamm hielt Sauerstoff fern",
+      "distractors": ["Salz entzog dem Holz das Wasser", "Eine Eisschicht kühlte das Holz", "Vulkanasche bedeckte die Schiffe"],
+      "explanation": "Im Schlamm konnte das Holz kaum verfaulen. Bei Bauarbeiten in den Jahren 1981 und 1982 kamen die Schiffsreste rund siebeneinhalb Meter unter der Erde zum Vorschein.",
+      "source": "https://www.leiza.de/museen/museum-fuer-antike-schifffahrt/fun-facts"
+    },
+    {
+      "question": "Aus welchem Mittelgebirge floss Quellwasser durch eine rund 95 Kilometer lange römische Leitung nach Köln?",
+      "answer": "Aus der Eifel",
+      "distractors": ["Aus dem Harz", "Aus dem Taunus", "Aus dem Schwarzwald"],
+      "explanation": "Die Römer bauten die Leitung mit einem leichten Gefälle. Damit das Wasser von selbst bis nach Köln floss, nahmen sie lange Umwege in Kauf.",
+      "source": "https://www.roemerkanal.de/bauwerk"
+    },
+    {
+      "question": "Was bezeichnet das lateinische Wort „Vicus“ bei der Saalburg im Taunus?",
+      "answer": "Das Dorf vor dem Kastell",
+      "distractors": ["Das Haupttor des Kastells", "Den Wachturm am Limes", "Den Getreidespeicher im Lager"],
+      "explanation": "Im Dorf an der Römerstraße lebten die Familien der Soldaten. Auch Händler und Handwerker hatten dort ihre Häuser.",
+      "source": "https://www.saalburgmuseum.de/wp-content/uploads/Tafel-Lagerdorf-Saalburg_2013_Goddenthow.pdf#page=1"
+    },
+    {
+      "question": "Womit mahlten die römischen Soldaten auf der Saalburg das Getreide für ihr Brot?",
+      "answer": "Mit Handmühlen",
+      "distractors": ["Mit Windmühlen", "Mit Wassermühlen", "Mit Schiffsmühlen"],
+      "explanation": "Die Soldaten erhielten regelmäßig Getreide. Sie mahlten es selbst zu Mehl und backten daraus in den Öfen des Kastells Brot.",
+      "source": "https://www.saalburgmuseum.de/wp-content/uploads/Saalburg-Rallyeboegen-Jahrgangsstufe-3-5-web.pdf"
+    },
+    {
+      "question": "Was waren die „Caligae“ der römischen Soldaten?",
+      "answer": "Genagelte Sandalen",
+      "distractors": ["Bronzene Beinschienen", "Gepolsterte Helme", "Kurze Schwerter"],
+      "explanation": "Diese ledernen Schnürsandalen reichten bis zum Knöchel. Viele kleine Eisennägel hielten die Schichten der Sohle zusammen.",
+      "source": "https://www.landesmuseum.de/digital/angebote-fuer-schulen/digitale-museumskoffer/roemer-am-oberrhein"
+    },
+    {
+      "question": "Was strömte bei der römischen Fußbodenheizung in Badenweiler unter den Bodenplatten hindurch?",
+      "answer": "Heiße Luft",
+      "distractors": ["Warmes Quellwasser", "Heißer Wasserdampf", "Erhitztes Öl"],
+      "explanation": "Diese Heizung heißt Hypokaustum. Ein Feuer erwärmte die Luft, die dann unter dem Boden und durch Kanäle in den Wänden strömte.",
+      "source": "https://www.badruine-badenweiler.de/erlebnis-badruine/verborgene-schaetze/hypokaustum"
+    },
+    {
+      "question": "Welches Produkt der römischen Töpfereien in Rheinzabern nennt man „Terra Sigillata“?",
+      "answer": "Rot glänzendes Tafelgeschirr",
+      "distractors": ["Verzierte Öllampen", "Flache Dachziegel", "Große Weinamphoren"],
+      "explanation": "Die Werkstätten in Rheinzabern fertigten jedes Jahr etwa eine bis zwei Millionen Stücke. Händler verkauften das Geschirr in weiten Teilen Nordwesteuropas.",
+      "source": "https://www.terra-sigillata-museum.de/"
+    },
+    {
+      "question": "Wie heißen die knapp 5.600 römischen Silbermünzen aus dem Schatz von Augsburg-Oberhausen?",
+      "answer": "Denare",
+      "distractors": ["Aurei", "Sesterzen", "Asse"],
+      "explanation": "Die Münzen lagen verstreut im Kies eines alten Flussbetts der Wertach. Vermutlich hatte ein Hochwasser das Versteck des Schatzes weggespült.",
+      "source": "https://kunstsammlungen-museen.augsburg.de/silberschatz"
+    },
+    {
+      "question": "Was war eine „Villa rustica“ in der römischen Provinz Obergermanien?",
+      "answer": "Ein landwirtschaftlicher Gutshof",
+      "distractors": ["Eine Herberge für Reisende", "Ein Tempel für die Stadtgötter", "Eine Kaserne für Reiter"],
+      "explanation": "Zum Hof gehörten neben dem Wohnhaus auch Ställe, Scheunen und Werkstätten. Die Höfe versorgten die Menschen in den Städten mit Lebensmitteln.",
+      "source": "https://www.landesmuseum.de/digital/angebote-fuer-schulen/digitale-museumskoffer/roemer-am-oberrhein"
+    },
+    {
+      "question": "Mit welcher römischen Göttin verbanden die Menschen am Oberrhein die keltische Waldgöttin Abnoba?",
+      "answer": "Diana",
+      "distractors": ["Minerva", "Venus", "Juno"],
+      "explanation": "Am Oberrhein verehrten Menschen die beiden Göttinnen als eine einzige. Eine kleine Figur zeigt Abnoba als Jägerin mit einem Hund.",
+      "source": "https://www.landesmuseum.de/digital/angebote-fuer-schulen/digitale-museumskoffer/roemer-am-oberrhein"
+    },
+    {
+      "question": "Wen fassten römische Autoren unter dem Namen „Germanen“ zusammen?",
+      "answer": "Verschiedene Gruppen vor allem östlich des Rheins",
+      "distractors": ["Die Bürger einer einzelnen Stadt am Rhein", "Die Untertanen eines einzigen Königs", "Alle Soldaten der römischen Grenztruppen"],
+      "explanation": "Mit „Germanen“ meinten römische Autoren viele unterschiedliche Gemeinschaften. Diese lebten vor allem östlich des Rheins und nördlich der Donau.",
+      "source": "https://roemerschlachtamharzhorn.de/mythos-germanien/"
+    },
+    {
+      "question": "Wer schrieb Ende des 1. Jahrhunderts nach Christus das Werk „Germania“?",
+      "answer": "Tacitus",
+      "distractors": ["Julius Caesar", "Vergil", "Cicero"],
+      "explanation": "Tacitus beschrieb germanische Gruppen aus römischer Sicht. Die Forschung vergleicht seine Schilderungen mit archäologischen Funden.",
+      "source": "https://www.landesmuseum-brandenburg.de/das-museum/dauerausstellung/epochen/"
+    },
+    {
+      "question": "Zu welcher germanischen Gruppe gehörte Arminius?",
+      "answer": "Zu den Cheruskern",
+      "distractors": ["Zu den Friesen", "Zu den Chatten", "Zu den Langobarden"],
+      "explanation": "Der Cherusker Arminius führte im Jahr 9 nach Christus Krieger gegen die römischen Truppen des Varus.",
+      "source": "https://www.kalkriese-varusschlacht.de/die-varusschlacht.html"
+    },
+    {
+      "question": "Wie viele römische Legionen besiegten germanische Krieger in der Varusschlacht?",
+      "answer": "Drei",
+      "distractors": ["Eine", "Fünf", "Acht"],
+      "explanation": "Varus verlor drei Legionen. Wenige Jahre später rückte Rom mit acht Legionen erneut in germanisches Gebiet vor.",
+      "source": "https://www.kalkriese-varusschlacht.de/die-varusschlacht.html"
+    },
+    {
+      "question": "Was lag in einem germanischen Langhaus oft unter einem Dach?",
+      "answer": "Wohnraum und Viehstall",
+      "distractors": ["Schmiede und Töpferei", "Getreidemühle und Backstube", "Markthalle und Werkstatt"],
+      "explanation": "Menschen und Tiere lebten in verschiedenen Teilen desselben Hauses. Bei Grabungen in Hessen kamen die Grundrisse von drei solchen Wohnstallhäusern zum Vorschein.",
+      "source": "https://www.zeiteninsel.de/museum/zeitstationen/r%C3%B6merzeit/"
+    },
+    {
+      "question": "Wovon lebten germanische Bauern um die Zeitenwende im heutigen Mittelhessen vor allem?",
+      "answer": "Von der Viehzucht",
+      "distractors": ["Vom Weinbau", "Vom Obstanbau", "Von der Fischzucht"],
+      "explanation": "Funde in Niederweimar deuten darauf hin, dass die Tierhaltung besonders wichtig war. Auf den Feldern wuchsen unter anderem Gerste, Hirse und Linsen.",
+      "source": "https://www.zeiteninsel.de/museum/zeitstationen/r%C3%B6merzeit/"
+    },
+    {
+      "question": "Welche Arbeiten verrichteten Menschen in germanischen Grubenhäusern im heutigen Brandenburg?",
+      "answer": "Spinnen und Weben",
+      "distractors": ["Glasblasen und Glasmalen", "Erzabbau und Salzgewinnung", "Schiffbau und Segelmacherei"],
+      "explanation": "Die Böden dieser kleinen Gebäude lagen tiefer als das Gelände ringsum. Hier entstanden aus Fasern erst Fäden und dann Stoffe.",
+      "source": "https://www.landesmuseum-brandenburg.de/das-museum/dauerausstellung/epochen/"
+    },
+    {
+      "question": "Was gewannen germanische Handwerker in den vielen Öfen bei Wolkenberg in der Lausitz?",
+      "answer": "Eisen",
+      "distractors": ["Silber", "Zinn", "Kupfer"],
+      "explanation": "Bei Wolkenberg stießen Archäologen auf Hunderte von Öfen. Sie zeigen, in welchem Umfang die Menschen dort Eisen aus Erz gewannen.",
+      "source": "https://www.landesmuseum-brandenburg.de/das-museum/dauerausstellung/epochen/"
+    },
+    {
+      "question": "Welches Metall aus Germanien nannten die Römer „plumbum Germanicum“?",
+      "answer": "Blei",
+      "distractors": ["Gold", "Eisen", "Silber"],
+      "explanation": "Barren mit dieser Aufschrift fanden sich sogar in Schiffswracks im Mittelmeer. Die Römer nutzten Blei unter anderem für Wasserrohre.",
+      "source": "https://100jahre100funde.lwl.org/de/100-fundeepochen/kaiserzeit/052-bleibarren/"
+    },
+    {
+      "question": "Welcher Teil der Kriegerausrüstung aus dem Grab von Gommern war früher ein römisches Gefäß?",
+      "answer": "Der Buckel eines Schildes",
+      "distractors": ["Die Spitze einer Lanze", "Die Schnalle eines Gürtels", "Der Griff eines Schwertes"],
+      "explanation": "Ein Handwerker formte das Gefäß zu einer gewölbten Abdeckung für die Schildmitte um. Das Stück stammt aus dem 3. Jahrhundert nach Christus.",
+      "source": "https://www.smb.museum/museen-einrichtungen/museumsinsel-berlin/ausstellungen/detail/germanen/"
+    },
+    {
+      "question": "Was deutet darauf hin, dass ein in Leuna bestatteter Germane eine römische Reitertruppe anführte?",
+      "answer": "Silberne Sporen",
+      "distractors": ["Ein goldener Fingerring", "Gläserne Spielsteine", "Ein verzierter Trinkbecher"],
+      "explanation": "Sporen trägt man beim Reiten an den Fersen. Der Mann aus dem Grab in Leuna diente um 280 nach Christus im römischen Heer.",
+      "source": "https://www.landesmuseum-vorgeschichte.de/dauerausstellung/barbarenmacht/in-roms-diensten"
+    },
+    {
+      "question": "Wozu gehörten die kleinen Glassteine, die man in einem germanischen Grab in Leuna fand?",
+      "answer": "Zu einem Brettspiel",
+      "distractors": ["Zu einer Halskette", "Zu einem Wandmosaik", "Zu einer Gürtelschnalle"],
+      "explanation": "Die gläsernen Spielsteine lagen noch in ihrer ursprünglichen Anordnung im Grab. Vom Spielbrett blieben verziertes Holz und Beschläge aus Bronze erhalten.",
+      "source": "https://www.landesmuseum-vorgeschichte.de/dauerausstellung/barbarenmacht/in-roms-diensten"
+    },
+    {
+      "question": "Was ist ein „Suebenknoten“, wie man ihn bei einem Moorfund aus Dätgen entdeckte?",
+      "answer": "Eine Frisur",
+      "distractors": ["Ein Muster auf einem Schild", "Eine Verbindung von Holzbalken", "Ein Verschluss für einen Gürtel"],
+      "explanation": "Der Mann aus Dätgen trug sein langes Haar zu einem Knoten gebunden. Im Moor in Schleswig-Holstein blieb die Frisur über Jahrhunderte erhalten.",
+      "source": "https://museum-fuer-archaeologie.de/de/moorleichen-auf-reisen-"
+    },
+    {
+      "question": "Welche Vorbilder hatte die Maske aus dem germanischen Opfermoor von Thorsberg?",
+      "answer": "Parademasken des römischen Heeres",
+      "distractors": ["Masken des griechischen Theaters", "Totenmasken ägyptischer Pharaonen", "Tiermasken keltischer Priester"],
+      "explanation": "Germanische Krieger übernahmen auch Ausrüstung aus dem Römischen Reich. Manche Stücke fertigten sie nach römischen Vorbildern an.",
+      "source": "https://museum-fuer-archaeologie.de/de/verlorene-krieger--germanen-zwischen-macht-und-mythos"
+    },
+    {
+      "question": "Wann kämpften Germanen und Römer am Harzhorn im heutigen Niedersachsen gegeneinander?",
+      "answer": "Im 3. Jahrhundert nach Christus",
+      "distractors": ["Im 1. Jahrhundert vor Christus", "Im 1. Jahrhundert nach Christus", "Im 5. Jahrhundert nach Christus"],
+      "explanation": "Der Kampf fand mehr als 200 Jahre nach der Varusschlacht statt. Tausende Fundstücke halfen dabei, das Schlachtfeld zu erkennen.",
+      "source": "https://roemerschlachtamharzhorn.de/entdeckung/"
+    },
+    {
+      "question": "Welches Tier zeigen die kleinen germanischen Bronzefiguren aus Berlin-Schöneberg?",
+      "answer": "Ein Rind",
+      "distractors": ["Ein Schaf", "Ein Pferd", "Ein Wildschwein"],
+      "explanation": "Die Figuren aus Schöneberg stammen aus dem 3. Jahrhundert nach Christus. Ähnliche Rinderfiguren fand man auch in anderen germanischen Siedlungen.",
+      "source": "https://www.smb.museum/museen-einrichtungen/museumsinsel-berlin/ausstellungen/detail/germanen/"
     }
   ]
 }

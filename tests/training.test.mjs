@@ -115,13 +115,22 @@ test("A correction cannot remove a previous miss or change flashcards or the Ger
 
 const lists = quizFiles.map((name) =>
   JSON.parse(readFileSync(new URL("../docs/quiz/" + name + ".json", import.meta.url), "utf8")));
-const categories = [
-  "Bundesländer", "Städte", "Flüsse", "Persönlichkeiten",
-  "Inseln", "Berge", "Sehenswürdigkeiten", "Deutsche Geschichte",
-  "Europäische Hauptstädte",
-];
-const questionsPerCategory = 80;
-const quizSettings = { mode: "germany", topic: "Alle", count: categories.length * questionsPerCategory };
+const questionsPerCategory = {
+  "Bundesländer": 80,
+  "Städte": 80,
+  "Flüsse": 80,
+  "Persönlichkeiten": 80,
+  "Inseln": 80,
+  "Berge": 80,
+  "Sehenswürdigkeiten": 80,
+  "Deutsche Geschichte": 130,
+  "Europäische Hauptstädte": 80,
+};
+const quizSettings = {
+  mode: "germany",
+  topic: "Alle",
+  count: Object.values(questionsPerCategory).reduce((sum, count) => sum + count, 0),
+};
 
 test("Each Deutschlandquiz question has four distinct choices and one correct answer", () => {
   const entries = quizEntries(lists);
@@ -143,7 +152,7 @@ test("Each Deutschlandquiz question has four distinct choices and one correct an
 });
 
 test("Deutschlandquiz supports mixed rounds, category filters and retrying missed questions", () => {
-  assert.deepEqual(lists.map((list) => list.category), categories);
+  assert.deepEqual(lists.map((list) => list.category), Object.keys(questionsPerCategory));
   const entries = quizEntries(lists);
   const mixed = makeQuestions(poolFor(entries, quizSettings), quizSettings);
   assert.equal(mixed.length, quizSettings.count);
@@ -151,7 +160,7 @@ test("Deutschlandquiz supports mixed rounds, category filters and retrying misse
   for (const { category } of lists) {
     const options = { ...quizSettings, topic: category, count: 10 };
     const pool = poolFor(entries, options);
-    assert.equal(pool.length, questionsPerCategory, category);
+    assert.equal(pool.length, questionsPerCategory[category], category);
     assert.ok(pool.every((entry) => entry.topic === category));
     const questions = makeQuestions(pool, options);
     assert.equal(questions.length, 10);

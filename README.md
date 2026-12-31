@@ -241,7 +241,8 @@ die Seite neu lädst.
 
 ### Deutschlandquiz
 
-Das Deutschlandquiz umfasst 720 Fragen in neun Listen mit je 80 Fragen.
+Das Deutschlandquiz umfasst 770 Fragen in neun Kategorien. Die Kategorie
+**Deutsche Geschichte** enthält 130 Fragen, die übrigen acht jeweils 80.
 
 - [Bundesländer](docs/quiz/bundeslaender.json)
 - [Städte](docs/quiz/staedte.json)
@@ -252,6 +253,9 @@ Das Deutschlandquiz umfasst 720 Fragen in neun Listen mit je 80 Fragen.
 - [Sehenswürdigkeiten](docs/quiz/sehenswuerdigkeiten.json)
 - [Deutsche Geschichte](docs/quiz/geschichte.json)
 - [Europäische Hauptstädte](docs/quiz/europaeische_hauptstaedte.json)
+
+Unter **Deutsche Geschichte** findest du auch Fragen zum Alltag der Römer,
+Kelten und Germanen, zu ihren Begegnungen und zu archäologischen Funden.
 
 Die Kategorie **Europäische Hauptstädte** enthält 50 Fragen zu Ländern und
 ihren Hauptstädten. Sie umfasst die [Mitglieder des Europarats](https://www.coe.int/de/web/portal/members-states)
