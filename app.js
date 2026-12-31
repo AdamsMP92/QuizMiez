@@ -1,8 +1,8 @@
 import {
   canCorrectAnswer, checkAnswer, makeQuestions, poolFor, quizEntries, quizFiles,
   reopenQuestion, saveAnswer, shortcutDigit,
-} from "./training.mjs?v=281d0bc76ad132e93d42c247e126d230283b8380";
-import { checkMathAnswer, makeMathQuestions } from "./math.mjs?v=281d0bc76ad132e93d42c247e126d230283b8380";
+} from "./training.mjs?v=6c390c50d03d4a0758a8fa0c352ec17f85f19870";
+import { checkMathAnswer, makeMathQuestions } from "./math.mjs?v=6c390c50d03d4a0758a8fa0c352ec17f85f19870";
 
 const $ = (selector) => document.querySelector(selector);
 const modes = document.querySelectorAll("#modes button");
@@ -32,6 +32,7 @@ const topicIcons = {
   Haus: "house", Natur: "leaf", Stadt: "city",
   Bundesländer: "pin", Städte: "city", Flüsse: "waves", Persönlichkeiten: "person",
   Inseln: "lighthouse", Berge: "mountains", Sehenswürdigkeiten: "landmark", "Deutsche Geschichte": "history",
+  "Europäische Hauptstädte": "globe",
 };
 const wordTypes = { Nomen: "Nomen", Verben: "Verb", Adjektive: "Adjektiv" };
 const defaults = {
@@ -112,7 +113,7 @@ function switchMath(operation, kind) {
 
 async function loadQuiz() {
   const lists = await Promise.all(quizFiles.map(async (name) => {
-    const response = await fetch(`quiz/${name}.json?v=281d0bc76ad132e93d42c247e126d230283b8380`);
+    const response = await fetch(`quiz/${name}.json?v=6c390c50d03d4a0758a8fa0c352ec17f85f19870`);
     if (!response.ok) throw new Error(name + " · HTTP " + response.status);
     return response.json();
   }));
@@ -723,7 +724,7 @@ $("#reload").addEventListener("click", () => {
 async function init() {
   restoreColor();
   $("#loadText").textContent = "Wörter werden geladen …";
-  const response = await fetch("dictionary.json?v=281d0bc76ad132e93d42c247e126d230283b8380");
+  const response = await fetch("dictionary.json?v=6c390c50d03d4a0758a8fa0c352ec17f85f19870");
   if (!response.ok) throw new Error("Wörterbuch · HTTP " + response.status);
   dictionary = await response.json();
   if (!dictionary.entries?.length) throw new Error("Das Wörterbuch ist leer.");
