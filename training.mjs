@@ -64,6 +64,25 @@ export function makeQuestions(pool, settings) {
   return shuffle(pool).slice(0, settings.count).map((entry) => questionFor(entry, settings));
 }
 
+export function saveAnswer(round, answer) {
+  const question = round.questions[round.index];
+  if (!question || round.answers.length !== round.index) return false;
+  round.answers.push({ question, ...answer });
+  if (answer.correct) round.correct++;
+  return true;
+}
+
+export function canCorrectAnswer({ options, answers, index }) {
+  return ["write", "article", "math"].includes(options.mode) && answers[index]?.correct === false;
+}
+
+export function reopenQuestion(round) {
+  if (!canCorrectAnswer(round)) return false;
+  // Only the current miss is discarded. It never added a point.
+  round.answers.pop();
+  return true;
+}
+
 function normalize(text) {
   return text.normalize("NFC").trim().toLowerCase().replace(/\s+/g, " ");
 }

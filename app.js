@@ -1,5 +1,8 @@
-import { checkAnswer, makeQuestions, poolFor, quizEntries, quizFiles, shortcutDigit } from "./training.mjs?v=d63e8bb1a34f1438339e79e3717f3694b20b65d5";
-import { checkMathAnswer, makeMathQuestions } from "./math.mjs?v=d63e8bb1a34f1438339e79e3717f3694b20b65d5";
+import {
+  canCorrectAnswer, checkAnswer, makeQuestions, poolFor, quizEntries, quizFiles,
+  reopenQuestion, saveAnswer, shortcutDigit,
+} from "./training.mjs?v=281d0bc76ad132e93d42c247e126d230283b8380";
+import { checkMathAnswer, makeMathQuestions } from "./math.mjs?v=281d0bc76ad132e93d42c247e126d230283b8380";
 
 const $ = (selector) => document.querySelector(selector);
 const modes = document.querySelectorAll("#modes button");
@@ -109,7 +112,7 @@ function switchMath(operation, kind) {
 
 async function loadQuiz() {
   const lists = await Promise.all(quizFiles.map(async (name) => {
-    const response = await fetch(`quiz/${name}.json?v=d63e8bb1a34f1438339e79e3717f3694b20b65d5`);
+    const response = await fetch(`quiz/${name}.json?v=281d0bc76ad132e93d42c247e126d230283b8380`);
     if (!response.ok) throw new Error(name + " · HTTP " + response.status);
     return response.json();
   }));
@@ -388,12 +391,15 @@ function renderMath({ left, operator, right, prompt, split }, answer) {
 function renderFeedback(question, answer) {
   const note = $("#feedback");
   note.replaceChildren();
-  const next = $("#next");
-  next.hidden = !answer;
+  $("#feedbackActions").hidden = !answer;
+  const correction = $("#correction");
+  correction.hidden = !canCorrectAnswer(round);
   if (!answer) return;
 
-  if (choiceButtons[mode] || mode === "math") next.setAttribute("aria-keyshortcuts", "9");
-  else next.removeAttribute("aria-keyshortcuts");
+  for (const [button, digit] of [[correction, "8"], [$("#next"), "9"]]) {
+    if (mode === "write") button.removeAttribute("aria-keyshortcuts");
+    else button.setAttribute("aria-keyshortcuts", digit);
+  }
   $("#next span").textContent = round.index + 1 === round.questions.length ? "Auswertung" : "Weiter";
   note.classList.toggle("correct", answer.correct);
   if (mode === "math") {
@@ -498,10 +504,7 @@ function grade(given, known) {
 }
 
 function recordAnswer(answer) {
-  const question = round.questions[round.index];
-  if (!question || round.answers[round.index]) return;
-  round.answers.push({ question, ...answer });
-  if (answer.correct) round.correct++;
+  if (!saveAnswer(round, answer)) return;
   if (mode === "cards") {
     advance();
   } else {
@@ -621,7 +624,9 @@ function handleMathKeys(event, digit) {
   const up = target === denominator && key === "ArrowUp";
   if (!denominator.disabled && (up || down)) {
     event.preventDefault();
-    (up ? numerator : denominator).focus();
+    const field = up ? numerator : denominator;
+    field.focus();
+    field.select();
   }
   if (key === "Enter" || key === "OK" || event.keyCode === 13) {
     event.preventDefault();
@@ -678,7 +683,7 @@ document.addEventListener("keydown", (event) => {
   if (mode === "write" || settings.open || $("#training").hidden) return;
   const digit = shortcutDigit(event);
   if (mode === "math") {
-    if (event.repeat && (event.key === "Enter" || event.key === "OK" || event.key === "9")) {
+    if (event.repeat && ["Enter", "OK", "8", "9"].includes(event.key)) {
       event.preventDefault();
       return;
     }
@@ -694,6 +699,12 @@ document.addEventListener("keydown", (event) => {
   }
 });
 
+$("#correction").addEventListener("click", () => {
+  if (!reopenQuestion(round)) return;
+  render();
+  focusExercise();
+  if (mode === "math") numerator.select();
+});
 $("#next").addEventListener("click", advance);
 $("#retry").addEventListener("click", () => {
   const missed = round.answers.filter((a) => !a.correct).map((a) => a.question);
@@ -712,7 +723,7 @@ $("#reload").addEventListener("click", () => {
 async function init() {
   restoreColor();
   $("#loadText").textContent = "Wörter werden geladen …";
-  const response = await fetch("dictionary.json?v=d63e8bb1a34f1438339e79e3717f3694b20b65d5");
+  const response = await fetch("dictionary.json?v=281d0bc76ad132e93d42c247e126d230283b8380");
   if (!response.ok) throw new Error("Wörterbuch · HTTP " + response.status);
   dictionary = await response.json();
   if (!dictionary.entries?.length) throw new Error("Das Wörterbuch ist leer.");

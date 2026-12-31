@@ -6,9 +6,9 @@
     <meta name="theme-color" content="#e4f2e7" />
     <title>Vokabeltrainer · Deutsch und Englisch</title>
     <link rel="icon" href="icon.svg" type="image/svg+xml" />
-    <link rel="manifest" href="manifest.json?v=d63e8bb1a34f1438339e79e3717f3694b20b65d5" />
-    <link rel="stylesheet" href="styles.css?v=d63e8bb1a34f1438339e79e3717f3694b20b65d5" />
-    <script type="module" src="app.js?v=d63e8bb1a34f1438339e79e3717f3694b20b65d5"></script>
+    <link rel="manifest" href="manifest.json?v=281d0bc76ad132e93d42c247e126d230283b8380" />
+    <link rel="stylesheet" href="styles.css?v=281d0bc76ad132e93d42c247e126d230283b8380" />
+    <script type="module" src="app.js?v=281d0bc76ad132e93d42c247e126d230283b8380"></script>
   </head>
   <body data-mode="write" data-color="salbei">
     <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
@@ -199,10 +199,17 @@
                 <button type="button" aria-keyshortcuts="4"><kbd aria-hidden="true">4</kbd><span></span></button>
               </div>
               <p id="feedback" role="status"></p>
-              <button id="next" type="button" class="primary" hidden>
-                <kbd aria-hidden="true">9</kbd>
-                <span>Weiter</span> <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
-              </button>
+              <div id="feedbackActions" class="actions" hidden>
+                <button id="correction" type="button" class="outline" hidden>
+                  <kbd aria-hidden="true">8</kbd>
+                  <svg class="icon" aria-hidden="true"><use href="#repeat"/></svg>
+                  Korrigieren
+                </button>
+                <button id="next" type="button" class="primary">
+                  <kbd aria-hidden="true">9</kbd>
+                  <span>Weiter</span> <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+                </button>
+              </div>
             </div>
           </div>
         </div>
