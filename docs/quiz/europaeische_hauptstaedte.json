@@ -1,0 +1,565 @@
+{
+  "category": "Europäische Hauptstädte",
+  "questions": [
+    {
+      "question": "Welche Stadt an der Donau ist die Hauptstadt Österreichs?",
+      "answer": "Wien",
+      "distractors": ["Graz", "Salzburg", "Innsbruck"],
+      "explanation": "Wien ist zugleich die Hauptstadt und eines der neun österreichischen Bundesländer.",
+      "source": "https://european-union.europa.eu/principles-countries-history/eu-countries/austria_de"
+    },
+    {
+      "question": "Welches Land hat Brüssel als Hauptstadt?",
+      "answer": "Belgien",
+      "distractors": ["Frankreich", "Niederlande", "Luxemburg"],
+      "explanation": "Brüssel gibt auch einer der drei belgischen Regionen ihren Namen. Die anderen beiden heißen Flandern und Wallonien.",
+      "source": "https://european-union.europa.eu/principles-countries-history/eu-countries/belgium_de"
+    },
+    {
+      "question": "Wie heißt die Hauptstadt Bulgariens?",
+      "answer": "Sofia",
+      "distractors": ["Warna", "Plowdiw", "Burgas"],
+      "explanation": "Auf Bulgarisch schreibt man „София“. Das ist der Name Sofia in kyrillischer Schrift.",
+      "source": "https://european-union.europa.eu/principles-countries-history/eu-countries/bulgaria_de"
+    },
+    {
+      "question": "Wie heißt das Land an der Adria, dessen Hauptstadt Zagreb ist?",
+      "answer": "Kroatien",
+      "distractors": ["Slowenien", "Montenegro", "Albanien"],
+      "explanation": "Kroatien hat eine lange Adriaküste. Die Hauptstadt Zagreb liegt aber im Landesinneren.",
+      "source": "https://european-union.europa.eu/principles-countries-history/eu-countries/croatia_de"
+    },
+    {
+      "question": "Welche Stadt ist die Hauptstadt der Republik Zypern?",
+      "answer": "Nikosia",
+      "distractors": ["Limassol", "Larnaka", "Paphos"],
+      "explanation": "Nikosia liegt im Inneren der Insel. Die drei anderen Städte liegen am Mittelmeer.",
+      "source": "https://european-union.europa.eu/principles-countries-history/eu-countries/cyprus_de"
+    },
+    {
+      "question": "An der Moldau liegt die Hauptstadt Prag. Zu welchem Land gehört sie?",
+      "answer": "Tschechien",
+      "distractors": ["Slowakei", "Ungarn", "Polen"],
+      "explanation": "Prag ist auch eine der 14 Regionen Tschechiens. Auf Tschechisch heißt die Stadt Praha.",
+      "source": "https://european-union.europa.eu/principles-countries-history/eu-countries/czechia_de"
+    },
+    {
+      "question": "Wie heißt die Hauptstadt von Dänemark?",
+      "answer": "Kopenhagen",
+      "distractors": ["Aarhus", "Odense", "Aalborg"],
+      "explanation": "Ein Wahrzeichen von Kopenhagen ist die Statue der Kleinen Meerjungfrau am Hafen.",
+      "source": "https://european-union.europa.eu/principles-countries-history/eu-countries/denmark_de"
+    },
+    {
+      "question": "Zu welchem Land gehört die Hauptstadt Tallinn?",
+      "answer": "Estland",
+      "distractors": ["Lettland", "Litauen", "Finnland"],
+      "explanation": "Tallinn ist die nördlichste der drei baltischen Hauptstädte. Weiter südlich liegen Riga und Vilnius.",
+      "source": "https://european-union.europa.eu/principles-countries-history/eu-countries/estonia_de"
+    },
+    {
+      "question": "Welche Stadt ist Finnlands Hauptstadt?",
+      "answer": "Helsinki",
+      "distractors": ["Turku", "Tampere", "Oulu"],
+      "explanation": "In Finnland sind Finnisch und Schwedisch Amtssprachen. Auf Schwedisch heißt Helsinki „Helsingfors“.",
+      "source": "https://european-union.europa.eu/principles-countries-history/eu-countries/finland_de"
+    },
+    {
+      "question": "Paris ist für seinen Eiffelturm bekannt. Zu welchem Land gehört diese Hauptstadt?",
+      "answer": "Frankreich",
+      "distractors": ["Belgien", "Italien", "Spanien"],
+      "explanation": "Paris ist die französische Hauptstadt. Durch die Stadt fließt die Seine.",
+      "source": "https://european-union.europa.eu/principles-countries-history/eu-countries/france_de"
+    },
+    {
+      "question": "Welche Stadt ist heute die Hauptstadt Deutschlands?",
+      "answer": "Berlin",
+      "distractors": ["Bonn", "Hamburg", "München"],
+      "explanation": "Berlin ist Bundeshauptstadt und ein eigenes Bundesland. Auch Hamburg und Bremen sind Stadtstaaten.",
+      "source": "https://european-union.europa.eu/principles-countries-history/eu-countries/germany_de"
+    },
+    {
+      "question": "Die Akropolis steht in Athen. Welches Land hat diese Stadt als Hauptstadt?",
+      "answer": "Griechenland",
+      "distractors": ["Italien", "Zypern", "Türkei"],
+      "explanation": "Athen war schon in der Antike ein bedeutender Stadtstaat. Heute ist es die Hauptstadt Griechenlands.",
+      "source": "https://european-union.europa.eu/principles-countries-history/eu-countries/greece_de"
+    },
+    {
+      "question": "Welche Stadt ist die Hauptstadt von Ungarn?",
+      "answer": "Budapest",
+      "distractors": ["Bukarest", "Bratislava", "Belgrad"],
+      "explanation": "Buda und Pest liegen an verschiedenen Ufern der Donau. Beide Namen stecken in Budapest.",
+      "source": "https://european-union.europa.eu/principles-countries-history/eu-countries/hungary_de"
+    },
+    {
+      "question": "Dublin liegt an der Ostküste einer Insel. Zu welchem Land gehört diese Hauptstadt?",
+      "answer": "Irland",
+      "distractors": ["Vereinigtes Königreich", "Island", "Malta"],
+      "explanation": "Dublin ist die Hauptstadt Irlands. Auf Irisch heißt die Stadt „Baile Átha Cliath“.",
+      "source": "https://european-union.europa.eu/principles-countries-history/eu-countries/ireland_de"
+    },
+    {
+      "question": "In der Hauptstadt Italiens steht das Kolosseum. Wie heißt die Stadt?",
+      "answer": "Rom",
+      "distractors": ["Mailand", "Venedig", "Neapel"],
+      "explanation": "Rom ist die italienische Hauptstadt. Mitten in Rom liegt ein eigener Staat, die Vatikanstadt.",
+      "source": "https://european-union.europa.eu/principles-countries-history/eu-countries/italy_de"
+    },
+    {
+      "question": "Welches Land an der Ostsee hat Riga als Hauptstadt?",
+      "answer": "Lettland",
+      "distractors": ["Litauen", "Estland", "Polen"],
+      "explanation": "Lettland liegt zwischen Estland und Litauen. Seine Hauptstadt Riga liegt an der Rigaer Bucht.",
+      "source": "https://european-union.europa.eu/principles-countries-history/eu-countries/latvia_de"
+    },
+    {
+      "question": "Wie heißt die Hauptstadt Litauens?",
+      "answer": "Vilnius",
+      "distractors": ["Riga", "Tallinn", "Warschau"],
+      "explanation": "Vilnius liegt im Südosten Litauens. Zwischen den Weltkriegen war Kaunas zeitweise Hauptstadt.",
+      "source": "https://european-union.europa.eu/principles-countries-history/eu-countries/lithuania_de"
+    },
+    {
+      "question": "Welche Stadt ist die Hauptstadt des Großherzogtums Luxemburg?",
+      "answer": "Luxemburg",
+      "distractors": ["Esch an der Alzette", "Diekirch", "Vianden"],
+      "explanation": "Stadt und Land tragen denselben Namen. Zur Unterscheidung spricht man auch von Luxemburg-Stadt.",
+      "source": "https://european-union.europa.eu/principles-countries-history/eu-countries/luxembourg_de"
+    },
+    {
+      "question": "Welcher Inselstaat hat Valletta als Hauptstadt?",
+      "answer": "Malta",
+      "distractors": ["Zypern", "Irland", "Island"],
+      "explanation": "Valletta liegt auf der Hauptinsel Malta. Zu dem Inselstaat gehören auch Gozo und Comino.",
+      "source": "https://european-union.europa.eu/principles-countries-history/eu-countries/malta_de"
+    },
+    {
+      "question": "Wie heißt die Hauptstadt der Niederlande?",
+      "answer": "Amsterdam",
+      "distractors": ["Den Haag", "Rotterdam", "Utrecht"],
+      "explanation": "Amsterdam ist die Hauptstadt der Niederlande. Regierung und Parlament haben ihren Sitz in Den Haag.",
+      "source": "https://european-union.europa.eu/principles-countries-history/eu-countries/netherlands_de"
+    },
+    {
+      "question": "Welches Nachbarland Deutschlands hat Warschau als Hauptstadt?",
+      "answer": "Polen",
+      "distractors": ["Tschechien", "Österreich", "Dänemark"],
+      "explanation": "Auf Polnisch heißt Warschau „Warszawa“. Die Stadt liegt an der Weichsel.",
+      "source": "https://european-union.europa.eu/principles-countries-history/eu-countries/poland_de"
+    },
+    {
+      "question": "Wie heißt die Hauptstadt Portugals an der Mündung des Tejo?",
+      "answer": "Lissabon",
+      "distractors": ["Porto", "Braga", "Faro"],
+      "explanation": "Lissabon heißt auf Portugiesisch „Lisboa“. Bei der Stadt mündet der Tejo in den Atlantik.",
+      "source": "https://european-union.europa.eu/principles-countries-history/eu-countries/portugal_de"
+    },
+    {
+      "question": "Zu welchem Land gehört die Hauptstadt Bukarest?",
+      "answer": "Rumänien",
+      "distractors": ["Ungarn", "Bulgarien", "Serbien"],
+      "explanation": "Bukarest ist die Hauptstadt Rumäniens. Das ähnlich klingende Budapest liegt in Ungarn.",
+      "source": "https://european-union.europa.eu/principles-countries-history/eu-countries/romania_de"
+    },
+    {
+      "question": "Welche Stadt an der Donau ist die Hauptstadt der Slowakei?",
+      "answer": "Bratislava",
+      "distractors": ["Ljubljana", "Prag", "Krakau"],
+      "explanation": "Bratislava liegt nahe der Grenze zu Österreich und Ungarn. Der deutsche Name der Stadt ist Pressburg.",
+      "source": "https://european-union.europa.eu/principles-countries-history/eu-countries/slovakia_de"
+    },
+    {
+      "question": "Welches Land hat Ljubljana als Hauptstadt?",
+      "answer": "Slowenien",
+      "distractors": ["Slowakei", "Kroatien", "Serbien"],
+      "explanation": "Sloweniens Hauptstadt Ljubljana ist im Deutschen auch unter dem Namen Laibach bekannt.",
+      "source": "https://european-union.europa.eu/principles-countries-history/eu-countries/slovenia_de"
+    },
+    {
+      "question": "Welche Stadt ist die Hauptstadt Spaniens?",
+      "answer": "Madrid",
+      "distractors": ["Barcelona", "Sevilla", "Valencia"],
+      "explanation": "Madrid liegt im Landesinneren. Barcelona ist die Hauptstadt der Region Katalonien.",
+      "source": "https://european-union.europa.eu/principles-countries-history/eu-countries/spain_de"
+    },
+    {
+      "question": "Stockholm liegt auf mehreren Inseln. Welches Land hat dort seine Hauptstadt?",
+      "answer": "Schweden",
+      "distractors": ["Norwegen", "Dänemark", "Finnland"],
+      "explanation": "Die Altstadt von Stockholm heißt „Gamla stan“. Das bedeutet auf Deutsch „die alte Stadt“.",
+      "source": "https://european-union.europa.eu/principles-countries-history/eu-countries/sweden_de"
+    },
+    {
+      "question": "Wie heißt die Hauptstadt Albaniens?",
+      "answer": "Tirana",
+      "distractors": ["Durrës", "Shkodra", "Vlora"],
+      "explanation": "Tirana liegt rund 30 Kilometer von der Adriaküste entfernt. Im Zentrum steht auf dem Skanderbeg-Platz die Statue des albanischen Nationalhelden.",
+      "source": "https://www.kinderweltreise.de/kontinente/europa/albanien/daten-fakten/land/hauptstadt/"
+    },
+    {
+      "question": "Wie heißt die Hauptstadt des Fürstentums Andorra in den Pyrenäen?",
+      "answer": "Andorra la Vella",
+      "distractors": ["La Massana", "Sant Julià de Lòria", "Escaldes-Engordany"],
+      "explanation": "Andorra la Vella liegt in einem Tal in den Pyrenäen. Die steinerne Margineda-Brücke dort stammt aus dem Mittelalter.",
+      "source": "https://www.kinderweltreise.de/kontinente/europa/andorra/daten-fakten/land/hauptstadt-und-klima/"
+    },
+    {
+      "question": "Welches Land hat Minsk als Hauptstadt?",
+      "answer": "Belarus",
+      "distractors": ["Litauen", "Lettland", "Estland"],
+      "explanation": "Minsk liegt ungefähr in der Mitte von Belarus. Durch die Stadt fließt die Swislatsch.",
+      "source": "https://www.kinderweltreise.de/kontinente/europa/belarus/daten-fakten/land/hauptstadt-und-klima/"
+    },
+    {
+      "question": "Welche Stadt ist die Hauptstadt von Bosnien und Herzegowina?",
+      "answer": "Sarajevo",
+      "distractors": ["Mostar", "Banja Luka", "Tuzla"],
+      "explanation": "In Sarajevo fanden 1984 die Olympischen Winterspiele statt. Damals gehörte die Stadt noch zu Jugoslawien.",
+      "source": "https://www.kinderweltreise.de/kontinente/europa/bosnien-und-herzegowina/daten-fakten/land/hauptstadt-bosnien-herzegowina/"
+    },
+    {
+      "question": "Zu welchem Inselstaat gehört die Hauptstadt Reykjavík?",
+      "answer": "Island",
+      "distractors": ["Irland", "Malta", "Zypern"],
+      "explanation": "Reykjavík liegt im Südwesten Islands. Das Rathaus ragt dort ein Stück in den Stadtsee Tjörnin hinein.",
+      "source": "https://www.kinderweltreise.de/kontinente/europa/island/daten-fakten/land/hauptstadt-und-klima/"
+    },
+    {
+      "question": "Wie heißt die Hauptstadt der Republik Kosovo?",
+      "answer": "Pristina",
+      "distractors": ["Prizren", "Peja", "Mitrovica"],
+      "explanation": "In Pristina tagen die Regierung und das Parlament. Die Stadt ist auch die größte im Kosovo.",
+      "source": "https://www.kinderweltreise.de/kontinente/europa/kosovo/daten-fakten/land/hauptstadt-kosovo-pristina/"
+    },
+    {
+      "question": "Wie heißt der Hauptort von Liechtenstein?",
+      "answer": "Vaduz",
+      "distractors": ["Schaan", "Balzers", "Triesen"],
+      "explanation": "Etwa 120 Meter über Vaduz steht das gleichnamige Schloss. Dort wohnt die Fürstenfamilie.",
+      "source": "https://tourismus.li/map/poi/schloss-vaduz-8fb7e6cf-99b5-4ffb-b600-9e4c66398e1f.html"
+    },
+    {
+      "question": "Welches Land hat Chișinău als Hauptstadt?",
+      "answer": "Republik Moldau",
+      "distractors": ["Rumänien", "Bulgarien", "Ungarn"],
+      "explanation": "Chișinău ist auch als Kischinau bekannt. Die Hauptstadt der Republik Moldau liegt am Fluss Bîc.",
+      "source": "https://www.kinderweltreise.de/kontinente/europa/moldawien/daten-fakten/land/hauptstadt-und-klima/"
+    },
+    {
+      "question": "Zu welchem Stadtstaat am Mittelmeer gehört das Viertel Monte-Carlo?",
+      "answer": "Monaco",
+      "distractors": ["Malta", "San Marino", "Vatikanstadt"],
+      "explanation": "Monaco ist Stadt und Staat zugleich. Die Regierung sitzt im alten Viertel Monaco-Ville.",
+      "source": "https://www.kinderweltreise.de/kontinente/europa/monaco/daten-fakten/land/"
+    },
+    {
+      "question": "Podgorica hieß früher Titograd. Von welchem Land ist die Stadt heute die Hauptstadt?",
+      "answer": "Montenegro",
+      "distractors": ["Albanien", "Nordmazedonien", "Serbien"],
+      "explanation": "Podgorica liegt am Fuß des Gorica-Hügels. Auf diesen Hügel bezieht sich der Name der Hauptstadt Montenegros.",
+      "source": "https://www.kinderweltreise.de/kontinente/europa/montenegro/daten-fakten/land/klima-und-hauptstadt/"
+    },
+    {
+      "question": "In welche Stadt reist du, wenn du die Hauptstadt Nordmazedoniens besuchen möchtest?",
+      "answer": "Skopje",
+      "distractors": ["Sofia", "Sarajevo", "Pristina"],
+      "explanation": "Skopje liegt im Norden des Landes. Von der Festung Kale aus kann man über die Stadt blicken.",
+      "source": "https://www.kinderweltreise.de/kontinente/europa/nordmazedonien/daten-fakten/land/"
+    },
+    {
+      "question": "In der Hauptstadt Norwegens wird der Friedensnobelpreis verliehen. Wie heißt die Stadt?",
+      "answer": "Oslo",
+      "distractors": ["Bergen", "Trondheim", "Stavanger"],
+      "explanation": "In Oslo findet die Preisverleihung im Rathaus statt. In der Hauptstadt steht auch das Königliche Schloss.",
+      "source": "https://www.kinderweltreise.de/kontinente/europa/norwegen/daten-fakten/land/hauptstadt-und-klima/"
+    },
+    {
+      "question": "Wie heißt die Hauptstadt Russlands?",
+      "answer": "Moskau",
+      "distractors": ["Sankt Petersburg", "Kasan", "Nischni Nowgorod"],
+      "explanation": "Von Moskau aus fährt die Transsibirische Eisenbahn quer durch Russland bis nach Wladiwostok.",
+      "source": "https://www.kinderweltreise.de/kontinente/europa/russland/daten-fakten/land/hauptstadt-und-staedte-moskau-und-st-petersburg/"
+    },
+    {
+      "question": "Welcher dieser Staaten hat eine Hauptstadt mit demselben Namen?",
+      "answer": "San Marino",
+      "distractors": ["Liechtenstein", "Malta", "Island"],
+      "explanation": "Die Stadt San Marino liegt auf dem Monte Titano. Ihre drei Türme sind auch auf der Flagge der Republik San Marino zu sehen.",
+      "source": "https://www.kinderweltreise.de/kontinente/europa/san-marino/daten-fakten/land/hauptstadt-und-klima/"
+    },
+    {
+      "question": "Belgrad liegt dort, wo die Save in die Donau mündet. Welches Land hat hier seine Hauptstadt?",
+      "answer": "Serbien",
+      "distractors": ["Kroatien", "Slowenien", "Slowakei"],
+      "explanation": "Die Festung von Belgrad steht über dem Zusammenfluss der beiden Flüsse. Um sie herum wuchs die serbische Hauptstadt.",
+      "source": "https://www.serbia.travel/en/belgrade-fortress/"
+    },
+    {
+      "question": "Welche Stadt ist die Bundesstadt der Schweiz?",
+      "answer": "Bern",
+      "distractors": ["Zürich", "Genf", "Basel"],
+      "explanation": "Die Schweiz hat offiziell keine Hauptstadt. In Bern treffen sich das Parlament und die Regierung im Bundeshaus.",
+      "source": "https://www.aboutswitzerland.eda.admin.ch/de/politisches-system"
+    },
+    {
+      "question": "Zu welchem Land gehört die Hauptstadt Kyjiw, die auch als Kiew bekannt ist?",
+      "answer": "Ukraine",
+      "distractors": ["Belarus", "Polen", "Slowakei"],
+      "explanation": "Die ukrainische Hauptstadt liegt am Fluss Dnipro. Die Schreibweise Kyjiw orientiert sich am ukrainischen Namen.",
+      "source": "https://www.kinderweltreise.de/kontinente/europa/ukraine/daten-fakten/land/hauptstadt-und-klima/"
+    },
+    {
+      "question": "Welche Stadt ist die Hauptstadt des Vereinigten Königreichs?",
+      "answer": "London",
+      "distractors": ["Edinburgh", "Cardiff", "Belfast"],
+      "explanation": "London liegt im Südosten der Insel Großbritannien. Zu den Wahrzeichen der Stadt gehören die Tower Bridge und das Riesenrad London Eye.",
+      "source": "https://www.kinderweltreise.de/kontinente/europa/grossbritannien/daten-fakten/land/hauptstadt-und-klima/"
+    },
+    {
+      "question": "Welcher eigenständige Stadtstaat liegt mitten in Italiens Hauptstadt Rom?",
+      "answer": "Vatikanstadt",
+      "distractors": ["Monaco", "San Marino", "Andorra"],
+      "explanation": "Die Vatikanstadt ist zugleich Stadt und Staat. Zu ihr gehören der Petersdom und der Petersplatz.",
+      "source": "https://www.kinderweltreise.de/kontinente/europa/vatikanstadt/daten-fakten/land/"
+    },
+    {
+      "question": "Die Türkei liegt in Europa und Asien. Wie heißt ihre Hauptstadt?",
+      "answer": "Ankara",
+      "distractors": ["Istanbul", "Izmir", "Antalya"],
+      "explanation": "Ankara liegt in Zentralanatolien im asiatischen Teil der Türkei. Istanbul ist die größte Stadt des Landes.",
+      "source": "https://www.kinderweltreise.de/kontinente/asien/tuerkei/daten-fakten/land/hauptstadt-und-wetter/"
+    },
+    {
+      "question": "Welches Land im Südkaukasus hat Jerewan als Hauptstadt?",
+      "answer": "Armenien",
+      "distractors": ["Georgien", "Aserbaidschan", "Russland"],
+      "explanation": "Jerewan wird im Deutschen auch Eriwan geschrieben. Die armenische Hauptstadt ist von drei Seiten von Bergen umgeben.",
+      "source": "https://www.kinderweltreise.de/kontinente/asien/armenien/daten-fakten/land/hauptstadt-und-klima/"
+    },
+    {
+      "question": "Baku liegt am Kaspischen Meer. Welches Land im Südkaukasus hat dort seine Hauptstadt?",
+      "answer": "Aserbaidschan",
+      "distractors": ["Georgien", "Armenien", "Türkei"],
+      "explanation": "Baku liegt im Osten Aserbaidschans. Über der Stadt ragen drei Hochhäuser in Form von Flammen auf.",
+      "source": "https://www.kinderweltreise.de/kontinente/asien/aserbaidschan/daten-fakten/land/hauptstadt-und-klima/"
+    },
+    {
+      "question": "Georgien liegt im Südkaukasus. Wie heißt seine Hauptstadt?",
+      "answer": "Tiflis",
+      "distractors": ["Batumi", "Kutaissi", "Baku"],
+      "explanation": "Tiflis ist auch als Tbilisi bekannt. In der Nähe der Stadt gibt es heiße Schwefelquellen.",
+      "source": "https://www.kinderweltreise.de/kontinente/asien/georgien/daten-fakten/land/hauptstadt-und-klima/"
+    },
+    {
+      "question": "Wie viele Menschen lebten Anfang 2024 ungefähr in Berlin?",
+      "answer": "3,7 Millionen",
+      "distractors": ["1,6 Millionen", "2,4 Millionen", "5,2 Millionen"],
+      "explanation": "In Berlin wohnten 3.662.381 Menschen. Das waren fast doppelt so viele wie in Hamburg mit rund 1,85 Millionen.",
+      "source": "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=63"
+    },
+    {
+      "question": "Wie viele Menschen wohnten Anfang 2021 ungefähr innerhalb der Stadtgrenzen von Paris?",
+      "answer": "2,1 Millionen",
+      "distractors": ["900.000", "4,5 Millionen", "10,9 Millionen"],
+      "explanation": "In Paris selbst lebten 2.133.111 Menschen. Mit den umliegenden Städten kam der Ballungsraum auf rund 10,9 Millionen.",
+      "source": "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=62"
+    },
+    {
+      "question": "Wie viele Menschen waren Anfang 2024 in der Stadt Madrid gemeldet?",
+      "answer": "Rund 3,5 Millionen",
+      "distractors": ["Rund 1,4 Millionen", "Rund 2,3 Millionen", "Rund 6,8 Millionen"],
+      "explanation": "Am 1. Januar standen 3.460.491 Menschen im Melderegister der spanischen Hauptstadt. Das waren rund 120.000 mehr als ein Jahr zuvor.",
+      "source": "https://diario.madrid.es/blog/notas-de-prensa/la-poblacion-de-madrid-se-incrementa-en-120-560-habitantes-en-2023-y-supera-los-3-460-000/"
+    },
+    {
+      "question": "Wie viele Einwohner hatte Rom Anfang 2025 ungefähr?",
+      "answer": "2,75 Millionen",
+      "distractors": ["1,25 Millionen", "4,25 Millionen", "6,75 Millionen"],
+      "explanation": "Anfang 2025 lebten schätzungsweise 2.747.290 Menschen in Rom. Bis zur dritten Million fehlten noch rund 250.000.",
+      "source": "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=65"
+    },
+    {
+      "question": "Wie viele Menschen lebten laut Volkszählung 2021 in der Region Greater London?",
+      "answer": "8,8 Millionen",
+      "distractors": ["3,8 Millionen", "5,8 Millionen", "12,8 Millionen"],
+      "explanation": "In ganz London lebten rund 8,8 Millionen Menschen. Gegenüber der Volkszählung 2011 waren rund 626.000 hinzugekommen.",
+      "source": "https://data.london.gov.uk/download/2n1y8/18e4a444-11a7-4777-b383-8cf199176157/2021%20census%20first%20release.pdf#page=1"
+    },
+    {
+      "question": "Wie viele Einwohner fehlten Wien im Oktober 2021 ungefähr bis zur Zwei-Millionen-Marke?",
+      "answer": "73.000",
+      "distractors": ["23.000", "270.000", "570.000"],
+      "explanation": "Bei der Volkszählung lebten 1.926.960 Menschen in Wien. Bis zu zwei Millionen fehlten genau 73.040.",
+      "source": "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=61"
+    },
+    {
+      "question": "Welche Einwohnerzahl passt zur Stadt Prag im März 2021?",
+      "answer": "Rund 1,3 Millionen",
+      "distractors": ["Rund 450.000", "Rund 750.000", "Rund 2,6 Millionen"],
+      "explanation": "In Prag wurden 1.301.432 Menschen gezählt. Das waren mehr als dreimal so viele wie in Brünn, der zweitgrößten Stadt Tschechiens.",
+      "source": "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=61"
+    },
+    {
+      "question": "Wie viele Menschen lebten Anfang 2023 ungefähr in Warschau?",
+      "answer": "1,9 Millionen",
+      "distractors": ["650.000", "1,1 Millionen", "3,2 Millionen"],
+      "explanation": "Warschau hatte 1.861.599 Einwohner. Damit lebten in der polnischen Hauptstadt mehr als doppelt so viele Menschen wie in Krakau.",
+      "source": "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=67"
+    },
+    {
+      "question": "Wie viele Menschen lebten 2022 laut Volkszählung in der Stadt Dublin ohne das Umland?",
+      "answer": "Rund 590.000",
+      "distractors": ["Rund 190.000", "Rund 950.000", "Rund 1.260.000"],
+      "explanation": "Die Stadt Dublin zählte 592.713 Einwohner. Im gesamten Ballungsraum wohnten mit 1.263.219 Menschen mehr als doppelt so viele.",
+      "source": "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=64"
+    },
+    {
+      "question": "Wie groß war die Bevölkerung von Helsinki Anfang 2024 ungefähr?",
+      "answer": "675.000",
+      "distractors": ["275.000", "975.000", "1.475.000"],
+      "explanation": "Helsinki zählte 674.500 Einwohner. Die beiden Städte Espoo und Tampere zusammen kamen auf rund 569.000.",
+      "source": "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=62"
+    },
+    {
+      "question": "Wie viele Menschen lebten Anfang 2021 in Reykjavík selbst?",
+      "answer": "Etwa 130.000",
+      "distractors": ["Etwa 35.000", "Etwa 230.000", "Etwa 380.000"],
+      "explanation": "In Reykjavík wurden 129.886 Menschen gezählt. Der Ballungsraum mit den Nachbargemeinden kam auf rund 231.000.",
+      "source": "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=64"
+    },
+    {
+      "question": "Welche Zahl kommt der Einwohnerzahl von Riga Anfang 2024 am nächsten?",
+      "answer": "600.000",
+      "distractors": ["150.000", "350.000", "950.000"],
+      "explanation": "Mit 601.882 Einwohnern lag die lettische Hauptstadt gut 100.000 über der Marke von einer halben Million.",
+      "source": "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=65"
+    },
+    {
+      "question": "In welchem Bereich lag die Einwohnerzahl von Bratislava Anfang 2021?",
+      "answer": "Zwischen 400.000 und 500.000",
+      "distractors": ["Zwischen 100.000 und 200.000", "Zwischen 700.000 und 800.000", "Zwischen 1 und 2 Millionen"],
+      "explanation": "Bratislava hatte 475.503 Einwohner. Das waren etwas mehr als doppelt so viele wie in der slowakischen Stadt Košice.",
+      "source": "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=70"
+    },
+    {
+      "question": "Wie viele Menschen lebten laut Volkszählung 2022 in Belgrad selbst?",
+      "answer": "Rund 1,2 Millionen",
+      "distractors": ["Rund 450.000", "Rund 800.000", "Rund 1,7 Millionen"],
+      "explanation": "In der Stadt zählte man 1.197.714 Menschen. Der Ballungsraum Belgrad kam mit dem Umland auf rund 1,68 Millionen.",
+      "source": "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=70"
+    },
+    {
+      "question": "Wie viele Menschen wohnten 2021 laut Volkszählung in Valletta, der Hauptstadt Maltas?",
+      "answer": "Etwa 5.200",
+      "distractors": ["Etwa 52.000", "Etwa 152.000", "Etwa 520.000"],
+      "explanation": "Valletta selbst zählte nur 5.157 Einwohner. Viele Menschen auf der Insel Malta wohnen in anderen Gemeinden.",
+      "source": "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=65"
+    },
+    {
+      "question": "Wie viele Menschen lebten Mitte 2021 in Vaduz, dem Hauptort Liechtensteins?",
+      "answer": "Knapp 6.000",
+      "distractors": ["Knapp 600", "Knapp 20.000", "Knapp 60.000"],
+      "explanation": "Vaduz hatte 5.774 Einwohner. Bis zur Marke von 6.000 fehlten nur 226 Menschen.",
+      "source": "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=65"
+    },
+    {
+      "question": "Welche Einwohnerzahl passt zur kroatischen Hauptstadt Zagreb Anfang 2024?",
+      "answer": "Rund 760.000",
+      "distractors": ["Rund 260.000", "Rund 460.000", "Rund 1.460.000"],
+      "explanation": "Zagreb zählte 760.020 Einwohner. Damit wohnten in der Hauptstadt mehr als viermal so viele Menschen wie in der Küstenstadt Split.",
+      "source": "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=61"
+    },
+    {
+      "question": "Wie viele Menschen lebten Anfang 2022 ungefähr in der Stadt Luxemburg?",
+      "answer": "130.000",
+      "distractors": ["35.000", "350.000", "650.000"],
+      "explanation": "In der Hauptstadt des Großherzogtums lebten 128.494 Menschen. Die Zahl gilt für die Stadt Luxemburg mit ihren rund 51 Quadratkilometern.",
+      "source": "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=65"
+    },
+    {
+      "question": "Wie viele Einwohner hatte die Schweizer Bundesstadt Bern Ende 2024 ungefähr?",
+      "answer": "138.000",
+      "distractors": ["38.000", "338.000", "838.000"],
+      "explanation": "Die Stadt Bern zählte 137.995 Einwohner. In Zürich lebten zur gleichen Zeit mit rund 437.000 Menschen mehr als dreimal so viele.",
+      "source": "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=72"
+    },
+    {
+      "question": "Wie viele Menschen lebten laut Volkszählung 2023 ungefähr in Tirana?",
+      "answer": "600.000",
+      "distractors": ["120.000", "320.000", "1.200.000"],
+      "explanation": "In Albaniens Hauptstadt wurden 598.176 Menschen gezählt. Damit fehlten weniger als 2.000 bis zur Marke von 600.000.",
+      "source": "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=61"
+    },
+    {
+      "question": "Wie viele Einwohner hatte die rumänische Hauptstadt Bukarest Anfang 2022 ungefähr?",
+      "answer": "1,7 Millionen",
+      "distractors": ["700.000", "2,7 Millionen", "3,7 Millionen"],
+      "explanation": "Die Schätzung für Bukarest lag bei 1.722.865 Menschen. Die Stadt hatte also deutlich mehr als eineinhalb Millionen Einwohner.",
+      "source": "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=67"
+    },
+    {
+      "question": "In welchem Bereich lag die Einwohnerzahl von Tallinn Anfang 2024?",
+      "answer": "Zwischen 400.000 und 500.000",
+      "distractors": ["Zwischen 50.000 und 100.000", "Zwischen 200.000 und 300.000", "Zwischen 800.000 und 900.000"],
+      "explanation": "Tallinn hatte 457.572 Einwohner. Das waren mehr als viermal so viele wie in der estnischen Stadt Tartu.",
+      "source": "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=62"
+    },
+    {
+      "question": "Wie viele Menschen lebten laut Volkszählung 2021 im Stadtgebiet von Sofia?",
+      "answer": "Rund 1,2 Millionen",
+      "distractors": ["Rund 350.000", "Rund 650.000", "Rund 2,4 Millionen"],
+      "explanation": "Sofia zählte 1.183.400 Einwohner. In den bulgarischen Städten Plowdiw und Warna zusammen waren es rund 630.000.",
+      "source": "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=61"
+    },
+    {
+      "question": "Welche Einwohnerzahl hatte Ljubljana Anfang 2024 ungefähr?",
+      "answer": "300.000",
+      "distractors": ["70.000", "550.000", "900.000"],
+      "explanation": "In Ljubljana lebten 297.575 Menschen. Damit hatte die Hauptstadt mehr als doppelt so viele Einwohner wie die slowenische Stadt Maribor.",
+      "source": "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=70"
+    },
+    {
+      "question": "Welche dieser Hauptstädte hatte 2023 weniger als 200.000 Einwohner?",
+      "answer": "Podgorica",
+      "distractors": ["Tirana", "Vilnius", "Warschau"],
+      "explanation": "Montenegros Hauptstadt Podgorica zählte 179.505 Einwohner. In jeder der drei anderen Städte lebten mehr als eine halbe Million Menschen.",
+      "source": "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=66"
+    },
+    {
+      "question": "In welcher dieser Hauptstädte wohnten 2021 mehr als zwei Millionen Menschen im Stadtgebiet?",
+      "answer": "Paris",
+      "distractors": ["Wien", "Prag", "Kopenhagen"],
+      "explanation": "Paris hatte rund 2,13 Millionen Einwohner. Wien blieb mit 1,93 Millionen knapp unter zwei Millionen, Prag und Kopenhagen waren kleiner.",
+      "source": "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=62"
+    },
+    {
+      "question": "Welche dieser Hauptstädte hatte Anfang 2024 die meisten Einwohner im Stadtgebiet?",
+      "answer": "Zagreb",
+      "distractors": ["Helsinki", "Riga", "Tallinn"],
+      "explanation": "Zagreb lag mit rund 760.000 vorn. Danach folgten Helsinki mit rund 675.000, Riga mit 602.000 und Tallinn mit 458.000.",
+      "source": "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=61"
+    },
+    {
+      "question": "Wie viele Einwohner hatte Vilnius Anfang 2023 ungefähr?",
+      "answer": "590.000",
+      "distractors": ["190.000", "390.000", "1.190.000"],
+      "explanation": "Vilnius hatte 586.836 Einwohner. Das waren fast doppelt so viele wie in Kaunas mit knapp 303.000.",
+      "source": "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=65"
+    },
+    {
+      "question": "Wie viele Menschen mehr lebten Anfang 2024 in Helsinki als in Tallinn?",
+      "answer": "Rund 220.000",
+      "distractors": ["Rund 20.000", "Rund 70.000", "Rund 420.000"],
+      "explanation": "In Helsinki wohnten 674.500 Menschen, in Tallinn 457.572. Der Unterschied betrug 216.928 Einwohner.",
+      "source": "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=62"
+    },
+    {
+      "question": "Wie viele Menschen wohnten Mitte 2021 in der Gemeinde Kopenhagen?",
+      "answer": "Rund 640.000",
+      "distractors": ["Rund 240.000", "Rund 1.240.000", "Rund 2.240.000"],
+      "explanation": "In Kopenhagen lebten 638.790 Menschen. Das waren mehr als in den beiden dänischen Gemeinden Odense und Aarhus zusammen.",
+      "source": "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=62"
+    }
+  ]
+}

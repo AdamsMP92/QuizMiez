@@ -118,6 +118,7 @@ const lists = quizFiles.map((name) =>
 const categories = [
   "Bundesländer", "Städte", "Flüsse", "Persönlichkeiten",
   "Inseln", "Berge", "Sehenswürdigkeiten", "Deutsche Geschichte",
+  "Europäische Hauptstädte",
 ];
 const questionsPerCategory = 80;
 const quizSettings = { mode: "germany", topic: "Alle", count: categories.length * questionsPerCategory };

@@ -186,7 +186,7 @@ lassen sich die Einstellungen und die Rundengröße für jeden Modus getrennt w�
 - **[Deutschlandquiz](https://adamsmp92.github.io/german_dictionary/#deutschlandquiz)** –
   Eine von vier Antworten anklicken oder mit den Tasten 1 bis 4 auswählen.
   Nach jeder Antwort erscheinen die Lösung, eine kurze Erklärung und ein
-  Quellenlink. Die erste Runde zieht zehn Fragen aus allen acht Kategorien.
+  Quellenlink. Die erste Runde zieht zehn Fragen aus allen neun Kategorien.
   Unter **Runde anpassen** lassen sich eine einzelne Kategorie und die
   Anzahl der Fragen wählen.
 - **[Rechenquiz](https://adamsmp92.github.io/german_dictionary/#rechenquiz)** –
@@ -241,7 +241,7 @@ die Seite neu lädst.
 
 ### Deutschlandquiz
 
-Das Deutschlandquiz umfasst 640 Fragen in acht Listen mit je 80 Fragen.
+Das Deutschlandquiz umfasst 720 Fragen in neun Listen mit je 80 Fragen.
 
 - [Bundesländer](docs/quiz/bundeslaender.json)
 - [Städte](docs/quiz/staedte.json)
@@ -251,6 +251,16 @@ Das Deutschlandquiz umfasst 640 Fragen in acht Listen mit je 80 Fragen.
 - [Berge](docs/quiz/berge.json)
 - [Sehenswürdigkeiten](docs/quiz/sehenswuerdigkeiten.json)
 - [Deutsche Geschichte](docs/quiz/geschichte.json)
+- [Europäische Hauptstädte](docs/quiz/europaeische_hauptstaedte.json)
+
+Die Kategorie **Europäische Hauptstädte** enthält 50 Fragen zu Ländern und
+ihren Hauptstädten. Sie umfasst die [Mitglieder des Europarats](https://www.coe.int/de/web/portal/members-states)
+einschließlich der Türkei und der drei Staaten des Südkaukasus sowie Belarus,
+Kosovo, Russland und die Vatikanstadt.
+
+Weitere 30 Fragen behandeln Einwohnerzahlen. Jede nennt das Bezugsjahr.
+Die Zahlen beziehen sich auf das Stadtgebiet, bei London auf die Region
+Greater London. Für Schätzfragen sind die Antwortmöglichkeiten gerundet.
 
 Jede Frage hat eine Lösung (`answer`), drei falsche Antworten (`distractors`),
 eine Erklärung (`explanation`) und eine Quelle (`source`). Die Website lädt die
