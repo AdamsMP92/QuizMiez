@@ -1,4 +1,7 @@
-import { checkAnswer, makeQuestions, poolFor, quizEntries, quizFiles, shortcutDigit } from "./training.mjs?v=local";
+import {
+  canCorrectAnswer, checkAnswer, makeQuestions, poolFor, quizEntries, quizFiles,
+  reopenQuestion, saveAnswer, shortcutDigit,
+} from "./training.mjs?v=local";
 import { checkMathAnswer, makeMathQuestions } from "./math.mjs?v=local";
 
 const $ = (selector) => document.querySelector(selector);
@@ -388,12 +391,15 @@ function renderMath({ left, operator, right, prompt, split }, answer) {
 function renderFeedback(question, answer) {
   const note = $("#feedback");
   note.replaceChildren();
-  const next = $("#next");
-  next.hidden = !answer;
+  $("#feedbackActions").hidden = !answer;
+  const correction = $("#correction");
+  correction.hidden = !canCorrectAnswer(round);
   if (!answer) return;
 
-  if (choiceButtons[mode] || mode === "math") next.setAttribute("aria-keyshortcuts", "9");
-  else next.removeAttribute("aria-keyshortcuts");
+  for (const [button, digit] of [[correction, "8"], [$("#next"), "9"]]) {
+    if (mode === "write") button.removeAttribute("aria-keyshortcuts");
+    else button.setAttribute("aria-keyshortcuts", digit);
+  }
   $("#next span").textContent = round.index + 1 === round.questions.length ? "Auswertung" : "Weiter";
   note.classList.toggle("correct", answer.correct);
   if (mode === "math") {
@@ -498,10 +504,7 @@ function grade(given, known) {
 }
 
 function recordAnswer(answer) {
-  const question = round.questions[round.index];
-  if (!question || round.answers[round.index]) return;
-  round.answers.push({ question, ...answer });
-  if (answer.correct) round.correct++;
+  if (!saveAnswer(round, answer)) return;
   if (mode === "cards") {
     advance();
   } else {
@@ -621,7 +624,9 @@ function handleMathKeys(event, digit) {
   const up = target === denominator && key === "ArrowUp";
   if (!denominator.disabled && (up || down)) {
     event.preventDefault();
-    (up ? numerator : denominator).focus();
+    const field = up ? numerator : denominator;
+    field.focus();
+    field.select();
   }
   if (key === "Enter" || key === "OK" || event.keyCode === 13) {
     event.preventDefault();
@@ -678,7 +683,7 @@ document.addEventListener("keydown", (event) => {
   if (mode === "write" || settings.open || $("#training").hidden) return;
   const digit = shortcutDigit(event);
   if (mode === "math") {
-    if (event.repeat && (event.key === "Enter" || event.key === "OK" || event.key === "9")) {
+    if (event.repeat && ["Enter", "OK", "8", "9"].includes(event.key)) {
       event.preventDefault();
       return;
     }
@@ -694,6 +699,12 @@ document.addEventListener("keydown", (event) => {
   }
 });
 
+$("#correction").addEventListener("click", () => {
+  if (!reopenQuestion(round)) return;
+  render();
+  focusExercise();
+  if (mode === "math") numerator.select();
+});
 $("#next").addEventListener("click", advance);
 $("#retry").addEventListener("click", () => {
   const missed = round.answers.filter((a) => !a.correct).map((a) => a.question);

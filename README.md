@@ -193,6 +193,12 @@ lassen sich die Einstellungen und die Rundengröße für jeden Modus getrennt w�
   Plus, Minus, Multiplizieren oder Dividieren mit ganzen Zahlen oder Brüchen
   üben. Jede neue Runde enthält zufällig erzeugte Aufgaben.
 
+Beim **Schreiben**, im **Artikelquiz** und im **Rechenquiz** kannst du nach
+einer falschen Antwort oder „Weiß nicht“ auf **Korrigieren** tippen. Dieselbe
+Aufgabe öffnet sich wieder und deine Eingabe bleibt erhalten. Du kannst sie
+mehrmals ändern. Nur die letzte Antwort vor **Weiter** oder **Auswertung**
+zählt. Im Artikelquiz und Rechenquiz geht das Korrigieren auch mit der **8**.
+
 Im Artikelquiz und Deutschlandquiz führt **9** nach der Antwort zur nächsten
 Frage und nach der letzten Antwort zur Auswertung. Die Zahlen auf den Tasten
 funktionieren auch mit einer Fernbedienung, wenn der Fernseher die Ziffern an

@@ -199,10 +199,17 @@
                 <button type="button" aria-keyshortcuts="4"><kbd aria-hidden="true">4</kbd><span></span></button>
               </div>
               <p id="feedback" role="status"></p>
-              <button id="next" type="button" class="primary" hidden>
-                <kbd aria-hidden="true">9</kbd>
-                <span>Weiter</span> <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
-              </button>
+              <div id="feedbackActions" class="actions" hidden>
+                <button id="correction" type="button" class="outline" hidden>
+                  <kbd aria-hidden="true">8</kbd>
+                  <svg class="icon" aria-hidden="true"><use href="#repeat"/></svg>
+                  Korrigieren
+                </button>
+                <button id="next" type="button" class="primary">
+                  <kbd aria-hidden="true">9</kbd>
+                  <span>Weiter</span> <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+                </button>
+              </div>
             </div>
           </div>
         </div>

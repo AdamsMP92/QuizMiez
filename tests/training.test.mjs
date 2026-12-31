@@ -1,7 +1,10 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import test from "node:test";
-import { checkAnswer, makeQuestions, poolFor, questionFor, quizEntries, quizFiles, shortcutDigit } from "../docs/training.mjs";
+import {
+  canCorrectAnswer, checkAnswer, makeQuestions, poolFor, questionFor, quizEntries, quizFiles,
+  reopenQuestion, saveAnswer, shortcutDigit,
+} from "../docs/training.mjs";
 
 const key = { topic: "Haus", wordType: "Nomen", english: "the key", german: "der Schlüssel" };
 const open = { topic: "Haus", wordType: "Verben", english: "to open", german: "öffnen" };
@@ -70,6 +73,44 @@ test("A round samples without replacement and preserves the source pool", () => 
   assert.equal(questions.length, 2);
   assert.equal(new Set(questions.map((q) => q.entry)).size, 2);
   assert.deepEqual(makeQuestions([], settings), []);
+});
+
+test("Correcting the last answer preserves the exercise, drafts and earlier score", () => {
+  for (const mode of ["write", "article", "math"]) {
+    const round = {
+      options: { mode }, questions: [{}, {}], index: 0, answers: [], correct: 0,
+      draft: "3", denominator: "5", hint: true,
+    };
+    assert.equal(reopenQuestion(round), false);
+    saveAnswer(round, { correct: true });
+    assert.equal(reopenQuestion(round), false);
+    round.index++;
+    const before = structuredClone(round);
+    for (const given of ["", "wrong", "wrong again"]) {
+      assert.ok(saveAnswer(round, { correct: false, given }));
+      assert.ok(canCorrectAnswer(round));
+      assert.ok(reopenQuestion(round));
+      assert.equal(reopenQuestion(round), false);
+      assert.deepEqual(round, before);
+    }
+    assert.ok(saveAnswer(round, { correct: true }));
+    assert.equal(saveAnswer(round, { correct: true }), false);
+    assert.equal(reopenQuestion(round), false);
+    assert.equal(round.correct, 2);
+    assert.equal(round.answers.length, 2);
+    assert.ok(round.answers.every((answer) => answer.correct));
+  }
+});
+
+test("A correction cannot remove a previous miss or change flashcards or the Germany quiz", () => {
+  for (const mode of ["write", "cards", "germany"]) {
+    const round = { options: { mode }, questions: [{}, {}], index: 0, answers: [], correct: 0 };
+    saveAnswer(round, { correct: false });
+    if (mode === "write") round.index++;
+    assert.equal(canCorrectAnswer(round), false);
+    assert.equal(reopenQuestion(round), false);
+    assert.equal(round.answers.length, 1);
+  }
 });
 
 const lists = quizFiles.map((name) =>
