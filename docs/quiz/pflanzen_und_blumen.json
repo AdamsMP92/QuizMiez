@@ -1,0 +1,565 @@
+{
+  "category": "Pflanzen und Blumen",
+  "questions": [
+    {
+      "question": "Welche gelbe Wiesenblume ist auch als „Pusteblume“ bekannt?",
+      "answer": "Der Löwenzahn",
+      "distractors": ["Die Sumpfdotterblume", "Der Scharfe Hahnenfuß", "Die Wiesen-Schlüsselblume"],
+      "explanation": "Nach der Blüte bildet der Löwenzahn eine Kugel aus kleinen Schirmchen. Die Zacken am Blattrand erinnern an die Zähne eines Löwen.",
+      "source": "https://www.nabu.de/natur-und-artenwissen/pflanzen-und-moose/pflanzenportraets/loewenzahn-im-portraet"
+    },
+    {
+      "question": "Woran erinnert die dunkle Einzelblüte, die manchmal mitten in der weißen Blütendolde der Wilden Möhre sitzt?",
+      "answer": "An ein Insekt",
+      "distractors": ["An einen Tautropfen", "An ein Schneckenhaus", "An ein Spinnennetz"],
+      "explanation": "Für anfliegende Insekten sieht es so aus, als hätte sich schon ein Besucher niedergelassen. Das kann weitere Bestäuber anlocken.",
+      "source": "https://baden-wuerttemberg.nabu.de/natur-und-artenwissen/pflanzen/portraets/wilde-moehre"
+    },
+    {
+      "question": "Wozu nutzte man früher die gerösteten Wurzeln der blau blühenden Wegwarte?",
+      "answer": "Als Kaffeeersatz",
+      "distractors": ["Als Backtriebmittel", "Als roten Farbstoff", "Als Ersatz für Pfeffer"],
+      "explanation": "Aus den Wurzeln entstand der sogenannte Zichorienkaffee. Die Wegwarte wächst gern an sonnigen Wegrändern und Böschungen.",
+      "source": "https://www.nabu.de/natur-und-artenwissen/pflanzen-und-moose/pflanzenportraets/blaue-blueten-und-wurzeln-als-kaffee-ersatz"
+    },
+    {
+      "question": "Auf welcher Wiese gedeiht die Echte Schlüsselblume besonders gut?",
+      "answer": "Auf einer sonnigen, kalkreichen Magerwiese",
+      "distractors": ["Auf einer stark gedüngten Wiese", "Auf einer nassen, sauren Wiese", "Auf einer schattigen Waldwiese"],
+      "explanation": "Die Wiesen-Schlüsselblume braucht viel Licht. Mähen oder Beweiden kann verhindern, dass Sträucher ihr die Sonne nehmen.",
+      "source": "https://www.nabu.de/natur-und-artenwissen/pflanzen-und-moose/pflanzenportraets/die-wiesenschluesselblume-im-portraet"
+    },
+    {
+      "question": "Aus welcher Region kam der Klatschmohn mit dem Getreideanbau nach Mitteleuropa?",
+      "answer": "Aus dem Mittelmeerraum",
+      "distractors": ["Aus Skandinavien", "Aus den Anden", "Aus dem südlichen Afrika"],
+      "explanation": "Schon in der Jungsteinzeit breitete sich der Klatschmohn nach Norden aus. Auf offenen Ackerflächen finden seine Samen das Licht, das sie zum Keimen brauchen.",
+      "source": "https://www.nabu.de/natur-und-artenwissen/pflanzen-und-moose/pflanzenportraets/die-rote-farbe-des-sommers"
+    },
+    {
+      "question": "Welche Wildblume leuchtet am Rand von Getreidefeldern typischerweise kräftig blau?",
+      "answer": "Die Kornblume",
+      "distractors": ["Die Kornrade", "Die Saatwucherblume", "Der Klatschmohn"],
+      "explanation": "Früher standen auf vielen Äckern blaue Kornblumen neben rotem Klatschmohn, violetten Kornraden und gelben Saatwucherblumen.",
+      "source": "https://www.nabu.de/natur-und-artenwissen/pflanzen-und-moose/pflanzenportraets/die-rote-farbe-des-sommers"
+    },
+    {
+      "question": "Was passiert, wenn eine Hummel den kleinen Hebel in der Blüte des Wiesen-Salbeis betätigt?",
+      "answer": "Blütenstaub landet auf ihrem Rücken",
+      "distractors": ["Die Blüte fällt vom Stängel", "Die Blüte schließt sich um die Hummel", "Reife Samen springen heraus"],
+      "explanation": "Ein Teil der Blüte klappt wie ein Hebel nach unten. So trägt die Hummel den Blütenstaub beim Weiterfliegen mit sich.",
+      "source": "https://baden-wuerttemberg.nabu.de/natur-und-artenwissen/pflanzen/portraets/wiesen-salbei"
+    },
+    {
+      "question": "In welchem Mittelgebirge liegen die Wiesen mit wilden gelben Narzissen bei Monschau?",
+      "answer": "In der Eifel",
+      "distractors": ["Im Erzgebirge", "Im Spessart", "Im Bayerischen Wald"],
+      "explanation": "Im Perlenbachtal und im Fuhrtsbachtal blühen die Narzissen im Frühjahr. Auf den offenen Talwiesen bekommen sie besonders viel Licht.",
+      "source": "https://www.eifel.info/pois/narzissenwiesen-im-perlenbach-und-fuhrtsbachtal"
+    },
+    {
+      "question": "Welcher Helfer versorgt die Bienen-Ragwurz beim Keimen mit Nährstoffen?",
+      "answer": "Ein Pilz",
+      "distractors": ["Eine Wildbiene", "Ein Regenwurm", "Eine Ameise"],
+      "explanation": "Diese heimische Orchidee ist in ihren ersten Jahren auf einen Wurzelpilz angewiesen. Sie wächst unter anderem auf sonnigen, kalkreichen Halbtrockenrasen.",
+      "source": "https://naturerbe.nabu.de/wir-ueber-uns/news/was-blueht-denn-da"
+    },
+    {
+      "question": "An welchem Fluss blühen im April bei Mallnow in Brandenburg die gelben Frühlings-Adonisröschen?",
+      "answer": "An der Oder",
+      "distractors": ["An der Weser", "Am Neckar", "An der Mosel"],
+      "explanation": "Die Pflanze stammt aus den Steppen Osteuropas und Vorderasiens. Die trockenen, warmen Hänge bei Mallnow bieten ihr gute Bedingungen.",
+      "source": "https://naturerbe.nabu.de/unsere-naturparadiese/brandenburg/oderhaenge-mallnow"
+    },
+    {
+      "question": "Wo legt der Dunkle Wiesenknopf-Ameisenbläuling seine Eier am Großen Wiesenknopf ab?",
+      "answer": "Zwischen den Knospen im Blütenkopf",
+      "distractors": ["Auf der Unterseite der Blätter", "In der Wurzelspitze", "Im Inneren des Stängels"],
+      "explanation": "Die jungen Raupen fressen zuerst an den Blüten. Später fallen sie zu Boden und lassen sich von Ameisen ins Nest tragen.",
+      "source": "https://www.bfn.de/artenportraits/maculinea-nausithous"
+    },
+    {
+      "question": "Bei welchem Schmetterling am Wiesenschaumkraut haben die Männchen orangefarbene Flügelspitzen?",
+      "answer": "Beim Aurorafalter",
+      "distractors": ["Beim Zitronenfalter", "Beim Schwalbenschwanz", "Beim Tagpfauenauge"],
+      "explanation": "Die Blüten des Wiesenschaumkrauts bieten viel Nektar. Auch die Raupen des Aurorafalters finden an der Pflanze Nahrung.",
+      "source": "https://www.nabu.de/natur-und-artenwissen/pflanzen-und-moose/pflanzenportraets/wiesenschaumkraut-im-portraet"
+    },
+    {
+      "question": "Woraus besteht die gelbe Mitte eines Gänseblümchens?",
+      "answer": "Aus vielen kleinen Röhrenblüten",
+      "distractors": ["Aus einem einzigen großen Staubblatt", "Aus einer Ansammlung reifer Samen", "Aus einer geschlossenen Knospe"],
+      "explanation": "Was wie eine einzelne Blüte aussieht, ist ein ganzer Blütenkorb. Am Rand sitzen weiße oder rosafarbene Zungenblüten, innen die gelben Röhrenblüten.",
+      "source": "https://naturblick.museumfuernaturkunde.berlin/species/portrait/527?lang=de"
+    },
+    {
+      "question": "Was hilft einem Insekt, den tief in der Blüte des Feldrittersporns versteckten Nektar zu erreichen?",
+      "answer": "Ein langer Saugrüssel",
+      "distractors": ["Breite Flügel", "Lange Fühler", "Behaarte Hinterbeine"],
+      "explanation": "Der Nektar liegt in einem schmalen Fortsatz der Blüte, dem Sporn. Gartenhummeln und Taubenschwänzchen kommen mit ihrem langen Rüssel gut heran.",
+      "source": "https://loki-schmidt-stiftung.de/blume-des-jahres/2026"
+    },
+    {
+      "question": "Welche Pflanze gilt als Wahrzeichen der Rhön und wird dort auch „Rhöndistel“ genannt?",
+      "answer": "Die Silberdistel",
+      "distractors": ["Die Acker-Kratzdistel", "Die Gewöhnliche Eselsdistel", "Die Nickende Distel"],
+      "explanation": "Für ein Forschungsprojekt suchten Menschen in der Rhön nach Silberdisteln und Golddisteln. Viele berichteten, dass die Silberdistel sie an ihre Kindheit erinnert.",
+      "source": "https://www.anl.bayern.de/publikationen/anliegen/meldungen/wordpress/silberdistel/"
+    },
+    {
+      "question": "Woran erinnert die Blütenform, die der Küchenschelle ihren Namen gab?",
+      "answer": "An eine Kuhglocke",
+      "distractors": ["An einen Kochlöffel", "An einen Fingerhut", "An einen Salzstreuer"],
+      "explanation": "Die Pflanze heißt auch Kuhschelle. Ihre glockenförmigen Blüten erinnern an die Schellen, die Kühe am Hals tragen.",
+      "source": "https://mecklenburg-vorpommern.nabu.de/natur-und-artenwissen/pflanzen/violette-schoenheit-in-samt-und-seide"
+    },
+    {
+      "question": "Welche Form haben die gelben Blüten der Trollblume auf den Feuchtwiesen bei Gützkow in Vorpommern?",
+      "answer": "Sie ähneln kleinen Kugeln",
+      "distractors": ["Sie sehen aus wie flache Sterne", "Sie gleichen langen Röhren", "Sie bilden breite Trichter"],
+      "explanation": "Die Blütenblätter bilden eine fast geschlossene Kugel. Durch die kleine Öffnung oben gelangen winzige Insekten hinein.",
+      "source": "https://mecklenburg-vorpommern.nabu.de/natur-und-artenwissen/pflanzen/die-trollblume"
+    },
+    {
+      "question": "Was verraten viele Purpurrote Taubnesseln über den Boden an ihrem Standort?",
+      "answer": "Er ist reich an Stickstoff",
+      "distractors": ["Er enthält besonders viel Salz", "Er ist fast frei von Nährstoffen", "Er besteht aus reinem Sand"],
+      "explanation": "Die Purpurrote Taubnessel gilt als Stickstoffzeiger. Schon im zeitigen Frühjahr bieten ihre Blüten Bienen und Hummeln Nahrung.",
+      "source": "https://www.nabu.de/natur-und-artenwissen/pflanzen-und-moose/pflanzenportraets/purpurrot-taubnessel-im-portraet"
+    },
+    {
+      "question": "Welche Farbe nehmen die anfangs rosa bis violetten Blüten des Gewöhnlichen Natternkopfs mit der Zeit an?",
+      "answer": "Ein kräftiges Blau",
+      "distractors": ["Ein leuchtendes Gelb", "Ein reines Weiß", "Ein dunkles Orange"],
+      "explanation": "An derselben Pflanze kann man junge und ältere Blüten an ihrer Farbe unterscheiden. Von der Seite ähnelt die Blüte einem Schlangenkopf mit herausgestreckter Zunge.",
+      "source": "https://baden-wuerttemberg.nabu.de/natur-und-artenwissen/pflanzen/portraets/gewoehnlicher-natternkopf"
+    },
+    {
+      "question": "Wie bleiben die Fruchtstände der Großen Klette am Fell vorbeilaufender Tiere hängen?",
+      "answer": "Mit kleinen Haken",
+      "distractors": ["Mit klebrigem Harz", "Mit feinen Saugnäpfen", "Mit langen Ranken"],
+      "explanation": "Die Spitzen der Hüllblätter sind wie Haken gebogen. So können Tiere die Früchte über weite Strecken mitnehmen.",
+      "source": "https://naturblick.museumfuernaturkunde.berlin/species/portrait/400"
+    },
+    {
+      "question": "Welcher Nadelbaum wirft bei uns im Herbst regelmäßig alle Nadeln ab?",
+      "answer": "Die Europäische Lärche",
+      "distractors": ["Die Gemeine Fichte", "Die Weißtanne", "Die Waldkiefer"],
+      "explanation": "Die Nadeln der Lärche färben sich vor dem Abfallen goldgelb. Ihre kleinen Zapfen können dagegen noch jahrelang an den Zweigen hängen.",
+      "source": "https://www.waldwissen.net/de/lebensraum-wald/baeume-und-waldpflanzen/nadelbaeume/die-laerche"
+    },
+    {
+      "question": "In welcher Landschaft stehen die berühmten alten Eichen von Ivenack?",
+      "answer": "In der Mecklenburgischen Seenplatte",
+      "distractors": ["Im Weserbergland", "Auf der Schwäbischen Alb", "Im Thüringer Wald"],
+      "explanation": "Bei Stavenhagen liegt der Ivenacker Tiergarten. Die mächtigste Stieleiche dort hat einen Stammumfang von mehr als elf Metern.",
+      "source": "https://www.wald-mv.de/landingpage/ivenacker-eichen"
+    },
+    {
+      "question": "Wie heißen die braunen, dreikantigen Früchte der Rotbuche?",
+      "answer": "Bucheckern",
+      "distractors": ["Eicheln", "Haselnüsse", "Kastanien"],
+      "explanation": "Meist sitzen zwei dieser kleinen Nüsse in einer gemeinsamen Hülle. Eichhörnchen und Mäuse tragen zur Verbreitung der Buche bei.",
+      "source": "https://www.waldwissen.net/de/lebensraum-wald/baeume-und-waldpflanzen/die-buche-baum-des-jahres-2022"
+    },
+    {
+      "question": "Welche Pflanze im Nationalpark Hainich heißt wegen ihres würzigen Geruchs auch „Waldknoblauch“?",
+      "answer": "Bärlauch",
+      "distractors": ["Waldmeister", "Buschwindröschen", "Leberblümchen"],
+      "explanation": "Schon im zeitigen Frühjahr schieben sich die grünen Spitzen des Bärlauchs durch den Waldboden. Bald darauf ist sein Duft im Wald zu bemerken.",
+      "source": "https://www.nationalpark-hainich.de/de/aktuelles/aktuelles-presse/einzelansicht/fruehlingserwachen-im-nationalpark-hainich.html"
+    },
+    {
+      "question": "Womit hält sich junger Efeu beim Klettern an Baumstämmen fest?",
+      "answer": "Mit Haftwurzeln",
+      "distractors": ["Mit Dornen", "Mit Blattranken", "Mit klebrigem Harz"],
+      "explanation": "Die kleinen Wurzeln verankern den Efeu an der Rinde. Dabei bleiben die Leitbahnen des Baumes unversehrt.",
+      "source": "https://berlin.nabu.de/artenwissen/pflanzen/der-gemeine-efeu"
+    },
+    {
+      "question": "Welche Baumart prägt die Wälder im Nationalpark Kellerwald-Edersee, die zum UNESCO-Welterbe gehören?",
+      "answer": "Die Rotbuche",
+      "distractors": ["Die Hängebirke", "Die Waldkiefer", "Die Winterlinde"],
+      "explanation": "Im hessischen Kellerwald sind große zusammenhängende Buchenwälder erhalten. Sie gehören mit weiteren Buchenwäldern in Europa zu einer gemeinsamen Welterbestätte.",
+      "source": "https://nationalpark-kellerwald-edersee.de/schuetzen/unesco-welterbe"
+    },
+    {
+      "question": "Was sind die langen, herabhängenden „Kätzchen“ am Haselstrauch?",
+      "answer": "Männliche Blütenstände",
+      "distractors": ["Unreife Nüsse", "Junge Wurzeln", "Eingerollte Blätter"],
+      "explanation": "Aus den Kätzchen rieselt Blütenstaub. Der Wind trägt ihn zu den kleinen weiblichen Blüten, die leicht zu übersehen sind.",
+      "source": "https://www.nabu.de/natur-und-artenwissen/pflanzen-und-moose/pflanzenwissen/von-hasel-bis-seidelbast"
+    },
+    {
+      "question": "Warum blühen Buschwindröschen im Laubwald schon so früh im Jahr?",
+      "answer": "Dann erreicht viel Licht den Waldboden",
+      "distractors": ["Dann sind die Tage am längsten", "Dann ist der Boden am wärmsten", "Dann werfen die Bäume ihr Laub ab"],
+      "explanation": "Die weißen Blüten erscheinen, bevor die Bäume ihr dichtes Blätterdach bilden. Später liegt der Waldboden größtenteils im Schatten.",
+      "source": "https://www.nabu.de/natur-und-artenwissen/pflanzen-und-moose/pflanzenportraets/anemonen-im-portraet"
+    },
+    {
+      "question": "Für welchen seltenen Nadelbaum ist der Wald bei Paterzell in Bayern besonders bekannt?",
+      "answer": "Für die Eibe",
+      "distractors": ["Für die Zirbelkiefer", "Für den Wacholder", "Für die Lärche"],
+      "explanation": "Bei Paterzell wachsen über 2.000 ältere Eiben. Schon 1939 wurde der Wald zum Naturschutzgebiet erklärt.",
+      "source": "https://www.baysf.de/der-paterzeller-eibenwald/"
+    },
+    {
+      "question": "An welchen Sträuchern wachsen Hagebutten?",
+      "answer": "An Wildrosen",
+      "distractors": ["An Haselsträuchern", "An Schlehen", "An Holundersträuchern"],
+      "explanation": "Die roten Hagebutten fallen ab dem Spätsommer auf. Im Inneren sitzen viele kleine Kerne mit feinen Härchen.",
+      "source": "https://hamburg.nabu.de/natur-entdecken/tipps-wissen-rund-um-die-natur/kochen-mit-wildfruechten"
+    },
+    {
+      "question": "Was geschieht mit den reifen Zapfen einer Weißtanne?",
+      "answer": "Sie zerfallen oben am Baum",
+      "distractors": ["Sie fallen als Ganzes zu Boden", "Sie bleiben jahrelang geschlossen", "Sie hängen zur Samenreife nach unten"],
+      "explanation": "Die Zapfen der Weißtanne stehen aufrecht und zerfallen am Zweig. Die langen Zapfen, die man ganz auf dem Waldboden findet, stammen oft von Fichten.",
+      "source": "https://www.waldwissen.net/de/lebensraum-wald/baeume-und-waldpflanzen/auf-den-tannenspitzen"
+    },
+    {
+      "question": "Welche Pflanze bildet im Winter auffällige grüne Kugeln mit weißen Beeren in kahlen Baumkronen?",
+      "answer": "Die Mistel",
+      "distractors": ["Der Efeu", "Die Waldrebe", "Das Geißblatt"],
+      "explanation": "Vögel verbreiten die klebrigen Samen der Mistel. Sie bleiben an Ästen haften, wo eine neue Mistel wachsen kann.",
+      "source": "https://www.nabu.de/natur-und-artenwissen/pflanzen-und-moose/pflanzenwissen/kuesse-unter-dem-mistelzweig"
+    },
+    {
+      "question": "Warum wächst auf der Kuppe des Brockens im Harz von Natur aus kein geschlossener Wald?",
+      "answer": "Es ist dort zu kalt für dichten Wald",
+      "distractors": ["Der Boden ist dort zu salzig", "Die Luft ist dort zu sauerstoffarm", "Die Gipfelkuppe ist zu trocken"],
+      "explanation": "Je höher man am Brocken steigt, desto kälter werden Luft und Boden. Nahe der Waldgrenze bleiben die Fichten daher deutlich kleiner.",
+      "source": "https://www.nationalpark-harz.de/de/der-nationalpark-harz/forschung/natuerliche-waldgrenze/"
+    },
+    {
+      "question": "Welche Waldpflanze gibt der traditionellen Maibowle ihr typisches Aroma?",
+      "answer": "Waldmeister",
+      "distractors": ["Waldveilchen", "Sauerklee", "Lungenkraut"],
+      "explanation": "Die kleinen weißen Blüten und die sternförmig angeordneten Blätter sind typisch für Waldmeister. Beim Welken wird der Duftstoff Cumarin frei.",
+      "source": "https://www.nabu.de/aktiv-werden/tipps-und-anleitungen/ernaehrung/waldmeister-maibowle-selbst-herstellen"
+    },
+    {
+      "question": "Zu welcher Pflanzenfamilie gehört die Hainbuche trotz ihres Namens?",
+      "answer": "Zu den Birkengewächsen",
+      "distractors": ["Zu den Buchengewächsen", "Zu den Rosengewächsen", "Zu den Weidengewächsen"],
+      "explanation": "Die Hainbuche heißt auch Weißbuche. Mit dem Haselstrauch ist sie näher verwandt als mit der Rotbuche.",
+      "source": "https://www.lwf.bayern.de/boden-klima/baumartenwahl/071530/index.php"
+    },
+    {
+      "question": "Welches heimische Laubgehölz trägt auch im Winter oft stachelige grüne Blätter und rote Früchte?",
+      "answer": "Die Europäische Stechpalme",
+      "distractors": ["Die Eberesche", "Die Rotbuche", "Die Schlehe"],
+      "explanation": "Bei der Stechpalme wachsen männliche und weibliche Blüten auf verschiedenen Pflanzen. Amseln und Singdrosseln fressen die roten Früchte.",
+      "source": "https://berlin.nabu.de/artenwissen/pflanzen/die-europaeische-stechpalme"
+    },
+    {
+      "question": "Wo speichert der Märzenbecher die Energie für seinen nächsten Austrieb?",
+      "answer": "In einer unterirdischen Zwiebel",
+      "distractors": ["In der Blütenglocke", "In seinen Samenständen", "In immergrünen Blättern"],
+      "explanation": "Wenn über der Erde nichts mehr zu sehen ist, ruht die Zwiebel im Boden. Im Frühjahr entstehen im Hainich ganze Teppiche aus weißen Blüten.",
+      "source": "https://www.nationalpark-hainich.de/de/aktuelles/aktuelles-presse/einzelansicht/maerzenbecher-bluehen-bereits-in-voller-pracht.html"
+    },
+    {
+      "question": "Woran erinnert die abgeflachte Krone einer alten Weißtanne im Schwarzwald?",
+      "answer": "An ein Storchennest",
+      "distractors": ["An eine Kirchturmspitze", "An eine schmale Säule", "An einen umgedrehten Trichter"],
+      "explanation": "Junge Weißtannen sind kegelförmig. Bei älteren Bäumen können die Seitenäste über den mittleren Trieb hinauswachsen.",
+      "source": "https://www.nationalpark-schwarzwald.de/nationalpark/blog/2022/weiss-tanne"
+    },
+    {
+      "question": "Welcher heimische Baum wird auch Vogelbeere genannt?",
+      "answer": "Die Eberesche",
+      "distractors": ["Die Vogelkirsche", "Die Hainbuche", "Die Feldulme"],
+      "explanation": "Die Eberesche trägt orangerote Früchte. Viele Vögel holen sie sich schon vor dem ersten Frost.",
+      "source": "https://hamburg.nabu.de/natur-entdecken/tipps-wissen-rund-um-die-natur/kochen-mit-wildfruechten"
+    },
+    {
+      "question": "Zu welcher Pflanzenfamilie gehört der Frauenschuh, der auch auf der Schwäbischen Alb wächst?",
+      "answer": "Zu den Orchideen",
+      "distractors": ["Zu den Liliengewächsen", "Zu den Glockenblumengewächsen", "Zu den Veilchengewächsen"],
+      "explanation": "Der Frauenschuh wächst gern in lichten Wäldern auf kalkhaltigem Boden. Dort blüht er im Mai und Juni.",
+      "source": "https://www.waldwissen.net/de/lebensraum-wald/baeume-und-waldpflanzen/straeucher-krautpflanzen/der-frauenschuh-cypripedium-calceolus"
+    },
+    {
+      "question": "Warum speichert der Queller im Wattenmeer im Laufe des Sommers immer mehr Wasser?",
+      "answer": "Um das Salz in seinen Zellen zu verdünnen",
+      "distractors": ["Um bei Flut davonzuschwimmen", "Um den Boden um sich herum zu kühlen", "Um den Boden mit Süßwasser zu spülen"],
+      "explanation": "Der Queller wächst so tief am Rand der Salzwiese, dass ihn die Flut meist zweimal täglich erreicht. Mit dem Wasser gelangt auch Salz in die Pflanze.",
+      "source": "https://www.schutzstation-wattenmeer.de/wissen/pflanzen/salzwiese/queller/"
+    },
+    {
+      "question": "Wie wird der blauviolett blühende Strandflieder auf den Salzwiesen der Nordsee überschüssiges Salz los?",
+      "answer": "Er scheidet es über Drüsen aus",
+      "distractors": ["Er wandelt es in Zucker um", "Er gibt es mit dem Blütenstaub ab", "Er lagert es in seinen Samen ein"],
+      "explanation": "Spezielle Drüsen befördern das Salz wieder nach außen. Auf den Halligen kennt man die Pflanze auch als Halligflieder.",
+      "source": "https://www.schutzstation-wattenmeer.de/wissen/pflanzen/salzwiese/halligflieder/"
+    },
+    {
+      "question": "Welches Gras hält mit immer neuen Wurzeln den Sand der Weißdünen an der Nordsee fest?",
+      "answer": "Strandhafer",
+      "distractors": ["Wiesenknäuelgras", "Schilfrohr", "Wiesenlieschgras"],
+      "explanation": "Wenn der Wind neuen Sand heranweht, bildet der Strandhafer darin weitere Wurzeln. So wächst er mit der Düne in die Höhe.",
+      "source": "https://www.schutzstation-wattenmeer.de/wissen/pflanzen/duene/strandhafer/"
+    },
+    {
+      "question": "Wie gelangt der Blütenstaub des Seegrases im Wattenmeer von einer Blüte zur nächsten?",
+      "answer": "Mit dem Wasser",
+      "distractors": ["Durch Hummeln", "Mit dem Wind", "Durch Schwebfliegen"],
+      "explanation": "Seegras gehört zu den Blütenpflanzen. Seine unscheinbaren Blüten öffnen sich im Sommer unter Wasser.",
+      "source": "https://www.schutzstation-wattenmeer.de/aktuelles/news-beitrag/zukunftspflanze-im-kuestenmeer/"
+    },
+    {
+      "question": "Welcher dornige Strauch trägt im Herbst in den Dünen von Nord- und Ostsee leuchtend orangefarbene Früchte?",
+      "answer": "Sanddorn",
+      "distractors": ["Schlehe", "Schwarzer Holunder", "Brombeere"],
+      "explanation": "Sanddorn wächst auf den etwas älteren Graudünen. Nur die weiblichen Sträucher tragen die sauren Früchte.",
+      "source": "https://www.bund.net/themen/tiere-pflanzen/pflanzen/sanddorn/"
+    },
+    {
+      "question": "Wie fängt der Sonnentau in feuchten Dünentälern kleine Insekten?",
+      "answer": "Mit klebrigen Tropfen auf den Blättern",
+      "distractors": ["Mit zuschnappenden Blatthälften", "Mit tiefen, glatten Blattkannen", "Mit kleinen Saugblasen"],
+      "explanation": "Die Tropfen sitzen an feinen Haaren. An ihnen bleibt die Beute hängen und liefert der Pflanze Nährstoffe, die im Boden knapp sind.",
+      "source": "https://www.bund.net/themen/tiere-pflanzen/pflanzen/sonnentau/"
+    },
+    {
+      "question": "Welche Pflanzen speichern in Hochmooren besonders viel Wasser und bilden dort weiche Polster?",
+      "answer": "Torfmoose",
+      "distractors": ["Silberdisteln", "Kornblumen", "Strandastern"],
+      "explanation": "Aus den abgestorbenen Teilen der Torfmoose entsteht nach und nach Torf. Darin bleibt viel Kohlenstoff gespeichert.",
+      "source": "https://naturerbe.nabu.de/themen-projekte/faszination-moor"
+    },
+    {
+      "question": "Welche Pflanze sieht in den Harzer Hochmooren zur Samenreife aus, als trüge sie weiße Wattebüschel?",
+      "answer": "Das Scheidige Wollgras",
+      "distractors": ["Die Moosbeere", "Die Besenheide", "Der Rundblättrige Sonnentau"],
+      "explanation": "Die weißen Büschel sind die Samenstände des Wollgrases. Seine alten Blätter zerfallen in Fasern und tragen zur Torfbildung bei.",
+      "source": "https://www.nationalpark-harz.de/de/der-nationalpark-harz/lebensraeume/moore/"
+    },
+    {
+      "question": "Welche Blume bildete einst im Frühling ein „blaues Band“ am Kiesufer des Bodensees?",
+      "answer": "Das Vergissmeinnicht",
+      "distractors": ["Die Sumpfdotterblume", "Das Leberblümchen", "Die Kornblume"],
+      "explanation": "Das seltene Bodensee-Vergissmeinnicht wächst in kleinen Polstern zwischen den Kieseln am Ufer. Es blüht im April und Mai.",
+      "source": "https://www.nabu-bodenseezentrum.de/natur-erleben/beobachtungstipps/bodensee-vergissmeinnicht-co/"
+    },
+    {
+      "question": "Welche Pflanze färbt in der Lüneburger Heide ab August besonders große Flächen lila?",
+      "answer": "Die Besenheide",
+      "distractors": ["Die Schneeheide", "Der Lavendel", "Die Herbstzeitlose"],
+      "explanation": "Die Besenheide gedeiht auf nährstoffarmen Böden. An feuchteren Stellen der Lüneburger Heide wächst auch die Glockenheide.",
+      "source": "https://www.lueneburger-heide.de/natur/artikel/021734/heide-pflanzen.html"
+    },
+    {
+      "question": "Wie helfen Heidschnucken dabei, die Lüneburger Heide offen zu halten?",
+      "answer": "Sie knabbern junge Gehölze ab",
+      "distractors": ["Sie verstecken Baumsamen im Boden", "Sie reißen alte Bäume samt Wurzeln aus", "Sie scharren breite Gräben in den Boden"],
+      "explanation": "Zwischen dem Heidekraut kommen immer wieder junge Bäume und Sträucher auf. Die Schafe fressen die Triebe und halten die Pflanzen so klein.",
+      "source": "https://www.lueneburger-heide.de/natur/tiere/8824/heidschnucken-unsere-tierischen-landschaftspfleger.html"
+    },
+    {
+      "question": "In welcher Farbe blüht die Brocken-Anemone auf dem höchsten Berg des Harzes?",
+      "answer": "Weiß",
+      "distractors": ["Blau", "Gelb", "Rot"],
+      "explanation": "In Deutschland kommt sie von Natur aus nur auf der Kuppe des Brockens vor. Dort zeigt sie ihre weißen Blüten im Mai.",
+      "source": "https://www.nationalpark-harz.de/de/der-nationalpark-harz/lebensraeume/zwergstrauchheide/"
+    },
+    {
+      "question": "Was bildet den auffälligen weißen Stern beim Alpen-Edelweiß?",
+      "answer": "Dicht behaarte Hochblätter",
+      "distractors": ["Große weiße Blütenblätter", "Flache Samenkapseln", "Lange weiße Staubblätter"],
+      "explanation": "Die kleinen Blütenköpfe sitzen in der Mitte des Sterns. Die weißen Blätter ringsum fühlen sich durch ihre feinen Haare filzig an.",
+      "source": "https://www.alpenverein.de/artikel/das-alpen-edelweiss_249617f9-e31c-4f8c-98bd-f9f4b81c9dcf"
+    },
+    {
+      "question": "Welche Pflanze in den Alpen nennt man auch „Almrausch“?",
+      "answer": "Die Rostblättrige Alpenrose",
+      "distractors": ["Den Gelben Enzian", "Die Silberdistel", "Die Alpen-Aster"],
+      "explanation": "Die Alpenrose gehört zu den Rhododendren. Bei der Rostblättrigen Alpenrose ist die Unterseite der immergrünen Blätter rostbraun.",
+      "source": "https://www.alpenverein.de/artikel/die-rostblattrige-alpenrose_b904b4e5-c1fa-4ef9-81a5-2679d295f4cf"
+    },
+    {
+      "question": "Was machen die Blüten vieler Enzianarten in den Alpen, wenn es kühl und bewölkt wird?",
+      "answer": "Sie schließen sich",
+      "distractors": ["Sie öffnen sich besonders weit", "Sie werfen ihre Blütenblätter ab", "Sie wechseln die Farbe"],
+      "explanation": "Auch bei kräftigem Wind oder Regen schließen viele Enziane ihre Blüten. Schon die Erschütterung durch Regentropfen kann dafür ausreichen.",
+      "source": "https://www.alpenverein.de/files/1606-pflanzengeschichten-broschuere_ol.pdf#page=26"
+    },
+    {
+      "question": "Welches Nadelgehölz wächst an der Baumgrenze der Alpen oft als niedriger Strauch mit bogenförmigen Ästen?",
+      "answer": "Die Latschenkiefer",
+      "distractors": ["Die Weißtanne", "Die Europäische Lärche", "Die Gemeine Fichte"],
+      "explanation": "Der Stamm der Latschenkiefer liegt oft direkt am Boden. Von dort biegen sich die Äste nach oben und bilden ein dichtes Geflecht.",
+      "source": "https://www.alpenverein.de/artikel/die-latschenkiefer_6fd1b64b-82e1-4be0-9011-59ad6db790a0"
+    },
+    {
+      "question": "Welche Blume auf den Feuchtwiesen an Sinn und Elbe erkennt man oft an ihren violett karierten Blüten?",
+      "answer": "Die Schachblume",
+      "distractors": ["Die Sumpfdotterblume", "Die Trollblume", "Die Kuckucks-Lichtnelke"],
+      "explanation": "Die Blüten der Schachblume hängen wie kleine Glocken nach unten. Neben den karierten Exemplaren gibt es auch rein weiße.",
+      "source": "https://www.nabu.de/natur-und-artenwissen/pflanzen-und-moose/pflanzenportraets/wiesen-voller-karierter-kiebitzeier"
+    },
+    {
+      "question": "Welche heimische Teichpflanze bildet große Schwimmblätter und weiße Blüten mit hellgelben Staubblättern?",
+      "answer": "Die Seerose",
+      "distractors": ["Die Wasserlinse", "Der Rohrkolben", "Die Sumpf-Schwertlilie"],
+      "explanation": "Seerosen wachsen im tieferen Teil des Teichs. In Gärten sieht man auch Züchtungen mit rosafarbenen Blüten.",
+      "source": "https://www.nabu.de/aktiv-werden/naturnah-gaertnern/pflanzen-und-pflanztipps/pflanztipps-fuer-den-gartenteich"
+    },
+    {
+      "question": "Wo verbringt die Wasserpflanze Krebsschere den Winter?",
+      "answer": "Am Grund des Gewässers",
+      "distractors": ["Auf der Wasseroberfläche", "Im trockenen Ufersand", "Zwischen den Halmen über dem Wasser"],
+      "explanation": "Im Frühling steigt die Krebsschere wieder nach oben. Ihre langen, gezähnten Blätter sind kreisförmig angeordnet.",
+      "source": "https://www.nabu.de/aktiv-werden/naturnah-gaertnern/pflanzen-und-pflanztipps/pflanztipps-fuer-den-gartenteich"
+    },
+    {
+      "question": "Wie erbeutet der Gewöhnliche Wasserschlauch winzige Tiere wie Wasserflöhe?",
+      "answer": "Er saugt sie in kleine Fangblasen",
+      "distractors": ["Er umwickelt sie mit Ranken", "Er hält sie mit klebrigen Tropfen fest", "Er klemmt sie zwischen zwei Blättern ein"],
+      "explanation": "Berührt ein Wasserfloh die Härchen am Eingang der Falle, öffnet sich eine Klappe. Wasser und Beute strömen gemeinsam hinein.",
+      "source": "https://www.carnivoren.org/karnivoren/gattungen/utricularia/"
+    },
+    {
+      "question": "Welche Kletterpflanze prägt mit ihren sieben Meter hohen Rankgerüsten die bayerische Hallertau?",
+      "answer": "Hopfen",
+      "distractors": ["Wein", "Efeu", "Waldrebe"],
+      "explanation": "In der Hallertau baut man weibliche Hopfenpflanzen an. Nur an ihnen wachsen die aromatischen Hopfendolden.",
+      "source": "https://www.hopfenland-hallertau.de/erleben/hopfen-erleben/hopfenlexikon"
+    },
+    {
+      "question": "Wie heißt die für ihre Apfelblüte bekannte Obstbauregion an der Elbe zwischen Hamburg und Stade?",
+      "answer": "Das Alte Land",
+      "distractors": ["Das Havelland", "Der Spreewald", "Die Uckermark"],
+      "explanation": "Die Apfelbäume blühen dort meist Ende April und Anfang Mai. Dann ziehen die rosa und weißen Blüten viele Besucher an die Elbe.",
+      "source": "https://www.altes-land.de/das-alte-land/obst-obstanbau/apfel/apfelbluete-im-alten-land/"
+    },
+    {
+      "question": "Für welches Gemüse ist die Stadt Beelitz in Brandenburg berühmt?",
+      "answer": "Spargel",
+      "distractors": ["Meerrettich", "Rhabarber", "Blumenkohl"],
+      "explanation": "Ein Beelitzer Glasermeister begann 1861 mit dem Anbau. 1870 gab es den Spargel erstmals auf dem Markt der Stadt zu kaufen.",
+      "source": "https://beelitz.de/beelitzer-spargel/"
+    },
+    {
+      "question": "Wie schützen die Gärtner die berühmte Kamelie im Schlosspark Pillnitz im Winter?",
+      "answer": "Mit einem fahrbaren Schutzhaus",
+      "distractors": ["Mit einer beheizten Gartenmauer", "Mit einem unterirdischen Winterquartier", "Mit einer Hülle aus Strohmatten"],
+      "explanation": "Die Kamelie wächst seit 1801 an ihrem heutigen Platz. Seit 1992 schützt sie ein Glashaus, das im Frühjahr auf Schienen zur Seite rollt.",
+      "source": "https://wissen.schloesserland-sachsen.de/blog/detail/kamelienhaus-feiert-jubilaeum/"
+    },
+    {
+      "question": "Welches Gemüse schneiden die Dithmarscher zum Auftakt ihres bekannten Erntefestes an?",
+      "answer": "Kohl",
+      "distractors": ["Kürbis", "Rote Bete", "Sellerie"],
+      "explanation": "Der Kohlanschnitt eröffnet die Dithmarscher Kohltage. Der fruchtbare Marschboden an der Nordsee eignet sich besonders gut für den Anbau.",
+      "source": "https://www.echt-dithmarschen.de/typisch/dithmarscher-kohltage"
+    },
+    {
+      "question": "Welche Rebsorte ist im Weinanbaugebiet Mosel am weitesten verbreitet?",
+      "answer": "Riesling",
+      "distractors": ["Dornfelder", "Silvaner", "Spätburgunder"],
+      "explanation": "Auf mehr als der Hälfte der Rebfläche wächst Riesling. Die Sorte gedeiht besonders gut an den steilen Schieferhängen von Mosel, Saar und Ruwer.",
+      "source": "https://www.weinland-mosel.de/de/wein-sekt/rebsorten"
+    },
+    {
+      "question": "Welche Bäume sorgen zum Frühlingsbeginn an der Deutschen Weinstraße in der Pfalz für ein rosa-weißes Blütenmeer?",
+      "answer": "Mandelbäume",
+      "distractors": ["Olivenbäume", "Walnussbäume", "Feigenbäume"],
+      "explanation": "Die Mandelblüte läutet in der Pfalz den Frühling ein. Entlang der Weinstraße gibt es dann Wanderungen zu den blühenden Bäumen.",
+      "source": "https://www.mandelbluete-pfalz.de/"
+    },
+    {
+      "question": "Welcher Blume ist das Frühlingsfest im Holländischen Viertel in Potsdam gewidmet?",
+      "answer": "Der Tulpe",
+      "distractors": ["Der Hyazinthe", "Der Narzisse", "Der Nelke"],
+      "explanation": "Im April findet hier das Tulpenfest statt. Im Herbst füllt ein Töpfermarkt die Straßen des Viertels.",
+      "source": "https://www.visitberlin.de/de/hollaendisches-viertel"
+    },
+    {
+      "question": "Welche Ölpflanze färbt im Frühling ganze Felder in Deutschland leuchtend gelb und riecht leicht nach Kohl?",
+      "answer": "Raps",
+      "distractors": ["Lein", "Sonnenblume", "Soja"],
+      "explanation": "Raps hat viele kleine gelbe Blüten. Aus seinem Öl kann man unter anderem Biokraftstoff herstellen.",
+      "source": "https://www.bzfe.de/kueche-und-alltag/vom-acker-bis-zum-teller/rapsoel/rapsoel-auf-dem-acker"
+    },
+    {
+      "question": "Welches Gemüse aus dem Spreewald trägt seit 1999 das EU-Siegel „geschützte geografische Angabe“?",
+      "answer": "Gurken",
+      "distractors": ["Möhren", "Radieschen", "Zwiebeln"],
+      "explanation": "Spreewälder Gurken gibt es zum Beispiel als Gewürzgurken, Salz-Dill-Gurken oder mit Honig eingelegt.",
+      "source": "https://www.reiseland-brandenburg.de/poi/spreewald/geschaefte-und-einkaufszentren/werksverkauf-spreewald-feldmann/"
+    },
+    {
+      "question": "Für welche tropische Wasserpflanze baute der Botanische Garten Leipzig 1876 sein Victoriahaus?",
+      "answer": "Die Riesenseerose",
+      "distractors": ["Die Wasserhyazinthe", "Die Lotosblume", "Den Papyrus"],
+      "explanation": "Die Riesenseerose heißt mit wissenschaftlichem Namen Victoria amazonica. Nach ihr benannte man auch die Gewächshäuser für diese Pflanze.",
+      "source": "https://www.lw.uni-leipzig.de/botanischer-garten/der-garten/gewaechshaeuser/das-victoriahaus"
+    },
+    {
+      "question": "Was braucht Wintergetreide auf deutschen Äckern, damit es im nächsten Jahr blühen und Körner bilden kann?",
+      "answer": "Eine längere Kältephase",
+      "distractors": ["Eine wochenlange Dürre", "Eine kurze Überschwemmung", "Eine dicke Schneedecke"],
+      "explanation": "Die niedrigen Temperaturen geben den Pflanzen einen wichtigen Anstoß für die spätere Blütenbildung. Sommergetreide kommt ohne diesen Kältereiz aus.",
+      "source": "https://www.landwirtschaft.de/einkauf/lebensmittel/pflanzliche-lebensmittel/getreide"
+    },
+    {
+      "question": "In welchem Monat liegt meist der Höhepunkt der Blüte im Bremer Rhododendron-Park?",
+      "answer": "Im Mai",
+      "distractors": ["Im Januar", "Im August", "Im November"],
+      "explanation": "Zwischen Mitte und Ende Mai blühen besonders viele Sträucher. In einem Teil des Parks wachsen die Azaleensorten in alphabetischer Reihenfolge.",
+      "source": "https://www.rhododendronparkbremen.de/hauptblutezeit/"
+    },
+    {
+      "question": "Was sind die winzigen gelben Pünktchen auf der Außenseite einer Erdbeere?",
+      "answer": "Kleine Nüsse",
+      "distractors": ["Blütenknospen", "Pollenkörner", "Luftblasen"],
+      "explanation": "Jedes Nüsschen ist eine einzelne Frucht. Der rote, saftige Teil der Erdbeere ist der verdickte Blütenboden.",
+      "source": "https://www.bund-bawue.de/tipps/detail/tip/oekotipp-frisches-der-saison-erdbeeren-im-juni/"
+    },
+    {
+      "question": "Welche Blume steht im Mittelpunkt des berühmten Gartenparks in Forst in der Lausitz?",
+      "answer": "Die Rose",
+      "distractors": ["Die Lilie", "Die Hortensie", "Die Geranie"],
+      "explanation": "Im Ostdeutschen Rosengarten wachsen unter anderem Kletterrosen und Strauchrosen. In einem eigenen Garten kann man neue Sorten entdecken.",
+      "source": "https://www.rosengarten-forst.de/rosenpark.135802.htm"
+    },
+    {
+      "question": "Warum besprühen Obstbauern im Alten Land ihre blühenden Apfelbäume ausgerechnet in eiskalten Nächten mit Wasser?",
+      "answer": "Um die Blüten vor Frost zu schützen",
+      "distractors": ["Um die Blüten zu bestäuben", "Um die Blütenfarbe zu verstärken", "Um die Blütenblätter abzulösen"],
+      "explanation": "Wenn das Wasser auf den Blüten gefriert, setzt es Wärme frei. Diese Wärme schützt die empfindlichen Blüten, solange immer wieder neues Wasser gefriert.",
+      "source": "https://www.altes-land.de/das-alte-land/obst-obstanbau/apfel/apfelbluete-im-alten-land/"
+    },
+    {
+      "question": "Von welcher Insel stammt die Titanenwurz, die das Logo der Botanischen Gärten der Universität Bonn ziert?",
+      "answer": "Sumatra",
+      "distractors": ["Madagaskar", "Kuba", "Taiwan"],
+      "explanation": "Die Titanenwurz wächst im Regenwald von Sumatra. Was bei ihr wie eine riesige Blume aussieht, ist ein ganzer Blütenstand.",
+      "source": "https://www.botgart.uni-bonn.de/de/sammlungen/titan"
+    },
+    {
+      "question": "Wie viele Zuckerrüben braucht man in Deutschland ungefähr für ein Kilogramm Zucker?",
+      "answer": "Sieben",
+      "distractors": ["Eine", "Fünfzig", "Hundert"],
+      "explanation": "Eine Zuckerrübe besteht zu etwa 17 bis 19 Prozent aus Zucker. Für sieben Rüben braucht man knapp einen Quadratmeter Ackerfläche.",
+      "source": "https://www.landwirtschaft.de/einkauf/lebensmittel/pflanzliche-lebensmittel/zucker"
+    },
+    {
+      "question": "Welcher Gartenblume sind in Bad Köstritz ein Archiv und ein Schaugarten mit historischen Sorten gewidmet?",
+      "answer": "Der Dahlie",
+      "distractors": ["Der Pfingstrose", "Der Gladiole", "Der Begonie"],
+      "explanation": "Im Dahlienzentrum gibt es neben dem Archiv eine Ausstellung. Im Sommer und Herbst lassen sich im Garten viele alte Dahliensorten vergleichen.",
+      "source": "https://www.stadtbadkoestritz.de/wirtschaft-tourismus/sehenswertes/dahlienzentrum/"
+    },
+    {
+      "question": "Wo reifen bei den Sonnenblumen auf unseren Feldern die Kerne heran?",
+      "answer": "In den kleinen Röhrenblüten in der Mitte",
+      "distractors": ["In den gelben Zungenblüten am Rand", "In den grünen Blättern am Stängel", "In den Spitzen der Wurzeln"],
+      "explanation": "Der große Blütenkopf besteht aus vielen einzelnen Blüten. Aus den befruchteten Röhrenblüten entstehen die Sonnenblumenkerne.",
+      "source": "https://pflanzen.fnr.de/energiepflanzen/pflanzen/sonnenblume/"
+    }
+  ]
+}

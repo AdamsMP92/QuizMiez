@@ -186,7 +186,7 @@ lassen sich die Einstellungen und die Rundengröße für jeden Modus getrennt w�
 - **[Deutschlandquiz](https://adamsmp92.github.io/german_dictionary/#deutschlandquiz)** –
   Eine von vier Antworten anklicken oder mit den Tasten 1 bis 4 auswählen.
   Nach jeder Antwort erscheinen die Lösung, eine kurze Erklärung und ein
-  Quellenlink. Die erste Runde zieht zehn Fragen aus allen neun Kategorien.
+  Quellenlink. Die erste Runde zieht zehn Fragen aus dem gesamten Fragenpool.
   Unter **Runde anpassen** lassen sich eine einzelne Kategorie und die
   Anzahl der Fragen wählen.
 - **[Rechenquiz](https://adamsmp92.github.io/german_dictionary/#rechenquiz)** –
@@ -241,8 +241,8 @@ die Seite neu lädst.
 
 ### Deutschlandquiz
 
-Das Deutschlandquiz umfasst 770 Fragen in neun Kategorien. Die Kategorie
-**Deutsche Geschichte** enthält 130 Fragen, die übrigen acht jeweils 80.
+Das Deutschlandquiz umfasst 850 Fragen in zehn Kategorien. Die Kategorie
+**Deutsche Geschichte** enthält 130 Fragen, die übrigen neun jeweils 80.
 
 - [Bundesländer](docs/quiz/bundeslaender.json)
 - [Städte](docs/quiz/staedte.json)
@@ -253,6 +253,7 @@ Das Deutschlandquiz umfasst 770 Fragen in neun Kategorien. Die Kategorie
 - [Sehenswürdigkeiten](docs/quiz/sehenswuerdigkeiten.json)
 - [Deutsche Geschichte](docs/quiz/geschichte.json)
 - [Europäische Hauptstädte](docs/quiz/europaeische_hauptstaedte.json)
+- [Pflanzen und Blumen](docs/quiz/pflanzen_und_blumen.json)
 
 Unter **Deutsche Geschichte** findest du auch Fragen zum Alltag der Römer,
 Kelten und Germanen, zu ihren Begegnungen und zu archäologischen Funden.
@@ -265,6 +266,10 @@ Kosovo, Russland und die Vatikanstadt.
 Weitere 30 Fragen behandeln Einwohnerzahlen. Jede nennt das Bezugsjahr.
 Die Zahlen beziehen sich auf das Stadtgebiet, bei London auf die Region
 Greater London. Für Schätzfragen sind die Antwortmöglichkeiten gerundet.
+
+Bei **Pflanzen und Blumen** geht es um Wildblumen, Bäume, Nutzpflanzen
+und ihre Lebensräume. Welche Pflanzen wachsen im Wattenmeer und welche
+blühen auf dem Brocken?
 
 Jede Frage hat eine Lösung (`answer`), drei falsche Antworten (`distractors`),
 eine Erklärung (`explanation`) und eine Quelle (`source`). Die Website lädt die

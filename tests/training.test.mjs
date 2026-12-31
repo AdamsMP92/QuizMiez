@@ -125,6 +125,7 @@ const questionsPerCategory = {
   "Sehenswürdigkeiten": 80,
   "Deutsche Geschichte": 130,
   "Europäische Hauptstädte": 80,
+  "Pflanzen und Blumen": 80,
 };
 const quizSettings = {
   mode: "germany",
