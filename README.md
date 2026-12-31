@@ -181,8 +181,10 @@ lassen sich die Einstellungen und die Rundengröße für jeden Modus getrennt w�
 - **Karteikarten** – Mit **9** die Karte umdrehen. Danach mit **1** („Nicht
   Gewusst“) oder **2** („Gewusst“) bewerten. Die nächste Karte erscheint
   automatisch. Nicht gewusste Karten lassen sich am Ende der Runde wiederholen.
-- **Artikelquiz** – Bei Nomen den passenden Artikel anklicken oder die Tasten
-  1 (der), 2 (die) und 3 (das) verwenden.
+- **[Grammatikquiz](https://adamsmp92.github.io/german_dictionary/#grammatikquiz)** –
+  Neun Übungen mit anklickbaren Antworten. Bei bestimmten Artikeln gilt
+  **1** für „der“, **2** für „die“ und **3** für „das“. Bei Lückentexten
+  wählst du mit **1** bis **4** eine der vier Antworten.
 - **[Deutschlandquiz](https://adamsmp92.github.io/german_dictionary/#deutschlandquiz)** –
   Eine von vier Antworten anklicken oder mit den Tasten 1 bis 4 auswählen.
   Nach jeder Antwort erscheinen die Lösung, eine kurze Erklärung und ein
@@ -193,13 +195,13 @@ lassen sich die Einstellungen und die Rundengröße für jeden Modus getrennt w�
   Plus, Minus, Multiplizieren oder Dividieren mit ganzen Zahlen oder Brüchen
   üben. Jede neue Runde enthält zufällig erzeugte Aufgaben.
 
-Beim **Schreiben**, im **Artikelquiz** und im **Rechenquiz** kannst du nach
+Beim **Schreiben**, im **Grammatikquiz** und im **Rechenquiz** kannst du nach
 einer falschen Antwort oder „Weiß nicht“ auf **Korrigieren** tippen. Dieselbe
 Aufgabe öffnet sich wieder und deine Eingabe bleibt erhalten. Du kannst sie
 mehrmals ändern. Nur die letzte Antwort vor **Weiter** oder **Auswertung**
-zählt. Im Artikelquiz und Rechenquiz geht das Korrigieren auch mit der **8**.
+zählt. Im Grammatikquiz und Rechenquiz geht das Korrigieren auch mit der **8**.
 
-Im Artikelquiz und Deutschlandquiz führt **9** nach der Antwort zur nächsten
+Im Grammatikquiz und Deutschlandquiz führt **9** nach der Antwort zur nächsten
 Frage und nach der letzten Antwort zur Auswertung. Die Zahlen auf den Tasten
 funktionieren auch mit einer Fernbedienung, wenn der Fernseher die Ziffern an
 den Browser weitergibt.
@@ -212,6 +214,33 @@ aktuelle Frage an. Grün steht für richtige Antworten, Orange für Fehler.
 Beim Schreiben und bei den Karteikarten sind auch Wortart und Sprachrichtung
 wählbar. Beim Moduswechsel bleibt jede Runde bis zum Neuladen der Seite erhalten.
 Am Ende lassen sich Fehler gezielt wiederholen.
+
+### Grammatikquiz
+
+Über die Reiter wechselst du zwischen neun Übungen. Der Stand jeder Übung
+bleibt bis zum Neuladen erhalten. Bei **Bestimmte Artikel** wählst du wie im
+bisherigen Artikelquiz ein Thema aus dem Wörterbuch. Bei den acht anderen
+Übungen wählst du **Leicht**, **Mittel**, **Schwer** oder **Alle Stufen**.
+Ein Wechsel des Themas oder der Stufe startet die aktuelle Übung neu.
+Über **Runde anpassen** kannst du auch die Rundengröße festlegen.
+
+| Übung | Beispiel |
+| --- | --- |
+| Bestimmte Artikel | ___ Schlüssel |
+| Unbestimmte Artikel | Ich sehe ___ Hund. |
+| Pluralbildung | Ein Apfel – zwei ___ |
+| Verbkonjugation | Meine Schwester ___ jeden Morgen zur Schule. |
+| Steigerung | gut – besser – am ___ |
+| Gegensätze | Das Gegenteil von „heiß“ ist ___. |
+| Rechtschreibung | Am liebsten fahre ich mit dem ___. |
+| Präpositionen und Fälle | Das Buch liegt auf ___ Tisch. |
+| Adjektivendungen | Das ist ein ___ Haus. |
+
+Die [480 Lückentexte](docs/grammar/) verteilen sich auf 20 Aufgaben je
+Übung und Stufe. Die Reihenfolge der Aufgaben und Antworten wird gemischt.
+Nach der Auswahl erscheint die Lösung direkt in der Lücke mit einer kurzen
+Erklärung darunter. Bei der Rechtschreibung gelten die Schreibweisen in
+Deutschland, einschließlich Groß- und Kleinschreibung.
 
 ### Rechenquiz
 

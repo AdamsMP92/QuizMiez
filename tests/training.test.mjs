@@ -12,7 +12,7 @@ const tree = { topic: "Natur", wordType: "Nomen", english: "the tree", german: "
 const settings = { mode: "write", topic: "Alle", wordType: "Alle", direction: "en-de", count: 2 };
 
 test("Number keys, numpad and remote codes give the same shortcut", () => {
-  for (const digit of ["1", "2", "3", "4", "9"]) {
+  for (const digit of ["1", "2", "3", "4", "8", "9"]) {
     assert.equal(shortcutDigit({ key: digit }), digit);
     assert.equal(shortcutDigit({ key: "Unidentified", code: "Digit" + digit }), digit);
     assert.equal(shortcutDigit({ code: "Numpad" + digit }), digit);

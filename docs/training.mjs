@@ -21,12 +21,32 @@ export const quizFiles = [
   "europaeische_hauptstaedte", "pflanzen_und_blumen",
 ];
 
+export const grammarExercises = {
+  definite:   { name: "Bestimmte Artikel", short: "der / die / das" },
+  indefinite: { name: "Unbestimmte Artikel", short: "ein / eine" },
+  plural:     { name: "Pluralbildung", short: "Plural" },
+  verbs:      { name: "Verbkonjugation", short: "Verben" },
+  comparison: { name: "Steigerung" },
+  opposites:  { name: "Gegensätze" },
+  spelling:   { name: "Rechtschreibung", short: "Richtig schreiben" },
+  cases:      { name: "Präpositionen & Fälle", short: "Fälle" },
+  endings:    { name: "Adjektivendungen", short: "Endungen" },
+};
+
+export function isCloze({ mode, exercise = "definite" }) {
+  return mode === "article" && exercise !== "definite";
+}
+
 export function quizEntries(lists) {
   return lists.flatMap(({ category, questions }) =>
     questions.map((question) => ({ ...question, topic: category })));
 }
 
-export function poolFor(entries, { mode, topic, wordType }) {
+export function poolFor(entries, options) {
+  const { mode, topic, wordType, difficulty = "all" } = options;
+  if (isCloze(options)) {
+    return entries.filter((entry) => difficulty === "all" || entry.level === difficulty);
+  }
   return entries.filter((entry) => {
     if (topic !== "Alle" && entry.topic !== topic) return false;
     if (mode === "germany") return true;
@@ -37,10 +57,11 @@ export function poolFor(entries, { mode, topic, wordType }) {
   });
 }
 
-export function questionFor(entry, { mode, direction }) {
-  if (mode === "germany") {
+export function questionFor(entry, options) {
+  const { mode, direction } = options;
+  if (mode === "germany" || isCloze(options)) {
     const choices = shuffle([entry.answer, ...entry.distractors]);
-    return { entry, prompt: entry.question, expected: entry.answer, choices };
+    return { entry, prompt: entry.question ?? entry.prompt, expected: entry.answer, choices };
   }
   if (mode === "article") {
     const [, article, noun] = entry.german.match(nounWithArticle);
@@ -88,7 +109,9 @@ function normalize(text) {
   return text.normalize("NFC").trim().toLowerCase().replace(/\s+/g, " ");
 }
 
-export function checkAnswer({ entry, expected }, given) {
+export function checkAnswer({ entry, expected, choices }, given) {
+  // Capitalization can be the only difference between two spelling choices.
+  if (choices) return given === expected ? "correct" : "wrong";
   const answer = normalize(given);
   const solution = normalize(expected);
   if (answer === solution) return "correct";
