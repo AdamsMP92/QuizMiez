@@ -6,9 +6,9 @@
     <meta name="theme-color" content="#e4f2e7" />
     <title>Vokabeltrainer · Deutsch und Englisch</title>
     <link rel="icon" href="icon.svg" type="image/svg+xml" />
-    <link rel="manifest" href="manifest.json?v=7cfff98e6eff23ae08df46501ae0255c1e88351f" />
-    <link rel="stylesheet" href="styles.css?v=7cfff98e6eff23ae08df46501ae0255c1e88351f" />
-    <script type="module" src="app.js?v=7cfff98e6eff23ae08df46501ae0255c1e88351f"></script>
+    <link rel="manifest" href="manifest.json?v=9abbdf55d663d8f31e6dcae4683332d22427f197" />
+    <link rel="stylesheet" href="styles.css?v=9abbdf55d663d8f31e6dcae4683332d22427f197" />
+    <script type="module" src="app.js?v=9abbdf55d663d8f31e6dcae4683332d22427f197"></script>
   </head>
   <body data-mode="write" data-color="salbei">
     <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
@@ -48,7 +48,7 @@
         </button>
         <button type="button" value="article" aria-pressed="false" disabled>
           <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18 9 5l6 13M5 14h8m3-2 2 2 4-5"/></svg>
-          Artikelquiz
+          Grammatikquiz
         </button>
         <button type="button" value="germany" aria-pressed="false" disabled>
           <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 5 6-2 6 2 6-2v16l-6 2-6-2-6 2ZM9 3v16m6-14v16"/></svg>
@@ -72,8 +72,28 @@
         <button type="button" class="primary" id="reload" hidden>Erneut versuchen</button>
       </div>
 
+      <div id="grammarControls" hidden>
+        <div class="quiz-heading">
+          <h2>
+            <svg viewBox="0 0 42 38" width="38" height="35" aria-hidden="true">
+              <rect x="4" y="6" width="23" height="29" rx="5" transform="rotate(-13 15 20)" fill="currentColor" opacity=".36"/>
+              <g transform="rotate(10 25 18)">
+                <rect x="12" y="2" width="26" height="32" rx="5.5" fill="currentColor" stroke="var(--ground)" stroke-width="2"/>
+                <path d="M17 25l5-14 5 14m-8-5h6m2-4 2 2 4-5" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </g>
+            </svg>
+            Grammatikquiz
+          </h2>
+          <label>
+            <select id="grammarFilter" aria-label="Thema"></select>
+            <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 6 5 5 5-5"/></svg>
+          </label>
+        </div>
+        <div id="grammarTabs" role="group" aria-label="Grammatikübung"></div>
+      </div>
+
       <div id="mathControls" hidden>
-        <div class="math-heading">
+        <div class="quiz-heading">
           <h2>
             <svg viewBox="0 0 42 38" width="38" height="35" aria-hidden="true">
               <rect x="4" y="6" width="23" height="29" rx="5" transform="rotate(-13 15 20)" fill="currentColor" opacity=".36"/>
@@ -245,6 +265,7 @@
       <span id="inventory"></span>
       <span id="translationNote">Lernmaterial ohne Gewähr für Vollständigkeit und Richtigkeit der Übersetzungen.</span>
       <span id="quizNote" hidden>Über „Runde anpassen“ kannst du eine Kategorie auswählen.</span>
+      <span id="grammarNote" hidden>Mit 8 korrigieren · Mit 9 weiter</span>
       <span id="mathNote" hidden></span>
     </footer>
 
@@ -257,6 +278,15 @@
           </button>
         </div>
         <div class="fields">
+          <label hidden>Grammatikübung<select id="grammarExercise"></select></label>
+          <label hidden>Schwierigkeit
+            <select id="grammarDifficulty">
+              <option value="all">Alle Stufen</option>
+              <option value="easy">Leicht</option>
+              <option value="medium">Mittel</option>
+              <option value="hard">Schwer</option>
+            </select>
+          </label>
           <label><span id="topicLabel">Thema</span><select id="topicSelect"></select></label>
           <label>Wortart<select id="wordTypeSelect"></select></label>
           <label>Richtung
