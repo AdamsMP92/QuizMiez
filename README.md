@@ -192,11 +192,7 @@ lassen sich die Einstellungen und die Rundengröße für jede Übung getrennt w�
 - **[Deutschlandquiz](https://adamsmp92.github.io/german_dictionary/#deutschlandquiz)** –
   Eine von vier Antworten anklicken oder mit den Tasten 1 bis 4 auswählen.
   Nach jeder Antwort erscheinen die Lösung, eine kurze Erklärung und ein
-  Quellenlink. Zwei kurze ansteigende Töne signalisieren eine richtige
-  Antwort, ein fallender Ton eine falsche. Mit **Quiztöne** unter der
-  Farbauswahl kannst du den Ton aus- und einschalten. Der Browser merkt
-  sich die Einstellung, wenn er lokale Speicherung erlaubt.
-  Die erste Runde zieht zehn Fragen aus dem gesamten Fragenpool.
+  Quellenlink. Die erste Runde zieht zehn Fragen aus dem gesamten Fragenpool.
   Unter **Runde anpassen** lassen sich eine einzelne Kategorie und die
   Anzahl der Fragen wählen.
 - **[Rechenquiz](https://adamsmp92.github.io/german_dictionary/#rechenquiz)** –
@@ -209,12 +205,20 @@ Aufgabe öffnet sich wieder und deine Eingabe bleibt erhalten. Du kannst sie
 mehrmals ändern. Nur die letzte Antwort vor **Weiter** oder **Auswertung**
 zählt. Im Grammatikquiz und Rechenquiz geht das Korrigieren auch mit der **8**.
 
-Im Grammatikquiz und Deutschlandquiz führt **9** nach der Antwort zur nächsten
-Frage und nach der letzten Antwort zur Auswertung. Im **Deutschlandquiz**
-startest du dort mit **8** eine neue Runde. Mit **9** wiederholst du nur
-die falsch beantworteten Fragen. Bei einer fehlerfreien Runde bleibt **9**
-ohne Funktion. Die Zifferntasten funktionieren auch mit einer Fernbedienung,
-wenn der Fernseher die Ziffern an den Browser weitergibt.
+Im Grammatikquiz, Deutschlandquiz und Rechenquiz führt **9** nach der Antwort
+zur nächsten Aufgabe und nach der letzten Antwort zur Auswertung.
+
+In der **Auswertung** aller Übungen startet **8** eine neue Runde mit
+den bisherigen Einstellungen. Mit **9** wiederholst du ausschließlich
+falsch beantwortete Aufgaben oder nicht gewusste Karten. Bei einer fehlerfreien
+Runde bleibt **9** ohne Funktion. Die Zifferntasten funktionieren auch mit
+einer Fernbedienung, wenn der Fernseher die Ziffern an den Browser weitergibt.
+
+Mit **Quiztöne** unter der Farbauswahl schaltest du den Ton für alle
+Quizbereiche ein oder aus. Zwei kurze ansteigende Töne signalisieren eine
+richtige Antwort, ein fallender Ton eine falsche. Bei Karteikarten hörst du
+die Töne beim Bewerten mit „Gewusst“ oder „Nicht Gewusst“. Der Browser
+merkt sich die Einstellung, wenn er lokale Speicherung erlaubt.
 
 Unter der Aufgabe stehen fünf Designfarben zur Wahl. Die Auswahl gilt für
 alle vier Quizbereiche. Der Browser speichert sie lokal, sofern er
