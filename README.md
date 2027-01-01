@@ -191,8 +191,10 @@ lassen sich die Einstellungen und die Rundengröße für jede Übung getrennt w�
   wählst du mit **1** bis **4** eine der vier Antworten.
 - **[Deutschlandquiz](https://adamsmp92.github.io/german_dictionary/#deutschlandquiz)** –
   Eine von vier Antworten anklicken oder mit den Tasten 1 bis 4 auswählen.
-  Nach jeder Antwort erscheinen die Lösung, eine kurze Erklärung und ein
-  Quellenlink. Die erste Runde zieht zehn Fragen aus dem gesamten Fragenpool.
+  Nach jeder Antwort erscheinen die Lösung und eine kurze Erklärung.
+  Mit **8** oder einem Klick auf **Quelle** links neben **Weiter** öffnest du
+  die Quelle zur aktuellen Frage in einem neuen Tab. Die erste Runde zieht
+  zehn Fragen aus dem gesamten Fragenpool.
   Unter **Runde anpassen** lassen sich eine einzelne Kategorie und die
   Anzahl der Fragen wählen.
 - **[Rechenquiz](https://adamsmp92.github.io/german_dictionary/#rechenquiz)** –

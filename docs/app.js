@@ -556,6 +556,10 @@ function renderFeedback(question, answer) {
   $("#feedbackActions").hidden = !answer;
   const correction = $("#correction");
   correction.hidden = !canCorrectAnswer(round);
+  const sourceLink = $("#sourceLink");
+  sourceLink.hidden = mode !== "germany" || !answer;
+  if (sourceLink.hidden) sourceLink.removeAttribute("href");
+  else sourceLink.href = question.entry.source;
   if (!answer) return;
 
   setShortcut(correction, mode !== "write");
@@ -575,14 +579,6 @@ function renderFeedback(question, answer) {
     const verdict = document.createElement("strong");
     verdict.textContent = answer.correct ? "Richtig!" : "Richtig wäre „" + question.expected + "“.";
     line.append(verdict, " " + (question.entry.explanation ?? articleRules[question.expected]));
-    if (mode === "germany") {
-      const link = document.createElement("a");
-      link.href = question.entry.source;
-      link.target = "_blank";
-      link.rel = "noopener noreferrer";
-      link.textContent = "Quelle ↗";
-      line.append(" ", link);
-    }
     note.append(line);
     return;
   }
@@ -890,10 +886,10 @@ document.addEventListener("keydown", (event) => {
   }
   if (!digit) return;
   // Several modes share the same numbers. Only activate a visible, enabled action.
-  for (const button of section.querySelectorAll(`button[aria-keyshortcuts="${digit}"]:enabled`)) {
-    if (button.closest("[hidden]")) continue;
+  for (const action of section.querySelectorAll(`[aria-keyshortcuts="${digit}"]:not(:disabled)`)) {
+    if (action.closest("[hidden]")) continue;
     event.preventDefault();
-    button.click();
+    action.click();
     return;
   }
 });

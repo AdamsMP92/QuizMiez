@@ -69,7 +69,7 @@ body[data-color="rose"] {
 h1, h2, p, fieldset, ul { margin: 0; }
 button, input, select { font: inherit; color: inherit; }
 button, select { cursor: pointer; }
-button {
+button, .button {
   background: transparent;
   border: 0;
   padding: 0 12px;
@@ -87,7 +87,7 @@ button {
 }
 
 button:disabled { cursor: default; }
-button:enabled:active { transform: translateY(1px); }
+button:enabled:active, .button:active { transform: translateY(1px); }
 :focus-visible { outline: 3px solid var(--brand); outline-offset: 3px; }
 .icon {
   width: 1.2em;
@@ -123,7 +123,7 @@ button:enabled:active { transform: translateY(1px); }
 @media (hover: hover) {
   button:enabled:hover { background-color: color-mix(in srgb, var(--brand) 9%, transparent); }
   .primary:enabled:hover { background-color: color-mix(in srgb, var(--brand) 87%, black); }
-  .outline:enabled:hover { background-color: var(--soft); }
+  .outline:enabled:hover, a.outline:hover { background-color: var(--soft); }
 }
 
 /* The navigation stays in place when switching exercises. */
@@ -335,7 +335,7 @@ footer {
 #feedback.correct { color: var(--good); }
 #feedback:not(:empty) { padding-block: 10px; }
 #feedbackActions { flex-wrap: wrap; }
-#feedbackActions button { flex: 1; min-width: max-content; }
+#feedbackActions > * { flex: 1; min-width: max-content; }
 #feedbackActions button:not([aria-keyshortcuts]) kbd,
 #correction[aria-keyshortcuts] .icon { display: none; }
 [data-mode="write"] #feedbackActions { margin-top: 12px; }
@@ -448,7 +448,7 @@ footer {
   border-radius: 15px;
   box-shadow: 0 2px 0 var(--line);
 }
-button kbd {
+kbd {
   display: grid;
   place-items: center;
   flex: none;
@@ -589,7 +589,7 @@ button kbd {
 :is([data-mode="article"], [data-mode="germany"]) #feedback span { color: var(--quiet); text-wrap: pretty; }
 :is([data-mode="article"], [data-mode="germany"]) #feedback strong { color: var(--bad); }
 :is([data-mode="article"], [data-mode="germany"]) #feedback.correct strong { color: var(--good); }
-#feedback a { color: var(--brand); white-space: nowrap; text-underline-offset: 3px; }
+#sourceLink { color: var(--brand); text-decoration: none; }
 
 /* Exercise selectors */
 .quiz-heading, .quiz-heading h2 {
@@ -806,7 +806,7 @@ dialog::backdrop { background: rgb(12 27 22 / 35%); }
   #characters { gap: 4px; }
   #characters button { min-height: 44px; width: 44px; }
   [data-mode="write"] #feedbackActions { margin-top: 7px; }
-  #feedbackActions button { font-size: 0.88rem; gap: 6px; padding-inline: 8px; }
+  #feedbackActions > * { font-size: 0.88rem; gap: 6px; padding-inline: 8px; }
   .primary, .outline { padding-inline: 16px; }
   [data-mode="cards"] .deck { width: 91%; margin-top: 34px; }
   [data-mode="cards"] .exercise { min-height: clamp(280px, 42svh, 350px); padding: 24px 19px; }
@@ -826,7 +826,7 @@ dialog::backdrop { background: rgb(12 27 22 / 35%); }
   [data-mode="germany"] .question { margin: 13px 0 20px; }
   #quizChoices { grid-template-columns: 1fr; }
   #quizChoices button { min-height: 50px; font-size: 0.97rem; padding: 8px 12px; gap: 11px; }
-  button kbd { width: 27px; height: 27px; }
+  kbd { width: 27px; height: 27px; }
   [data-mode="germany"] #feedback:not(:empty) { font-size: 0.9rem; padding: 16px 0; }
   :is([data-mode="article"], [data-mode="germany"]) #feedbackActions { align-self: stretch; }
   [data-mode="math"] main { padding-block: 16px 24px; }
@@ -885,6 +885,7 @@ dialog::backdrop { background: rgb(12 27 22 / 35%); }
 
 @media (max-width: 360px) {
   .quiz-heading h2 svg { display: none; }
+  [data-mode="germany"] #feedbackActions .icon { display: none; }
   #modes button { font-size: 0.75rem; }
   #writeActions button { padding-inline: 8px; }
   #flashActions button { flex: 1 1 100%; }
