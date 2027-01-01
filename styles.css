@@ -22,14 +22,11 @@ body {
   display: flex;
   flex-direction: column;
   background-color: var(--ground);
+  background-image: radial-gradient(color-mix(in srgb, var(--brand) 15%, transparent) 0.9px, transparent 1px);
+  background-size: 18px 18px;
   color: var(--ink);
   line-height: 1.45;
   -webkit-font-smoothing: antialiased;
-}
-
-body[data-mode="cards"] {
-  background-image: radial-gradient(color-mix(in srgb, var(--brand) 15%, transparent) 0.9px, transparent 1px);
-  background-size: 18px 18px;
 }
 
 body[data-color="lavendel"] {

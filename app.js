@@ -1,8 +1,8 @@
 import {
   canCorrectAnswer, checkAnswer, grammarExercises, isCloze, makeQuestions, poolFor, quizEntries, quizFiles,
   reopenQuestion, saveAnswer, shortcutDigit,
-} from "./training.mjs?v=dec40980afb54256371243db765455179bca34b9";
-import { checkMathAnswer, makeMathQuestions } from "./math.mjs?v=dec40980afb54256371243db765455179bca34b9";
+} from "./training.mjs?v=c55dbc234aa7dc72b0b0edc5d98be9ff9c582b57";
+import { checkMathAnswer, makeMathQuestions } from "./math.mjs?v=c55dbc234aa7dc72b0b0edc5d98be9ff9c582b57";
 
 const $ = (selector) => document.querySelector(selector);
 const modeButtons = document.querySelectorAll("#modes button, #vocabularyTabs button");
@@ -202,7 +202,7 @@ function switchMath(operation, kind) {
 
 async function loadQuiz() {
   const lists = await Promise.all(quizFiles.map(async (name) => {
-    const response = await fetch(`quiz/${name}.json?v=dec40980afb54256371243db765455179bca34b9`);
+    const response = await fetch(`quiz/${name}.json?v=c55dbc234aa7dc72b0b0edc5d98be9ff9c582b57`);
     if (!response.ok) throw new Error(name + " · HTTP " + response.status);
     return response.json();
   }));
@@ -212,7 +212,7 @@ async function loadQuiz() {
 async function loadGrammar() {
   const names = Object.keys(grammarExercises).filter((name) => name !== "definite");
   return Object.fromEntries(await Promise.all(names.map(async (name) => {
-    const response = await fetch(`grammar/${name}.json?v=dec40980afb54256371243db765455179bca34b9`);
+    const response = await fetch(`grammar/${name}.json?v=c55dbc234aa7dc72b0b0edc5d98be9ff9c582b57`);
     if (!response.ok) throw new Error(name + " · HTTP " + response.status);
     return [name, await response.json()];
   })));
@@ -951,7 +951,7 @@ $("#reload").addEventListener("click", () => {
 async function init() {
   restorePreferences();
   $("#loadText").textContent = "Wörter werden geladen …";
-  const response = await fetch("dictionary.json?v=dec40980afb54256371243db765455179bca34b9");
+  const response = await fetch("dictionary.json?v=c55dbc234aa7dc72b0b0edc5d98be9ff9c582b57");
   if (!response.ok) throw new Error("Wörterbuch · HTTP " + response.status);
   dictionary = await response.json();
   if (!dictionary.entries?.length) throw new Error("Das Wörterbuch ist leer.");
