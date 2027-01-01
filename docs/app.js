@@ -26,6 +26,9 @@ const numerator = $("#numerator");
 const denominator = $("#denominator");
 const colors = document.querySelectorAll("#colors input");
 const colorKey = "vokabeltrainer.farbe";
+const quizSound = $("#quizSound");
+const soundKey = "vokabeltrainer.deutschlandquiz.toene";
+const QuizAudioContext = window.AudioContext ?? window.webkitAudioContext;
 const defaultColors = { write: "salbei", cards: "lavendel", article: "pfirsich", germany: "himmelblau", math: "salbei" };
 
 const topicNames = { Behoerden: "Behörden", Gefuehle: "Gefühle", Koerper: "Körper" };
@@ -47,6 +50,7 @@ const defaults = {
 
 let dictionary;
 let quiz;
+let quizAudio;
 let grammar;
 let mode = "write";
 let preferredColor;
@@ -68,10 +72,11 @@ function applyColor() {
     getComputedStyle(document.body).backgroundColor;
 }
 
-function restoreColor() {
+function restorePreferences() {
   try {
     const saved = localStorage.getItem(colorKey) ?? localStorage.getItem("vokabeltrainer.kartenfarbe");
     if ([...colors].some((input) => input.value === saved)) preferredColor = saved;
+    quizSound.checked = localStorage.getItem(soundKey) !== "false";
   } catch {
     // Training also works when the browser blocks storage.
   }
@@ -89,6 +94,58 @@ $("#colors").addEventListener("click", (event) => {
     // The chosen color still applies to the current session.
   }
 });
+
+function stopQuizSounds() {
+  if (!quizAudio) return;
+  quizAudio.close().catch(() => {});
+  quizAudio = null;
+}
+
+quizSound.addEventListener("change", () => {
+  if (!quizSound.checked) stopQuizSounds();
+  try {
+    localStorage.setItem(soundKey, String(quizSound.checked));
+  } catch {
+    // Keep the switch usable even when storage is blocked.
+  }
+});
+
+async function playQuizTone(answer) {
+  if (!quizSound.checked || !QuizAudioContext) return;
+  try {
+    // Create or resume audio during the answer gesture, including on Safari.
+    if (!quizAudio) quizAudio = new QuizAudioContext();
+    const audio = quizAudio;
+    if (audio.state !== "running") await audio.resume();
+    if (audio !== quizAudio || round.answers[round.index] !== answer) return;
+
+    const now = audio.currentTime;
+    function tone(delay, duration, pitch, endPitch = pitch) {
+      const start = now + delay;
+      const end = start + duration;
+      const wave = audio.createOscillator();
+      const volume = audio.createGain();
+      wave.frequency.setValueAtTime(pitch, start);
+      wave.frequency.exponentialRampToValueAtTime(endPitch, end);
+      volume.gain.setValueAtTime(0, start);
+      volume.gain.linearRampToValueAtTime(0.1, start + 0.012);
+      volume.gain.exponentialRampToValueAtTime(0.0001, end);
+      wave.connect(volume);
+      volume.connect(audio.destination);
+      wave.start(start);
+      wave.stop(end);
+    }
+
+    if (answer.correct) {
+      tone(0, 0.18, 580);
+      tone(0.105, 0.28, 870);
+    } else {
+      tone(0, 0.34, 380, 210);
+    }
+  } catch {
+    // Audio may be unavailable. The visual feedback still works.
+  }
+}
 
 function availableEntries(options) {
   if (isCloze(options)) return poolFor(grammar[options.exercise], options);
@@ -168,6 +225,8 @@ async function selectMode(nextMode) {
   const isQuiz = mode === "germany";
   const math = mode === "math";
   const isGrammar = mode === "article";
+  $("#quizSoundControl").hidden = !isQuiz || !QuizAudioContext;
+  if (!isQuiz) stopQuizSounds();
   $("#mathControls").hidden = $("#mathNote").hidden = !math;
   $("#grammarControls").hidden = !isGrammar || !grammar;
   $("#grammarNote").hidden = !isGrammar;
@@ -624,6 +683,7 @@ function grade(given, known) {
 
 function recordAnswer(answer) {
   if (!saveAnswer(round, answer)) return;
+  if (mode === "germany") playQuizTone(round.answers[round.index]);
   if (mode === "cards") {
     advance();
   } else {
@@ -875,7 +935,7 @@ $("#reload").addEventListener("click", () => {
 });
 
 async function init() {
-  restoreColor();
+  restorePreferences();
   $("#loadText").textContent = "Wörter werden geladen …";
   const response = await fetch("dictionary.json?v=local");
   if (!response.ok) throw new Error("Wörterbuch · HTTP " + response.status);

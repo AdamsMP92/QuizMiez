@@ -525,6 +525,41 @@ button kbd {
 
 /* Deutschlandquiz */
 [data-mode="germany"] main { max-width: 800px; }
+#quizSoundControl {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  width: fit-content;
+  min-height: 44px;
+  margin: 4px auto 0;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--quiet);
+  cursor: pointer;
+}
+#quizSound {
+  appearance: none;
+  order: 1;
+  margin: 0 0 0 5px;
+  width: 42px;
+  height: 24px;
+  padding: 3px;
+  border-radius: 12px;
+  background: var(--quiet);
+  cursor: pointer;
+}
+#quizSound::before {
+  content: "";
+  display: block;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: white;
+}
+#quizSound:checked { background: var(--brand); }
+#quizSound:checked::before { transform: translateX(18px); }
+#quizSound:checked + svg { color: var(--brand); }
+#quizSound:checked + svg .muted, #quizSound:not(:checked) + svg .waves { display: none; }
 [data-mode="germany"] .question { margin: 20px 0 32px; }
 #word.quiz {
   font-size: clamp(1.5rem, 3.6vw, 2.25rem);
@@ -679,10 +714,10 @@ dialog::backdrop { background: rgb(12 27 22 / 35%); }
   .topbar { padding-block: 20px 10px; }
   [data-mode] main { padding-block: 20px 32px; }
   [data-mode="write"] .exercise { padding-block: 26px 28px; }
-  [data-mode="article"] main { padding-block: 8px; }
-  [data-mode="article"] .exercise { padding-block: 18px 22px; }
-  [data-mode="article"] .question { margin: 14px 0 20px; }
-  [data-mode="article"] #colors { margin-top: 8px; }
+  :is([data-mode="article"], [data-mode="germany"]) main { padding-block: 8px; }
+  :is([data-mode="article"], [data-mode="germany"]) .exercise { padding-block: 18px 22px; }
+  :is([data-mode="article"], [data-mode="germany"]) .question { margin: 14px 0 20px; }
+  :is([data-mode="article"], [data-mode="germany"]) #colors { margin-top: 8px; }
   #grammarTabs { margin: 10px 0 16px; }
   [data-mode="cards"] .deck { margin-top: 40px; }
   [data-mode="cards"] #colors { margin-top: 36px; }
@@ -690,16 +725,16 @@ dialog::backdrop { background: rgb(12 27 22 / 35%); }
 }
 
 @media (min-width: 1091px) and (max-height: 760px) {
-  [data-mode="article"] .topbar { padding-block: 12px 4px; }
-  [data-mode="article"] .status { margin-bottom: 10px; }
+  :is([data-mode="article"], [data-mode="germany"]) .topbar { padding-block: 12px 4px; }
+  :is([data-mode="article"], [data-mode="germany"]) .status { margin-bottom: 10px; }
   #grammarTabs { margin: 8px 0 12px; }
   #grammarTabs button { min-height: 37px; }
-  [data-mode="article"] .question { margin: 10px 0 14px; }
+  :is([data-mode="article"], [data-mode="germany"]) .question { margin: 10px 0 14px; }
   [data-mode="article"] #beforeWord { margin-bottom: 5px; }
-  #word.cloze { font-size: 2rem; }
-  [data-mode="article"] #quizChoices { gap: 10px 14px; }
-  [data-mode="article"] #quizChoices button { min-height: 51px; padding-block: 8px; }
-  [data-mode="article"] #feedback:not(:empty) { padding-block: 11px; }
+  #word.cloze, #word.quiz { font-size: 2rem; }
+  #quizChoices { gap: 10px 14px; }
+  :is([data-mode="article"], [data-mode="germany"]) #quizChoices button { min-height: 51px; padding-block: 8px; }
+  :is([data-mode="article"], [data-mode="germany"]) #feedback:not(:empty) { padding-block: 11px; }
 }
 
 @media (max-width: 1290px) {

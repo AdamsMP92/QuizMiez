@@ -188,7 +188,11 @@ lassen sich die Einstellungen und die Rundengröße für jeden Modus getrennt w�
 - **[Deutschlandquiz](https://adamsmp92.github.io/german_dictionary/#deutschlandquiz)** –
   Eine von vier Antworten anklicken oder mit den Tasten 1 bis 4 auswählen.
   Nach jeder Antwort erscheinen die Lösung, eine kurze Erklärung und ein
-  Quellenlink. Die erste Runde zieht zehn Fragen aus dem gesamten Fragenpool.
+  Quellenlink. Zwei kurze ansteigende Töne signalisieren eine richtige
+  Antwort, ein fallender Ton eine falsche. Mit **Quiztöne** unter der
+  Farbauswahl kannst du den Ton aus- und einschalten. Der Browser merkt
+  sich die Einstellung, wenn er lokale Speicherung erlaubt.
+  Die erste Runde zieht zehn Fragen aus dem gesamten Fragenpool.
   Unter **Runde anpassen** lassen sich eine einzelne Kategorie und die
   Anzahl der Fragen wählen.
 - **[Rechenquiz](https://adamsmp92.github.io/german_dictionary/#rechenquiz)** –
