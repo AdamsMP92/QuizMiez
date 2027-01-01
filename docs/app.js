@@ -5,7 +5,7 @@ import {
 import { checkMathAnswer, makeMathQuestions } from "./math.mjs?v=local";
 
 const $ = (selector) => document.querySelector(selector);
-const modes = document.querySelectorAll("#modes button");
+const modeButtons = document.querySelectorAll("#modes button, #vocabularyTabs button");
 const articleButtons = document.querySelectorAll("#articles button");
 const quizButtons = document.querySelectorAll("#quizChoices button");
 const input = $("#answer");
@@ -29,7 +29,7 @@ const colorKey = "vokabeltrainer.farbe";
 const quizSound = $("#quizSound");
 const soundKey = "vokabeltrainer.deutschlandquiz.toene";
 const QuizAudioContext = window.AudioContext ?? window.webkitAudioContext;
-const defaultColors = { write: "salbei", cards: "lavendel", article: "pfirsich", germany: "himmelblau", math: "salbei" };
+const defaultColors = { write: "salbei", cards: "salbei", article: "pfirsich", germany: "himmelblau", math: "salbei" };
 
 const topicNames = { Behoerden: "Behörden", Gefuehle: "Gefühle", Koerper: "Körper" };
 const topicLabel = (topic) => topicNames[topic] ?? topic;
@@ -53,6 +53,7 @@ let quiz;
 let quizAudio;
 let grammar;
 let mode = "write";
+let vocabularyMode = "write";
 let preferredColor;
 const rounds = {};
 const mathRounds = new Map();
@@ -215,10 +216,15 @@ async function loadGrammar() {
 }
 
 async function selectMode(nextMode) {
-  mode = nextMode;
+  // The vocabulary tab returns to the last exercise. Each exercise keeps its own round.
+  mode = nextMode === "vocabulary" ? vocabularyMode : nextMode;
+  const isVocabulary = mode === "write" || mode === "cards";
+  if (isVocabulary) vocabularyMode = mode;
+  $("#vocabularyTabs").hidden = !isVocabulary;
   document.body.dataset.mode = mode;
-  for (const button of modes) {
-    button.setAttribute("aria-pressed", String(button.value === mode));
+  for (const button of modeButtons) {
+    const active = button.value === "vocabulary" ? isVocabulary : button.value === mode;
+    button.setAttribute("aria-pressed", String(active));
   }
   applyColor();
 
@@ -230,7 +236,7 @@ async function selectMode(nextMode) {
   $("#mathControls").hidden = $("#mathNote").hidden = !math;
   $("#grammarControls").hidden = !isGrammar || !grammar;
   $("#grammarNote").hidden = !isGrammar;
-  $("#translationNote").hidden = isQuiz || math || isGrammar;
+  $("#translationNote").hidden = !isVocabulary;
   $("#quizNote").hidden = !isQuiz;
   if ((isQuiz && !quiz) || (isGrammar && !grammar)) {
     $("#training").hidden = $("#results").hidden = true;
@@ -465,7 +471,7 @@ function renderWriting({ entry, expected }, answer) {
   input.setCustomValidity("");
   input.classList.toggle("correct", Boolean(answer?.correct));
   $("#tools").hidden = Boolean(answer);
-  $("#writeActions").hidden = Boolean(answer);
+  $("#writeActions button").hidden = Boolean(answer);
   $("#characters").hidden = !german;
   $("#hint").disabled = round.hint;
   $("#hint span").textContent = round.hint ? hint.charAt(0) + "…" : "Tipp";
@@ -732,7 +738,7 @@ function renderResults() {
   }));
 }
 
-for (const button of modes) {
+for (const button of modeButtons) {
   button.addEventListener("click", () => selectMode(button.value).catch(showLoadError));
 }
 $("#configure").addEventListener("click", openSettings);
@@ -953,8 +959,11 @@ async function init() {
   for (const type of dictionary.wordTypes) wordTypeSelect.add(new Option(type, type));
 
   $("#colors").hidden = false;
-  for (const button of modes) button.disabled = false;
-  const links = { "#grammatikquiz": "article", "#artikelquiz": "article", "#deutschlandquiz": "germany", "#rechenquiz": "math" };
+  for (const button of modeButtons) button.disabled = false;
+  const links = {
+    "#vokabelquiz": "vocabulary", "#schreiben": "write", "#karteikarten": "cards",
+    "#grammatikquiz": "article", "#artikelquiz": "article", "#deutschlandquiz": "germany", "#rechenquiz": "math",
+  };
   await selectMode(links[location.hash] ?? "write");
 }
 

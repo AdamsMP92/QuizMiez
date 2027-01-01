@@ -4,8 +4,9 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#e4f2e7" />
-    <title>Vokabeltrainer · Deutsch und Englisch</title>
-    <link rel="icon" href="icon.svg" type="image/svg+xml" />
+    <meta name="author" content="Dr. Michael P. Adams" />
+    <title>QuizMiez · Vokabeln, Grammatik, Deutschland und Rechnen</title>
+    <link rel="icon" href="icon.svg?v=local" type="image/svg+xml" />
     <link rel="manifest" href="manifest.json?v=local" />
     <link rel="stylesheet" href="styles.css?v=local" />
     <script type="module" src="app.js?v=local"></script>
@@ -29,22 +30,23 @@
     </svg>
 
     <header class="topbar">
-      <h1>
-        <svg viewBox="0 0 42 39" fill="none" aria-hidden="true">
-          <rect x="2" y="6" width="25" height="29" rx="5.5" transform="rotate(-13 14 20)" fill="currentColor" opacity=".42"/>
-          <rect x="11" y="3" width="27" height="32" rx="6" transform="rotate(10 24 19)" fill="currentColor" stroke="var(--ground)" stroke-width="2"/>
-          <path d="m18.7 14 12 2.1M17.9 19l8 1.4" stroke="white" stroke-width="2.6" stroke-linecap="round"/>
+      <div class="brand">
+        <svg viewBox="0 0 46 43" fill="currentColor" aria-hidden="true">
+          <path opacity=".3" d="M3 9Q2 5 7 4L29 1Q33 1 34 6L38 30Q38 34 34 35L12 39Q8 40 7 35Z"/>
+          <g transform="rotate(7 25 24)">
+            <path d="M10 10Q10 5 14 7l7 5q5-1 10 0l7-5q4-2 4 3v18q0 12-16 12T10 28Z" stroke="var(--ground)" stroke-width="2"/>
+            <path d="M16 23q2-4 5 0m10 0q2-4 5 0m-13 6q3 3 6 0M26 27v3m-2-3h4" fill="none" stroke="white" stroke-width="1.9" stroke-linecap="round"/>
+          </g>
         </svg>
-        Vokabeltrainer
-      </h1>
-      <nav aria-label="Trainingsmodus" id="modes">
-        <button type="button" value="write" aria-pressed="true" disabled>
-          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m4 16 12-12a2.8 2.8 0 0 1 4 4L8 20l-5 1ZM14 6l4 4M13 21h8"/></svg>
-          Schreiben
-        </button>
-        <button type="button" value="cards" aria-pressed="false" disabled>
-          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="6" width="14" height="15" rx="2"/><path d="M16 3H5a2 2 0 0 0-2 2v12m8-6h6m-6 4h4"/></svg>
-          Karteikarten
+        <div>
+          <h1>Quiz<span>Miez</span></h1>
+          <p>by Dr. Michael P. Adams</p>
+        </div>
+      </div>
+      <nav aria-label="Quizbereich" id="modes">
+        <button type="button" value="vocabulary" aria-pressed="true" aria-controls="vocabularyTabs" disabled>
+          <svg class="icon" aria-hidden="true"><use href="#book"/></svg>
+          Vokabelquiz
         </button>
         <button type="button" value="article" aria-pressed="false" disabled>
           <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18 9 5l6 13M5 14h8m3-2 2 2 4-5"/></svg>
@@ -67,9 +69,20 @@
 
     <main>
       <div id="loading" role="status">
-        <noscript>Bitte aktiviere JavaScript für den Vokabeltrainer.</noscript>
+        <noscript>Bitte aktiviere JavaScript für QuizMiez.</noscript>
         <p id="loadText"></p>
         <button type="button" class="primary" id="reload" hidden>Erneut versuchen</button>
+      </div>
+
+      <div id="vocabularyTabs" role="group" aria-label="Vokabelquiz" hidden>
+        <button type="button" value="write" aria-pressed="true" disabled>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m4 16 12-12a2.8 2.8 0 0 1 4 4L8 20l-5 1ZM14 6l4 4M13 21h8"/></svg>
+          Schreiben
+        </button>
+        <button type="button" value="cards" aria-pressed="false" disabled>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="6" width="14" height="15" rx="2"/><path d="M16 3H5a2 2 0 0 0-2 2v12m8-6h6m-6 4h4"/></svg>
+          Karteikarten
+        </button>
       </div>
 
       <div id="grammarControls" hidden>
@@ -153,8 +166,11 @@
               </div>
 
               <form id="answerForm" autocomplete="off" hidden>
-                <input id="answer" type="text" required autocapitalize="none" autocorrect="off"
-                       spellcheck="false" maxlength="160" enterkeyhint="done" />
+                <div class="actions" id="writeActions">
+                  <input id="answer" type="text" required autocapitalize="none" autocorrect="off"
+                         spellcheck="false" maxlength="160" enterkeyhint="done" />
+                  <button type="submit" class="primary">Prüfen</button>
+                </div>
                 <div id="tools">
                   <div id="characters" role="group" aria-label="Sonderzeichen">
                     <button type="button">ä</button>
@@ -166,13 +182,7 @@
                     <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 17c0-4-4-4-4-9a7 7 0 0 1 14 0c0 5-4 5-4 9ZM10 21h4"/></svg>
                     <span aria-live="polite">Tipp</span>
                   </button>
-                </div>
-                <div class="actions" id="writeActions">
-                  <button type="button" class="outline" id="skip">Weiß nicht</button>
-                  <button type="submit" class="primary">
-                    Prüfen
-                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 5v8a2 2 0 0 1-2 2H4m5-5-5 5 5 5"/></svg>
-                  </button>
+                  <button type="button" class="quiet" id="skip">Weiß nicht</button>
                 </div>
               </form>
 

@@ -1,6 +1,6 @@
 # German Dictionary
 
-[![Website](https://img.shields.io/badge/Website-Vokabeltrainer-2f6654)](https://AdamsMP92.github.io/german_dictionary/)
+[![Website](https://img.shields.io/badge/Website-QuizMiez-2f6654)](https://AdamsMP92.github.io/german_dictionary/)
 
 Ein kleiner digitaler Vokabelkasten für Deutschlernende. Die Wortlisten sind nach
 Wortart und Thema sortiert und liegen als CSV-Dateien vor.
@@ -170,17 +170,21 @@ python3 iphone_test.py
 Variante für Python-Apps auf iPhone oder iPad gedacht. Dafür müssen nur
 `iphone_test.py` und der Ordner `csv-files/` auf dem Gerät liegen.
 
-## Web-App
+## QuizMiez
 
-Die Website öffnet direkt eine Runde mit zehn Wörtern. Über **Runde anpassen**
-lassen sich die Einstellungen und die Rundengröße für jeden Modus getrennt wählen.
+[QuizMiez](https://adamsmp92.github.io/german_dictionary/) von Dr. Michael P. Adams
+öffnet direkt eine Schreibrunde mit zehn Wörtern. Über **Runde anpassen**
+lassen sich die Einstellungen und die Rundengröße für jede Übung getrennt wählen.
 
-- **Schreiben** – Übersetzung eintippen und mit Enter prüfen. Bei deutschen
-  Nomen gehört der Artikel zur Antwort. Ein zweites Enter führt zur nächsten
-  Frage.
-- **Karteikarten** – Mit **9** die Karte umdrehen. Danach mit **1** („Nicht
-  Gewusst“) oder **2** („Gewusst“) bewerten. Die nächste Karte erscheint
-  automatisch. Nicht gewusste Karten lassen sich am Ende der Runde wiederholen.
+- **[Vokabelquiz](https://adamsmp92.github.io/german_dictionary/#vokabelquiz)** –
+  Beim Zurückwechseln öffnet sich der zuletzt gewählte Unterreiter.
+  - **[Schreiben](https://adamsmp92.github.io/german_dictionary/#schreiben)** –
+    Übersetzung eintippen und mit Enter prüfen. Bei deutschen Nomen gehört der
+    Artikel zur Antwort. Ein zweites Enter führt zur nächsten Frage.
+  - **[Karteikarten](https://adamsmp92.github.io/german_dictionary/#karteikarten)** –
+    Mit **9** die Karte umdrehen. Danach mit **1** („Nicht Gewusst“) oder **2**
+    („Gewusst“) bewerten. Die nächste Karte erscheint automatisch. Nicht
+    gewusste Karten lassen sich am Ende der Runde wiederholen.
 - **[Grammatikquiz](https://adamsmp92.github.io/german_dictionary/#grammatikquiz)** –
   Neun Übungen mit anklickbaren Antworten. Bei bestimmten Artikeln gilt
   **1** für „der“, **2** für „die“ und **3** für „das“. Bei Lückentexten
@@ -212,8 +216,8 @@ die falsch beantworteten Fragen. Bei einer fehlerfreien Runde bleibt **9**
 ohne Funktion. Die Zifferntasten funktionieren auch mit einer Fernbedienung,
 wenn der Fernseher die Ziffern an den Browser weitergibt.
 
-Unter der Aufgabe stehen in jedem Modus fünf Designfarben zur Wahl. Die
-Auswahl gilt für alle fünf Modi. Der Browser speichert sie lokal, sofern er
+Unter der Aufgabe stehen fünf Designfarben zur Wahl. Die Auswahl gilt für
+alle vier Quizbereiche. Der Browser speichert sie lokal, sofern er
 das Speichern erlaubt. Bei bis zu 20 Aufgaben zeigt der violette Balken die
 aktuelle Frage an. Grün steht für richtige Antworten, Orange für Fehler.
 

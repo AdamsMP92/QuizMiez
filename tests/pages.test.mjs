@@ -7,7 +7,7 @@ test("The page, module imports and training data use the same release", () => {
   const html = readFileSync(new URL("../docs/index.html", import.meta.url), "utf8");
   const app = readFileSync(new URL("../docs/app.js", import.meta.url), "utf8");
 
-  for (const file of ["styles.css", "app.js", "manifest.json"]) {
+  for (const file of ["styles.css", "app.js", "manifest.json", "icon.svg"]) {
     assert.ok(html.includes(`"${file}?v=${version}"`), file);
   }
   // The browser doesn't propagate an entry module's query string to its dependencies.
