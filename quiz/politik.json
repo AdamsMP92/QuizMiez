@@ -1,0 +1,1405 @@
+{
+  "category": "Politik",
+  "questions": [
+    {
+      "question": "In einer Gemeinde wird über einen neuen Spielplatz beraten. Wie heißt die Politik auf dieser Ebene?",
+      "answer": "Kommunalpolitik",
+      "distractors": ["Landespolitik", "Bundespolitik", "Europapolitik"],
+      "explanation": "Zur Kommunalpolitik gehören Entscheidungen in Gemeinden, Städten und Landkreisen.",
+      "source": "https://www.bpb.de/kurz-knapp/lexika/lexikon-in-einfacher-sprache/290474/kommunen/"
+    },
+    {
+      "question": "Wie heißt das Recht einer Gemeinde, ihre örtlichen Angelegenheiten im Rahmen der Gesetze selbst zu regeln?",
+      "answer": "Kommunale Selbstverwaltung",
+      "distractors": ["Gewaltenteilung", "Richtlinienkompetenz", "Kommunalaufsicht"],
+      "explanation": "Artikel 28 des Grundgesetzes garantiert den Gemeinden diesen eigenen Entscheidungsspielraum.",
+      "source": "https://www.bpb.de/kurz-knapp/lexika/recht-a-z/324029/selbstverwaltung-kommunale/"
+    },
+    {
+      "question": "Welche Aufgabe kann eine Gemeinde typischerweise freiwillig übernehmen?",
+      "answer": "Ein Freibad betreiben",
+      "distractors": ["Abwasser entsorgen", "Gemeindestraßen unterhalten", "Die Bauleitplanung übernehmen"],
+      "explanation": "Für ein eigenes Freibad kann sich eine Gemeinde freiwillig entscheiden. Auch ein städtisches Theater gehört zu den freiwilligen Angeboten.",
+      "source": "https://www.bpb.de/kurz-knapp/lexika/handwoerterbuch-politisches-system/511469/kommunalpolitik/"
+    },
+    {
+      "question": "Wer kann auf Stadtebene zum Beispiel Geld für ein neues Bürgerzentrum bewilligen?",
+      "answer": "Der Stadtrat",
+      "distractors": ["Der Personalrat", "Der Landeswahlausschuss", "Der Ortsverein einer Partei"],
+      "explanation": "Im Stadtrat stimmen gewählte Vertreterinnen und Vertreter darüber ab, wofür die Stadt Geld ausgibt.",
+      "source": "https://www.bpb.de/kurz-knapp/lexika/lexikon-in-einfacher-sprache/250064/stadtrat-gemeinderat/"
+    },
+    {
+      "question": "Welche Gruppe kann neben Parteien mit einer eigenen Liste bei einer Stadtratswahl antreten?",
+      "answer": "Eine Wählergemeinschaft",
+      "distractors": ["Der Wahlvorstand", "Der Gemeindewahlausschuss", "Das Wahlamt"],
+      "explanation": "In einer Wählergemeinschaft schließen sich Menschen zusammen, die gemeinsam zur Wahl antreten wollen.",
+      "source": "https://www.bpb.de/kurz-knapp/lexika/lexikon-in-einfacher-sprache/250064/stadtrat-gemeinderat/"
+    },
+    {
+      "question": "In welchem Plan legt der Gemeinderat in Baden-Württemberg die Einnahmen und Ausgaben der Gemeinde fest?",
+      "answer": "Im Haushaltsplan",
+      "distractors": ["Im Bebauungsplan", "Im Flächennutzungsplan", "Im Geschäftsverteilungsplan"],
+      "explanation": "Der Gemeinderat entscheidet über den Haushalt. Darin plant die Gemeinde zum Beispiel Geld für Bauprojekte ein.",
+      "source": "https://www.kommunalwahl-bw.de/gemeinderat"
+    },
+    {
+      "question": "Was kann der Gemeinderat in Baden-Württemberg für die Beratung von Schul- und Sportfragen einrichten?",
+      "answer": "Einen Fachausschuss",
+      "distractors": ["Ein Wahllokal", "Einen Kreistag", "Ein Verwaltungsgericht"],
+      "explanation": "Der Rat kann einzelne Themen in kleineren Gruppen beraten lassen. Ein solcher Ausschuss kann sich auch um Verkehr oder Umwelt kümmern.",
+      "source": "https://www.kommunalwahl-bw.de/gemeinderat"
+    },
+    {
+      "question": "Wer darf in Baden-Württemberg im Regelfall bei einer Sitzung des Gemeinderats zuhören?",
+      "answer": "Alle Interessierten",
+      "distractors": ["Nur Wahlberechtigte", "Nur Parteimitglieder", "Nur geladene Fachleute"],
+      "explanation": "Die Sitzungen sind in der Regel öffentlich. Einzelne Angelegenheiten können auch nichtöffentlich beraten werden.",
+      "source": "https://www.kommunalwahl-bw.de/gemeinderat"
+    },
+    {
+      "question": "Wie heißt eine örtliche Rechtsvorschrift, etwa für die Nutzung einer Stadtbücherei?",
+      "answer": "Satzung",
+      "distractors": ["Staatsvertrag", "Landesgesetz", "Koalitionsvertrag"],
+      "explanation": "Der Gemeinderat kann mit einer Satzung Regeln für kommunale Einrichtungen festlegen.",
+      "source": "https://www.kommunalwahl-bw.de/gemeinderat"
+    },
+    {
+      "question": "Wie lange dauert eine reguläre Amtszeit als Bürgermeisterin oder Bürgermeister in Baden-Württemberg?",
+      "answer": "Acht Jahre",
+      "distractors": ["Vier Jahre", "Fünf Jahre", "Sechs Jahre"],
+      "explanation": "Für das Bürgermeisteramt gilt eine Wahlperiode von acht Jahren. Den Gemeinderat wählen die Bürger dagegen alle fünf Jahre.",
+      "source": "https://www.kommunalwahl-bw.de/buergermeister"
+    },
+    {
+      "question": "Welche Stadt wählte 1990 mit Beate Weber die erste Oberbürgermeisterin Baden-Württembergs?",
+      "answer": "Heidelberg",
+      "distractors": ["Freiburg im Breisgau", "Stuttgart", "Karlsruhe"],
+      "explanation": "Die SPD-Politikerin gewann 1990 die Wahl in Heidelberg und wurde 1998 erneut gewählt.",
+      "source": "https://www.kommunalwahl-bw.de/buergermeister"
+    },
+    {
+      "question": "Wie heißt die von den Bürgerinnen und Bürgern eines Landkreises gewählte Vertretung?",
+      "answer": "Kreistag",
+      "distractors": ["Landtag", "Gemeinderat", "Ortsbeirat"],
+      "explanation": "Im Kreistag werden Entscheidungen getroffen, die mehrere Städte und Gemeinden des Landkreises betreffen.",
+      "source": "https://www.bpb.de/kurz-knapp/lexika/lexikon-in-einfacher-sprache/579077/kreistag/"
+    },
+    {
+      "question": "Wer leitet üblicherweise die Verwaltung eines Landkreises und vertritt ihn nach außen?",
+      "answer": "Die Landrätin oder der Landrat",
+      "distractors": ["Die Landtagspräsidentin", "Der Bürgermeister der Kreisstadt", "Die Leitung des Amtsgerichts"],
+      "explanation": "Die Landrätin oder der Landrat arbeitet mit dem Kreistag zusammen. Die Kreisverwaltung sitzt oft in der Kreisstadt.",
+      "source": "https://www.bpb.de/kurz-knapp/lexika/lexikon-in-einfacher-sprache/579387/landkreis/"
+    },
+    {
+      "question": "Um welche Aufgabe kümmert sich ein Landkreis häufig für mehrere seiner Gemeinden gemeinsam?",
+      "answer": "Buslinien zwischen den Orten",
+      "distractors": ["Die Festlegung der Schulferien", "Die Wahl der Ortsbürgermeister", "Die Vergabe der Straßennamen im Ort"],
+      "explanation": "Ein Bus kann auf seiner Fahrt mehrere Gemeindegrenzen überqueren. Solche Verbindungen organisiert oft der Landkreis.",
+      "source": "https://www.bpb.de/kurz-knapp/lexika/lexikon-in-einfacher-sprache/579387/landkreis/"
+    },
+    {
+      "question": "Wie nennt man kreisfreie Städte in Baden-Württemberg?",
+      "answer": "Stadtkreise",
+      "distractors": ["Kreisstädte", "Landgemeinden", "Regierungsbezirke"],
+      "explanation": "Ein Stadtkreis gehört keinem Landkreis an. Eine Kreisstadt dagegen kann der Sitz einer Landkreisverwaltung sein.",
+      "source": "https://www.bpb.de/themen/politisches-system/wahlen-in-deutschland/335658/kommunalwahlen/"
+    },
+    {
+      "question": "Wer wählt in Schleswig-Holstein die Landrätin oder den Landrat?",
+      "answer": "Der Kreistag",
+      "distractors": ["Die Landesregierung", "Die Wahlberechtigten direkt", "Die Bürgermeister unter sich"],
+      "explanation": "In Schleswig-Holstein entscheidet der Kreistag. Auch in Baden-Württemberg wird dieses Amt durch den Kreistag besetzt.",
+      "source": "https://www.bpb.de/themen/politisches-system/wahlen-in-deutschland/335658/kommunalwahlen/"
+    },
+    {
+      "question": "Wer wählt in einer bayerischen Gemeinde die erste Bürgermeisterin oder den ersten Bürgermeister?",
+      "answer": "Die Wahlberechtigten der Gemeinde",
+      "distractors": ["Die Mitglieder des Gemeinderats", "Die Mitglieder des Kreistags", "Das Landratsamt"],
+      "explanation": "In Bayern stimmen die Gemeindebürger direkt darüber ab, wer an der Spitze ihrer Gemeinde steht.",
+      "source": "https://www.gesetze-bayern.de/Content/Document/BayGO-17"
+    },
+    {
+      "question": "Bei einer hessischen Kommunalwahl gibt Lea einer Kandidatin mehrere Stimmen. Wie heißt das?",
+      "answer": "Kumulieren",
+      "distractors": ["Panaschieren", "Koalieren", "Delegieren"],
+      "explanation": "Lea kann derselben Person bis zu drei Stimmen geben. Das Wort „kumulieren“ bedeutet „anhäufen“.",
+      "source": "https://wahlen.hessen.de/kommunalwahlen/allgemeine-kommunalwahlen/wahlsystem"
+    },
+    {
+      "question": "Ben vergibt bei der bayerischen Stadtratswahl je eine Stimme an Personen verschiedener Listen. Wie heißt das?",
+      "answer": "Panaschieren",
+      "distractors": ["Mandatieren", "Kumulieren", "Nominieren"],
+      "explanation": "Beim Panaschieren verteilt man seine Stimmen auf Kandidatinnen und Kandidaten von verschiedenen Listen.",
+      "source": "https://www.bpb.de/themen/politisches-system/wahlen-in-deutschland/335658/kommunalwahlen/"
+    },
+    {
+      "question": "Wie heißt in Bayern der Antrag von Gemeindebürgern, über eine örtliche Frage direkt abstimmen zu lassen?",
+      "answer": "Bürgerbegehren",
+      "distractors": ["Bürgerentscheid", "Gemeinderatswahl", "Volksentscheid"],
+      "explanation": "Der Antrag ist das Bürgerbegehren. Kommt es zur Abstimmung in der Gemeinde, heißt sie Bürgerentscheid.",
+      "source": "https://www.gesetze-bayern.de/Content/Document/BayGO-18a"
+    },
+    {
+      "question": "Welche Frage hat die richtige Form für ein Bürgerbegehren in Bayern?",
+      "answer": "Soll die Gemeinde das Freibad behalten?",
+      "distractors": ["Wie groß soll das Freibad sein?", "Wann soll das Freibad öffnen?", "Wo soll das Freibad liegen?"],
+      "explanation": "Die Abstimmungsfrage muss sich mit Ja oder Nein beantworten lassen. Zum Bürgerbegehren gehört auch eine Begründung.",
+      "source": "https://www.gesetze-bayern.de/Content/Document/BayGO-18a"
+    },
+    {
+      "question": "Wer bereitet in Wiesbaden die Beschlüsse der Stadtverordnetenversammlung vor und führt sie aus?",
+      "answer": "Der Magistrat",
+      "distractors": ["Der Ortsbeirat", "Der Hessische Landtag", "Der Kreistag"],
+      "explanation": "Der Magistrat leitet die Stadtverwaltung. Zu seinen Aufgaben gehört es auch, den Haushaltsplan zu erstellen.",
+      "source": "https://www.wiesbaden.de/rathaus/stadtpolitik/magistrat"
+    },
+    {
+      "question": "Wofür steht in einem Berliner Bezirk die Abkürzung BVV?",
+      "answer": "Bezirksverordnetenversammlung",
+      "distractors": ["Berliner Volksvertretung", "Bezirksverwaltungsvorstand", "Berliner Verfassungsversammlung"],
+      "explanation": "Jeder der zwölf Berliner Bezirke hat eine eigene BVV. Sie kontrolliert das Bezirksamt.",
+      "source": "https://www.berlin.de/politische-bildung/politikportal/berlin-mitgestalten/parlamentarische-demokratie/bezirksverordnetenversammlung/artikel.1026619.php"
+    },
+    {
+      "question": "Wer wählt in einem Berliner Bezirk die Bezirksbürgermeisterin oder den Bezirksbürgermeister?",
+      "answer": "Die Bezirksverordnetenversammlung",
+      "distractors": ["Das Berliner Abgeordnetenhaus", "Der Berliner Senat", "Die Wahlberechtigten direkt"],
+      "explanation": "Die Bezirksverordneten wählen auch die übrigen Mitglieder des Bezirksamts. Gemeinsam leiten die Gewählten die Geschäfte des Bezirks.",
+      "source": "https://www.berlin.de/politische-bildung/politikportal/politik-in-berlin/hauptverwaltung-und-bezirksverwaltung/bezirksamt/"
+    },
+    {
+      "question": "Wie alt musste man mindestens sein, um bei der Gemeinderatswahl 2024 in Baden-Württemberg zu kandidieren?",
+      "answer": "16 Jahre",
+      "distractors": ["14 Jahre", "18 Jahre", "21 Jahre"],
+      "explanation": "Wer selbst gewählt werden darf, hat das passive Wahlrecht. Bei dieser Wahl galt es schon ab dem 16. Geburtstag.",
+      "source": "https://www.kommunalwahl-bw.de/kommunalwahlen-2024"
+    },
+    {
+      "question": "In welcher Stadt war Konrad Adenauer von 1917 bis 1933 Oberbürgermeister?",
+      "answer": "Köln",
+      "distractors": ["Düsseldorf", "Bonn", "Aachen"],
+      "explanation": "In Adenauers Amtszeit entstanden unter anderem die Kölner Messe und der Grüngürtel. Später wurde er Bundeskanzler.",
+      "source": "https://www.stadt-koeln.de/artikel/74348/index.html"
+    },
+    {
+      "question": "Welchen späteren Widerstandskämpfer gegen Hitler wählte Leipzig 1930 zum Oberbürgermeister?",
+      "answer": "Carl Friedrich Goerdeler",
+      "distractors": ["Julius Leber", "Carlo Mierendorff", "Wilhelm Leuschner"],
+      "explanation": "Goerdeler trat aus Protest zurück, nachdem die Nationalsozialisten das Denkmal für den Komponisten Felix Mendelssohn Bartholdy entfernen ließen.",
+      "source": "https://www.dhm.de/lemo/biografie/carl-friedrich-goerdeler"
+    },
+    {
+      "question": "Bei welchen Wahlen in der DDR deckten Oppositionelle am 7. Mai 1989 Wahlfälschungen auf?",
+      "answer": "Bei den Kommunalwahlen",
+      "distractors": ["Bei den Volkskammerwahlen", "Bei den Landtagswahlen", "Bei den Wahlen zum Staatsrat"],
+      "explanation": "Oppositionelle beobachteten die Auszählung in den Wahllokalen und konnten dadurch die offiziellen Ergebnisse überprüfen.",
+      "source": "https://www.bundesarchiv.de/presse-und-medien/pressemitteilung/die-ddr-wahl-1989-ihr/"
+    },
+    {
+      "question": "Wer wählt in Niedersachsen die Ministerpräsidentin oder den Ministerpräsidenten?",
+      "answer": "Der Landtag",
+      "distractors": ["Die Wahlberechtigten direkt", "Die Bürgermeister des Landes", "Der Staatsgerichtshof"],
+      "explanation": "Die Bevölkerung wählt die Abgeordneten des Landtags. Diese stimmen anschließend darüber ab, wer die Regierung führen soll.",
+      "source": "https://www.landtag-niedersachsen.de/aufgaben-des-landtages/kontrolle/"
+    },
+    {
+      "question": "Wer gehört in Niedersachsen zusammen mit der Ministerpräsidentin oder dem Ministerpräsidenten zum Kabinett?",
+      "answer": "Die Landesministerinnen und Landesminister",
+      "distractors": ["Die Präsidenten der Landesgerichte", "Alle Abgeordneten des Landtags", "Die Landräte aller Landkreise"],
+      "explanation": "Kabinett ist ein anderes Wort für die Landesregierung. Zu ihren Aufgaben gehört es, Landesgesetze auszuführen.",
+      "source": "https://www.landtag-niedersachsen.de/aufgaben-des-landtages/kontrolle/"
+    },
+    {
+      "question": "Wie heißt die Behörde der niedersächsischen Regierungschefin oder des Regierungschefs?",
+      "answer": "Staatskanzlei",
+      "distractors": ["Landtagsverwaltung", "Staatsgerichtshof", "Landesrechnungshof"],
+      "explanation": "Die Staatskanzlei unterstützt die Regierungsspitze. Die Behörden der einzelnen Landesminister heißen Ministerien.",
+      "source": "https://www.landtag-niedersachsen.de/aufgaben-des-landtages/kontrolle/"
+    },
+    {
+      "question": "Wer entscheidet in Niedersachsen, ob ein Landesgesetz mit der Landesverfassung vereinbar ist?",
+      "answer": "Der Staatsgerichtshof",
+      "distractors": ["Die Staatskanzlei", "Das Oberlandesgericht", "Der Landeswahlausschuss"],
+      "explanation": "Der Staatsgerichtshof ist das Verfassungsgericht des Landes. Seine neun Mitglieder wählt der Landtag.",
+      "source": "https://www.landtag-niedersachsen.de/aufgaben-des-landtages/kontrolle/"
+    },
+    {
+      "question": "Eine 14-Jährige schreibt dem Niedersächsischen Landtag eine Bitte zum Schulgesetz. Wie heißt so eine Eingabe?",
+      "answer": "Petition",
+      "distractors": ["Kleine Anfrage", "Regierungserklärung", "Volksentscheid"],
+      "explanation": "Auch Kinder und Jugendliche dürfen Petitionen einreichen. So können sie ihre Ideen oder Beschwerden direkt an das Parlament richten.",
+      "source": "https://www.landtag-niedersachsen.de/petitionen/allgemeine-hinweise/"
+    },
+    {
+      "question": "Wie kann eine einzelne Abgeordnete im Niedersächsischen Landtag der Landesregierung schriftlich Fragen stellen?",
+      "answer": "Mit einer Kleinen Anfrage",
+      "distractors": ["Mit einer Großen Anfrage", "Mit einem Volksbegehren", "Mit einer Regierungserklärung"],
+      "explanation": "Für eine Kleine Anfrage zur schriftlichen Beantwortung reicht ein einzelnes Mitglied. Eine Große Anfrage braucht eine Fraktion oder mindestens zehn Abgeordnete.",
+      "source": "https://www.landtag-niedersachsen.de/landtag-von-a-z/anfragen/"
+    },
+    {
+      "question": "Zwei Parteien wollen nach der Landtagswahl in NRW zusammen regieren. Wie heißt so ein Bündnis?",
+      "answer": "Koalition",
+      "distractors": ["Fraktion", "Opposition", "Wahlkreis"],
+      "explanation": "Parteien schließen sich häufig zu einer Koalition zusammen, um im Parlament eine Mehrheit für ihre Regierung zu haben.",
+      "source": "https://www.landtag.nrw.de/home/der-landtag/funktionen-und-aufgaben.html"
+    },
+    {
+      "question": "In welcher Rede stellt die neue Regierung von Nordrhein-Westfalen dem Landtag ihre Pläne vor?",
+      "answer": "Regierungserklärung",
+      "distractors": ["Haushaltsprüfung", "Vertrauensfrage", "Wahlniederschrift"],
+      "explanation": "In der Regierungserklärung erfährt auch die Öffentlichkeit, welche Ziele sich die Landesregierung für die Wahlperiode setzt.",
+      "source": "https://www.landtag.nrw.de/home/der-landtag/funktionen-und-aufgaben.html"
+    },
+    {
+      "question": "Wie viele Stimmen braucht man mindestens für die absolute Mehrheit bei 195 Mitgliedern im NRW-Landtag?",
+      "answer": "98",
+      "distractors": ["97", "100", "130"],
+      "explanation": "Eine absolute Mehrheit erfordert mehr als die Hälfte aller Mitglieder. Sie wird etwa im ersten Wahlgang für das Amt des Ministerpräsidenten gebraucht.",
+      "source": "https://www.landtag.nrw.de/home/der-landtag/funktionen-und-aufgaben.html"
+    },
+    {
+      "question": "Für welchen dieser Bereiche kann der Sächsische Landtag eigene Landesgesetze beschließen?",
+      "answer": "Schulwesen",
+      "distractors": ["Staatsangehörigkeit", "Landesverteidigung", "Währungswesen"],
+      "explanation": "Schule und Bildung sind wichtige Aufgaben des Freistaates. Auch über Hochschulen und Kultur beschließt der Landtag Gesetze.",
+      "source": "https://www.landtag.sachsen.de/de/parlament/aufgaben/gesetzgebung.cshtml"
+    },
+    {
+      "question": "Bei wem wird ein Gesetzentwurf im Sächsischen Landtag offiziell eingereicht?",
+      "answer": "Beim Landtagspräsidenten",
+      "distractors": ["Beim Landeswahlleiter", "Beim Präsidenten des Rechnungshofs", "Beim Oberbürgermeister von Dresden"],
+      "explanation": "Der Landtagspräsident lässt den Entwurf an die Abgeordneten verteilen und leitet ihn an einen Ausschuss weiter.",
+      "source": "https://www.landtag.sachsen.de/de/parlament/aufgaben/gesetzgebung.cshtml"
+    },
+    {
+      "question": "Wie kann ein Ausschuss des Sächsischen Landtags Fachleute zu einem geplanten Schulgesetz befragen?",
+      "answer": "In einer öffentlichen Anhörung",
+      "distractors": ["In einer namentlichen Abstimmung", "Bei einer Regierungsumbildung", "Mit einer Vertrauensfrage"],
+      "explanation": "Sachverständige teilen bei einer Anhörung ihr Fachwissen mit den Abgeordneten. Der Ausschuss kann anschließend Änderungen empfehlen.",
+      "source": "https://www.landtag.sachsen.de/de/parlament/aufgaben/gesetzgebung.cshtml"
+    },
+    {
+      "question": "Welche Mehrheit ist im Sächsischen Landtag für eine Änderung der Landesverfassung erforderlich?",
+      "answer": "Eine Zweidrittelmehrheit",
+      "distractors": ["Eine einfache Mehrheit", "Eine Dreiviertelmehrheit", "Einstimmigkeit"],
+      "explanation": "Um die Verfassung zu ändern, müssen mindestens zwei Drittel der Landtagsmitglieder zustimmen. Bei einfachen Gesetzen reicht in der Regel die Mehrheit der abgegebenen Stimmen.",
+      "source": "https://www.landtag.sachsen.de/de/parlament/aufgaben/gesetzgebung.cshtml"
+    },
+    {
+      "question": "In welchem Jahr nahmen die Menschen in Bayern die heutige Landesverfassung in einer Volksabstimmung an?",
+      "answer": "1946",
+      "distractors": ["1919", "1949", "1952"],
+      "explanation": "Am 1. Dezember 1946 stimmten die Menschen zugleich über die Verfassung und die Zusammensetzung des Landtags ab.",
+      "source": "https://www.bayern.landtag.de/parlament/dokumente/rechtsgrundlagen/bayerische-verfassung/"
+    },
+    {
+      "question": "Wer muss in Bayern einer vom Landtag beschlossenen Verfassungsänderung noch zustimmen?",
+      "answer": "Das Volk in einem Volksentscheid",
+      "distractors": ["Die Landräte in einer Konferenz", "Die Staatsregierung per Erlass", "Die Gemeinderäte aller Städte"],
+      "explanation": "In Bayern muss jede Änderung der Landesverfassung durch einen Volksentscheid bestätigt werden.",
+      "source": "https://www.bayern.landtag.de/parlament/aufgaben-des-landtags/gesetzgebung/volksgesetzgebung/"
+    },
+    {
+      "question": "Welche politische Gruppierung zog 2008 mit 10,2 Prozent erstmals in den Bayerischen Landtag ein?",
+      "answer": "Freie Wähler",
+      "distractors": ["FDP", "Bündnis 90/Die Grünen", "ÖDP"],
+      "explanation": "Die Freien Wähler kamen ursprünglich aus der Kommunalpolitik. Zehn Jahre nach ihrem Einzug bildeten sie in Bayern mit der CSU eine Regierung.",
+      "source": "https://www.bpb.de/themen/politisches-system/wahlen-in-deutschland/335658/kommunalwahlen/"
+    },
+    {
+      "question": "Wie heißt die Hamburger Landesregierung aus Erstem Bürgermeister, Senatorinnen und Senatoren?",
+      "answer": "Senat",
+      "distractors": ["Bürgerschaft", "Magistrat", "Bezirksversammlung"],
+      "explanation": "Der Hamburger Senat leitet die Verwaltung der Stadt. Die Senatorinnen und Senatoren haben ähnliche Aufgaben wie Landesminister in anderen Bundesländern.",
+      "source": "https://www.hamburg.de/politik-und-verwaltung/senat/politik-fuer-hamburg"
+    },
+    {
+      "question": "Wie kann die Hamburgische Bürgerschaft den Ersten Bürgermeister während seiner Amtszeit abwählen?",
+      "answer": "Durch gleichzeitige Wahl eines Nachfolgers",
+      "distractors": ["Durch Ablehnung des Haushalts", "Durch Annahme einer Petition", "Durch eine Neuwahl der Bezirksversammlungen"],
+      "explanation": "Das Verfahren heißt konstruktives Misstrauensvotum. Die Bürgerschaft legt dabei gleich fest, wer die Regierung künftig führt.",
+      "source": "https://www.hamburg.de/politik-und-verwaltung/senat/politik-fuer-hamburg"
+    },
+    {
+      "question": "Wie viele Stimmen durfte eine Person bei der Wahl zur Bremischen Bürgerschaft 2023 höchstens abgeben?",
+      "answer": "Fünf",
+      "distractors": ["Eine", "Zwei", "Drei"],
+      "explanation": "Die fünf Stimmen ließen sich auf Listen und einzelne Personen verteilen. Wer wollte, durfte sie alle einer Person geben.",
+      "source": "https://www.bpb.de/themen/wahl-o-mat/bremen-2023/518791/fakten-zur-bremischen-buergerschaftswahl-2023/"
+    },
+    {
+      "question": "Welche Minderheitenpartei war bei der Landtagswahl 2022 in Schleswig-Holstein von der Fünfprozenthürde befreit?",
+      "answer": "SSW",
+      "distractors": ["FDP", "CDU", "SPD"],
+      "explanation": "Der Südschleswigsche Wählerverband vertritt die dänische Minderheit und die friesische Volksgruppe. Er kann auch mit weniger als fünf Prozent der Stimmen Sitze erhalten.",
+      "source": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/schleswig-holstein-2022/506520/sudschleswigscher-waehlerverband/"
+    },
+    {
+      "question": "In welchem Jahr wählten die Menschen in den fünf neuen Bundesländern am 14. Oktober ihre ersten Landtage?",
+      "answer": "1990",
+      "distractors": ["1989", "1991", "1994"],
+      "explanation": "Die Landtagswahlen fanden elf Tage nach der deutschen Einheit statt. Gewählt wurde unter anderem in Sachsen und Brandenburg.",
+      "source": "https://www.landtag.brandenburg.de/de/aktuelles/neuigkeiten/aktuelle_meldungen/erster_brandenburger_landtag_vor_35_jahren_gewaehlt/46002"
+    },
+    {
+      "question": "In welchem Land bestätigte die Bevölkerung am 14. Juni 1992 per Volksentscheid die neue Landesverfassung?",
+      "answer": "Brandenburg",
+      "distractors": ["Sachsen", "Thüringen", "Mecklenburg-Vorpommern"],
+      "explanation": "Der Brandenburger Landtag beschloss den Text am 14. April 1992. Genau zwei Monate später stimmten die Bürgerinnen und Bürger darüber ab.",
+      "source": "https://www.landtag.brandenburg.de/de/parlament/parlamentsdokumente/entstehung_der_verfassung/30509"
+    },
+    {
+      "question": "Wann wurde Reinhold Maier der erste Ministerpräsident des neuen Landes Baden-Württemberg?",
+      "answer": "1952",
+      "distractors": ["1946", "1949", "1958"],
+      "explanation": "Der FDP/DVP-Politiker Maier leitete die erste Landesregierung von 1952 bis Oktober 1953.",
+      "source": "https://stm.baden-wuerttemberg.de/de/ministerium/ministerpraesident/ministerpraesidenten-seit-1952"
+    },
+    {
+      "question": "An die Spitze welchen Gerichts wechselte der frühere baden-württembergische Ministerpräsident Gebhard Müller?",
+      "answer": "Bundesverfassungsgericht",
+      "distractors": ["Bundesgerichtshof", "Bundesarbeitsgericht", "Bundesverwaltungsgericht"],
+      "explanation": "Müller regierte von 1953 bis 1958 in Baden-Württemberg. Danach wurde er Präsident des Bundesverfassungsgerichts.",
+      "source": "https://stm.baden-wuerttemberg.de/de/ministerium/ministerpraesident/ministerpraesidenten-seit-1952"
+    },
+    {
+      "question": "Welches Bundesland regierte Kurt Georg Kiesinger, bevor er 1966 Bundeskanzler wurde?",
+      "answer": "Baden-Württemberg",
+      "distractors": ["Bayern", "Hessen", "Rheinland-Pfalz"],
+      "explanation": "Kiesinger war ab 1958 Ministerpräsident in Baden-Württemberg. Am 1. Dezember 1966 übernahm er das Kanzleramt.",
+      "source": "https://stm.baden-wuerttemberg.de/de/ministerium/ministerpraesident/ministerpraesidenten-seit-1952"
+    },
+    {
+      "question": "Mit welcher Partei regierten die Grünen unter Winfried Kretschmann ab 2016 in Baden-Württemberg?",
+      "answer": "CDU",
+      "distractors": ["SPD", "FDP", "Die Linke"],
+      "explanation": "Von 2011 bis 2016 regierte Kretschmann mit der SPD. Nach der Landtagswahl 2016 wechselte der Koalitionspartner.",
+      "source": "https://stm.baden-wuerttemberg.de/de/ministerium/ministerpraesident/ministerpraesidenten-seit-1952"
+    },
+    {
+      "question": "Wer rief im November 1918 den Freistaat Bayern aus und wurde sein Ministerpräsident?",
+      "answer": "Kurt Eisner",
+      "distractors": ["Philipp Scheidemann", "Friedrich Ebert", "Gustav Stresemann"],
+      "explanation": "Der provisorische Nationalrat bestätigte Kurt Eisner am 8. November 1918 als Ministerpräsidenten und Außenminister.",
+      "source": "https://verwaltungshandbuch.bavarikon.de/VWH/Eisner,_Kurt"
+    },
+    {
+      "question": "Welcher Partei gehörte Wilhelm Hoegner an, als er 1954 erneut bayerischer Ministerpräsident wurde?",
+      "answer": "SPD",
+      "distractors": ["CSU", "FDP", "Bayernpartei"],
+      "explanation": "Der Sozialdemokrat Hoegner war schon 1945 und 1946 Regierungschef gewesen. Seine zweite Amtszeit endete 1957.",
+      "source": "https://www.bayern.de/staatsregierung/ministerpraesidenten-und-kabinette-seit-1945/dr-wilhelm-hoegner/"
+    },
+    {
+      "question": "In welchem Jahr übernahm Franz Josef Strauß das Amt des bayerischen Ministerpräsidenten?",
+      "answer": "1978",
+      "distractors": ["1962", "1969", "1988"],
+      "explanation": "Strauß trat sein Amt im November 1978 an und regierte Bayern bis zu seinem Tod im Oktober 1988.",
+      "source": "https://www.bayern.de/staatsregierung/ministerpraesidenten-und-kabinette-seit-1945/dr-h-c-franz-josef-strauss/"
+    },
+    {
+      "question": "Wer stand in Bayern von 1993 bis 2007 an der Spitze der Staatsregierung?",
+      "answer": "Edmund Stoiber",
+      "distractors": ["Max Streibl", "Günther Beckstein", "Horst Seehofer"],
+      "explanation": "Der CSU-Politiker Edmund Stoiber war mehr als 14 Jahre lang bayerischer Ministerpräsident.",
+      "source": "https://www.bayern.de/staatsregierung/ministerpraesidenten-und-kabinette-seit-1945/dr-edmund-stoiber/"
+    },
+    {
+      "question": "Wer war Regierender Bürgermeister von West-Berlin, als 1961 die Mauer gebaut wurde?",
+      "answer": "Willy Brandt",
+      "distractors": ["Ernst Reuter", "Walter Momper", "Richard von Weizsäcker"],
+      "explanation": "Willy Brandt leitete den West-Berliner Senat von 1957 bis 1966. Danach wurde er Bundesaußenminister.",
+      "source": "https://www.berlin.de/rbmskzl/politik/senat/buergermeistergalerie/artikel.4622.php"
+    },
+    {
+      "question": "Welcher Regierende Bürgermeister von West-Berlin wurde beim Mauerfall 1989 durch seinen roten Schal bekannt?",
+      "answer": "Walter Momper",
+      "distractors": ["Eberhard Diepgen", "Willy Brandt", "Klaus Wowereit"],
+      "explanation": "Walter Momper war im März 1989 gewählt worden. Im November wurde sein roter Schal zum Erkennungszeichen.",
+      "source": "https://www.berlin.de/rbmskzl/politik/senat/buergermeistergalerie/artikel.4640.php"
+    },
+    {
+      "question": "In welchem Berliner Bezirk war Franziska Giffey Bezirksbürgermeisterin?",
+      "answer": "Neukölln",
+      "distractors": ["Spandau", "Pankow", "Reinickendorf"],
+      "explanation": "Giffey übernahm das Amt in Neukölln 2015. Nach ihrer Zeit als Bundesfamilienministerin wurde sie 2021 Regierende Bürgermeisterin von Berlin.",
+      "source": "https://www.berlin.de/rbmskzl/politik/senat/buergermeistergalerie/artikel.1317266.php"
+    },
+    {
+      "question": "Mit wem regierte Manfred Stolpes SPD nach der Landtagswahl 1990 in Brandenburg?",
+      "answer": "FDP und Bündnis 90",
+      "distractors": ["CDU und FDP", "CDU und Bündnis 90", "PDS und FDP"],
+      "explanation": "SPD, FDP und die Bürgerbewegung Bündnis 90 bildeten unter Stolpe eine sogenannte Ampelkoalition.",
+      "source": "https://www.landtag.brandenburg.de/de/landtag_kennenlernen/kurz_erklaert/brandenburger_landtagsgeschichte/26949"
+    },
+    {
+      "question": "Wer übernahm 2002 in Brandenburg das Amt des Ministerpräsidenten von Manfred Stolpe?",
+      "answer": "Matthias Platzeck",
+      "distractors": ["Dietmar Woidke", "Kurt Biedenkopf", "Reinhard Höppner"],
+      "explanation": "Mit Matthias Platzeck blieb das Amt in den Händen der SPD. Sie regierte damals mit der CDU.",
+      "source": "https://www.landtag.brandenburg.de/de/landtag_kennenlernen/kurz_erklaert/brandenburger_landtagsgeschichte/26949"
+    },
+    {
+      "question": "Wann wählte der Brandenburger Landtag Dietmar Woidke erstmals zum Ministerpräsidenten?",
+      "answer": "2013",
+      "distractors": ["1999", "2007", "2019"],
+      "explanation": "Der Landtag wählte Woidke noch während der Wahlperiode 2009 bis 2014 zum Nachfolger von Matthias Platzeck.",
+      "source": "https://www.landtag.brandenburg.de/de/landtag_kennenlernen/kurz_erklaert/brandenburger_landtagsgeschichte/26949"
+    },
+    {
+      "question": "Wen ernannte die amerikanische Militärregierung 1945 zum Bremer Bürgermeister und Präsidenten des Senats?",
+      "answer": "Wilhelm Kaisen",
+      "distractors": ["Hans Koschnick", "Henning Scherf", "Klaus Wedemeier"],
+      "explanation": "Wilhelm Kaisen leitete den Senat bis 1965. Er setzte sich dafür ein, dass Bremen ein eigenes Bundesland wurde.",
+      "source": "https://www.rathaus.bremen.de/ehrenbuerger-wilhelm-kaisen-93860"
+    },
+    {
+      "question": "Welche Partei verbindet die früheren Bremer Bürgermeister Wilhelm Kaisen, Hans Koschnick und Henning Scherf?",
+      "answer": "SPD",
+      "distractors": ["CDU", "FDP", "Bündnis 90/Die Grünen"],
+      "explanation": "Alle drei waren Sozialdemokraten und prägten die Politik ihrer Partei in Bremen über viele Jahre.",
+      "source": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/bremen-2023/519922/sozialdemokratische-partei-deutschlands/"
+    },
+    {
+      "question": "Welche Partei kam 2019 in Bremen unter Andreas Bovenschulte als dritter Partner zu SPD und Grünen hinzu?",
+      "answer": "Die Linke",
+      "distractors": ["FDP", "CDU", "Bürger in Wut"],
+      "explanation": "Am 15. August 2019 trat der neue Bremer Senat aus SPD, Grünen und Linken sein Amt an.",
+      "source": "https://www.bpb.de/kurz-knapp/lexika/handwoerterbuch-politisches-system/202054/land-freie-hansestadt-bremen/"
+    },
+    {
+      "question": "In welchem Bundesland führte Ole von Beust ab 2008 die erste schwarz-grüne Landesregierung Deutschlands?",
+      "answer": "Hamburg",
+      "distractors": ["Berlin", "Bremen", "Saarland"],
+      "explanation": "In Hamburg bildete die CDU eine Koalition mit der Grün-Alternativen Liste, wie die Hamburger Grünen damals hießen.",
+      "source": "https://www.bpb.de/kurz-knapp/lexika/handwoerterbuch-politisches-system/202055/land-freie-hansestadt-hamburg/"
+    },
+    {
+      "question": "Bei welcher Hamburger Bürgerschaftswahl gewann die SPD unter Olaf Scholz die absolute Mehrheit der Sitze?",
+      "answer": "2011",
+      "distractors": ["2004", "2008", "2015"],
+      "explanation": "Die SPD konnte ab 2011 allein regieren. Bei der Wahl 2015 verlor sie ihre absolute Mehrheit wieder.",
+      "source": "https://www.bpb.de/kurz-knapp/lexika/handwoerterbuch-politisches-system/202055/land-freie-hansestadt-hamburg/"
+    },
+    {
+      "question": "Wer wurde Erster Bürgermeister von Hamburg, als Olaf Scholz ins Bundesfinanzministerium wechselte?",
+      "answer": "Peter Tschentscher",
+      "distractors": ["Christoph Ahlhaus", "Ole von Beust", "Ortwin Runde"],
+      "explanation": "Peter Tschentscher übernahm von Scholz die Führung des Hamburger Senats aus SPD und Grünen.",
+      "source": "https://www.bpb.de/kurz-knapp/lexika/handwoerterbuch-politisches-system/202055/land-freie-hansestadt-hamburg/"
+    },
+    {
+      "question": "Welcher frühere Frankfurter Oberbürgermeister wurde 1987 Ministerpräsident in Hessen?",
+      "answer": "Walter Wallmann",
+      "distractors": ["Holger Börner", "Hans Eichel", "Roland Koch"],
+      "explanation": "Wallmann wechselte vom Frankfurter Rathaus zunächst in die Bundesregierung. Von 1987 bis 1991 führte er die hessische Landesregierung.",
+      "source": "https://hessen.de/regierung/ministerpraesidenten-seit-1945"
+    },
+    {
+      "question": "Welcher hessische Ministerpräsident wechselte 1999 an die Spitze des Bundesfinanzministeriums?",
+      "answer": "Hans Eichel",
+      "distractors": ["Roland Koch", "Holger Börner", "Volker Bouffier"],
+      "explanation": "Hans Eichel regierte Hessen von 1991 bis 1999. Anschließend war er bis 2005 Bundesfinanzminister.",
+      "source": "https://hessen.de/regierung/ministerpraesidenten-seit-1945"
+    },
+    {
+      "question": "Welches Amt hatte Boris Rhein unmittelbar vor seiner Wahl zum hessischen Ministerpräsidenten 2022?",
+      "answer": "Präsident des Hessischen Landtags",
+      "distractors": ["Hessischer Innenminister", "Hessischer Wissenschaftsminister", "Oberbürgermeister von Frankfurt"],
+      "explanation": "Boris Rhein hatte zuvor zwei Ministerien geleitet. Von 2019 bis 2022 war er Präsident des Landtags.",
+      "source": "https://hessen.de/regierung/ministerpraesidenten-seit-1945"
+    },
+    {
+      "question": "Wen wählte der Landtag 1990 zum ersten Ministerpräsidenten des neu gebildeten Landes Mecklenburg-Vorpommern?",
+      "answer": "Alfred Gomolka",
+      "distractors": ["Berndt Seite", "Harald Ringstorff", "Erwin Sellering"],
+      "explanation": "Gomolka führte ein Bündnis aus CDU und FDP. 1992 folgte ihm sein Parteikollege Berndt Seite.",
+      "source": "https://www.bpb.de/kurz-knapp/lexika/handwoerterbuch-politisches-system/202057/land-mecklenburg-vorpommern/"
+    },
+    {
+      "question": "Welche Partei regierte ab 1998 in Mecklenburg-Vorpommern erstmals gemeinsam mit Harald Ringstorffs SPD?",
+      "answer": "PDS",
+      "distractors": ["CDU", "FDP", "Bündnis 90/Die Grünen"],
+      "explanation": "Zum ersten Mal regierten SPD und PDS gemeinsam in einem Bundesland. Ihr Bündnis hielt bis 2006.",
+      "source": "https://www.bpb.de/kurz-knapp/lexika/handwoerterbuch-politisches-system/202057/land-mecklenburg-vorpommern/"
+    },
+    {
+      "question": "Wer übernahm 2017 in Mecklenburg-Vorpommern die Regierungsführung von Erwin Sellering?",
+      "answer": "Manuela Schwesig",
+      "distractors": ["Malu Dreyer", "Hannelore Kraft", "Annegret Kramp-Karrenbauer"],
+      "explanation": "Die SPD-Politikerin Manuela Schwesig übernahm im Juli 2017 die Leitung der Koalition aus SPD und CDU.",
+      "source": "https://www.bpb.de/kurz-knapp/lexika/handwoerterbuch-politisches-system/202057/land-mecklenburg-vorpommern/"
+    },
+    {
+      "question": "Welcher niedersächsische Ministerpräsident kehrte 1959 nach vier Jahren Pause ins Amt zurück?",
+      "answer": "Hinrich Wilhelm Kopf",
+      "distractors": ["Heinrich Hellwege", "Georg Diederichs", "Alfred Kubel"],
+      "explanation": "Kopf regierte Niedersachsen zunächst von 1946 bis 1955. Seine zweite Amtszeit dauerte von 1959 bis 1961.",
+      "source": "https://www.stk.niedersachsen.de/ministerpraesident/niedersaechsische_ministerpraesidenten/die-niedersaechsischen-ministerpraesidenten-3401.html"
+    },
+    {
+      "question": "Wer löste Ernst Albrecht 1990 als Ministerpräsident von Niedersachsen ab?",
+      "answer": "Gerhard Schröder",
+      "distractors": ["Christian Wulff", "Sigmar Gabriel", "Gerhard Glogowski"],
+      "explanation": "Der Sozialdemokrat Gerhard Schröder bildete 1990 eine Regierung mit den Grünen und blieb bis 1998 Ministerpräsident.",
+      "source": "https://www.stk.niedersachsen.de/ministerpraesident/niedersaechsische_ministerpraesidenten/die-niedersaechsischen-ministerpraesidenten-3401.html"
+    },
+    {
+      "question": "Mit welcher Partei regierte die CDU unter Christian Wulff ab 2003 in Niedersachsen?",
+      "answer": "FDP",
+      "distractors": ["SPD", "Bündnis 90/Die Grünen", "PDS"],
+      "explanation": "CDU und FDP regierten gemeinsam in Hannover. Auch nach der Wahl 2008 setzten sie die Koalition unter Wulff fort.",
+      "source": "https://www.stk.niedersachsen.de/ministerpraesident/niedersaechsische_ministerpraesidenten/die-niedersaechsischen-ministerpraesidenten-3401.html"
+    },
+    {
+      "question": "Wie lange war der spätere Bundespräsident Johannes Rau Ministerpräsident von Nordrhein-Westfalen?",
+      "answer": "Rund 20 Jahre",
+      "distractors": ["Rund 5 Jahre", "Rund 10 Jahre", "Rund 30 Jahre"],
+      "explanation": "Johannes Rau regierte das Land von 1978 bis 1998. Im Jahr darauf wurde er Bundespräsident.",
+      "source": "https://www.landtag.nrw.de/home/der-landtag/geschichte-des-landtags/zur-geschichte-des-landes-nrw/zeitleiste-zur-landesgeschich-1.html"
+    },
+    {
+      "question": "Wer wurde 2010 in Nordrhein-Westfalen als Ministerpräsidentin vereidigt und 2012 wiedergewählt?",
+      "answer": "Hannelore Kraft",
+      "distractors": ["Heide Simonis", "Annegret Kramp-Karrenbauer", "Christine Lieberknecht"],
+      "explanation": "Hannelore Kraft wurde im Juli 2010 vereidigt. Nach ihrer Wiederwahl führte sie eine Regierung aus SPD und Grünen.",
+      "source": "https://www.landtag.nrw.de/home/der-landtag/geschichte-des-landtags/zur-geschichte-des-landes-nrw/zeitleiste-zur-landesgeschich-1.html"
+    },
+    {
+      "question": "Wer war Hendrik Wüsts direkter Vorgänger als Ministerpräsident von Nordrhein-Westfalen?",
+      "answer": "Armin Laschet",
+      "distractors": ["Jürgen Rüttgers", "Wolfgang Clement", "Peer Steinbrück"],
+      "explanation": "Als Armin Laschet in die Bundespolitik wechselte, wählte der Landtag im Oktober 2021 Hendrik Wüst zum Ministerpräsidenten.",
+      "source": "https://www.landtag.nrw.de/home/der-landtag/geschichte-des-landtags/zur-geschichte-des-landes-nrw/zeitleiste-zur-landesgeschich-1.html"
+    },
+    {
+      "question": "Wer regierte Rheinland-Pfalz von 1947 bis 1969 und damit rund 22 Jahre lang?",
+      "answer": "Peter Altmeier",
+      "distractors": ["Wilhelm Boden", "Helmut Kohl", "Kurt Beck"],
+      "explanation": "Der CDU-Politiker Peter Altmeier war der zweite Ministerpräsident des Landes. Auf ihn folgte Helmut Kohl.",
+      "source": "https://www.rlp.de/unser-land/geschichte/ministerpraesidenten-und-praesidentinnen-von-rheinland-pfalz"
+    },
+    {
+      "question": "Wer übernahm 1994 von Rudolf Scharping die Leitung der Landesregierung von Rheinland-Pfalz?",
+      "answer": "Kurt Beck",
+      "distractors": ["Bernhard Vogel", "Carl-Ludwig Wagner", "Alexander Schweitzer"],
+      "explanation": "Kurt Beck war schon seit 1993 Landesvorsitzender der SPD. Als Ministerpräsident blieb er bis 2013 im Amt.",
+      "source": "https://www.rlp.de/unser-land/geschichte/ministerpraesidenten-und-praesidentinnen-von-rheinland-pfalz"
+    },
+    {
+      "question": "Wofür war Malu Dreyer als Ministerin zuständig, bevor sie 2013 in Rheinland-Pfalz die Regierung übernahm?",
+      "answer": "Soziales",
+      "distractors": ["Finanzen", "Justiz", "Inneres"],
+      "explanation": "Dreyer war seit 2002 Sozialministerin im Land. Von 2013 bis 2024 stand sie an der Spitze der Landesregierung.",
+      "source": "https://www.rlp.de/unser-land/geschichte/ministerpraesidenten-und-praesidentinnen-von-rheinland-pfalz"
+    },
+    {
+      "question": "Für welche Partei gewann Oskar Lafontaine 1985 im Saarland die absolute Mehrheit der Landtagssitze?",
+      "answer": "SPD",
+      "distractors": ["CDU", "FDP", "Die Grünen"],
+      "explanation": "1985 siegte Lafontaine mit der SPD. Bei der saarländischen Landtagswahl 2009 trat er für Die Linke an.",
+      "source": "https://www.bpb.de/kurz-knapp/lexika/handwoerterbuch-politisches-system/202061/land-saarland/"
+    },
+    {
+      "question": "Wie hieß das Bündnis, das Peter Müller 2009 im Saarland aus CDU, FDP und Grünen bildete?",
+      "answer": "Jamaika-Koalition",
+      "distractors": ["Ampelkoalition", "Kenia-Koalition", "Große Koalition"],
+      "explanation": "Schwarz, Gelb und Grün sind die Farben der drei Parteien und der Flagge Jamaikas. Das Bündnis hielt bis Anfang 2012.",
+      "source": "https://www.bpb.de/kurz-knapp/lexika/handwoerterbuch-politisches-system/202061/land-saarland/"
+    },
+    {
+      "question": "Wann folgte Annegret Kramp-Karrenbauer auf Peter Müller an der Spitze der saarländischen Regierung?",
+      "answer": "2011",
+      "distractors": ["2009", "2013", "2018"],
+      "explanation": "Die bisherige Arbeitsministerin wurde 2011 Ministerpräsidentin. Sie übernahm in diesem Jahr auch den Vorsitz der saarländischen CDU.",
+      "source": "https://www.bpb.de/kurz-knapp/lexika/handwoerterbuch-politisches-system/202061/land-saarland/"
+    },
+    {
+      "question": "Wen wählte die sächsische Volkskammer 1919 zum Ministerpräsidenten?",
+      "answer": "Georg Gradnauer",
+      "distractors": ["Max Heldt", "Alfred Fellisch", "Erich Zeigner"],
+      "explanation": "Die Regierung des Sozialdemokraten Georg Gradnauer erarbeitete die Verfassung Sachsens, die 1920 in Kraft trat.",
+      "source": "https://www.landtag.sachsen.de/de/service/parlamentsgeschichte/landtag-in-der-weimarer-republik-9225.cshtml"
+    },
+    {
+      "question": "In welchem Jahr wählte der sächsische Landtag Kurt Biedenkopf erstmals zum Ministerpräsidenten?",
+      "answer": "1990",
+      "distractors": ["1994", "1998", "2002"],
+      "explanation": "Die Wahl fand am 27. Oktober 1990 statt, wenige Wochen nach der deutschen Einheit.",
+      "source": "https://www.ministerpraesident.sachsen.de/ehemalige-ministerpraesidenten-3417.html"
+    },
+    {
+      "question": "Welche Partei nahm Georg Milbradt 2004 in Sachsen als Partner der CDU in die Regierung auf?",
+      "answer": "SPD",
+      "distractors": ["FDP", "PDS", "Bündnis 90/Die Grünen"],
+      "explanation": "Milbradts erstes Kabinett bestand nur aus der CDU. Im zweiten regierten ab 2004 CDU und SPD gemeinsam.",
+      "source": "https://www.geschichte.sachsen.de/sachsens-ministerien-und-kabinette-von-1918-bis-heute-6358.html"
+    },
+    {
+      "question": "Welche Partei stützte ab 1994 die Minderheitsregierung in Sachsen-Anhalt, ohne selbst mitzuregieren?",
+      "answer": "PDS",
+      "distractors": ["FDP", "CDU", "Bündnis 90/Die Grünen"],
+      "explanation": "Reinhard Höppners Bündnis aus SPD und Grünen fehlte eine eigene Mehrheit. Die PDS ermöglichte ihm das Regieren, blieb aber außerhalb des Kabinetts.",
+      "source": "https://www.bpb.de/kurz-knapp/lexika/handwoerterbuch-politisches-system/202063/land-sachsen-anhalt/"
+    },
+    {
+      "question": "Wer löste 2002 Reinhard Höppner als Ministerpräsident von Sachsen-Anhalt ab?",
+      "answer": "Wolfgang Böhmer",
+      "distractors": ["Reiner Haseloff", "Christoph Bergner", "Werner Münch"],
+      "explanation": "Wolfgang Böhmer regierte ab 2002 mit CDU und FDP. Von 2006 bis 2011 führte er eine Große Koalition aus CDU und SPD.",
+      "source": "https://www.bpb.de/kurz-knapp/lexika/handwoerterbuch-politisches-system/202063/land-sachsen-anhalt/"
+    },
+    {
+      "question": "Welche Parteien bildeten 2016 in Sachsen-Anhalt die erste Kenia-Koalition auf Landesebene?",
+      "answer": "CDU, SPD und Grüne",
+      "distractors": ["CDU, FDP und Grüne", "SPD, FDP und Grüne", "CDU, SPD und FDP"],
+      "explanation": "Reiner Haseloff bildete eine Koalition aus CDU, SPD und Grünen. Ihre Parteifarben Schwarz, Rot und Grün finden sich in der Flagge Kenias.",
+      "source": "https://www.bpb.de/kurz-knapp/lexika/handwoerterbuch-politisches-system/202063/land-sachsen-anhalt/"
+    },
+    {
+      "question": "Welcher Partei gehörte Björn Engholm an, als er 1988 Regierungschef in Schleswig-Holstein wurde?",
+      "answer": "SPD",
+      "distractors": ["FDP", "Die Grünen", "SSW"],
+      "explanation": "Mit dem Regierungswechsel 1988 stellte die SPD in Schleswig-Holstein erstmals seit 1950 wieder den Ministerpräsidenten.",
+      "source": "https://www.schleswig-holstein.de/DE/landesportal/land-und-leute/menschen/ministerpraesidenten-seit-1946"
+    },
+    {
+      "question": "In welchem Bundesland wurde Heide Simonis 1993 die erste Ministerpräsidentin Deutschlands?",
+      "answer": "Schleswig-Holstein",
+      "distractors": ["Niedersachsen", "Mecklenburg-Vorpommern", "Sachsen-Anhalt"],
+      "explanation": "Die SPD-Politikerin führte die Landesregierung bis 2005. 1996 bildete sie die erste rot-grüne Koalition des Landes.",
+      "source": "https://www.schleswig-holstein.de/DE/landesportal/land-und-leute/menschen/ministerpraesidenten-seit-1946"
+    },
+    {
+      "question": "Wann wurde Daniel Günther als Nachfolger von Torsten Albig Ministerpräsident in Schleswig-Holstein?",
+      "answer": "2017",
+      "distractors": ["2009", "2012", "2022"],
+      "explanation": "Der CDU-Politiker Günther folgte im Juni 2017 auf den Sozialdemokraten Albig. 2022 wurde Günther wiedergewählt.",
+      "source": "https://www.schleswig-holstein.de/DE/landesportal/land-und-leute/menschen/ministerpraesidenten-seit-1946"
+    },
+    {
+      "question": "Bernhard Vogel war bis 1988 Ministerpräsident von Rheinland-Pfalz. Welches Bundesland regierte er ab 1992?",
+      "answer": "Thüringen",
+      "distractors": ["Sachsen", "Sachsen-Anhalt", "Brandenburg"],
+      "explanation": "Der CDU-Politiker leitete von 1976 bis 1988 die Regierung in Rheinland-Pfalz und von 1992 bis 2003 die in Thüringen.",
+      "source": "https://www.rlp.de/unser-land/geschichte/ministerpraesidenten-und-praesidentinnen-von-rheinland-pfalz"
+    },
+    {
+      "question": "Welche Parteien bildeten 2009 die Thüringer Landesregierung unter Christine Lieberknecht?",
+      "answer": "CDU und SPD",
+      "distractors": ["CDU und FDP", "SPD und Die Linke", "CDU und Grüne"],
+      "explanation": "Die CDU hatte ihre absolute Mehrheit verloren. Unter Lieberknecht bildete sie eine Große Koalition mit der SPD.",
+      "source": "https://www.bpb.de/kurz-knapp/lexika/handwoerterbuch-politisches-system/202065/land-freistaat-thueringen/"
+    },
+    {
+      "question": "Welcher Partei gehörte Bodo Ramelow bei seiner ersten Wahl zum Thüringer Ministerpräsidenten 2014 an?",
+      "answer": "Die Linke",
+      "distractors": ["SPD", "CDU", "Bündnis 90/Die Grünen"],
+      "explanation": "Erstmals stellte Die Linke einen Ministerpräsidenten in Deutschland. Ramelow regierte gemeinsam mit der SPD und den Grünen.",
+      "source": "https://www.bpb.de/kurz-knapp/lexika/handwoerterbuch-politisches-system/202065/land-freistaat-thueringen/"
+    },
+    {
+      "question": "In welchem Berliner Gebäude hält der Bundestag seit dem Umzug 1999 seine Plenarsitzungen ab?",
+      "answer": "Im Reichstagsgebäude",
+      "distractors": ["Im Schloss Bellevue", "Im Bundeskanzleramt", "Im Roten Rathaus"],
+      "explanation": "Nach dem Umbau des Reichstagsgebäudes zogen die Abgeordneten 1999 von Bonn nach Berlin.",
+      "source": "https://www.bundestag.de/services/faq/arbeit-244948"
+    },
+    {
+      "question": "Wie lange dauert eine reguläre Wahlperiode des Deutschen Bundestages?",
+      "answer": "Vier Jahre",
+      "distractors": ["Drei Jahre", "Fünf Jahre", "Sechs Jahre"],
+      "explanation": "Die Wahlperiode beginnt, wenn der neu gewählte Bundestag zum ersten Mal zusammentritt.",
+      "source": "https://www.bundestag.de/services/glossar/wahlperiode-245568"
+    },
+    {
+      "question": "Wem sind Bundestagsabgeordnete bei Abstimmungen laut Grundgesetz allein verpflichtet?",
+      "answer": "Ihrem Gewissen",
+      "distractors": ["Ihrem Parteivorstand", "Ihrer Landesregierung", "Ihrem Wahlkreis"],
+      "explanation": "Die Abgeordneten vertreten das ganze Volk. Niemand darf ihnen verbindlich vorschreiben, wie sie abstimmen.",
+      "source": "https://www.bundestag.de/services/glossar/abgeordnete-245308"
+    },
+    {
+      "question": "Wie heißt das Abstimmungsverfahren, bei dem Abgeordnete im Bundestag durch drei verschiedene Türen gehen?",
+      "answer": "Hammelsprung",
+      "distractors": ["Namentliche Abstimmung", "Geheime Wahl", "Abstimmung per Handzeichen"],
+      "explanation": "An den Türen für Ja, Nein und Enthaltung wird einzeln gezählt. So lässt sich ein unklares Abstimmungsergebnis klären.",
+      "source": "https://www.bundestag.de/services/glossar/hammelsprung-444858"
+    },
+    {
+      "question": "Wer eröffnete am 25. März 2025 als Alterspräsident die erste Sitzung des neu gewählten Bundestages?",
+      "answer": "Gregor Gysi",
+      "distractors": ["Wolfgang Kubicki", "Friedrich Merz", "Bärbel Bas"],
+      "explanation": "Entscheidend war die längste Zeit als Abgeordneter. Gysi gehörte dem Bundestag mit einer Unterbrechung seit 1990 an.",
+      "source": "https://www.bundestag.de/dokumente/textarchiv/2025/kw13-de-konstituierende-sitzung-1056494"
+    },
+    {
+      "question": "Wer beschließt den Bundeshaushalt und entscheidet so über die geplanten Ausgaben des Bundes?",
+      "answer": "Der Bundestag",
+      "distractors": ["Der Bundesrechnungshof", "Die Bundesbank", "Das Bundesfinanzministerium allein"],
+      "explanation": "Das Parlament entscheidet über den Haushalt. Es kontrolliert auch die Arbeit der Bundesregierung.",
+      "source": "https://www.bundestag.de/services/glossar/bundestag-245362"
+    },
+    {
+      "question": "Welcher Mindestanteil der Bundestagsmitglieder kann einen Untersuchungsausschuss erzwingen?",
+      "answer": "Ein Viertel",
+      "distractors": ["Ein Zehntel", "Ein Fünftel", "Ein Achtel"],
+      "explanation": "Nach Artikel 44 des Grundgesetzes genügt dafür ein Viertel. So kann auch die Opposition eine Untersuchung durchsetzen.",
+      "source": "https://www.gesetze-im-internet.de/gg/art_44.html"
+    },
+    {
+      "question": "Welche beiden Parteien bilden im Bundestag gemeinsam die Unionsfraktion?",
+      "answer": "CDU und CSU",
+      "distractors": ["CDU und FDP", "SPD und Grüne", "CSU und Freie Wähler"],
+      "explanation": "Parteien mit ähnlichen Zielen können eine gemeinsame Fraktion bilden, wenn sie in keinem Bundesland gegeneinander antreten.",
+      "source": "https://www.bundestag.de/services/glossar/fraktionen-444784"
+    },
+    {
+      "question": "Wofür konnte man bei der Bundestagswahl 2025 die Erststimme abgeben?",
+      "answer": "Für eine Person im Wahlkreis",
+      "distractors": ["Für eine Landesliste", "Für ein Regierungsbündnis", "Für die Spitze des Bundesrates"],
+      "explanation": "Auf der linken Hälfte des Stimmzettels standen die Bewerberinnen und Bewerber des eigenen Wahlkreises.",
+      "source": "https://www.bundeswahlleiterin.de/info/presse/mitteilungen/bundestagswahl-2025/19_25_zwei-stimmen.html"
+    },
+    {
+      "question": "Lea gibt ihre Erststimme dem Kandidaten der Partei A und ihre Zweitstimme der Partei B. Wie heißt das?",
+      "answer": "Stimmensplitting",
+      "distractors": ["Stichwahl", "Listenverbindung", "Nachwahl"],
+      "explanation": "Die Wahl einer Person im Wahlkreis und die Wahl einer Landesliste sind unabhängig voneinander.",
+      "source": "https://www.bundeswahlleiterin.de/info/presse/mitteilungen/bundestagswahl-2025/19_25_zwei-stimmen.html"
+    },
+    {
+      "question": "Wie viele Sitze waren bei der Bundestagswahl 2025 zu vergeben?",
+      "answer": "630",
+      "distractors": ["598", "709", "736"],
+      "explanation": "Für die Verteilung der 630 Sitze auf die Parteien war vor allem deren Zweitstimmenergebnis entscheidend.",
+      "source": "https://www.bundeswahlleiterin.de/info/presse/mitteilungen/bundestagswahl-2025/19_25_zwei-stimmen.html"
+    },
+    {
+      "question": "Wer bestimmt, welche Mitglieder einer Landesregierung das Land im Bundesrat vertreten?",
+      "answer": "Die jeweilige Landesregierung",
+      "distractors": ["Die Kommunalparlamente", "Die Bundesregierung", "Die Landtage"],
+      "explanation": "Die Länder entsenden Mitglieder ihrer Regierungen. Diese wirken im Bundesrat zum Beispiel an Bundesgesetzen mit.",
+      "source": "https://www.bundestag.de/services/glossar/bundesrat-245356"
+    },
+    {
+      "question": "Für welche Amtszeit wählt der Bundesrat seinen Präsidenten oder seine Präsidentin?",
+      "answer": "Für ein Jahr",
+      "distractors": ["Für zwei Jahre", "Für vier Jahre", "Für fünf Jahre"],
+      "explanation": "Die Wahl findet im Bundesrat selbst statt. Artikel 52 des Grundgesetzes legt die einjährige Amtszeit fest.",
+      "source": "https://www.gesetze-im-internet.de/gg/art_52.html"
+    },
+    {
+      "question": "Bundestag und Bundesrat sind sich bei einem Gesetz uneinig. Welches Gremium sucht einen Kompromiss?",
+      "answer": "Der Vermittlungsausschuss",
+      "distractors": ["Der Ältestenrat", "Der Haushaltsausschuss", "Das Bundeskabinett"],
+      "explanation": "Im Vermittlungsausschuss sitzen je 16 Mitglieder des Bundestages und des Bundesrates.",
+      "source": "https://www.bundestag.de/ausschuesse/vermittlungsausschuss"
+    },
+    {
+      "question": "Wie viele Lesungen durchläuft ein Gesetzentwurf im Plenum des Bundestages in der Regel?",
+      "answer": "Drei",
+      "distractors": ["Eine", "Zwei", "Vier"],
+      "explanation": "Eine Lesung ist eine Beratung im Parlament. Am Ende der dritten Lesung folgt die Schlussabstimmung.",
+      "source": "https://www.bundestag.de/parlament/aufgaben/gesetzgebung_neu/gesetzgebung/weg-255468"
+    },
+    {
+      "question": "Welche dieser Stellen darf von sich aus einen Gesetzentwurf beim Bundestag einbringen?",
+      "answer": "Die Bundesregierung",
+      "distractors": ["Das Bundesverfassungsgericht", "Die Bundesbank", "Der Bundesrechnungshof"],
+      "explanation": "Auch der Bundesrat und Abgeordnete aus der Mitte des Bundestages können Gesetzesinitiativen starten.",
+      "source": "https://www.bundestag.de/parlament/aufgaben/gesetzgebung_neu/gesetzgebung/weg-255468"
+    },
+    {
+      "question": "Wo wird ein neues Bundesgesetz nach der Ausfertigung offiziell verkündet?",
+      "answer": "Im Bundesgesetzblatt",
+      "distractors": ["Im Bundesanzeiger", "Im Bundestagsprotokoll", "Im Amtsblatt der EU"],
+      "explanation": "Nach der Unterschrift des Bundespräsidenten wird das Gesetz im Bundesgesetzblatt veröffentlicht.",
+      "source": "https://www.bundestag.de/parlament/aufgaben/gesetzgebung_neu/gesetzgebung/weg-255468"
+    },
+    {
+      "question": "Welche Mehrheit braucht eine Änderung des Grundgesetzes jeweils mindestens in Bundestag und Bundesrat?",
+      "answer": "Eine Zweidrittelmehrheit",
+      "distractors": ["Eine einfache Mehrheit", "Eine Dreiviertelmehrheit", "Einstimmigkeit"],
+      "explanation": "Im Bundestag zählen zwei Drittel aller Mitglieder, im Bundesrat zwei Drittel aller Stimmen.",
+      "source": "https://www.gesetze-im-internet.de/gg/art_79.html"
+    },
+    {
+      "question": "In welcher Stadt nahm das Bundesverfassungsgericht 1951 seine Arbeit auf?",
+      "answer": "Karlsruhe",
+      "distractors": ["Bonn", "Frankfurt am Main", "Kassel"],
+      "explanation": "Das Gericht begann seine Arbeit im September 1951. Seine erste Unterkunft war das Karlsruher Prinz-Max-Palais.",
+      "source": "https://www.bundestag.de/dokumente/textarchiv/1951-02-01-bundesverfassungsgerichtsgesetz-1139198"
+    },
+    {
+      "question": "Welches Mittel gibt es beim Bundesverfassungsgericht, wenn der Staat die eigenen Grundrechte verletzt?",
+      "answer": "Eine Verfassungsbeschwerde",
+      "distractors": ["Eine Dienstaufsichtsbeschwerde", "Eine Strafanzeige", "Einen Widerspruch"],
+      "explanation": "Mit einer Verfassungsbeschwerde kann man eigene Grundrechte verteidigen. In der Regel muss man zuvor den Rechtsweg ausgeschöpft haben.",
+      "source": "https://www.bundestag.de/services/glossar/bverfger-245372"
+    },
+    {
+      "question": "Welche Organe wählen im Regelfall je die Hälfte der Mitglieder des Bundesverfassungsgerichts?",
+      "answer": "Bundestag und Bundesrat",
+      "distractors": ["Bundestag und Bundesregierung", "Bundesrat und Bundesversammlung", "Bundesregierung und Bundesversammlung"],
+      "explanation": "Das Gericht hat zwei Senate mit je acht Mitgliedern. Grundsätzlich wählen Bundestag und Bundesrat für jeden Senat je vier.",
+      "source": "https://www.gesetze-im-internet.de/gg/art_93.html"
+    },
+    {
+      "question": "Wer wurde 1949 der erste Präsident des Deutschen Bundestages?",
+      "answer": "Erich Köhler",
+      "distractors": ["Hermann Ehlers", "Eugen Gerstenmaier", "Kurt Schumacher"],
+      "explanation": "Erich Köhler gehörte der Unionsfraktion an. Nach seinem Rücktritt 1950 folgte ihm Hermann Ehlers.",
+      "source": "https://www.bundestag.de/dokumente/textarchiv/wahlperioden-01-199526"
+    },
+    {
+      "question": "Wer bildet zusammen mit dem Bundeskanzler das Bundeskabinett?",
+      "answer": "Die Bundesministerinnen und Bundesminister",
+      "distractors": ["Die Regierungschefs der Länder", "Die Vorsitzenden der Bundestagsfraktionen", "Die Mitglieder des Bundestagspräsidiums"],
+      "explanation": "Das Kabinett berät unter dem Vorsitz des Kanzlers zum Beispiel über Gesetzentwürfe und den Bundeshaushalt.",
+      "source": "https://www.bundesregierung.de/breg-de/schwerpunkte/das-bundeskabinett-346746"
+    },
+    {
+      "question": "Wie heißt der Grundsatz, nach dem Bundesminister ihr eigenes Ministerium selbstständig leiten?",
+      "answer": "Ressortprinzip",
+      "distractors": ["Kollegialprinzip", "Kanzlerprinzip", "Mehrheitsprinzip"],
+      "explanation": "Im eigenen Ressort tragen die Minister selbst Verantwortung. Dabei gelten die politischen Richtlinien des Bundeskanzlers.",
+      "source": "https://www.bundestag.de/services/glossar/bundesminister-855414"
+    },
+    {
+      "question": "Wer wurde im Oktober 1900 Reichskanzler und zugleich preußischer Ministerpräsident?",
+      "answer": "Bernhard von Bülow",
+      "distractors": ["Theobald von Bethmann Hollweg", "Georg von Hertling", "Max von Baden"],
+      "explanation": "Bülow übernahm beide Ämter am 16. Oktober 1900. Er blieb bis 1909 Reichskanzler.",
+      "source": "https://www.dhm.de/lemo/biografie/bernhard-fuerst-von-buelow"
+    },
+    {
+      "question": "Welche Partei stellte nach der Reichstagswahl 1912 erstmals die stärkste Fraktion?",
+      "answer": "SPD",
+      "distractors": ["Zentrumspartei", "Nationalliberale Partei", "Fortschrittliche Volkspartei"],
+      "explanation": "Die Sozialdemokraten erhielten 34,8 Prozent der Stimmen und zogen mit 110 Abgeordneten in den Reichstag ein.",
+      "source": "https://www.dhm.de/lemo/bestand/objekt/reichstagswahl-12-januar-1912"
+    },
+    {
+      "question": "Wer leitete als Reichskanzler die deutsche Regierung zu Beginn des Ersten Weltkriegs 1914?",
+      "answer": "Theobald von Bethmann Hollweg",
+      "distractors": ["Georg Michaelis", "Bernhard von Bülow", "Georg von Hertling"],
+      "explanation": "Bethmann Hollweg hatte 1909 die Nachfolge Bülows angetreten. Im Juli 1917 musste er sein Amt abgeben.",
+      "source": "https://www.dhm.de/lemo/biografie/theobald-von-bethmann-hollweg"
+    },
+    {
+      "question": "Wen ernannte Kaiser Wilhelm II. im Oktober 1918 zum Reichskanzler?",
+      "answer": "Prinz Max von Baden",
+      "distractors": ["Friedrich Ebert", "Philipp Scheidemann", "Matthias Erzberger"],
+      "explanation": "In die Regierung von Max von Baden traten auch Vertreter der Mehrheitssozialdemokraten ein.",
+      "source": "https://www.bundestag.de/dokumente/textarchiv/1918-10-03-revolutionskalender-1-031018-569810"
+    },
+    {
+      "question": "Wer wählte Friedrich Ebert im Februar 1919 zum Reichspräsidenten?",
+      "answer": "Die Weimarer Nationalversammlung",
+      "distractors": ["Der Reichsrat", "Die wahlberechtigte Bevölkerung", "Der preußische Landtag"],
+      "explanation": "In der Nationalversammlung erhielt Ebert 277 von 328 gültigen Stimmen. Die neue Verfassung galt damals noch nicht.",
+      "source": "https://www.bundestag.de/dokumente/textarchiv/1919-08-21-vereidigung-friedrich-ebert-654306"
+    },
+    {
+      "question": "Welche Befugnis gab Artikel 48 der Weimarer Verfassung dem Reichspräsidenten in einer schweren Krise?",
+      "answer": "Notverordnungen zu erlassen",
+      "distractors": ["Die Verfassung allein zu ändern", "Seinen Nachfolger zu bestimmen", "Seine Amtszeit selbst zu verlängern"],
+      "explanation": "War die öffentliche Sicherheit in Gefahr, konnte der Reichspräsident per Notverordnung eingreifen.",
+      "source": "https://www.bundestag.de/dokumente/textarchiv/1919-07-31-reichsverfassung-652448"
+    },
+    {
+      "question": "Welcher deutsche Außenminister unterzeichnete 1922 den Vertrag von Rapallo?",
+      "answer": "Walther Rathenau",
+      "distractors": ["Gustav Stresemann", "Hermann Müller", "Julius Curtius"],
+      "explanation": "Mit dem Vertrag nahmen Deutschland und Sowjetrussland wieder diplomatische Beziehungen auf. Diese waren 1918 abgebrochen worden.",
+      "source": "https://www.dhm.de/lemo/kapitel/weimarer-republik/aussenpolitik/vertrag-von-rapallo"
+    },
+    {
+      "question": "Wann gewann Paul von Hindenburg die erste direkte Wahl zum Reichspräsidenten?",
+      "answer": "1925",
+      "distractors": ["1919", "1923", "1932"],
+      "explanation": "1925 lag Hindenburg im zweiten Wahlgang mit 48,3 Prozent knapp vor Wilhelm Marx. Die meisten Stimmen reichten zum Sieg.",
+      "source": "https://www.dhm.de/lemo/kapitel/weimarer-republik/innenpolitik/reichspraesidentenwahl-1925"
+    },
+    {
+      "question": "Welcher Partei gehörte Heinrich Brüning an, als er 1930 Reichskanzler wurde?",
+      "answer": "Zentrumspartei",
+      "distractors": ["SPD", "Deutsche Volkspartei", "Deutschnationale Volkspartei"],
+      "explanation": "Mit Brünings Ernennung begann die Zeit der Präsidialkabinette. Diese Regierungen waren besonders vom Reichspräsidenten abhängig.",
+      "source": "https://www.bundestag.de/parlament/geschichte/100-jahre-weimar/machtuebergabe-972588"
+    },
+    {
+      "question": "Welche beiden Ämter vereinigte Adolf Hitler 1934 nach dem Tod Hindenburgs in seiner Person?",
+      "answer": "Reichspräsident und Reichskanzler",
+      "distractors": ["Reichskanzler und Reichstagspräsident", "Reichspräsident und Außenminister", "Reichstagspräsident und Innenminister"],
+      "explanation": "Am 2. August 1934 übernahm Hitler auch die Befugnisse des Staatsoberhaupts und festigte so die NS-Diktatur.",
+      "source": "https://www.dhm.de/lemo/biografie/adolf-hitler"
+    },
+    {
+      "question": "Wer war der einzige Präsident der DDR?",
+      "answer": "Wilhelm Pieck",
+      "distractors": ["Otto Grotewohl", "Walter Ulbricht", "Erich Honecker"],
+      "explanation": "Nach Piecks Tod wurde das Präsidentenamt abgeschafft. An seine Stelle trat ein Gremium mit mehreren Mitgliedern.",
+      "source": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-gruenderjahre/weg-nach-osten/praesident-staatsrat-ministerrat.html"
+    },
+    {
+      "question": "Wer stand von der Gründung der DDR 1949 bis 1964 an der Spitze ihrer Regierung?",
+      "answer": "Otto Grotewohl",
+      "distractors": ["Willi Stoph", "Hans Modrow", "Horst Sindermann"],
+      "explanation": "Grotewohl war zunächst Ministerpräsident. Als die Regierung den Namen Ministerrat erhielt, blieb er ihr Vorsitzender.",
+      "source": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-gruenderjahre/weg-nach-osten/praesident-staatsrat-ministerrat.html"
+    },
+    {
+      "question": "In welchem Jahr ersetzte der Staatsrat in der DDR das Amt des Staatspräsidenten?",
+      "answer": "1960",
+      "distractors": ["1949", "1953", "1973"],
+      "explanation": "Nach dem Tod Wilhelm Piecks im September 1960 übernahm ein Gremium die Aufgaben des Staatsoberhaupts. Den Vorsitz führte Walter Ulbricht.",
+      "source": "https://www.hdg.de/lemo/jahreschronik/1960"
+    },
+    {
+      "question": "Wer wurde im April 1990 Präsidentin der frisch gewählten DDR-Volkskammer?",
+      "answer": "Sabine Bergmann-Pohl",
+      "distractors": ["Regine Hildebrandt", "Angela Merkel", "Christa Luft"],
+      "explanation": "Die CDU-Abgeordnete übernahm am 5. April bei der ersten Sitzung die Leitung des Parlaments.",
+      "source": "https://www.bundestag.de/parlament/geschichte/19900318-kalenderblatt-wahl-684742"
+    },
+    {
+      "question": "Welcher Partei gehörte Lothar de Maizière bei seiner Wahl zum DDR-Ministerpräsidenten 1990 an?",
+      "answer": "CDU",
+      "distractors": ["SPD", "PDS", "Demokratischer Aufbruch"],
+      "explanation": "Die Volkskammer wählte den CDU-Politiker am 12. April mit 265 Stimmen. An seiner Regierung war auch die SPD beteiligt.",
+      "source": "https://www.bundestag.de/parlament/geschichte/19900318-kalenderblatt-wahl-684742"
+    },
+    {
+      "question": "Wer wählt in Deutschland den Bundespräsidenten?",
+      "answer": "Die Bundesversammlung",
+      "distractors": ["Der Bundesrat", "Der Bundestag allein", "Alle Wahlberechtigten direkt"],
+      "explanation": "Zur Wahl treten die Mitglieder des Bundestages und ebenso viele von den Landesparlamenten gewählte Personen zusammen.",
+      "source": "https://www.gesetze-im-internet.de/gg/art_54.html"
+    },
+    {
+      "question": "2022 schickten die Länder 736 Delegierte zur Bundesversammlung. Wie viele Bundestagsmitglieder kamen hinzu?",
+      "answer": "736",
+      "distractors": ["368", "184", "1.472"],
+      "explanation": "Beide Gruppen sind gleich groß. Bei dieser Wahl hatte die Bundesversammlung insgesamt 1.472 Mitglieder.",
+      "source": "https://www.bundestag.de/dokumente/textarchiv/2022/kw06-bundesversammlung-878120"
+    },
+    {
+      "question": "Wie alt muss man mindestens sein, um zum Bundespräsidenten gewählt zu werden?",
+      "answer": "40 Jahre",
+      "distractors": ["18 Jahre", "25 Jahre", "35 Jahre"],
+      "explanation": "Wer für das Amt kandidiert, muss außerdem die deutsche Staatsangehörigkeit und das Wahlrecht zum Bundestag haben.",
+      "source": "https://www.gesetze-im-internet.de/gg/art_54.html"
+    },
+    {
+      "question": "Wie lange dauert eine reguläre Amtszeit des Bundespräsidenten?",
+      "answer": "Fünf Jahre",
+      "distractors": ["Vier Jahre", "Sechs Jahre", "Sieben Jahre"],
+      "explanation": "Nach diesen fünf Jahren ist eine direkte Wiederwahl einmal möglich.",
+      "source": "https://www.gesetze-im-internet.de/gg/art_54.html"
+    },
+    {
+      "question": "Wer übernimmt die Aufgaben des Bundespräsidenten, wenn er verhindert ist?",
+      "answer": "Der Bundesratspräsident",
+      "distractors": ["Der Bundestagspräsident", "Der Bundeskanzler", "Der Vizekanzler"],
+      "explanation": "Nach Artikel 57 des Grundgesetzes gilt diese Vertretung auch dann, wenn das Amt vorzeitig frei wird.",
+      "source": "https://www.gesetze-im-internet.de/gg/art_57.html"
+    },
+    {
+      "question": "Welche Partei führte Theodor Heuss, bevor er 1949 Bundespräsident wurde?",
+      "answer": "FDP",
+      "distractors": ["CDU", "SPD", "Deutsche Partei"],
+      "explanation": "Noch im Juni 1949 hatte ihn die FDP als Vorsitzenden bestätigt. Im September gab Heuss auch sein Bundestagsmandat ab.",
+      "source": "https://www.hdg.de/lemo/biografie/theodor-heuss"
+    },
+    {
+      "question": "Welches Ressort leitete Heinrich Lübke im Bund, bevor er 1959 Bundespräsident wurde?",
+      "answer": "Ernährung, Landwirtschaft und Forsten",
+      "distractors": ["Verkehr", "Inneres", "Justiz"],
+      "explanation": "Lübke setzte als Minister unter Konrad Adenauer auf eine Modernisierung der Landwirtschaft.",
+      "source": "https://www.hdg.de/lemo/biografie/heinrich-luebke"
+    },
+    {
+      "question": "Für welche Partei trat Gustav Heinemann bei der Bundespräsidentenwahl 1969 an?",
+      "answer": "SPD",
+      "distractors": ["CDU", "FDP", "CSU"],
+      "explanation": "Der Sozialdemokrat setzte sich erst im dritten Wahlgang durch. Am Ende hatte er sechs Stimmen Vorsprung.",
+      "source": "https://www.bundestag.de/resource/blob/516124/6d75eabe15597ca057f717347bf4bb97/01_ergebnisse_der_bundespraesidentenwahlen.pdf#page=2"
+    },
+    {
+      "question": "Welcher Außenminister aus Willy Brandts Regierung wurde 1974 Bundespräsident?",
+      "answer": "Walter Scheel",
+      "distractors": ["Hans-Dietrich Genscher", "Klaus Kinkel", "Heinrich von Brentano"],
+      "explanation": "Der FDP-Politiker Scheel wechselte vom Auswärtigen Amt ins höchste Staatsamt und blieb dort bis 1979.",
+      "source": "https://www.hdg.de/lemo/biografie/walter-scheel"
+    },
+    {
+      "question": "Wer trat 1979 für die SPD bei der Wahl zum Bundespräsidenten gegen Karl Carstens an?",
+      "answer": "Annemarie Renger",
+      "distractors": ["Hildegard Hamm-Brücher", "Gesine Schwan", "Dagmar Schipanski"],
+      "explanation": "Renger erhielt 431 Stimmen. Carstens erreichte mit 528 Stimmen schon im ersten Wahlgang die nötige Mehrheit.",
+      "source": "https://www.bundestag.de/resource/blob/516124/6d75eabe15597ca057f717347bf4bb97/01_ergebnisse_der_bundespraesidentenwahlen.pdf#page=3"
+    },
+    {
+      "question": "Welcher Bundespräsident bezeichnete 1985 das Kriegsende am 8. Mai 1945 als „Tag der Befreiung“?",
+      "answer": "Richard von Weizsäcker",
+      "distractors": ["Karl Carstens", "Roman Herzog", "Walter Scheel"],
+      "explanation": "Zum 40. Jahrestag erinnerte er im Bundestag an die Befreiung von der nationalsozialistischen Gewaltherrschaft.",
+      "source": "https://www.bundestag.de/dokumente/textarchiv/2025/kw19-de-gedenkstunde-rede-weizsaecker-1062288"
+    },
+    {
+      "question": "Welches Gericht leitete Roman Herzog vor seiner Wahl zum Bundespräsidenten 1994?",
+      "answer": "Bundesverfassungsgericht",
+      "distractors": ["Bundesgerichtshof", "Bundesverwaltungsgericht", "Bundesarbeitsgericht"],
+      "explanation": "In Karlsruhe war Herzog zunächst Vizepräsident und später Präsident des Bundesverfassungsgerichts.",
+      "source": "https://www.hdg.de/lemo/biografie/roman-herzog"
+    },
+    {
+      "question": "Welcher SPD-Politiker verlor die Bundespräsidentenwahl 1994 und gewann sie fünf Jahre später?",
+      "answer": "Johannes Rau",
+      "distractors": ["Rudolf Scharping", "Wolfgang Thierse", "Hans-Jochen Vogel"],
+      "explanation": "1994 unterlag Rau im dritten Wahlgang Roman Herzog. 1999 gewann er im zweiten Wahlgang.",
+      "source": "https://www.bundestag.de/resource/blob/516124/6d75eabe15597ca057f717347bf4bb97/01_ergebnisse_der_bundespraesidentenwahlen.pdf#page=4"
+    },
+    {
+      "question": "Welche Kandidatin trat 2004 und 2009 für die SPD gegen Horst Köhler an?",
+      "answer": "Gesine Schwan",
+      "distractors": ["Annemarie Renger", "Heide Simonis", "Rita Süssmuth"],
+      "explanation": "Bei beiden Wahlen gewann Köhler im ersten Wahlgang. 2004 trennten ihn und Schwan nur 15 Stimmen.",
+      "source": "https://www.bundestag.de/resource/blob/516124/6d75eabe15597ca057f717347bf4bb97/01_ergebnisse_der_bundespraesidentenwahlen.pdf#page=5"
+    },
+    {
+      "question": "Wie viele Wahlgänge brauchte die Bundesversammlung 2010, um Christian Wulff zu wählen?",
+      "answer": "Drei",
+      "distractors": ["Einen", "Zwei", "Vier"],
+      "explanation": "Wulff erhielt zunächst 600, dann 615 und schließlich 625 Stimmen. Sein stärkster Mitbewerber war Joachim Gauck.",
+      "source": "https://www.bundestag.de/resource/blob/516124/6d75eabe15597ca057f717347bf4bb97/01_ergebnisse_der_bundespraesidentenwahlen.pdf#page=5"
+    },
+    {
+      "question": "Welcher frühere Beauftragte für die Stasi-Unterlagen wurde 2012 Bundespräsident?",
+      "answer": "Joachim Gauck",
+      "distractors": ["Roland Jahn", "Horst Köhler", "Johannes Rau"],
+      "explanation": "Der evangelische Theologe Gauck folgte auf Christian Wulff. Er erhielt im ersten Wahlgang 991 Stimmen.",
+      "source": "https://www.bundestag.de/webarchiv/textarchiv/2012/37835851_kw07_bundesversammlung-207726"
+    },
+    {
+      "question": "Wo fand 2022 die Wiederwahl von Frank-Walter Steinmeier zum Bundespräsidenten statt?",
+      "answer": "Im Berliner Paul-Löbe-Haus",
+      "distractors": ["Im Bonner Bundeshaus", "Im Berliner Reichstagsgebäude", "In der Bonner Beethovenhalle"],
+      "explanation": "Wegen der Corona-Schutzmaßnahmen brauchte die Bundesversammlung viel Platz. Sie tagte in der Halle des Paul-Löbe-Hauses.",
+      "source": "https://www.bundestag.de/dokumente/textarchiv/2022/kw06-bundesversammlung-878120"
+    },
+    {
+      "question": "Wer wählt den Bundeskanzler oder die Bundeskanzlerin?",
+      "answer": "Der Bundestag",
+      "distractors": ["Der Bundesrat", "Die Bundesversammlung", "Die Bevölkerung direkt"],
+      "explanation": "Für den ersten Wahlgang schlägt der Bundespräsident dem Bundestag eine Person vor.",
+      "source": "https://www.gesetze-im-internet.de/gg/art_63.html"
+    },
+    {
+      "question": "Wer legt nach dem Grundgesetz die Richtlinien der Politik der Bundesregierung fest?",
+      "answer": "Der Bundeskanzler",
+      "distractors": ["Der Bundespräsident", "Der Bundestagspräsident", "Der Bundesratspräsident"],
+      "explanation": "Für diese politischen Leitlinien trägt der Kanzler die Verantwortung. Innerhalb dieses Rahmens leiten die Minister ihre Ressorts.",
+      "source": "https://www.gesetze-im-internet.de/gg/art_65.html"
+    },
+    {
+      "question": "Welches Gremium leitete Konrad Adenauer 1948 und 1949, als das Grundgesetz entstand?",
+      "answer": "Den Parlamentarischen Rat",
+      "distractors": ["Den Bundesrat", "Die Bundesversammlung", "Den Deutschen Bundestag"],
+      "explanation": "Adenauer war Präsident des Parlamentarischen Rates, bevor er ins Kanzleramt wechselte.",
+      "source": "https://www.bundestag.de/dokumente/textarchiv/1949-09-15-adenauer-erster-bundeskanzler-1016592"
+    },
+    {
+      "question": "Welcher Partei gehörte Konrad Adenauer während seiner Kanzlerschaft an?",
+      "answer": "CDU",
+      "distractors": ["CSU", "FDP", "Deutsche Partei"],
+      "explanation": "Adenauer regierte ab 1949 zunächst mit einer Koalition aus CDU, CSU, FDP und Deutscher Partei.",
+      "source": "https://www.bundestag.de/dokumente/textarchiv/1949-09-15-adenauer-erster-bundeskanzler-1016592"
+    },
+    {
+      "question": "In welchem Jahr löste Ludwig Erhard Konrad Adenauer als Bundeskanzler ab?",
+      "answer": "1963",
+      "distractors": ["1957", "1961", "1966"],
+      "explanation": "Erhard war der zweite Bundeskanzler. Seine Amtszeit endete im Dezember 1966.",
+      "source": "https://www.hdg.de/lemo/biografie/ludwig-erhard.html"
+    },
+    {
+      "question": "Welche Parteien bildeten 1966 unter Kurt Georg Kiesinger die erste Große Koalition im Bund?",
+      "answer": "CDU, CSU und SPD",
+      "distractors": ["CDU, CSU und FDP", "SPD und FDP", "CDU, CSU und Deutsche Partei"],
+      "explanation": "Die SPD wechselte nach 17 Jahren in der Opposition in die Bundesregierung. Die FDP blieb als einzige Oppositionsfraktion im Bundestag.",
+      "source": "https://www.bundestag.de/dokumente/textarchiv/1966-12-01-kiesinger-481690"
+    },
+    {
+      "question": "Mit welcher Partei bildete die SPD unter Willy Brandt 1969 die sozialliberale Bundesregierung?",
+      "answer": "FDP",
+      "distractors": ["CDU", "CSU", "Deutsche Partei"],
+      "explanation": "Obwohl die Union die stärkste Fraktion war, hatten SPD und FDP zusammen eine Mehrheit im Bundestag.",
+      "source": "https://www.bundestag.de/dokumente/textarchiv/wahlperiode-06-200090"
+    },
+    {
+      "question": "In welchem Jahr erhielt Willy Brandt für seine Verständigungspolitik mit Osteuropa den Friedensnobelpreis?",
+      "answer": "1971",
+      "distractors": ["1966", "1969", "1974"],
+      "explanation": "Am 20. Oktober 1971 unterbrach der Bundestagspräsident eine Sitzung, um die Auszeichnung für den Bundeskanzler bekannt zu geben.",
+      "source": "https://www.bundestag.de/dokumente/textarchiv/wahlperiode-06-200090"
+    },
+    {
+      "question": "Wer versuchte 1972 erfolglos, Willy Brandt durch ein konstruktives Misstrauensvotum abzulösen?",
+      "answer": "Rainer Barzel",
+      "distractors": ["Helmut Kohl", "Franz Josef Strauß", "Gerhard Stoltenberg"],
+      "explanation": "Der Unionsfraktionschef Barzel erhielt 247 Stimmen. Für die Wahl zum Bundeskanzler fehlten ihm zwei.",
+      "source": "https://www.bundestag.de/dokumente/textarchiv/wahlperiode-06-200090"
+    },
+    {
+      "question": "Wen wählte der Bundestag 1974 nach Willy Brandts Rücktritt in der Guillaume-Affäre zum Bundeskanzler?",
+      "answer": "Helmut Schmidt",
+      "distractors": ["Walter Scheel", "Herbert Wehner", "Hans-Dietrich Genscher"],
+      "explanation": "Der Bundestag wählte Schmidt am 16. Mai. Brandt hatte die politische Verantwortung für den Spionagefall in seinem Umfeld übernommen.",
+      "source": "https://www.bundestag.de/dokumente/textarchiv/1974-05-16-helmut-schmidt-1238948"
+    },
+    {
+      "question": "Wie gelang der Wechsel von Helmut Schmidt zu Helmut Kohl im Oktober 1982?",
+      "answer": "Durch ein konstruktives Misstrauensvotum",
+      "distractors": ["Durch eine vorgezogene Bundestagswahl", "Durch eine Volksabstimmung", "Durch eine Wahl im Bundesrat"],
+      "explanation": "Der Bundestag wählte mit Kohl gleichzeitig einen Nachfolger für Schmidt. Die nächste Bundestagswahl folgte erst 1983.",
+      "source": "https://www.bundestag.de/dokumente/textarchiv/1982-10-01-misstrauensvotum-schmidt-908192"
+    },
+    {
+      "question": "In welchem Jahr stellte Helmut Kohl sein Zehn-Punkte-Programm zur Überwindung der deutschen Teilung vor?",
+      "answer": "1989",
+      "distractors": ["1982", "1987", "1990"],
+      "explanation": "Kohl stellte seinen Plan am 28. November 1989 in einer Haushaltsdebatte vor, wenige Wochen nach dem Mauerfall.",
+      "source": "https://www.bundestag.de/dokumente/textarchiv/1989-11-28-kohl-zehn-punkte-programm-341782"
+    },
+    {
+      "question": "Welche beiden Parteien trugen 1998 die erste Bundesregierung unter Gerhard Schröder?",
+      "answer": "SPD und Bündnis 90/Die Grünen",
+      "distractors": ["SPD und FDP", "SPD und PDS", "CDU, CSU und FDP"],
+      "explanation": "Mit dem Wechsel zu Rot-Grün endeten 16 Jahre, in denen die Union und die FDP gemeinsam regiert hatten.",
+      "source": "https://www.bundestag.de/dokumente/textarchiv/wahlperioden-14-205338"
+    },
+    {
+      "question": "In welchem Jahr stellte Bundeskanzler Gerhard Schröder die Reformpläne der „Agenda 2010“ vor?",
+      "answer": "2003",
+      "distractors": ["1998", "2005", "2010"],
+      "explanation": "Schröder kündigte die Reformen am 14. März 2003 im Bundestag an. Ein Schwerpunkt war der Arbeitsmarkt.",
+      "source": "https://www.bundestag.de/dokumente/textarchiv/2003-03-14-agenda2010-211202"
+    },
+    {
+      "question": "Mit welcher Partei regierte die Union in Angela Merkels zweitem Kabinett ab 2009?",
+      "answer": "FDP",
+      "distractors": ["SPD", "Bündnis 90/Die Grünen", "Die Linke"],
+      "explanation": "Auf die erste Große Koalition unter Merkel folgte 2009 ein schwarz-gelbes Bündnis. 2013 wurde die SPD wieder Regierungspartnerin.",
+      "source": "https://www.bundestag.de/resource/blob/196254/5554f37ce7a3d80c42a7d632f42ccd19/Kapitel_06_06_Koalitionen_und_Opposition_im_Bundestag-data.pdf#page=3"
+    },
+    {
+      "question": "Wie oft wählte der Bundestag Angela Merkel insgesamt zur Bundeskanzlerin?",
+      "answer": "Viermal",
+      "distractors": ["Zweimal", "Dreimal", "Fünfmal"],
+      "explanation": "Auf die Kanzlerwahlen 2005, 2009 und 2013 folgte am 14. März 2018 die vierte Wahl. Merkel erhielt diesmal 364 Stimmen.",
+      "source": "https://www.bundestag.de/webarchiv/textarchiv/2018/kw11-de-kanzlerwahl-546336"
+    },
+    {
+      "question": "Welche Parteien bildeten im Dezember 2021 die sogenannte Ampelkoalition unter Olaf Scholz?",
+      "answer": "SPD, Grüne und FDP",
+      "distractors": ["SPD, Grüne und Linke", "CDU, CSU und SPD", "Union, Grüne und FDP"],
+      "explanation": "Der Name spielt auf die Parteifarben Rot, Gelb und Grün an. Olaf Scholz gehörte der SPD an.",
+      "source": "https://www.bundestag.de/resource/blob/196254/5554f37ce7a3d80c42a7d632f42ccd19/Kapitel_06_06_Koalitionen_und_Opposition_im_Bundestag-data.pdf#page=3"
+    },
+    {
+      "question": "Welche Abstimmung verlor Bundeskanzler Olaf Scholz am 16. Dezember 2024 im Bundestag?",
+      "answer": "Die Vertrauensfrage",
+      "distractors": ["Eine Abstimmung über den Bundeshaushalt", "Ein konstruktives Misstrauensvotum", "Eine Abstimmung über eine Steuerreform"],
+      "explanation": "207 Abgeordnete sprachen Scholz ihr Vertrauen aus. Nötig gewesen wären mindestens 367 Stimmen.",
+      "source": "https://www.bundestag.de/dokumente/textarchiv/2024/kw51-de-vertrauensfrage-1033624"
+    },
+    {
+      "question": "In welchem Wahlgang wählte der Bundestag Friedrich Merz am 6. Mai 2025 zum Bundeskanzler?",
+      "answer": "Im zweiten Wahlgang",
+      "distractors": ["Im ersten Wahlgang", "Im dritten Wahlgang", "Im vierten Wahlgang"],
+      "explanation": "Im ersten Wahlgang verfehlte der CDU-Politiker die Mehrheit. Am Nachmittag wurde er mit 325 Stimmen gewählt.",
+      "source": "https://www.bundestag.de/dokumente/textarchiv/2025/kw19-de-kanzlerwahl-1062470"
+    },
+    {
+      "question": "Zu welcher Partei gehörte der erste Bundesjustizminister Thomas Dehler?",
+      "answer": "FDP",
+      "distractors": ["CDU", "CSU", "SPD"],
+      "explanation": "Dehler war von 1949 bis 1953 Justizminister im ersten Kabinett Adenauer. 1954 übernahm er den FDP-Vorsitz.",
+      "source": "https://www.hdg.de/lemo/biografie/thomas-dehler"
+    },
+    {
+      "question": "Welcher Wirtschaftsminister der Adenauer-Zeit wurde als „Vater der sozialen Marktwirtschaft“ bekannt?",
+      "answer": "Ludwig Erhard",
+      "distractors": ["Karl Schiller", "Fritz Schäffer", "Franz Blücher"],
+      "explanation": "Erhard leitete bis 1963 das Wirtschaftsministerium. Danach folgte er Konrad Adenauer als Bundeskanzler.",
+      "source": "https://www.bundestag.de/dokumente/textarchiv/alterspraesidenten-06-ludwig-erhard-213728"
+    },
+    {
+      "question": "Welches Bundesministerium leitete Hans-Christoph Seebohm von 1949 bis 1966?",
+      "answer": "Das Verkehrsministerium",
+      "distractors": ["Das Finanzministerium", "Das Justizministerium", "Das Innenministerium"],
+      "explanation": "Seebohm war rund 17 Jahre für den Verkehr zuständig. Im Dezember 1966 übernahm Georg Leber das Amt.",
+      "source": "https://www.bmv.de/SharedDocs/DE/Artikel/K/Ministerium/ministergalerie.html"
+    },
+    {
+      "question": "Für welches Fachgebiet übernahm Franz Josef Strauß 1955 ein eigenes Bundesministerium?",
+      "answer": "Atomfragen",
+      "distractors": ["Umweltschutz", "Entwicklungshilfe", "Verbraucherschutz"],
+      "explanation": "Der CSU-Politiker war 1955 und 1956 Minister für Atomfragen. Anschließend wurde er Verteidigungsminister.",
+      "source": "https://www.hdg.de/lemo/biografie/franz-josef-strauss"
+    },
+    {
+      "question": "Wer übernahm 1961 als Erster das Bundesministerium für wirtschaftliche Zusammenarbeit?",
+      "answer": "Walter Scheel",
+      "distractors": ["Egon Bahr", "Erhard Eppler", "Hans-Jürgen Wischnewski"],
+      "explanation": "Der FDP-Politiker Walter Scheel leitete das Entwicklungsministerium bis 1966. 1969 wurde er Außenminister.",
+      "source": "https://www.bmz.de/de/ministerium/geschichte/chronik-minister"
+    },
+    {
+      "question": "Welche beiden Bundesminister der Großen Koalition ab 1966 bekamen den Spitznamen „Plisch und Plum“?",
+      "answer": "Karl Schiller und Franz Josef Strauß",
+      "distractors": ["Willy Brandt und Gustav Heinemann", "Georg Leber und Hans Katzer", "Gerhard Schröder und Paul Lücke"],
+      "explanation": "Wirtschaftsminister Schiller von der SPD und Finanzminister Strauß von der CSU arbeiteten eng zusammen.",
+      "source": "https://www.hdg.de/lemo/biografie/karl-schiller"
+    },
+    {
+      "question": "Welcher SPD-Politiker war unter den Kanzlern Kiesinger, Brandt und Schmidt Entwicklungsminister?",
+      "answer": "Erhard Eppler",
+      "distractors": ["Egon Bahr", "Rainer Offergeld", "Hans-Jürgen Wischnewski"],
+      "explanation": "Eppler übernahm das Ressort 1968. Im Juli 1974 schied er aus dem Kabinett von Helmut Schmidt aus.",
+      "source": "https://www.bmz.de/de/ministerium/geschichte/chronik-minister"
+    },
+    {
+      "question": "Wer folgte 1976 auf Egon Bahr an der Spitze des Entwicklungsministeriums?",
+      "answer": "Marie Schlei",
+      "distractors": ["Käte Strobel", "Katharina Focke", "Hildegard Hamm-Brücher"],
+      "explanation": "Marie Schlei gehörte der SPD an und übernahm das Ministerium im zweiten Kabinett von Helmut Schmidt.",
+      "source": "https://www.bmz.de/de/ministerium/geschichte/chronik-minister"
+    },
+    {
+      "question": "Welcher Bundesarbeitsminister sagte 1997 im Bundestag „Die Rente ist sicher“?",
+      "answer": "Norbert Blüm",
+      "distractors": ["Walter Riester", "Franz Müntefering", "Herbert Ehrenberg"],
+      "explanation": "Der CDU-Politiker Blüm griff in der Debatte über die Rentenreform einen Satz aus dem Wahlkampf 1986 auf.",
+      "source": "https://www.bundestag.de/dokumente/textarchiv/1997-10-10-rente-209618"
+    },
+    {
+      "question": "Wer übernahm 1985 das Bundesministerium für Jugend, Familie und Gesundheit?",
+      "answer": "Rita Süssmuth",
+      "distractors": ["Käte Strobel", "Dorothee Wilms", "Ursula Lehr"],
+      "explanation": "Rita Süssmuth folgte auf Heiner Geißler. Von 1988 bis 1998 stand sie dem Deutschen Bundestag als Präsidentin vor.",
+      "source": "https://www.hdg.de/lemo/biografie/rita-suessmuth"
+    },
+    {
+      "question": "In welchem Jahr trat Walter Wallmann sein Amt als erster Bundesumweltminister an?",
+      "answer": "1986",
+      "distractors": ["1974", "1982", "1990"],
+      "explanation": "Am 6. Juni 1986 entstand das Ministerium für Umwelt, Naturschutz und Reaktorsicherheit. Wallmann gehörte der CDU an.",
+      "source": "https://www.bundesumweltministerium.de/meldung/gruendung-des-bundesministeriums-fuer-umwelt-naturschutz-und-reaktorsicherheit"
+    },
+    {
+      "question": "Wer verkündete 1989 vom Botschaftsbalkon in Prag, dass die dortigen DDR-Flüchtlinge ausreisen durften?",
+      "answer": "Hans-Dietrich Genscher",
+      "distractors": ["Klaus Kinkel", "Walter Scheel", "Wolfgang Schäuble"],
+      "explanation": "Der FDP-Außenminister überbrachte die Nachricht am 30. September. Noch während er sprach, brach Jubel aus.",
+      "source": "https://www.bundestag.de/webarchiv/textarchiv/2016/kw13-lammert-genscher-417022"
+    },
+    {
+      "question": "Welches Ressort übernahm Angela Merkel 1994 nach ihrer Zeit als Bundesministerin für Frauen und Jugend?",
+      "answer": "Umwelt, Naturschutz und Reaktorsicherheit",
+      "distractors": ["Bildung, Wissenschaft, Forschung und Technologie", "Arbeit und Sozialordnung", "Wirtschaftliche Zusammenarbeit und Entwicklung"],
+      "explanation": "Merkel wechselte im November 1994 ins Umweltministerium. Ihr erstes Ministeramt hatte sie im Januar 1991 angetreten.",
+      "source": "https://www.hdg.de/lemo/biografie/angela-merkel"
+    },
+    {
+      "question": "Welcher Politiker der Grünen war von 1998 bis 2005 zugleich Außenminister und Vizekanzler?",
+      "answer": "Joschka Fischer",
+      "distractors": ["Jürgen Trittin", "Cem Özdemir", "Ludger Volmer"],
+      "explanation": "Fischer war Stellvertreter von Gerhard Schröder. Zuvor hatte er in Hessen das Umweltressort geleitet.",
+      "source": "https://www.hdg.de/lemo/biografie/joschka-fischer"
+    },
+    {
+      "question": "Welcher Partei gehörte Entwicklungsministerin Heidemarie Wieczorek-Zeul an?",
+      "answer": "SPD",
+      "distractors": ["CDU", "Bündnis 90/Die Grünen", "FDP"],
+      "explanation": "Die SPD-Politikerin führte das Ministerium von 1998 bis 2009, erst unter Gerhard Schröder und dann unter Angela Merkel.",
+      "source": "https://www.bmz.de/de/ministerium/geschichte/chronik-minister"
+    },
+    {
+      "question": "Welcher Bereich gehörte 2001 neben Verbraucherschutz und Ernährung zu Renate Künasts Bundesministerium?",
+      "answer": "Landwirtschaft",
+      "distractors": ["Gesundheit", "Justiz", "Umwelt"],
+      "explanation": "Die Grünen-Politikerin leitete das Ressort bis 2005. Danach wurde sie eine der Vorsitzenden ihrer Bundestagsfraktion.",
+      "source": "https://www.bundestag.de/webarchiv/abgeordnete/biografien19/K/kuenast_renate-521392"
+    },
+    {
+      "question": "In welchem Jahr wechselte Wolfgang Schäuble vom Bundesfinanzministerium ins Amt des Bundestagspräsidenten?",
+      "answer": "2017",
+      "distractors": ["2009", "2013", "2021"],
+      "explanation": "Schäuble leitete seit 2009 das Finanzministerium. Von 2017 bis 2021 war er Bundestagspräsident.",
+      "source": "https://www.bundesfinanzministerium.de/Web/DE/Ministerium/Wolfgang-Schaeuble/wolfgang-schaeuble.html"
+    },
+    {
+      "question": "Welcher SPD-Politiker wurde 2013 in Angela Merkels drittem Kabinett Wirtschaftsminister und Vizekanzler?",
+      "answer": "Sigmar Gabriel",
+      "distractors": ["Heiko Maas", "Frank-Walter Steinmeier", "Olaf Scholz"],
+      "explanation": "Gabriel war für Wirtschaft und Energie zuständig. Sein Parteikollege Frank-Walter Steinmeier übernahm das Auswärtige Amt.",
+      "source": "https://www.bundestag.de/webarchiv/textarchiv/2013/48311241_kw51_kanzlerwahl_nachher-214202"
+    },
+    {
+      "question": "Wer übernahm im Juni 2017 das Bundesfamilienministerium von Manuela Schwesig?",
+      "answer": "Katarina Barley",
+      "distractors": ["Franziska Giffey", "Kristina Schröder", "Ursula von der Leyen"],
+      "explanation": "Die SPD-Politikerin wurde am 2. Juni 2017 vereidigt. Zum Ressort gehörten auch Senioren, Frauen und Jugend.",
+      "source": "https://www.bundestag.de/webarchiv/textarchiv/2017/kw22-de-vereidigung-barley-509292"
+    },
+    {
+      "question": "Welcher Partei gehörte Jens Spahn an, als er 2018 Bundesgesundheitsminister wurde?",
+      "answer": "CDU",
+      "distractors": ["CSU", "FDP", "SPD"],
+      "explanation": "Spahn wurde im März 2018 vereidigt. Seine Parteikollegin Julia Klöckner übernahm das Landwirtschaftsressort.",
+      "source": "https://www.bundestag.de/webarchiv/textarchiv/2018/kw11-de-kanzlerwahl-regierung-vereidigung-546772"
+    },
+    {
+      "question": "Wann löste Annegret Kramp-Karrenbauer Ursula von der Leyen als Bundesverteidigungsministerin ab?",
+      "answer": "2019",
+      "distractors": ["2013", "2017", "2021"],
+      "explanation": "Im Juli 2019 kam der Bundestag zur Vereidigung der CDU-Politikerin in einer Sondersitzung zusammen.",
+      "source": "https://www.bundestag.de/webarchiv/textarchiv/2019/kw30-de-sondersitzung-vereidigung-651626"
+    },
+    {
+      "question": "Welches Ministerium übernahm die SPD-Politikerin Nancy Faeser im Dezember 2021?",
+      "answer": "Inneres und Heimat",
+      "distractors": ["Justiz", "Verteidigung", "Gesundheit"],
+      "explanation": "Faeser wurde Innenministerin im Kabinett Scholz. Die Justiz übernahm der FDP-Politiker Marco Buschmann.",
+      "source": "https://www.bundestag.de/dokumente/textarchiv/2021/kw49-de-kanzlerwahl-bundesregierung-870146"
+    },
+    {
+      "question": "Welche Partei stellte 2021 mit Christian Lindner und Marco Buschmann den Finanz- und den Justizminister?",
+      "answer": "FDP",
+      "distractors": ["SPD", "CDU", "Bündnis 90/Die Grünen"],
+      "explanation": "Lindner wurde Finanzminister und Buschmann Justizminister. Beide gehörten der FDP an.",
+      "source": "https://www.bundestag.de/dokumente/textarchiv/2021/kw49-de-kanzlerwahl-bundesregierung-870146"
+    },
+    {
+      "question": "Welche beiden Ressorts übernahmen Annalena Baerbock und Robert Habeck im Dezember 2021?",
+      "answer": "Auswärtiges sowie Wirtschaft und Klimaschutz",
+      "distractors": ["Inneres und Heimat sowie Finanzen", "Verteidigung sowie Justiz", "Bildung und Forschung sowie Gesundheit"],
+      "explanation": "Baerbock wurde Außenministerin. Ihr Parteikollege Habeck übernahm Wirtschaft und Klimaschutz und wurde Vizekanzler.",
+      "source": "https://www.bundestag.de/dokumente/textarchiv/2021/kw49-de-kanzlerwahl-bundesregierung-870146"
+    },
+    {
+      "question": "In welchem Jahr folgte Boris Pistorius auf Christine Lambrecht als Bundesverteidigungsminister?",
+      "answer": "2023",
+      "distractors": ["2019", "2021", "2024"],
+      "explanation": "Pistorius legte seinen Amtseid am 19. Januar 2023 im Bundestag ab. Wie seine Vorgängerin gehörte er der SPD an.",
+      "source": "https://www.bundestag.de/dokumente/textarchiv/2023/kw03-de-vereidigung-929366"
+    }
+  ]
+}
