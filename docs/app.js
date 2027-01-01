@@ -566,6 +566,11 @@ function renderMath({ left, operator, right, prompt, split }, answer) {
   clearMathError();
 }
 
+function setShortcut(button, enabled) {
+  if (enabled) button.setAttribute("aria-keyshortcuts", button.querySelector("kbd").textContent);
+  else button.removeAttribute("aria-keyshortcuts");
+}
+
 function renderFeedback(question, answer) {
   const note = $("#feedback");
   note.replaceChildren();
@@ -574,10 +579,8 @@ function renderFeedback(question, answer) {
   correction.hidden = !canCorrectAnswer(round);
   if (!answer) return;
 
-  for (const [button, digit] of [[correction, "8"], [$("#next"), "9"]]) {
-    if (mode === "write") button.removeAttribute("aria-keyshortcuts");
-    else button.setAttribute("aria-keyshortcuts", digit);
-  }
+  setShortcut(correction, mode !== "write");
+  setShortcut($("#next"), mode !== "write");
   $("#next span").textContent = round.index + 1 === round.questions.length ? "Auswertung" : "Weiter";
   note.classList.toggle("correct", answer.correct);
   if (mode === "math") {
@@ -704,6 +707,8 @@ function renderResults() {
   $("#retry").hidden = !missed.length;
   $("#retry span").textContent = cards ? "Karten wiederholen" : "Fehler wiederholen";
   $("#restart").className = missed.length ? "outline" : "primary";
+  setShortcut($("#restart"), mode === "germany");
+  setShortcut($("#retry"), mode === "germany" && missed.length > 0);
   $("#mistakes").replaceChildren(...missed.map(({ question, given }) => {
     const { entry, prompt, expected } = question;
     const item = document.createElement("li");
@@ -892,7 +897,9 @@ for (const button of [...articleButtons, ...quizButtons]) {
   button.addEventListener("click", () => grade(button.value));
 }
 document.addEventListener("keydown", (event) => {
-  if (mode === "write" || settings.open || $("#training").hidden) return;
+  if (mode === "write" || settings.open) return;
+  const section = mode === "germany" && !$("#results").hidden ? $("#results") : $("#training");
+  if (section.hidden) return;
   const digit = shortcutDigit(event);
   if (mode === "math") {
     if (event.repeat && ["Enter", "OK", "8", "9"].includes(event.key)) {
@@ -903,7 +910,7 @@ document.addEventListener("keydown", (event) => {
   }
   if (!digit) return;
   // Several modes share the same numbers. Only activate a visible, enabled action.
-  for (const button of document.querySelectorAll(`#training button[aria-keyshortcuts="${digit}"]:enabled`)) {
+  for (const button of section.querySelectorAll(`button[aria-keyshortcuts="${digit}"]:enabled`)) {
     if (button.closest("[hidden]")) continue;
     event.preventDefault();
     button.click();

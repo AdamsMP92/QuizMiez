@@ -206,9 +206,11 @@ mehrmals ändern. Nur die letzte Antwort vor **Weiter** oder **Auswertung**
 zählt. Im Grammatikquiz und Rechenquiz geht das Korrigieren auch mit der **8**.
 
 Im Grammatikquiz und Deutschlandquiz führt **9** nach der Antwort zur nächsten
-Frage und nach der letzten Antwort zur Auswertung. Die Zahlen auf den Tasten
-funktionieren auch mit einer Fernbedienung, wenn der Fernseher die Ziffern an
-den Browser weitergibt.
+Frage und nach der letzten Antwort zur Auswertung. Im **Deutschlandquiz**
+startest du dort mit **8** eine neue Runde. Mit **9** wiederholst du nur
+die falsch beantworteten Fragen. Bei einer fehlerfreien Runde bleibt **9**
+ohne Funktion. Die Zifferntasten funktionieren auch mit einer Fernbedienung,
+wenn der Fernseher die Ziffern an den Browser weitergibt.
 
 Unter der Aufgabe stehen in jedem Modus fünf Designfarben zur Wahl. Die
 Auswahl gilt für alle fünf Modi. Der Browser speichert sie lokal, sofern er

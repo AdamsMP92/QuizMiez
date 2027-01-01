@@ -329,8 +329,8 @@ footer {
 #feedback:not(:empty) { padding-block: 10px; }
 #feedbackActions { flex-wrap: wrap; }
 #feedbackActions button { flex: 1; min-width: max-content; }
-#feedbackActions button:not([aria-keyshortcuts]) kbd,
-#correction[aria-keyshortcuts] .icon { display: none; }
+:is(#feedbackActions, #results) button:not([aria-keyshortcuts]) kbd,
+:is(#correction, #retry)[aria-keyshortcuts] .icon { display: none; }
 #writeActions, [data-mode="write"] #feedbackActions { margin-top: 12px; }
 #writeActions button { flex: 1; }
 #skip, #correction { color: var(--brand); }
@@ -850,6 +850,7 @@ dialog::backdrop { background: rgb(12 27 22 / 35%); }
   dialog { padding: 20px; }
   #available { margin-bottom: 15px; }
   #results .actions { flex-direction: column-reverse; align-items: stretch; }
+  [data-mode="germany"] #results .actions { flex-direction: column; }
 }
 
 @media (max-width: 410px) {
