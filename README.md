@@ -215,9 +215,9 @@ Runde bleibt **9** ohne Funktion. Die Zifferntasten funktionieren auch mit
 einer Fernbedienung, wenn der Fernseher die Ziffern an den Browser weitergibt.
 
 Mit **Quiztöne** unter der Farbauswahl schaltest du den Ton für alle
-Quizbereiche ein oder aus. Zwei kurze ansteigende Töne signalisieren eine
-richtige Antwort, ein fallender Ton eine falsche. Bei Karteikarten hörst du
-die Töne beim Bewerten mit „Gewusst“ oder „Nicht Gewusst“. Der Browser
+Quizbereiche ein oder aus. Bei einer richtigen Antwort miaut die QuizMiez
+fröhlich, bei einer falschen ein wenig traurig. Bei Karteikarten hörst du
+das Miau beim Bewerten mit „Gewusst“ oder „Nicht Gewusst“. Der Browser
 merkt sich die Einstellung, wenn er lokale Speicherung erlaubt.
 
 Unter der Aufgabe stehen fünf Designfarben zur Wahl. Die Auswahl gilt für
@@ -322,7 +322,7 @@ Listen direkt aus `docs/quiz/` und mischt die Antwortmöglichkeiten für jede Ru
 
 Die statische Web-App liegt in `docs/`. Beim Push auf `main` ersetzt der
 Pages-Workflow `?v=local` in `index.html` und `app.js` durch die Commit-ID.
-So lädt der Browser nach einem Update die passenden Skripte, Stile und Daten.
+So lädt der Browser nach einem Update die passenden Skripte, Stile, Töne und Daten.
 
 Mit diesem Befehl wird `docs/dictionary.json` aus den CSV-Dateien erzeugt.
 

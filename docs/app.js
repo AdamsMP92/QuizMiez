@@ -28,7 +28,8 @@ const colors = document.querySelectorAll("#colors input");
 const colorKey = "vokabeltrainer.farbe";
 const quizSound = $("#quizSound");
 const soundKey = "vokabeltrainer.toene";
-const QuizAudioContext = window.AudioContext ?? window.webkitAudioContext;
+const correctMeow = $("#correctMeow");
+const wrongMeow = $("#wrongMeow");
 const defaultColors = { write: "salbei", cards: "salbei", article: "pfirsich", germany: "himmelblau", math: "salbei" };
 
 const topicNames = { Behoerden: "Behörden", Gefuehle: "Gefühle", Koerper: "Körper" };
@@ -50,7 +51,6 @@ const defaults = {
 
 let dictionary;
 let quiz;
-let quizAudio;
 let grammar;
 let mode = "write";
 let vocabularyMode = "write";
@@ -98,9 +98,8 @@ $("#colors").addEventListener("click", (event) => {
 });
 
 function stopQuizSounds() {
-  if (!quizAudio) return;
-  quizAudio.close().catch(() => {});
-  quizAudio = null;
+  correctMeow.pause();
+  wrongMeow.pause();
 }
 
 quizSound.addEventListener("change", () => {
@@ -112,40 +111,14 @@ quizSound.addEventListener("change", () => {
   }
 });
 
-async function playQuizTone(answer) {
-  if (!quizSound.checked || !QuizAudioContext) return;
+async function playMeow(correct) {
+  if (!quizSound.checked || quizSound.disabled) return;
   try {
-    // Create or resume audio during the answer gesture, including on Safari.
-    if (!quizAudio) quizAudio = new QuizAudioContext();
-    const audio = quizAudio;
-    if (audio.state !== "running") await audio.resume();
-    // Flashcards advance automatically, even while the audio context is resuming.
-    const index = mode === "cards" ? round.answers.length - 1 : round.index;
-    if (audio !== quizAudio || round.answers[index] !== answer) return;
-
-    const now = audio.currentTime;
-    function tone(delay, duration, pitch, endPitch = pitch) {
-      const start = now + delay;
-      const end = start + duration;
-      const wave = audio.createOscillator();
-      const volume = audio.createGain();
-      wave.frequency.setValueAtTime(pitch, start);
-      wave.frequency.exponentialRampToValueAtTime(endPitch, end);
-      volume.gain.setValueAtTime(0, start);
-      volume.gain.linearRampToValueAtTime(0.1, start + 0.012);
-      volume.gain.exponentialRampToValueAtTime(0.0001, end);
-      wave.connect(volume);
-      volume.connect(audio.destination);
-      wave.start(start);
-      wave.stop(end);
-    }
-
-    if (answer.correct) {
-      tone(0, 0.18, 580);
-      tone(0.105, 0.28, 870);
-    } else {
-      tone(0, 0.34, 380, 210);
-    }
+    // A quick correction or flashcard rating should replace the previous meow.
+    stopQuizSounds();
+    const meow = correct ? correctMeow : wrongMeow;
+    meow.currentTime = 0;
+    await meow.play();
   } catch {
     // Audio may be unavailable. The visual feedback still works.
   }
@@ -693,7 +666,7 @@ function grade(given, known) {
 
 function recordAnswer(answer) {
   if (!saveAnswer(round, answer)) return;
-  playQuizTone(round.answers[round.index]);
+  playMeow(answer.correct);
   if (mode === "cards") {
     advance();
   } else {
@@ -960,7 +933,7 @@ async function init() {
   for (const type of dictionary.wordTypes) wordTypeSelect.add(new Option(type, type));
 
   $("#colors").hidden = false;
-  $("#quizSoundControl").hidden = !QuizAudioContext;
+  $("#quizSoundControl").hidden = quizSound.disabled = !correctMeow.canPlayType?.("audio/mpeg");
   for (const button of modeButtons) button.disabled = false;
   const links = {
     "#vokabelquiz": "vocabulary", "#schreiben": "write", "#karteikarten": "cards",
