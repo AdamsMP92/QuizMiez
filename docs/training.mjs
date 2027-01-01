@@ -18,7 +18,7 @@ export function shortcutDigit(event) {
 export const quizFiles = [
   "bundeslaender", "staedte", "fluesse", "persoenlichkeiten",
   "inseln", "berge", "sehenswuerdigkeiten", "geschichte",
-  "europaeische_hauptstaedte", "pflanzen_und_blumen",
+  "europaeische_hauptstaedte", "pflanzen_und_blumen", "politik",
 ];
 
 export const grammarExercises = {

@@ -126,6 +126,7 @@ const questionsPerCategory = {
   "Deutsche Geschichte": 130,
   "Europäische Hauptstädte": 80,
   "Pflanzen und Blumen": 80,
+  "Politik": 200,
 };
 const quizSettings = {
   mode: "germany",

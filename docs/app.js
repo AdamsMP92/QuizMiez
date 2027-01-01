@@ -38,7 +38,7 @@ const topicIcons = {
   Haus: "house", Natur: "leaf", Stadt: "city",
   Bundesländer: "pin", Städte: "city", Flüsse: "waves", Persönlichkeiten: "person",
   Inseln: "lighthouse", Berge: "mountains", Sehenswürdigkeiten: "landmark", "Deutsche Geschichte": "history",
-  "Europäische Hauptstädte": "globe", "Pflanzen und Blumen": "leaf",
+  "Europäische Hauptstädte": "globe", "Pflanzen und Blumen": "leaf", Politik: "ballot",
 };
 const wordTypes = { Nomen: "Nomen", Verben: "Verb", Adjektive: "Adjektiv" };
 const defaults = {
@@ -242,7 +242,7 @@ async function selectMode(nextMode) {
   $("#configure").disabled = false;
   if (!math && !isGrammar) {
     $("#inventory").textContent = isQuiz
-      ? quiz.entries.length + " Fragen · " + quiz.categories.length + " Kategorien"
+      ? quiz.entries.length.toLocaleString("de-DE") + " Fragen · " + quiz.categories.length + " Kategorien"
       : dictionary.total.toLocaleString("de-DE") + " Einträge · " + dictionary.topics.length + " Themen";
   }
 

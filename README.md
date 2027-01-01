@@ -1,6 +1,6 @@
-# German Dictionary
+# QuizMiez
 
-[![Website](https://img.shields.io/badge/Website-QuizMiez-2f6654)](https://AdamsMP92.github.io/german_dictionary/)
+[![Website](https://img.shields.io/badge/Website-QuizMiez-2f6654)](https://adamsmp92.github.io/QuizMiez/)
 
 Ein kleiner digitaler Vokabelkasten für Deutschlernende. Die Wortlisten sind nach
 Wortart und Thema sortiert und liegen als CSV-Dateien vor.
@@ -170,26 +170,26 @@ python3 iphone_test.py
 Variante für Python-Apps auf iPhone oder iPad gedacht. Dafür müssen nur
 `iphone_test.py` und der Ordner `csv-files/` auf dem Gerät liegen.
 
-## QuizMiez
+## QuizMiez im Browser
 
-[QuizMiez](https://adamsmp92.github.io/german_dictionary/) von Dr. Michael P. Adams
+[QuizMiez](https://adamsmp92.github.io/QuizMiez/) von Dr. Michael P. Adams
 öffnet direkt eine Schreibrunde mit zehn Wörtern. Über **Runde anpassen**
 lassen sich die Einstellungen und die Rundengröße für jede Übung getrennt wählen.
 
-- **[Vokabelquiz](https://adamsmp92.github.io/german_dictionary/#vokabelquiz)** –
+- **[Vokabelquiz](https://adamsmp92.github.io/QuizMiez/#vokabelquiz)** –
   Beim Zurückwechseln öffnet sich der zuletzt gewählte Unterreiter.
-  - **[Schreiben](https://adamsmp92.github.io/german_dictionary/#schreiben)** –
+  - **[Schreiben](https://adamsmp92.github.io/QuizMiez/#schreiben)** –
     Übersetzung eintippen und mit Enter prüfen. Bei deutschen Nomen gehört der
     Artikel zur Antwort. Ein zweites Enter führt zur nächsten Frage.
-  - **[Karteikarten](https://adamsmp92.github.io/german_dictionary/#karteikarten)** –
+  - **[Karteikarten](https://adamsmp92.github.io/QuizMiez/#karteikarten)** –
     Mit **9** die Karte umdrehen. Danach mit **1** („Nicht Gewusst“) oder **2**
     („Gewusst“) bewerten. Die nächste Karte erscheint automatisch. Nicht
     gewusste Karten lassen sich am Ende der Runde wiederholen.
-- **[Grammatikquiz](https://adamsmp92.github.io/german_dictionary/#grammatikquiz)** –
+- **[Grammatikquiz](https://adamsmp92.github.io/QuizMiez/#grammatikquiz)** –
   Neun Übungen mit anklickbaren Antworten. Bei bestimmten Artikeln gilt
   **1** für „der“, **2** für „die“ und **3** für „das“. Bei Lückentexten
   wählst du mit **1** bis **4** eine der vier Antworten.
-- **[Deutschlandquiz](https://adamsmp92.github.io/german_dictionary/#deutschlandquiz)** –
+- **[Deutschlandquiz](https://adamsmp92.github.io/QuizMiez/#deutschlandquiz)** –
   Eine von vier Antworten anklicken oder mit den Tasten 1 bis 4 auswählen.
   Nach jeder Antwort erscheinen die Lösung und eine kurze Erklärung.
   Mit **8** oder einem Klick auf **Quelle** links neben **Weiter** öffnest du
@@ -197,7 +197,7 @@ lassen sich die Einstellungen und die Rundengröße für jede Übung getrennt w�
   zehn Fragen aus dem gesamten Fragenpool.
   Unter **Runde anpassen** lassen sich eine einzelne Kategorie und die
   Anzahl der Fragen wählen.
-- **[Rechenquiz](https://adamsmp92.github.io/german_dictionary/#rechenquiz)** –
+- **[Rechenquiz](https://adamsmp92.github.io/QuizMiez/#rechenquiz)** –
   Plus, Minus, Multiplizieren oder Dividieren mit ganzen Zahlen oder Brüchen
   üben. Jede neue Runde enthält zufällig erzeugte Aufgaben.
 
@@ -286,8 +286,8 @@ die Seite neu lädst.
 
 ### Deutschlandquiz
 
-Das Deutschlandquiz umfasst 850 Fragen in zehn Kategorien. Die Kategorie
-**Deutsche Geschichte** enthält 130 Fragen, die übrigen neun jeweils 80.
+Das Deutschlandquiz umfasst 1.050 Fragen in elf Kategorien. **Politik** enthält
+200 Fragen, **Deutsche Geschichte** 130 und die übrigen neun jeweils 80.
 
 - [Bundesländer](docs/quiz/bundeslaender.json)
 - [Städte](docs/quiz/staedte.json)
@@ -299,6 +299,7 @@ Das Deutschlandquiz umfasst 850 Fragen in zehn Kategorien. Die Kategorie
 - [Deutsche Geschichte](docs/quiz/geschichte.json)
 - [Europäische Hauptstädte](docs/quiz/europaeische_hauptstaedte.json)
 - [Pflanzen und Blumen](docs/quiz/pflanzen_und_blumen.json)
+- [Politik](docs/quiz/politik.json)
 
 Unter **Deutsche Geschichte** findest du auch Fragen zum Alltag der Römer,
 Kelten und Germanen, zu ihren Begegnungen und zu archäologischen Funden.
@@ -315,6 +316,11 @@ Greater London. Für Schätzfragen sind die Antwortmöglichkeiten gerundet.
 Bei **Pflanzen und Blumen** geht es um Wildblumen, Bäume, Nutzpflanzen
 und ihre Lebensräume. Welche Pflanzen wachsen im Wattenmeer und welche
 blühen auf dem Brocken?
+
+Bei **Politik** lernst du die Aufgaben von Gemeinden, Ländern und Bund kennen.
+Die historischen Fragen reichen bis ins Jahr 1900 zurück. Du ordnest
+Kanzler, Präsidenten, Minister und die Regierungschefs der Länder ihren
+Parteien, Ämtern und Amtszeiten zu.
 
 Jede Frage hat eine Lösung (`answer`), drei falsche Antworten (`distractors`),
 eine Erklärung (`explanation`) und eine Quelle (`source`). Die Website lädt die
