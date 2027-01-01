@@ -1,11 +1,11 @@
 import {
   canCorrectAnswer, checkAnswer, grammarExercises, isCloze, makeQuestions, poolFor, quizEntries, quizFiles,
   reopenQuestion, saveAnswer, shortcutDigit,
-} from "./training.mjs?v=dd57ccee04bfe7cf293b020016002721d0dd734e";
-import { checkMathAnswer, makeMathQuestions } from "./math.mjs?v=dd57ccee04bfe7cf293b020016002721d0dd734e";
+} from "./training.mjs?v=d0fc14e422433336e02107f7b649d0738e8046df";
+import { checkMathAnswer, makeMathQuestions } from "./math.mjs?v=d0fc14e422433336e02107f7b649d0738e8046df";
 
 const $ = (selector) => document.querySelector(selector);
-const modes = document.querySelectorAll("#modes button");
+const modeButtons = document.querySelectorAll("#modes button, #vocabularyTabs button");
 const articleButtons = document.querySelectorAll("#articles button");
 const quizButtons = document.querySelectorAll("#quizChoices button");
 const input = $("#answer");
@@ -29,7 +29,7 @@ const colorKey = "vokabeltrainer.farbe";
 const quizSound = $("#quizSound");
 const soundKey = "vokabeltrainer.deutschlandquiz.toene";
 const QuizAudioContext = window.AudioContext ?? window.webkitAudioContext;
-const defaultColors = { write: "salbei", cards: "lavendel", article: "pfirsich", germany: "himmelblau", math: "salbei" };
+const defaultColors = { write: "salbei", cards: "salbei", article: "pfirsich", germany: "himmelblau", math: "salbei" };
 
 const topicNames = { Behoerden: "Behörden", Gefuehle: "Gefühle", Koerper: "Körper" };
 const topicLabel = (topic) => topicNames[topic] ?? topic;
@@ -53,6 +53,7 @@ let quiz;
 let quizAudio;
 let grammar;
 let mode = "write";
+let vocabularyMode = "write";
 let preferredColor;
 const rounds = {};
 const mathRounds = new Map();
@@ -198,7 +199,7 @@ function switchMath(operation, kind) {
 
 async function loadQuiz() {
   const lists = await Promise.all(quizFiles.map(async (name) => {
-    const response = await fetch(`quiz/${name}.json?v=dd57ccee04bfe7cf293b020016002721d0dd734e`);
+    const response = await fetch(`quiz/${name}.json?v=d0fc14e422433336e02107f7b649d0738e8046df`);
     if (!response.ok) throw new Error(name + " · HTTP " + response.status);
     return response.json();
   }));
@@ -208,17 +209,22 @@ async function loadQuiz() {
 async function loadGrammar() {
   const names = Object.keys(grammarExercises).filter((name) => name !== "definite");
   return Object.fromEntries(await Promise.all(names.map(async (name) => {
-    const response = await fetch(`grammar/${name}.json?v=dd57ccee04bfe7cf293b020016002721d0dd734e`);
+    const response = await fetch(`grammar/${name}.json?v=d0fc14e422433336e02107f7b649d0738e8046df`);
     if (!response.ok) throw new Error(name + " · HTTP " + response.status);
     return [name, await response.json()];
   })));
 }
 
 async function selectMode(nextMode) {
-  mode = nextMode;
+  // The vocabulary tab returns to the last exercise. Each exercise keeps its own round.
+  mode = nextMode === "vocabulary" ? vocabularyMode : nextMode;
+  const isVocabulary = mode === "write" || mode === "cards";
+  if (isVocabulary) vocabularyMode = mode;
+  $("#vocabularyTabs").hidden = !isVocabulary;
   document.body.dataset.mode = mode;
-  for (const button of modes) {
-    button.setAttribute("aria-pressed", String(button.value === mode));
+  for (const button of modeButtons) {
+    const active = button.value === "vocabulary" ? isVocabulary : button.value === mode;
+    button.setAttribute("aria-pressed", String(active));
   }
   applyColor();
 
@@ -230,7 +236,7 @@ async function selectMode(nextMode) {
   $("#mathControls").hidden = $("#mathNote").hidden = !math;
   $("#grammarControls").hidden = !isGrammar || !grammar;
   $("#grammarNote").hidden = !isGrammar;
-  $("#translationNote").hidden = isQuiz || math || isGrammar;
+  $("#translationNote").hidden = !isVocabulary;
   $("#quizNote").hidden = !isQuiz;
   if ((isQuiz && !quiz) || (isGrammar && !grammar)) {
     $("#training").hidden = $("#results").hidden = true;
@@ -465,7 +471,7 @@ function renderWriting({ entry, expected }, answer) {
   input.setCustomValidity("");
   input.classList.toggle("correct", Boolean(answer?.correct));
   $("#tools").hidden = Boolean(answer);
-  $("#writeActions").hidden = Boolean(answer);
+  $("#writeActions button").hidden = Boolean(answer);
   $("#characters").hidden = !german;
   $("#hint").disabled = round.hint;
   $("#hint span").textContent = round.hint ? hint.charAt(0) + "…" : "Tipp";
@@ -732,7 +738,7 @@ function renderResults() {
   }));
 }
 
-for (const button of modes) {
+for (const button of modeButtons) {
   button.addEventListener("click", () => selectMode(button.value).catch(showLoadError));
 }
 $("#configure").addEventListener("click", openSettings);
@@ -944,7 +950,7 @@ $("#reload").addEventListener("click", () => {
 async function init() {
   restorePreferences();
   $("#loadText").textContent = "Wörter werden geladen …";
-  const response = await fetch("dictionary.json?v=dd57ccee04bfe7cf293b020016002721d0dd734e");
+  const response = await fetch("dictionary.json?v=d0fc14e422433336e02107f7b649d0738e8046df");
   if (!response.ok) throw new Error("Wörterbuch · HTTP " + response.status);
   dictionary = await response.json();
   if (!dictionary.entries?.length) throw new Error("Das Wörterbuch ist leer.");
@@ -953,8 +959,11 @@ async function init() {
   for (const type of dictionary.wordTypes) wordTypeSelect.add(new Option(type, type));
 
   $("#colors").hidden = false;
-  for (const button of modes) button.disabled = false;
-  const links = { "#grammatikquiz": "article", "#artikelquiz": "article", "#deutschlandquiz": "germany", "#rechenquiz": "math" };
+  for (const button of modeButtons) button.disabled = false;
+  const links = {
+    "#vokabelquiz": "vocabulary", "#schreiben": "write", "#karteikarten": "cards",
+    "#grammatikquiz": "article", "#artikelquiz": "article", "#deutschlandquiz": "germany", "#rechenquiz": "math",
+  };
   await selectMode(links[location.hash] ?? "write");
 }
 

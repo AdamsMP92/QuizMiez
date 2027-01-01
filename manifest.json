@@ -1,6 +1,7 @@
 {
-  "name": "Vokabeltrainer · Deutsch und Englisch",
-  "short_name": "Vokabeltrainer",
+  "name": "QuizMiez",
+  "short_name": "QuizMiez",
+  "description": "Vokabeln, Grammatik, Deutschland und Rechnen mit QuizMiez von Dr. Michael P. Adams",
   "lang": "de",
   "start_url": "./",
   "display": "standalone",
