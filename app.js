@@ -1,8 +1,8 @@
 import {
   canCorrectAnswer, checkAnswer, grammarExercises, isCloze, makeQuestions, poolFor, quizEntries, quizFiles,
   reopenQuestion, saveAnswer, shortcutDigit,
-} from "./training.mjs?v=cd9d5876f8a2d1cf23c49209ba962ef892aa6d3d";
-import { checkMathAnswer, makeMathQuestions } from "./math.mjs?v=cd9d5876f8a2d1cf23c49209ba962ef892aa6d3d";
+} from "./training.mjs?v=dd57ccee04bfe7cf293b020016002721d0dd734e";
+import { checkMathAnswer, makeMathQuestions } from "./math.mjs?v=dd57ccee04bfe7cf293b020016002721d0dd734e";
 
 const $ = (selector) => document.querySelector(selector);
 const modes = document.querySelectorAll("#modes button");
@@ -198,7 +198,7 @@ function switchMath(operation, kind) {
 
 async function loadQuiz() {
   const lists = await Promise.all(quizFiles.map(async (name) => {
-    const response = await fetch(`quiz/${name}.json?v=cd9d5876f8a2d1cf23c49209ba962ef892aa6d3d`);
+    const response = await fetch(`quiz/${name}.json?v=dd57ccee04bfe7cf293b020016002721d0dd734e`);
     if (!response.ok) throw new Error(name + " · HTTP " + response.status);
     return response.json();
   }));
@@ -208,7 +208,7 @@ async function loadQuiz() {
 async function loadGrammar() {
   const names = Object.keys(grammarExercises).filter((name) => name !== "definite");
   return Object.fromEntries(await Promise.all(names.map(async (name) => {
-    const response = await fetch(`grammar/${name}.json?v=cd9d5876f8a2d1cf23c49209ba962ef892aa6d3d`);
+    const response = await fetch(`grammar/${name}.json?v=dd57ccee04bfe7cf293b020016002721d0dd734e`);
     if (!response.ok) throw new Error(name + " · HTTP " + response.status);
     return [name, await response.json()];
   })));
@@ -566,6 +566,11 @@ function renderMath({ left, operator, right, prompt, split }, answer) {
   clearMathError();
 }
 
+function setShortcut(button, enabled) {
+  if (enabled) button.setAttribute("aria-keyshortcuts", button.querySelector("kbd").textContent);
+  else button.removeAttribute("aria-keyshortcuts");
+}
+
 function renderFeedback(question, answer) {
   const note = $("#feedback");
   note.replaceChildren();
@@ -574,10 +579,8 @@ function renderFeedback(question, answer) {
   correction.hidden = !canCorrectAnswer(round);
   if (!answer) return;
 
-  for (const [button, digit] of [[correction, "8"], [$("#next"), "9"]]) {
-    if (mode === "write") button.removeAttribute("aria-keyshortcuts");
-    else button.setAttribute("aria-keyshortcuts", digit);
-  }
+  setShortcut(correction, mode !== "write");
+  setShortcut($("#next"), mode !== "write");
   $("#next span").textContent = round.index + 1 === round.questions.length ? "Auswertung" : "Weiter";
   note.classList.toggle("correct", answer.correct);
   if (mode === "math") {
@@ -704,6 +707,8 @@ function renderResults() {
   $("#retry").hidden = !missed.length;
   $("#retry span").textContent = cards ? "Karten wiederholen" : "Fehler wiederholen";
   $("#restart").className = missed.length ? "outline" : "primary";
+  setShortcut($("#restart"), mode === "germany");
+  setShortcut($("#retry"), mode === "germany" && missed.length > 0);
   $("#mistakes").replaceChildren(...missed.map(({ question, given }) => {
     const { entry, prompt, expected } = question;
     const item = document.createElement("li");
@@ -892,7 +897,9 @@ for (const button of [...articleButtons, ...quizButtons]) {
   button.addEventListener("click", () => grade(button.value));
 }
 document.addEventListener("keydown", (event) => {
-  if (mode === "write" || settings.open || $("#training").hidden) return;
+  if (mode === "write" || settings.open) return;
+  const section = mode === "germany" && !$("#results").hidden ? $("#results") : $("#training");
+  if (section.hidden) return;
   const digit = shortcutDigit(event);
   if (mode === "math") {
     if (event.repeat && ["Enter", "OK", "8", "9"].includes(event.key)) {
@@ -903,7 +910,7 @@ document.addEventListener("keydown", (event) => {
   }
   if (!digit) return;
   // Several modes share the same numbers. Only activate a visible, enabled action.
-  for (const button of document.querySelectorAll(`#training button[aria-keyshortcuts="${digit}"]:enabled`)) {
+  for (const button of section.querySelectorAll(`button[aria-keyshortcuts="${digit}"]:enabled`)) {
     if (button.closest("[hidden]")) continue;
     event.preventDefault();
     button.click();
@@ -937,7 +944,7 @@ $("#reload").addEventListener("click", () => {
 async function init() {
   restorePreferences();
   $("#loadText").textContent = "Wörter werden geladen …";
-  const response = await fetch("dictionary.json?v=cd9d5876f8a2d1cf23c49209ba962ef892aa6d3d");
+  const response = await fetch("dictionary.json?v=dd57ccee04bfe7cf293b020016002721d0dd734e");
   if (!response.ok) throw new Error("Wörterbuch · HTTP " + response.status);
   dictionary = await response.json();
   if (!dictionary.entries?.length) throw new Error("Das Wörterbuch ist leer.");
