@@ -339,8 +339,8 @@ footer {
 #feedback:not(:empty) { padding-block: 10px; }
 #feedbackActions { flex-wrap: wrap; }
 #feedbackActions button { flex: 1; min-width: max-content; }
-:is(#feedbackActions, #results) button:not([aria-keyshortcuts]) kbd,
-:is(#correction, #retry)[aria-keyshortcuts] .icon { display: none; }
+#feedbackActions button:not([aria-keyshortcuts]) kbd,
+#correction[aria-keyshortcuts] .icon { display: none; }
 [data-mode="write"] #feedbackActions { margin-top: 12px; }
 #writeActions button { align-self: stretch; }
 #skip { font-size: 0.89rem; }
@@ -534,8 +534,7 @@ button kbd {
 }
 [data-mode="article"] #quizChoices button { font-size: 1.16rem; min-height: 58px; hyphens: none; }
 
-/* Deutschlandquiz */
-[data-mode="germany"] main { max-width: 800px; }
+/* Shared sound switch */
 #quizSoundControl {
   display: flex;
   align-items: center;
@@ -571,6 +570,9 @@ button kbd {
 #quizSound:checked::before { transform: translateX(18px); }
 #quizSound:checked + svg { color: var(--brand); }
 #quizSound:checked + svg .muted, #quizSound:not(:checked) + svg .waves { display: none; }
+
+/* Deutschlandquiz */
+[data-mode="germany"] main { max-width: 800px; }
 [data-mode="germany"] .question { margin: 20px 0 32px; }
 #word.quiz {
   font-size: clamp(1.5rem, 3.6vw, 2.25rem);
@@ -868,8 +870,7 @@ dialog::backdrop { background: rgb(12 27 22 / 35%); }
   .fields { grid-template-columns: minmax(0, 1fr); gap: 12px; margin-block: 14px; }
   dialog { padding: 20px; }
   #available { margin-bottom: 15px; }
-  #results .actions { flex-direction: column-reverse; align-items: stretch; }
-  [data-mode="germany"] #results .actions { flex-direction: column; }
+  #results .actions { flex-direction: column; align-items: stretch; }
 }
 
 @media (max-width: 410px) {
