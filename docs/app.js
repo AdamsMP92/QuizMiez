@@ -39,6 +39,7 @@ const topicIcons = {
   Bundesländer: "pin", Städte: "city", Flüsse: "waves", Persönlichkeiten: "person",
   Inseln: "lighthouse", Berge: "mountains", Sehenswürdigkeiten: "landmark", "Deutsche Geschichte": "history",
   "Europäische Hauptstädte": "globe", "Pflanzen und Blumen": "leaf", Politik: "ballot",
+  "Gesellschaft und Alltag": "people", "Kultur und Traditionen": "music", "Europa und EU": "europe",
 };
 const wordTypes = { Nomen: "Nomen", Verben: "Verb", Adjektive: "Adjektiv" };
 const defaults = {

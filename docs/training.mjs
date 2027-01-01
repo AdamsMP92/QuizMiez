@@ -19,6 +19,7 @@ export const quizFiles = [
   "bundeslaender", "staedte", "fluesse", "persoenlichkeiten",
   "inseln", "berge", "sehenswuerdigkeiten", "geschichte",
   "europaeische_hauptstaedte", "pflanzen_und_blumen", "politik",
+  "gesellschaft_und_alltag", "kultur_und_traditionen", "europa_und_eu",
 ];
 
 export const grammarExercises = {

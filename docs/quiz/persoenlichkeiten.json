@@ -560,6 +560,286 @@
       "distractors": ["Georg Wilhelm Friedrich Hegel", "Johann Gottlieb Fichte", "Arthur Schopenhauer"],
       "explanation": "Viele Leser fanden Kants Werk schwer verständlich. Deshalb erklärte er seine Gedanken später noch einmal in den „Prolegomena“.",
       "source": "https://www.deutschlandfunk.de/von-koenigsberg-nach-kaliningrad-100.html"
+    },
+    {
+      "question": "Welchen Gedenk- und Aktionstag schlug Clara Zetkin 1910 auf einer Konferenz in Kopenhagen vor?",
+      "answer": "Den Internationalen Frauentag",
+      "distractors": ["Den Tag der Arbeit", "Den Weltkindertag", "Den Weltfriedenstag"],
+      "explanation": "Zetkin brachte den Vorschlag bei einem Treffen sozialistischer Frauen aus verschiedenen Ländern ein.",
+      "source": "https://www.dhm.de/lemo/biografie/clara-zetkin"
+    },
+    {
+      "question": "Wer stimmte im Dezember 1914 als einziger Reichstagsabgeordneter gegen weitere Kredite für den Krieg?",
+      "answer": "Karl Liebknecht",
+      "distractors": ["Friedrich Ebert", "Philipp Scheidemann", "Gustav Stresemann"],
+      "explanation": "Bei der ersten Abstimmung im August hatte sich Liebknecht noch der Mehrheit seiner Fraktion angeschlossen.",
+      "source": "https://www.dhm.de/lemo/biografie/karl-liebknecht"
+    },
+    {
+      "question": "Bei welcher Zeitung des Spartakusbundes arbeitete Rosa Luxemburg 1918 nach ihrer Haftentlassung?",
+      "answer": "Die Rote Fahne",
+      "distractors": ["Die Weltbühne", "Berliner Tageblatt", "Frankfurter Zeitung"],
+      "explanation": "In Berlin schrieb Luxemburg unter anderem darüber, wer nach dem Ende des Kaiserreichs regieren sollte.",
+      "source": "https://www.dhm.de/lemo/biografie/rosa-luxemburg"
+    },
+    {
+      "question": "Welchen Handwerksberuf erlernte Friedrich Ebert, bevor er Politiker und Reichspräsident wurde?",
+      "answer": "Sattler",
+      "distractors": ["Schneider", "Tischler", "Schlosser"],
+      "explanation": "Ebert engagierte sich schon früh im Sattlerverband und gründete an mehreren Orten Gruppen der Gewerkschaft.",
+      "source": "https://www.dhm.de/lemo/biografie/friedrich-ebert"
+    },
+    {
+      "question": "Welcher Architekt entwarf die Meisterhäuser des Bauhauses in Dessau?",
+      "answer": "Walter Gropius",
+      "distractors": ["Ludwig Mies van der Rohe", "Hannes Meyer", "Peter Behrens"],
+      "explanation": "Gropius war der erste Direktor des Bauhauses. Nach dem Umzug nach Dessau entwarf er dort auch das berühmte Schulgebäude.",
+      "source": "https://www.dhm.de/lemo/biografie/walter-gropius"
+    },
+    {
+      "question": "Welcher Maler und frühere Frontsoldat gründete die Dresdner Sezession „Gruppe 1919“ mit?",
+      "answer": "Otto Dix",
+      "distractors": ["Max Liebermann", "Paul Klee", "Franz Marc"],
+      "explanation": "Dix war im Ersten Weltkrieg unter anderem in Frankreich im Einsatz. Nach dem Krieg gründete er die Künstlergruppe mit Conrad Felixmüller.",
+      "source": "https://www.dhm.de/lemo/biografie/otto-dix"
+    },
+    {
+      "question": "Welcher Maler mit einem Haus am Berliner Wannsee wurde 1920 Präsident der Preußischen Akademie der Künste?",
+      "answer": "Max Liebermann",
+      "distractors": ["Lovis Corinth", "Max Slevogt", "Franz Marc"],
+      "explanation": "Liebermann entwarf für die Akademie ein liberales Programm und wurde später ihr Ehrenpräsident.",
+      "source": "https://www.dhm.de/lemo/biografie/max-liebermann"
+    },
+    {
+      "question": "Welcher deutsche Außenminister wurde 1922 auf dem Weg zur Arbeit von Rechtsextremisten ermordet?",
+      "answer": "Walther Rathenau",
+      "distractors": ["Gustav Stresemann", "Matthias Erzberger", "Joseph Wirth"],
+      "explanation": "Die Täter gehörten der Organisation Consul an. Rathenau war als jüdischer Politiker besonders heftiger antisemitischer Hetze ausgesetzt.",
+      "source": "https://www.dhm.de/lemo/kapitel/weimarer-republik/innenpolitik/ermordung-rathenaus-1922"
+    },
+    {
+      "question": "Wer schrieb unter den Namen Peter Panter, Theobald Tiger und Ignaz Wrobel?",
+      "answer": "Kurt Tucholsky",
+      "distractors": ["Erich Kästner", "Heinrich Mann", "Erich Maria Remarque"],
+      "explanation": "Diese Namen waren Pseudonyme des Autors, der für die Zeitschrift „Die Weltbühne“ schrieb.",
+      "source": "https://www.dhm.de/lemo/biografie/kurt-tucholsky"
+    },
+    {
+      "question": "Wer führte Regie bei dem 1927 uraufgeführten Film „Metropolis“?",
+      "answer": "Fritz Lang",
+      "distractors": ["Friedrich Wilhelm Murnau", "Ernst Lubitsch", "Georg Wilhelm Pabst"],
+      "explanation": "Der Film machte Lang zu einem Pionier des deutschen Science-Fiction-Kinos.",
+      "source": "https://www.dhm.de/lemo/biografie/fritz-lang"
+    },
+    {
+      "question": "Welcher SPD-Vorsitzende sprach im März 1933 im Reichstag gegen das Ermächtigungsgesetz?",
+      "answer": "Otto Wels",
+      "distractors": ["Kurt Schumacher", "Willy Brandt", "Erich Ollenhauer"],
+      "explanation": "Es war Wels’ letzte Rede im Reichstag. Wenig später half er, die SPD im Exil neu zu organisieren.",
+      "source": "https://www.dhm.de/lemo/biografie/otto-wels"
+    },
+    {
+      "question": "Welchem deutschen Journalisten verbot das NS-Regime, seinen Friedensnobelpreis in Oslo entgegenzunehmen?",
+      "answer": "Carl von Ossietzky",
+      "distractors": ["Thomas Mann", "Kurt Tucholsky", "Stefan Zweig"],
+      "explanation": "Ossietzky erhielt 1936 rückwirkend den Preis für 1935. Die Verleihung in Oslo fand ohne ihn statt.",
+      "source": "https://www.dhm.de/lemo/biografie/carl-von-ossietzky"
+    },
+    {
+      "question": "Welche Physikerin erklärte zusammen mit ihrem Neffen Otto Robert Frisch die Kernspaltung theoretisch?",
+      "answer": "Lise Meitner",
+      "distractors": ["Emmy Noether", "Marie Curie", "Maria Goeppert-Mayer"],
+      "explanation": "Meitner war 1938 aus Deutschland nach Schweden geflohen. Sie blieb mit den Berliner Forschern in Kontakt.",
+      "source": "https://www.dhm.de/lemo/biografie/lise-meitner"
+    },
+    {
+      "question": "Welcher Schreiner versuchte im November 1939 in München, Hitler durch ein Attentat zu stoppen?",
+      "answer": "Georg Elser",
+      "distractors": ["Claus Schenk Graf von Stauffenberg", "Henning von Tresckow", "Julius Leber"],
+      "explanation": "Hitler verließ den Bürgerbräukeller früher als erwartet. Elser wurde noch am selben Abend festgenommen.",
+      "source": "https://www.dhm.de/lemo/biografie/johann-georg-elser"
+    },
+    {
+      "question": "In welchem Beruf leistete Dietrich Bonhoeffer als Mitglied der Bekennenden Kirche Widerstand gegen das NS-Regime?",
+      "answer": "Evangelischer Pfarrer",
+      "distractors": ["Katholischer Bischof", "Jüdischer Rabbiner", "Orthodoxer Priester"],
+      "explanation": "Bonhoeffer war Theologe und arbeitete in Berlin unter anderem als Studentenpfarrer.",
+      "source": "https://www.dhm.de/lemo/biografie/dietrich-bonhoeffer"
+    },
+    {
+      "question": "Wogegen wandte sich der Münsteraner Bischof Clemens August Graf von Galen 1941 in einer bekannten Predigt?",
+      "answer": "Gegen die Ermordung kranker und behinderter Menschen",
+      "distractors": ["Gegen die Einführung der allgemeinen Schulpflicht", "Gegen die Einführung des Frauenwahlrechts", "Gegen die Abschaffung der Monarchie"],
+      "explanation": "Der Bischof verurteilte die von den Nationalsozialisten als „Euthanasie“ bezeichneten Morde. Kopien der Predigten verbreiteten sich im Land.",
+      "source": "https://www.dhm.de/lemo/biografie/clemens-august-graf-von-galen"
+    },
+    {
+      "question": "Wozu nutzte der Jurist Hans von Dohnanyi 1942 das „Unternehmen Sieben“?",
+      "answer": "Um verfolgten Juden zur Flucht zu verhelfen",
+      "distractors": ["Um einen Rundfunksender zu gründen", "Um eine Exilregierung zu bilden", "Um eine Untergrundzeitung zu drucken"],
+      "explanation": "Dohnanyi tarnte die Verfolgten als Mitarbeiter des militärischen Nachrichtendienstes und brachte sie so in Sicherheit.",
+      "source": "https://www.dhm.de/lemo/biografie/hans-von-dohnanyi"
+    },
+    {
+      "question": "Welches Mädchen aus Frankfurt am Main beschrieb in einem Tagebuch das Leben im Amsterdamer Hinterhaus?",
+      "answer": "Anne Frank",
+      "distractors": ["Sophie Scholl", "Hilde Domin", "Else Lasker-Schüler"],
+      "explanation": "Anne schrieb auf Niederländisch. In dem Versteck lebte ihre Familie mit vier weiteren Menschen.",
+      "source": "https://www.dhm.de/lemo/biografie/anne-frank"
+    },
+    {
+      "question": "Wo wurden Sophie und Hans Scholl 1943 beim Verteilen von Flugblättern entdeckt?",
+      "answer": "In der Münchner Universität",
+      "distractors": ["Am Berliner Hauptbahnhof", "Im Kölner Dom", "Vor dem Hamburger Rathaus"],
+      "explanation": "Ein Hausmeister hielt die Geschwister fest. Die Flugblätter der Weißen Rose riefen zum Widerstand gegen die NS-Diktatur auf.",
+      "source": "https://www.dhm.de/lemo/biografie/sophie-scholl"
+    },
+    {
+      "question": "Welche Widerstandsgruppe beriet auf dem Gut von Helmuth James Graf von Moltke über ein Deutschland nach Hitler?",
+      "answer": "Kreisauer Kreis",
+      "distractors": ["Weiße Rose", "Edelweißpiraten", "Rote Kapelle"],
+      "explanation": "Auf dem Gut im schlesischen Kreisau entwarfen Menschen mit unterschiedlichen Überzeugungen Pläne für eine neue politische Ordnung.",
+      "source": "https://www.dhm.de/lemo/biografie/helmuth-james-graf-von-moltke"
+    },
+    {
+      "question": "Welcher Unternehmer schützte zusammen mit seiner Frau Emilie viele jüdische Beschäftigte seiner Fabrik vor der Ermordung?",
+      "answer": "Oskar Schindler",
+      "distractors": ["Robert Bosch", "Ferdinand Porsche", "Gustav Krupp von Bohlen und Halbach"],
+      "explanation": "Das Ehepaar verbesserte die Versorgung der Zwangsarbeiter. Bei der Verlegung des Betriebs aus Krakau konnte Schindler viele von ihnen mitnehmen.",
+      "source": "https://www.dhm.de/lemo/biografie/oskar-schindler"
+    },
+    {
+      "question": "Wen vertrat der spätere Bundespräsident Richard von Weizsäcker 1948 und 1949 als Hilfsverteidiger in Nürnberg?",
+      "answer": "Seinen Vater",
+      "distractors": ["Seinen Bruder", "Seinen Onkel", "Seinen Großvater"],
+      "explanation": "Als junger Jurist unterstützte er im Wilhelmstraßen-Prozess den Anwalt seines Vaters Ernst von Weizsäcker.",
+      "source": "https://www.hdg.de/lemo/biografie/richard-von-weizsaecker.html"
+    },
+    {
+      "question": "Welches Nachrichtenmagazin gründete der Journalist Rudolf Augstein 1947 mit zwei Partnern?",
+      "answer": "Der Spiegel",
+      "distractors": ["Focus", "Stern", "Cicero"],
+      "explanation": "Die drei übernahmen das Blatt „Diese Woche“ von der britischen Militärverwaltung und gaben ihm einen neuen Namen.",
+      "source": "https://www.hdg.de/lemo/biografie/rudolf-augstein.html"
+    },
+    {
+      "question": "Welche Zeitung prägte Marion Gräfin Dönhoff als Journalistin und Herausgeberin?",
+      "answer": "Die Zeit",
+      "distractors": ["Frankfurter Rundschau", "Süddeutsche Zeitung", "Die Welt"],
+      "explanation": "Dönhoff begann bei der „Zeit“ als freie Mitarbeiterin und übernahm später die Leitung des Politikressorts.",
+      "source": "https://www.hdg.de/lemo/biografie/marion-graefin-doenhoff.html"
+    },
+    {
+      "question": "Wer führte die deutsche Fußballmannschaft beim WM-Sieg in Bern 1954 als Kapitän an?",
+      "answer": "Fritz Walter",
+      "distractors": ["Helmut Rahn", "Horst Eckel", "Toni Turek"],
+      "explanation": "Der Spielmacher aus Kaiserslautern trug bei insgesamt 30 Länderspielen die Kapitänsbinde.",
+      "source": "https://www.hdg.de/lemo/biografie/fritz-walter.html"
+    },
+    {
+      "question": "Welcher Roman verhalf Günter Grass 1959 zum literarischen Durchbruch?",
+      "answer": "Die Blechtrommel",
+      "distractors": ["Hundejahre", "Der Butt", "Ein weites Feld"],
+      "explanation": "Schon für das Manuskript erhielt Grass einen Preis der Gruppe 47. 1979 kam die Verfilmung ins Kino.",
+      "source": "https://www.hdg.de/lemo/biografie/guenter-grass.html"
+    },
+    {
+      "question": "Welcher DDR-Politiker erklärte im Juni 1961, niemand habe die Absicht, eine Mauer zu errichten?",
+      "answer": "Walter Ulbricht",
+      "distractors": ["Erich Honecker", "Willi Stoph", "Egon Krenz"],
+      "explanation": "Ulbricht machte die Aussage am 15. Juni auf einer Pressekonferenz. Knapp zwei Monate später wurde die Grenze in Berlin abgeriegelt.",
+      "source": "https://www.hdg.de/lemo/jahreschronik/1961/"
+    },
+    {
+      "question": "Welcher hessische Generalstaatsanwalt trieb die Frankfurter Auschwitz-Prozesse voran?",
+      "answer": "Fritz Bauer",
+      "distractors": ["Carlo Schmid", "Gustav Heinemann", "Roman Herzog"],
+      "explanation": "Bauer setzte sich für die Verfolgung von NS-Verbrechen ein und half auch dabei, Adolf Eichmann aufzuspüren.",
+      "source": "https://www.hdg.de/lemo/biografie/fritz-bauer.html"
+    },
+    {
+      "question": "Welche Schriftstellerin setzte sich 1963 in „Der geteilte Himmel“ mit der deutschen Teilung auseinander?",
+      "answer": "Christa Wolf",
+      "distractors": ["Anna Seghers", "Ingeborg Bachmann", "Herta Müller"],
+      "explanation": "Für das Buch erhielt Wolf den Heinrich-Mann-Preis. Schon 1964 wurde es verfilmt.",
+      "source": "https://www.hdg.de/lemo/biografie/christa-wolf.html"
+    },
+    {
+      "question": "Welche Schauspielerin erhielt durch die Fernsehserie „Die Unverbesserlichen“ den Beinamen „Mutter der Nation“?",
+      "answer": "Inge Meysel",
+      "distractors": ["Ruth Leuwerik", "Liselotte Pulver", "Senta Berger"],
+      "explanation": "Meysel spielte Käthe Scholz. Von 1965 bis 1971 lief jedes Jahr zum Muttertag eine neue Folge.",
+      "source": "https://www.hdg.de/lemo/biografie/inge-meysel.html"
+    },
+    {
+      "question": "In welcher Bewegung wurde Rudi Dutschke in den 1960er-Jahren als Redner bekannt?",
+      "answer": "In der Studentenbewegung",
+      "distractors": ["In der Jugendbewegung Wandervogel", "In der Gewerkschaftsbewegung", "In der westdeutschen Hausbesetzerbewegung"],
+      "explanation": "Dutschke engagierte sich im Sozialistischen Deutschen Studentenbund unter anderem gegen den Vietnamkrieg.",
+      "source": "https://www.hdg.de/lemo/biografie/rudi-dutschke.html"
+    },
+    {
+      "question": "Was drückte Willy Brandt 1970 mit seinem Kniefall am Denkmal für den Aufstand im Warschauer Ghetto aus?",
+      "answer": "Trauer und eine Bitte um Vergebung",
+      "distractors": ["Dank für den Abzug fremder Truppen", "Zustimmung zum Warschauer Pakt", "Protest gegen die deutsche Teilung"],
+      "explanation": "Brandt gedachte der Opfer der NS-Verbrechen. Die stille Geste wurde zu einem Zeichen der Anerkennung deutscher Schuld.",
+      "source": "https://www.bundestag.de/resource/blob/810762/Kniefall-von-Bundeskanzler-Willy-Brandt-in-Warschau.pdf#page=2"
+    },
+    {
+      "question": "Welche beiden ungewöhnlichen Materialien verwendete der Künstler Joseph Beuys besonders häufig?",
+      "answer": "Filz und Fett",
+      "distractors": ["Glas und Salz", "Gummi und Seide", "Asche und Sand"],
+      "explanation": "Beuys verband diese Materialien mit einer von ihm erzählten Rettungsgeschichte aus dem Krieg, die zum Mythos wurde.",
+      "source": "https://www.hdg.de/lemo/biografie/joseph-beuys.html"
+    },
+    {
+      "question": "Welcher spätere Bundespräsident landete 1974 mit einem Volkslied einen Hit in den deutschen Charts?",
+      "answer": "Walter Scheel",
+      "distractors": ["Gustav Heinemann", "Karl Carstens", "Theodor Heuss"],
+      "explanation": "Scheel sang mit einem Düsseldorfer Männerchor im Fernsehen. Die Aufnahme erreichte im Januar 1974 Platz fünf der deutschen Singlecharts.",
+      "source": "https://www.hdg.de/lemo/biografie/walter-scheel/"
+    },
+    {
+      "question": "Welchem Liedermacher entzog die DDR 1976 nach einem Konzert in Köln die Staatsbürgerschaft?",
+      "answer": "Wolf Biermann",
+      "distractors": ["Reinhard Mey", "Klaus Hoffmann", "Hannes Wader"],
+      "explanation": "Die Ausbürgerung des regimekritischen Künstlers löste auf beiden Seiten der innerdeutschen Grenze Proteste aus.",
+      "source": "https://www.hdg.de/lemo/biografie/wolf-biermann"
+    },
+    {
+      "question": "Welche Künstlerin gründete im September 1989 die DDR-Bürgerbewegung „Neues Forum“ mit?",
+      "answer": "Bärbel Bohley",
+      "distractors": ["Christa Wolf", "Katarina Witt", "Nina Hagen"],
+      "explanation": "Bohley hatte sich schon zuvor für Menschenrechte eingesetzt. Dem Neuen Forum schlossen sich rasch viele DDR-Bürger an.",
+      "source": "https://www.hdg.de/lemo/biografie/baerbel-bohley"
+    },
+    {
+      "question": "Wer folgte Erich Honecker im Oktober 1989 als Generalsekretär der SED?",
+      "answer": "Egon Krenz",
+      "distractors": ["Hans Modrow", "Willi Stoph", "Günter Schabowski"],
+      "explanation": "Krenz hatte lange als enger Vertrauter Honeckers gegolten. Er blieb nur wenige Wochen an der Parteispitze.",
+      "source": "https://www.hdg.de/lemo/biografie/egon-krenz"
+    },
+    {
+      "question": "Wessen Antwort zur Reisefreiheit löste am 9. November 1989 einen Ansturm auf die Berliner Grenze aus?",
+      "answer": "Günter Schabowski",
+      "distractors": ["Erich Mielke", "Egon Krenz", "Gregor Gysi"],
+      "explanation": "Schabowski erklärte vor laufenden Kameras, die Reiseregelung gelte sofort. Noch am selben Abend öffneten sich die Übergänge.",
+      "source": "https://www.hdg.de/lemo/biografie/guenter-schabowski.html"
+    },
+    {
+      "question": "Welcher Partei gehörte der langjährige Außenminister Hans-Dietrich Genscher in der Bundesrepublik an?",
+      "answer": "FDP",
+      "distractors": ["CDU", "SPD", "CSU"],
+      "explanation": "Der aus der Gegend von Halle stammende Jurist trat 1952 der FDP bei und wirkte später an der deutschen Einheit mit.",
+      "source": "https://www.hdg.de/lemo/biografie/hans-dietrich-genscher.html"
+    },
+    {
+      "question": "Wer erhielt durch die Wiedervereinigung 1990 den Beinamen „Kanzler der Einheit“?",
+      "answer": "Helmut Kohl",
+      "distractors": ["Helmut Schmidt", "Willy Brandt", "Gerhard Schröder"],
+      "explanation": "Kohl setzte sich nach dem Mauerfall für die Vereinigung der beiden deutschen Staaten ein. Er war von 1982 bis 1998 Bundeskanzler.",
+      "source": "https://www.bundestag.de/webarchiv/textarchiv/2010/29101652_kw13_kohl-201396"
     }
   ]
 }

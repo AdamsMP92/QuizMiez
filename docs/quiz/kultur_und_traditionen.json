@@ -1,0 +1,705 @@
+{
+  "category": "Kultur und Traditionen",
+  "questions": [
+    {
+      "question": "Welcher englischsprachige Sketch gehört in Deutschland seit Jahrzehnten zum Silvesterprogramm im Fernsehen?",
+      "answer": "Dinner for One",
+      "distractors": ["Die Weihnachtsfeier", "The Dinner Party", "Dinner at Eight"],
+      "explanation": "Der kurze Sketch mit Miss Sophie und ihrem Butler James läuft bei vielen Sendern zum Jahreswechsel.",
+      "source": "https://www.deutschland.de/de/topic/leben/silvester-in-deutschland"
+    },
+    {
+      "question": "Warum essen manche Familien zu Silvester traditionell Linsensuppe?",
+      "answer": "Die Linsen erinnern an Münzen",
+      "distractors": ["Der Duft soll den Winter vertreiben", "Die Linsen stehen für Schneeflocken", "Die Suppe soll das Wetter vorhersagen"],
+      "explanation": "Die runden Linsen stehen für Geld. Der Brauch soll Wohlstand im neuen Jahr bringen.",
+      "source": "https://www.deutschland.de/de/topic/leben/silvester-in-deutschland"
+    },
+    {
+      "question": "Jeder Gast hat an Silvester ein Pfännchen und überbackt Gemüse mit Käse. Was gibt es zu essen?",
+      "answer": "Raclette",
+      "distractors": ["Fondue", "Rösti", "Käsespätzle"],
+      "explanation": "Beim Raclette schmilzt der Käse in der Hitze des Tischofens. Das ursprünglich schweizerische Gericht ist auch in Deutschland beliebt.",
+      "source": "https://www.deutschland.de/de/topic/leben/silvester-in-deutschland"
+    },
+    {
+      "question": "Welche drei Motive findet man zum Jahreswechsel oft zusammen als Glücksbringer?",
+      "answer": "Schwein, Kleeblatt und Hufeisen",
+      "distractors": ["Hase, Küken und Osterei", "Brezel, Maßkrug und Lebkuchenherz", "Sonne, Mond und Laterne"],
+      "explanation": "Kleine Figuren und Karten mit diesen Motiven sollen Glück für das neue Jahr wünschen.",
+      "source": "https://www.deutschland.de/de/topic/leben/silvester-in-deutschland"
+    },
+    {
+      "question": "Welcher Feiertag am 6. Januar ist auch unter dem Namen Epiphanias bekannt?",
+      "answer": "Dreikönigstag",
+      "distractors": ["Allerheiligen", "Christi Himmelfahrt", "Reformationstag"],
+      "explanation": "Der Dreikönigstag gehört zum Weihnachtsfestkreis. In vielen Orten sind um diesen Tag die Sternsinger unterwegs.",
+      "source": "https://www.religionen-entdecken.de/lexikon/w/weihnachtsfestkreis"
+    },
+    {
+      "question": "Wie heißt im christlichen Kalender der Sonntag unmittelbar vor Ostern?",
+      "answer": "Palmsonntag",
+      "distractors": ["Pfingstsonntag", "Totensonntag", "Erster Advent"],
+      "explanation": "Mit dem Palmsonntag beginnt die Karwoche. Er erinnert an den Einzug Jesu in Jerusalem.",
+      "source": "https://www.ekd.de/karwoche-94511.htm"
+    },
+    {
+      "question": "Woran erinnern christliche Gemeinden am Gründonnerstag?",
+      "answer": "An das letzte Abendmahl Jesu",
+      "distractors": ["An die Geburt Jesu", "An die Taufe Jesu", "An die Ankunft der Weisen"],
+      "explanation": "Nach der biblischen Erzählung aß Jesus ein letztes Mal mit seinen Jüngern, bevor er verhaftet wurde.",
+      "source": "https://www.ekd.de/karwoche-94511.htm"
+    },
+    {
+      "question": "Welcher Tag vor Ostern erinnert an die Kreuzigung Jesu?",
+      "answer": "Karfreitag",
+      "distractors": ["Aschermittwoch", "Gründonnerstag", "Palmsonntag"],
+      "explanation": "Am Karfreitag denken Christen an das Leiden und Sterben Jesu. In vielen Kirchen findet am Nachmittag ein Gottesdienst statt.",
+      "source": "https://www.ekd.de/karwoche-94511.htm"
+    },
+    {
+      "question": "Was feiern Christinnen und Christen am Ostersonntag?",
+      "answer": "Die Auferstehung Jesu",
+      "distractors": ["Die Geburt Jesu", "Die Himmelfahrt Jesu", "Die Taufe Jesu"],
+      "explanation": "Nach christlichem Glauben ist Jesus von den Toten auferstanden. Ostern ist das wichtigste Fest im Christentum.",
+      "source": "https://www.deutschland.de/de/topic/leben/ostern-in-deutschland-traditionen"
+    },
+    {
+      "question": "Was suchen viele Kinder in Deutschland am Ostermorgen im Garten oder in der Wohnung?",
+      "answer": "Bunt gefärbte Eier",
+      "distractors": ["Gefüllte Nikolausstiefel", "Kleine Schultüten", "Laternen aus Papier"],
+      "explanation": "Eier gelten im Christentum als Zeichen der Auferstehung. Neben bemalten Eiern verstecken viele Familien auch Süßigkeiten.",
+      "source": "https://www.deutschland.de/de/topic/leben/ostern-in-deutschland-traditionen"
+    },
+    {
+      "question": "Warum fällt das Osterfest in Deutschland nicht jedes Jahr auf dasselbe Datum?",
+      "answer": "Sein Termin richtet sich nach dem Mond",
+      "distractors": ["Der erste Aprilsonntag ist festgelegt", "Entscheidend ist der längste Tag des Jahres", "Die Umstellung auf Sommerzeit gibt ihn vor"],
+      "explanation": "Für das westliche Osterdatum zählt der Sonntag nach dem ersten kirchlich berechneten Frühlingsvollmond.",
+      "source": "https://www.deutschland.de/de/topic/leben/ostern-in-deutschland-traditionen"
+    },
+    {
+      "question": "Wann findet der traditionelle „Tanz in den Mai“ statt?",
+      "answer": "In der Nacht vom 30. April auf den 1. Mai",
+      "distractors": ["Am Abend des 1. Mai", "In der Nacht zum 15. Mai", "Am letzten Maiwochenende"],
+      "explanation": "Mit Tanz und Musik begrüßen viele Menschen den Mai. Diese Nacht heißt auch Walpurgisnacht.",
+      "source": "https://www.hanisauland.de/index.php/wissen/kalender-allgemein/kalender/walpurgisnacht"
+    },
+    {
+      "question": "Auf welchem Harzer Berg sollen sich der Sage nach in der Walpurgisnacht Hexen treffen?",
+      "answer": "Auf dem Brocken",
+      "distractors": ["Auf dem Wurmberg", "Auf dem Bocksberg", "Auf dem Acker"],
+      "explanation": "Der Sage nach fliegen die Hexen auf Besen zum Brocken und tanzen dort um ein Feuer.",
+      "source": "https://www.hanisauland.de/index.php/wissen/kalender-allgemein/kalender/walpurgisnacht"
+    },
+    {
+      "question": "Welches Zeichen für die anbrechende warme Jahreszeit schmückt man vielerorts mit bunten Bändern?",
+      "answer": "Einen Maibaum",
+      "distractors": ["Einen Adventskranz", "Eine Weihnachtspyramide", "Eine Erntekrone"],
+      "explanation": "Der Maibaum wird vielerorts rund um den 1. Mai aufgestellt und begrüßt den nahenden Sommer.",
+      "source": "https://www.hanisauland.de/index.php/wissen/kalender-allgemein/kalender/walpurgisnacht"
+    },
+    {
+      "question": "Auf welchen Wochentag fällt Christi Himmelfahrt immer?",
+      "answer": "Donnerstag",
+      "distractors": ["Dienstag", "Freitag", "Sonntag"],
+      "explanation": "Vom Ostersonntag als erstem Tag aus gezählt ist Himmelfahrt der 40. Tag der Osterzeit.",
+      "source": "https://www.ekd.de/christi-himmelfahrt-Basiswissen-Glauben-56098.htm"
+    },
+    {
+      "question": "Welches Ereignis steht im Mittelpunkt des christlichen Pfingstfestes?",
+      "answer": "Der Heilige Geist kommt zu den Jüngern",
+      "distractors": ["Jesus wird in Bethlehem geboren", "Die Weisen folgen einem Stern", "Jesus zieht in Jerusalem ein"],
+      "explanation": "Die Apostelgeschichte erzählt, dass die Jünger daraufhin in verschiedenen Sprachen sprechen konnten.",
+      "source": "https://www.ekd.de/Pfingsten-Basiswissen-Glauben-56258.htm"
+    },
+    {
+      "question": "In welcher Form wird der Heilige Geist in der biblischen Pfingsterzählung sichtbar?",
+      "answer": "Als Feuerzungen",
+      "distractors": ["Als Regenbogen", "Als leuchtender Stern", "Als brennender Dornbusch"],
+      "explanation": "Die Apostelgeschichte beschreibt ein mächtiges Brausen und Feuerzungen über den Versammelten.",
+      "source": "https://www.ekd.de/Pfingsten-Basiswissen-Glauben-56258.htm"
+    },
+    {
+      "question": "Warum liegen in vielen Kirchen beim Erntedankfest Äpfel, Getreide und Gemüse vor dem Altar?",
+      "answer": "Als Dank für die Ernte",
+      "distractors": ["Zur Begrüßung des Frühlings", "Zur Erinnerung an den Dreikönigstag", "Als Zeichen für den Beginn der Fastenzeit"],
+      "explanation": "Die Gaben machen sichtbar, was die Natur hervorgebracht hat. Das Fest erinnert auch daran, sorgsam mit Lebensmitteln umzugehen.",
+      "source": "https://www.ekd.de/Erntedank-Basiswissen-Glauben-65579.htm"
+    },
+    {
+      "question": "Wann feiern viele Kirchengemeinden in Deutschland das Erntedankfest?",
+      "answer": "Am ersten Sonntag im Oktober",
+      "distractors": ["Am ersten Sonntag im März", "Am letzten Sonntag im Juni", "Am vierten Advent"],
+      "explanation": "Regional kann der Termin abweichen. In einigen Weinbaugebieten wartet man zum Beispiel die Weinlese ab.",
+      "source": "https://www.ekd.de/Erntedank-Basiswissen-Glauben-65579.htm"
+    },
+    {
+      "question": "Was teilte der heilige Martin der Legende nach mit einem frierenden Bettler?",
+      "answer": "Seinen Mantel",
+      "distractors": ["Seine Stiefel", "Seinen Helm", "Sein Pferd"],
+      "explanation": "Martin soll den Mantel mit seinem Schwert geteilt haben. An seinem Festtag steht deshalb das Teilen im Mittelpunkt.",
+      "source": "https://www.religionen-entdecken.de/lexikon/s/sankt-martin"
+    },
+    {
+      "question": "Was tragen Kinder beim Martinsumzug am 11. November durch die Straßen?",
+      "answer": "Selbst gebastelte Laternen",
+      "distractors": ["Geschmückte Maibäume", "Bemalte Ostereier", "Gefüllte Schultüten"],
+      "explanation": "Die Kinder singen Martinslieder. Mancherorts spielt ein Reiter die Geschichte vom geteilten Mantel nach.",
+      "source": "https://www.religionen-entdecken.de/lexikon/s/sankt-martin"
+    },
+    {
+      "question": "In welcher Stadt entwickelte Johann Hinrich Wichern 1839 den ersten Adventskranz?",
+      "answer": "Hamburg",
+      "distractors": ["Nürnberg", "Dresden", "Köln"],
+      "explanation": "Im Rauhen Haus wollte Wichern den Kindern zeigen, wie lange sie noch auf Weihnachten warten mussten.",
+      "source": "https://www.ekd.de/news_2009_11_27_2_wichern_adventskranz.htm"
+    },
+    {
+      "question": "Warum hatte Wicherns ursprünglicher Adventskranz mehr als vier Kerzen?",
+      "answer": "Für jeden Tag wurde eine angezündet",
+      "distractors": ["Jedes Kind bekam eine eigene", "Sie standen für die Monate des Jahres", "Sie zeigten die Stunden des Tages an"],
+      "explanation": "Rote Kerzen markierten die Wochentage, weiße die Sonntage. So konnten die Kinder die Zeit bis Weihnachten abzählen.",
+      "source": "https://www.ekd.de/news_2009_11_27_2_wichern_adventskranz.htm"
+    },
+    {
+      "question": "Was bedeutet „Bescherung“ an Heiligabend?",
+      "answer": "Die Weihnachtsgeschenke werden verteilt",
+      "distractors": ["Der Weihnachtsbaum wird abgeholt", "Die ersten Plätzchen werden gebacken", "Die Adventszeit beginnt"],
+      "explanation": "In vielen Familien findet die Bescherung am 24. Dezember statt, häufig am geschmückten Weihnachtsbaum.",
+      "source": "https://www.deutschland.de/de/topic/leben/wie-deutschland-weihnachten-feiert"
+    },
+    {
+      "question": "Welches einfache Gericht mit Würstchen kommt in vielen deutschen Familien an Heiligabend auf den Tisch?",
+      "answer": "Kartoffelsalat",
+      "distractors": ["Spargelsuppe", "Zwiebelkuchen", "Milchreis"],
+      "explanation": "Kartoffelsalat lässt sich vorbereiten. So bleibt am Abend mehr Zeit für das gemeinsame Feiern.",
+      "source": "https://www.deutschland.de/de/topic/leben/wie-deutschland-weihnachten-feiert"
+    },
+    {
+      "question": "Was ist eine Schultüte?",
+      "answer": "Eine gefüllte Tüte zum ersten Schultag",
+      "distractors": ["Ein Beutel für das Sportzeug", "Eine Hülle für das Abschlusszeugnis", "Eine Schutzhülle für Schulbücher"],
+      "explanation": "Die auch Zuckertüte genannte Überraschung enthält oft kleine Geschenke, Schulmaterial und Süßigkeiten.",
+      "source": "https://www.industriemuseum-chemnitz.de/details-objekt-des-monats-archiv/zuckertuete"
+    },
+    {
+      "question": "In welchen beiden Regionen liegen frühe Wurzeln des Brauchs, Kindern zur Einschulung eine Zuckertüte zu schenken?",
+      "answer": "In Sachsen und Thüringen",
+      "distractors": ["In Bremen und Hamburg", "Im Saarland und in der Pfalz", "In Baden und Württemberg"],
+      "explanation": "Aus Sachsen und Thüringen ist der Brauch schon aus der ersten Hälfte des 19. Jahrhunderts bekannt.",
+      "source": "https://www.industriemuseum-chemnitz.de/details-objekt-des-monats-archiv/zuckertuete"
+    },
+    {
+      "question": "Welches Grundrecht schützt in Deutschland die Entscheidung, welcher Religion jemand angehören möchte?",
+      "answer": "Religionsfreiheit",
+      "distractors": ["Pressefreiheit", "Berufsfreiheit", "Versammlungsfreiheit"],
+      "explanation": "Man darf seinen Glauben wählen, wechseln oder auch keiner Religion angehören. Das Grundgesetz schützt diese Freiheit.",
+      "source": "https://www.religionen-entdecken.de/lexikon/r/religionsfreiheit-in-der-gesellschaft"
+    },
+    {
+      "question": "Wie heißt das Haus, in dem eine jüdische Gemeinde zum Gottesdienst zusammenkommt?",
+      "answer": "Synagoge",
+      "distractors": ["Moschee", "Kapelle", "Kathedrale"],
+      "explanation": "In der Synagoge betet die Gemeinde gemeinsam. Ein wichtiger Bestandteil vieler Gottesdienste ist die Lesung aus der Tora.",
+      "source": "https://www.religionen-entdecken.de/lexikon/g/gottesdienst-im-judentum"
+    },
+    {
+      "question": "Wie heißt der wöchentliche Ruhetag im Judentum?",
+      "answer": "Schabbat",
+      "distractors": ["Jom Kippur", "Pessach", "Chanukka"],
+      "explanation": "Der Schabbat beginnt am Freitagabend und dauert bis zum Samstagabend. Viele Familien nehmen sich Zeit zum Ausruhen und Feiern.",
+      "source": "https://www.religionen-entdecken.de/lexikon/f/feste-und-feiertage-im-judentum"
+    },
+    {
+      "question": "Wozu dient der Zeigestab, der in einer Synagoge beim Vorlesen aus der Tora verwendet wird?",
+      "answer": "Der Text lässt sich berührungslos verfolgen",
+      "distractors": ["Er hält die Schriftrolle aufgerollt", "Er zeigt die Gebetszeiten an", "Er dient als Taktstock für den Chor"],
+      "explanation": "Der Stab heißt Jad oder Yad. Wer ihm mit den Augen folgt, muss die wertvolle Schriftrolle nicht mit den Fingern berühren.",
+      "source": "https://www.religionen-entdecken.de/fragen/4402/welche-gegenstaende-gibt-es-in-der-synagoge"
+    },
+    {
+      "question": "Wie viele Arme hat eine Chanukkia, der besondere Leuchter für das jüdische Lichterfest?",
+      "answer": "Neun",
+      "distractors": ["Vier", "Sieben", "Zwölf"],
+      "explanation": "Acht Lichter stehen für die acht Festtage. Mit dem neunten Licht, dem Schamasch, werden die anderen entzündet.",
+      "source": "https://www.religionen-entdecken.de/lexikon/c/chanukkia"
+    },
+    {
+      "question": "Was soll der Überlieferung nach beim Lichtwunder geschehen sein, an das Chanukka erinnert?",
+      "answer": "Ein kleiner Ölvorrat brannte acht Tage lang",
+      "distractors": ["Ein Stern zeigte den Weg nach Ägypten", "Kerzen entzündeten sich bei Regen", "Die Sonne ging sieben Tage lang nicht unter"],
+      "explanation": "Der Überlieferung nach brannte der Leuchter im Tempel mit einem kleinen Ölvorrat überraschend lange.",
+      "source": "https://www.religionen-entdecken.de/lexikon/c/chanukkia"
+    },
+    {
+      "question": "Zu welchem jüdischen Fest gehören die ungesäuerten Brotfladen namens Matzen?",
+      "answer": "Pessach",
+      "distractors": ["Chanukka", "Purim", "Rosch ha-Schana"],
+      "explanation": "Matzen erinnern an den eiligen Auszug aus Ägypten. Der Erzählung nach blieb damals keine Zeit, den Teig aufgehen zu lassen.",
+      "source": "https://www.religionen-entdecken.de/lexikon/matzen"
+    },
+    {
+      "question": "Wie heißt ein muslimisches Gebetshaus?",
+      "answer": "Moschee",
+      "distractors": ["Synagoge", "Basilika", "Kapelle"],
+      "explanation": "Eine Moschee dient dem gemeinsamen Gebet. Viele Gemeinden treffen sich dort auch zum Lernen und zum Austausch.",
+      "source": "https://www.religionen-entdecken.de/lexikon/m/moschee"
+    },
+    {
+      "question": "In Richtung welcher Stadt wenden sich Musliminnen und Muslime in Deutschland beim rituellen Gebet?",
+      "answer": "Mekka",
+      "distractors": ["Istanbul", "Kairo", "Medina"],
+      "explanation": "In Mekka befindet sich die Kaaba. Sie bestimmt die Gebetsrichtung für Gläubige in aller Welt.",
+      "source": "https://www.religionen-entdecken.de/lexikon/g/gebetsrichtung-im-islam"
+    },
+    {
+      "question": "Wie nennt man den Turm, von dem aus der Muezzin traditionell zum Gebet rief?",
+      "answer": "Minarett",
+      "distractors": ["Glockenturm", "Obelisk", "Pagode"],
+      "explanation": "Das Minarett gehört zu vielen Moscheen. Traditionell rief der Muezzin von einer Galerie weit oben am Turm.",
+      "source": "https://www.religionen-entdecken.de/lexikon/minarett"
+    },
+    {
+      "question": "Wie heißt der Fastenmonat im Islam?",
+      "answer": "Ramadan",
+      "distractors": ["Schawwal", "Safar", "Radschab"],
+      "explanation": "Im Ramadan fasten viele Gläubige von der Morgendämmerung bis zum Sonnenuntergang. Auch das Lesen im Koran spielt eine wichtige Rolle.",
+      "source": "https://www.religionen-entdecken.de/lexikon/f/feste-im-islam"
+    },
+    {
+      "question": "Was feiert eine Familie, die zum Zuckerfest einlädt?",
+      "answer": "Das Ende des Fastenmonats Ramadan",
+      "distractors": ["Den Jahresbeginn des Mondkalenders", "Den Beginn der Pilgerreise", "Den Geburtstag des Propheten"],
+      "explanation": "Das Fest des Fastenbrechens heißt auf Arabisch Id al-Fitr. In Deutschland ist auch der Name Zuckerfest verbreitet.",
+      "source": "https://www.religionen-entdecken.de/lexikon/f/feste-im-islam"
+    },
+    {
+      "question": "Warum fällt ein islamisches Fest im deutschen Kalender von Jahr zu Jahr auf ein anderes Datum?",
+      "answer": "Der islamische Kalender folgt dem Mond",
+      "distractors": ["Der Termin folgt der Frühlingssonne", "Die Erntezeit bestimmt den Termin", "Der erste Sonntag im Jahr gibt ihn vor"],
+      "explanation": "Ein Mondjahr ist kürzer als ein Sonnenjahr. Deshalb wandern die Feste im Laufe der Jahre durch die Jahreszeiten.",
+      "source": "https://www.religionen-entdecken.de/lexikon/f/feste-im-islam"
+    },
+    {
+      "question": "An welchem Wochentag findet im Islam das besondere gemeinschaftliche Mittagsgebet der Woche statt?",
+      "answer": "Freitag",
+      "distractors": ["Samstag", "Sonntag", "Montag"],
+      "explanation": "Viele Gläubige kommen zum Freitagsgebet in der Moschee zusammen.",
+      "source": "https://www.religionen-entdecken.de/lexikon/f/feste-im-islam"
+    },
+    {
+      "question": "Zu welchem hinduistischen Lichterfest stellen viele Familien kleine Öllampen auf?",
+      "answer": "Diwali",
+      "distractors": ["Holi", "Vesakh", "Pessach"],
+      "explanation": "Diwali heißt auch Divali. Die Lichter stehen unter anderem für den Sieg des Guten über das Böse.",
+      "source": "https://www.religionen-entdecken.de/lexikon/d/diwali"
+    },
+    {
+      "question": "Bei welchem hinduistischen Frühlingsfest bewerfen sich viele Feiernde mit Farbpulver?",
+      "answer": "Holi",
+      "distractors": ["Diwali", "Chanukka", "Vesakh"],
+      "explanation": "Bei Holi gehören bunte Farben und Wasser vielerorts zum gemeinsamen Feiern.",
+      "source": "https://www.religionen-entdecken.de/lexikon/f/feste-im-hinduismus"
+    },
+    {
+      "question": "An wen erinnert das buddhistische Vesakh-Fest?",
+      "answer": "An Buddha",
+      "distractors": ["An Konfuzius", "An Mahatma Gandhi", "An den Dalai Lama"],
+      "explanation": "Viele buddhistische Gemeinschaften feiern an diesem Tag Buddhas Geburt und Erleuchtung und erinnern an seinen Eingang ins Nirwana.",
+      "source": "https://www.religionen-entdecken.de/lexikon/v/vesakh"
+    },
+    {
+      "question": "Wer zieht um den Dreikönigstag in königlichen Gewändern von Haus zu Haus und sammelt Spenden?",
+      "answer": "Sternsinger",
+      "distractors": ["Wandergesellen", "Schützenvereine", "Karnevalsprinzen"],
+      "explanation": "Die Kinder und Jugendlichen erinnern an die Heiligen Drei Könige und unterstützen mit den Spenden Hilfsprojekte.",
+      "source": "https://www.unesco.de/staette/sternsingen/"
+    },
+    {
+      "question": "Welchen Wunsch drückt die lateinische Deutung des Türsegens „C+M+B“ aus?",
+      "answer": "Christus segne dieses Haus",
+      "distractors": ["Frieden auf allen Wegen", "Ein glückliches neues Jahr", "Möge die Ernte reich sein"],
+      "explanation": "Die Buchstaben stehen in dieser Deutung für „Christus mansionem benedicat“. Sie erinnern auch an die Namen der Heiligen Drei Könige.",
+      "source": "https://www.unesco.de/staette/sternsingen/"
+    },
+    {
+      "question": "Was entzünden Menschen beim Biikebrennen an der nordfriesischen Küste?",
+      "answer": "Große Feuer",
+      "distractors": ["Kleine Schwimmkerzen", "Adventskerzen", "Laternen an einem Maibaum"],
+      "explanation": "Beim gemeinsamen Feuerfest sollen nach altem Brauch böse Geister vertrieben und die neue Saat geschützt werden.",
+      "source": "https://www.unesco.de/staette/biikebrennen/"
+    },
+    {
+      "question": "Wann brennen auf Sylt, Amrum und Föhr traditionell die Biiken?",
+      "answer": "Am 21. Februar",
+      "distractors": ["Am 1. Januar", "Am 30. April", "Am 21. Juni"],
+      "explanation": "Auf den nordfriesischen Inseln, den Halligen und dem Festland kommen an diesem Abend viele Menschen an den Feuern zusammen.",
+      "source": "https://www.unesco.de/staette/biikebrennen/"
+    },
+    {
+      "question": "Woraus bestehen viele der kunstvoll geschnitzten Masken der schwäbisch-alemannischen Fastnacht?",
+      "answer": "Aus Holz",
+      "distractors": ["Aus Glas", "Aus Porzellan", "Aus Wachs"],
+      "explanation": "Die markanten Masken gehören zum Auftritt vieler Narrenfiguren in Südwestdeutschland.",
+      "source": "https://www.deutschland.de/de/topic/leben/deutschland-bundeslaender-feste-umzuege-traditionen"
+    },
+    {
+      "question": "Was meint man in vielen Orten Baden-Württembergs, wenn die „Fasnet“ bevorsteht?",
+      "answer": "Die Fastnacht",
+      "distractors": ["Das Erntedankfest", "Den Weihnachtsmarkt", "Die Weinlese"],
+      "explanation": "Fasnet ist ein regionaler Name für die schwäbisch-alemannische Fastnacht. Ihre Termine richten sich nach dem Osterfest.",
+      "source": "https://www.unesco.de/staette/schwaebisch-alemannische-fastnacht/"
+    },
+    {
+      "question": "Was beginnt im christlichen Kalender unmittelbar nach dem Karneval?",
+      "answer": "Die Fastenzeit vor Ostern",
+      "distractors": ["Die Adventszeit", "Die Weihnachtszeit", "Die Pfingstzeit"],
+      "explanation": "Zu den Wurzeln des Karnevals gehört, dass man vor dem Fasten gemeinsam noch verderbliche Vorräte aufbrauchte.",
+      "source": "https://www.unesco.de/staette/rheinischer-karneval-mit-all-seinen-lokalen-varianten"
+    },
+    {
+      "question": "Wie geht der traditionelle Kölner Karnevalsruf „Kölle …“ weiter?",
+      "answer": "Alaaf!",
+      "distractors": ["Helau!", "Ahoi!", "Narri!"],
+      "explanation": "In Köln ruft man „Kölle Alaaf!“. Im benachbarten Düsseldorf hört man dagegen oft „Helau!“.",
+      "source": "https://www.koeln.de/karneval/koelsches-karnevalslexikon/"
+    },
+    {
+      "question": "Was wünschen sich Kinder, wenn sie beim Kölner Rosenmontagszug „Kamelle!“ rufen?",
+      "answer": "Süßigkeiten",
+      "distractors": ["Papierschlangen", "Blumensträuße", "Pappnasen"],
+      "explanation": "Von den Wagen und aus den Fußgruppen werden beim Zug Bonbons und andere Süßigkeiten verteilt.",
+      "source": "https://www.koeln.de/karneval/koelsches-karnevalslexikon/"
+    },
+    {
+      "question": "Beim Straßenkarneval in Köln schenkt dir jemand ein „Strüßjer“. Was hast du nun in der Hand?",
+      "answer": "Einen kleinen Blumenstrauß",
+      "distractors": ["Einen bunten Luftballon", "Eine Tüte Bonbons", "Einen Karnevalsorden"],
+      "explanation": "„Strüßjer“ ist Kölsch für kleine Blumensträuße. Sie sind beim Karnevalsumzug besonders begehrt.",
+      "source": "https://www.koeln.de/karneval/koelsches-karnevalslexikon/"
+    },
+    {
+      "question": "Wen bezeichnet man in Köln während des Karnevals als „Jeck“?",
+      "answer": "Eine Person, die Karneval feiert",
+      "distractors": ["Nur den Fahrer des ersten Wagens", "Nur den Prinzen", "Ausschließlich den Zugleiter"],
+      "explanation": "Ob verkleidet am Straßenrand oder mitten im Zug, beim Karneval feiern die Jecken gemeinsam.",
+      "source": "https://www.koeln.de/karneval/koelsches-karnevalslexikon/"
+    },
+    {
+      "question": "Was geschieht mit dem „Nubbel“, der zur Karnevalszeit über vielen Kölner Kneipen hängt?",
+      "answer": "Er wird am Ende der Karnevalszeit verbrannt",
+      "distractors": ["Er kommt an die Spitze des Maibaums", "Er wird in einem Brunnen versenkt", "Er bekommt einen neuen Orden"],
+      "explanation": "Die Nubbelverbrennung in der Nacht zum Aschermittwoch markiert das Ende des Kölner Karnevals.",
+      "source": "https://www.koeln.de/karneval/koelsches-karnevalslexikon/"
+    },
+    {
+      "question": "Wer zapft beim offiziellen Anstich des Münchner Oktoberfests traditionell das erste Fass an?",
+      "answer": "Münchens Oberbürgermeister",
+      "distractors": ["Der Bundespräsident", "Der bayerische Ministerpräsident", "Der Vorsitzende des Stadtsportbundes"],
+      "explanation": "Der Anstich findet mittags im Festzelt Schottenhamel statt. Die erste Maß erhält traditionell der bayerische Ministerpräsident.",
+      "source": "https://www.muenchen.de/veranstaltungen/freizeit/brauchtum/der-anstich"
+    },
+    {
+      "question": "Welcher Ruf verkündet beim Münchner Oktoberfest, dass das erste Fass angezapft ist?",
+      "answer": "O’zapft is!",
+      "distractors": ["Kölle Alaaf!", "Glück auf!", "Leinen los!"],
+      "explanation": "Der bairische Ausruf bedeutet „Es ist angezapft!“. Damit ist die Wiesn offiziell eröffnet.",
+      "source": "https://www.muenchen.de/veranstaltungen/freizeit/brauchtum/der-anstich"
+    },
+    {
+      "question": "In welchem Festzelt wird das Münchner Oktoberfest traditionell eröffnet?",
+      "answer": "Im Schottenhamel",
+      "distractors": ["Im Hofbräu-Festzelt", "Im Augustiner-Festzelt", "In der Bräurosl"],
+      "explanation": "Auf der Theresienwiese beginnt das Oktoberfest mit dem Anstich im Schottenhamel. Die anderen Zelte folgen anschließend.",
+      "source": "https://www.muenchen.de/veranstaltungen/freizeit/brauchtum/der-anstich"
+    },
+    {
+      "question": "Welcher Teil des Oktoberfests entwickelte sich aus der Jubiläumsfeier zum 200-jährigen Bestehen?",
+      "answer": "Die Oide Wiesn",
+      "distractors": ["Der Einzug der Wiesnwirte", "Das erste Festzelt", "Der Anstich im Schottenhamel"],
+      "explanation": "Die historische Feier kam so gut an, dass die „Oide Wiesn“ als eigener Festbereich blieb.",
+      "source": "https://www.muenchen.de/veranstaltungen/oktoberfest/geschichte-des-oktoberfests-ereignisse-und-historische-fotos"
+    },
+    {
+      "question": "Welche Tiere ziehen bei der Tölzer Leonhardifahrt die festlich geschmückten Wagen?",
+      "answer": "Pferde",
+      "distractors": ["Ochsen", "Esel", "Ziegen"],
+      "explanation": "Bei der Wallfahrt in Bad Tölz ziehen Vierergespanne zur Leonhardikapelle. Dort erhalten Menschen und Pferde den Segen.",
+      "source": "https://www.unesco.de/staette/toelzer-leonhardifahrt/"
+    },
+    {
+      "question": "Welche Mutprobe soll im Rothenburger Festspiel „Der Meistertrunk“ die Stadt retten?",
+      "answer": "Einen großen Weinpokal in einem Zug leeren",
+      "distractors": ["Den höchsten Kirchturm erklimmen", "Die Stadtmauer ohne Leiter erklimmen", "Die Tauber im Winter durchschwimmen"],
+      "explanation": "Das Stück erzählt eine Sage aus dem Dreißigjährigen Krieg. Der Feldherr verspricht, die Stadt nach bestandener Probe zu verschonen.",
+      "source": "https://www.unesco.de/staette/historisches-festspiel-der-meistertrunk-zu-rothenburg-ob-der-tauber/"
+    },
+    {
+      "question": "Zu welchen Feiertagen wird in Rothenburg ob der Tauber traditionell „Der Meistertrunk“ aufgeführt?",
+      "answer": "Zu Pfingsten",
+      "distractors": ["Zu Weihnachten", "Zu Ostern", "Zu Neujahr"],
+      "explanation": "Das historische Festspiel erinnert an die Belagerung der Stadt im Jahr 1631.",
+      "source": "https://www.unesco.de/staette/historisches-festspiel-der-meistertrunk-zu-rothenburg-ob-der-tauber/"
+    },
+    {
+      "question": "Welches Fabelwesen steht im Mittelpunkt des berühmten Volksschauspiels in Furth im Wald?",
+      "answer": "Ein Drache",
+      "distractors": ["Ein Einhorn", "Ein Greif", "Ein Riese"],
+      "explanation": "Der Further Drachenstich ist eine jahrhundertealte Tradition. Die Rollen von Ritter und Ritterin werden jedes Jahr neu besetzt.",
+      "source": "https://www.unesco.de/staette/further-drachenstich/"
+    },
+    {
+      "question": "Welchen gemeinsamen Brauch haben die ehemaligen Reichsstädte Ulm, Reutlingen und Esslingen wiederbelebt?",
+      "answer": "Den Schwörtag",
+      "distractors": ["Das Biikebrennen", "Das Osterreiten", "Den Almabtrieb"],
+      "explanation": "Beim Schwörtag bekräftigt die Stadtgemeinschaft den Zusammenhalt und die Bedeutung gemeinsamer Regeln.",
+      "source": "https://www.unesco.de/staette/schwoertagstraditionen-in-ehemaligen-reichsstaedten/"
+    },
+    {
+      "question": "Was verbindet die Menschen, die in Schwäbisch Gmünd gemeinsam ein Altersgenossenfest feiern?",
+      "answer": "Sie gehören demselben Jahrgang an",
+      "distractors": ["Sie haben den gleichen Beruf", "Sie wohnen alle in derselben Straße", "Sie spielen dasselbe Instrument"],
+      "explanation": "Den Anfang machten die 50-Jährigen. Heute feiern auch andere Jahrgänge mit festlichen Umzügen.",
+      "source": "https://www.unesco.de/staette/altersgenossenfeste-in-schwaebisch-gmuend/"
+    },
+    {
+      "question": "Wer führt in Spergau die „kleine Lichtmeß“ durch, bevor eine Woche später die große stattfindet?",
+      "answer": "Die Kinder des Ortes",
+      "distractors": ["Die Feuerwehr des Nachbarorts", "Die ältesten Einwohner", "Eine reisende Theatergruppe"],
+      "explanation": "Die Kinder stellen den örtlichen Brauch mit seinen verschiedenen Rollen nach. So lernen sie ihn schon früh kennen.",
+      "source": "https://www.unesco.de/staette/spergauer-lichtmess/"
+    },
+    {
+      "question": "In welcher thüringischen Stadt gibt es das große Frühlingsfest „Sommergewinn“?",
+      "answer": "Eisenach",
+      "distractors": ["Weimar", "Erfurt", "Jena"],
+      "explanation": "Am Festumzug wirken viele Menschen aus der Stadt mit. Sie gestalten Festwagen, Kostüme und Häuserschmuck.",
+      "source": "https://www.unesco.de/staette/eisenacher-sommergewinn/"
+    },
+    {
+      "question": "Welche Minderheit pflegt in der Lausitz eigene Bräuche wie die Fastnacht „Zapust“?",
+      "answer": "Die Sorben",
+      "distractors": ["Die Friesen", "Die dänische Minderheit", "Die Siebenbürger Sachsen"],
+      "explanation": "Das traditionelle Siedlungsgebiet der Sorben erstreckt sich über Teile von Brandenburg und Sachsen.",
+      "source": "https://www.unesco.de/staette/gesellschaftliche-braeuche-und-feste-der-lausitzer-sorben-im-jahreslauf/"
+    },
+    {
+      "question": "Wie heißen die beiden westslawischen Sprachen, die traditionell in der Lausitz gesprochen werden?",
+      "answer": "Ober- und Niedersorbisch",
+      "distractors": ["Kaschubisch und Polnisch", "Tschechisch und Slowakisch", "Polnisch und Tschechisch"],
+      "explanation": "Ober- und Niedersorbisch gehören zum kulturellen Erbe der Lausitzer Sorben. Viele örtliche Feste tragen sorbische Namen.",
+      "source": "https://www.unesco.de/staette/gesellschaftliche-braeuche-und-feste-der-lausitzer-sorben-im-jahreslauf/"
+    },
+    {
+      "question": "Woran erkennt man bei einer sächsischen Bergparade das Revier und die frühere Tätigkeit eines Bergmanns?",
+      "answer": "An seiner historischen Kleidung",
+      "distractors": ["An seinem Platz im Festzug allein", "An der Marschgeschwindigkeit", "An der Zahl der Musiker"],
+      "explanation": "Farben und Ausstattung des Bergmannshabits verraten viel über die dargestellte Zeit und die Aufgabe im Bergwerk.",
+      "source": "https://www.unesco.de/staette/bergparaden-und-bergaufzuege-in-sachsen/"
+    },
+    {
+      "question": "Mit welcher Berufsgruppe ist das Steigerlied besonders verbunden?",
+      "answer": "Mit Bergleuten",
+      "distractors": ["Mit Bäckern", "Mit Zimmerleuten", "Mit Seeleuten"],
+      "explanation": "Das Lied ist eine Art Hymne des Bergbaus. Es wird auch in Regionen gesungen, in denen die Zechen längst geschlossen sind.",
+      "source": "https://www.unesco.de/staette/singen-des-steigerlieds/"
+    },
+    {
+      "question": "Wie nennt man Menschen, die auf Volksfesten zum Beispiel mit einem eigenen Karussell von Ort zu Ort ziehen?",
+      "answer": "Schausteller",
+      "distractors": ["Spielleiter", "Bühnenbildner", "Platzwarte"],
+      "explanation": "Viele Schausteller arbeiten in Familienbetrieben. Dort geben sie das Wissen über Aufbau, Betrieb und Sicherheit der Fahrgeschäfte weiter.",
+      "source": "https://www.unesco.de/staette/schaustellerkultur-auf-volksfesten-in-deutschland/"
+    },
+    {
+      "question": "In welcher Stadt findet die große Brettspielmesse „SPIEL“ statt?",
+      "answer": "Essen",
+      "distractors": ["Leipzig", "Kiel", "Freiburg"],
+      "explanation": "Die Messe bietet Gelegenheit, neue Spiele auszuprobieren. Zur Brettspielkultur gehört auch, anderen die Regeln zu erklären.",
+      "source": "https://www.unesco.de/staette/brettspiele-spielen-brettspielkultur-in-deutschland/"
+    },
+    {
+      "question": "Wer legt beim freien Fußballspiel auf einem typischen Bolzplatz die Regeln für das nächste Spiel fest?",
+      "answer": "Die Spielenden untereinander",
+      "distractors": ["Der örtliche Fußballverband", "Der Platzwart des nächsten Stadions", "Ein bestellter Schiedsrichter"],
+      "explanation": "Zum Bolzen gehört, sich spontan zu einigen, etwa über die Mannschaften, die Torbreite oder die Spieldauer.",
+      "source": "https://www.unesco.de/staette/bolzplatzkultur"
+    },
+    {
+      "question": "Welcher Brauch der katholischen Sorben lockt zu Ostern viele Besucher in die Oberlausitz?",
+      "answer": "Das Osterreiten",
+      "distractors": ["Das Biikebrennen", "Der Schäfflertanz", "Der Almauftrieb"],
+      "explanation": "Für die Oberlausitz ist der festliche Ritt besonders bekannt. Andere sorbische Bräuche haben ihren Schwerpunkt in der Niederlausitz.",
+      "source": "https://www.unesco.de/staette/gesellschaftliche-braeuche-und-feste-der-lausitzer-sorben-im-jahreslauf/"
+    },
+    {
+      "question": "Eine Zimmerin geht nach bestandener Gesellenprüfung „auf die Walz“. Was bedeutet das?",
+      "answer": "Sie geht auf Wanderschaft",
+      "distractors": ["Sie gründet sofort eine eigene Zimmerei", "Sie wechselt zur Forstwirtschaft", "Sie tritt in eine Tanzgruppe ein"],
+      "explanation": "Auf der Walz ziehen Handwerksgesellen oft mehrere Jahre von Ort zu Ort und sammeln Berufserfahrung.",
+      "source": "https://www.unesco.de/staette/handwerksgesellenwanderschaft-walz/"
+    },
+    {
+      "question": "Was verwenden Reetdachdecker an der deutschen Küste traditionell zum Decken von Häusern?",
+      "answer": "Schilfrohr",
+      "distractors": ["Tannenzweige", "Weidenblätter", "Seegras"],
+      "explanation": "Reet ist eine Bezeichnung für Schilf. Besonders an der Nord- und Ostseeküste sieht man viele solcher Dächer.",
+      "source": "https://www.unesco.de/staette/reetdachdecker-handwerk/"
+    },
+    {
+      "question": "Wofür nutzten Flößer früher die Strömung von Flüssen?",
+      "answer": "Um Holz aus Waldgebieten zu transportieren",
+      "distractors": ["Um die Felder zu bewässern", "Um Mahlsteine anzutreiben", "Um Erze auszuwaschen"],
+      "explanation": "Die Stämme gelangten auf dem Wasserweg dorthin, wo Holz gebraucht wurde. Heute halten unter anderem Vereine die Tradition lebendig.",
+      "source": "https://www.unesco.de/staette/floesserei-in-deutschland/"
+    },
+    {
+      "question": "Was entsteht im traditionellen Meiler eines Köhlers aus Holz?",
+      "answer": "Holzkohle",
+      "distractors": ["Steinkohle", "Torf", "Braunkohle"],
+      "explanation": "Im Meiler wird Holz bei geringer Luftzufuhr erhitzt. Dabei bleibt ein kohlenstoffreicher Brennstoff zurück.",
+      "source": "https://www.unesco.de/staette/koehlerhandwerk-und-teerschwelerei/"
+    },
+    {
+      "question": "Aus welchem frühen Bootstyp entwickelte sich der traditionelle Spreewaldkahn?",
+      "answer": "Aus dem Einbaum",
+      "distractors": ["Aus der Hansekogge", "Aus dem Fischkutter", "Aus dem Wikingerschiff"],
+      "explanation": "Ein Einbaum besteht aus einem ausgehöhlten Baumstamm. Noch im 19. Jahrhundert war er im Spreewald unterwegs.",
+      "source": "https://www.unesco.de/staette/bau-und-nutzung-des-spreewaldkahns/"
+    },
+    {
+      "question": "Womit behandeln Kahnbauer das Holz eines traditionellen Spreewaldkahns nach dem Trocknen?",
+      "answer": "Mit Kienteer",
+      "distractors": ["Mit Gips", "Mit Kreide", "Mit Kalkmilch"],
+      "explanation": "Für die Pflege wird der Holzkahn mindestens einmal im Jahr aus dem Wasser gezogen, getrocknet und mit Kienteer behandelt.",
+      "source": "https://www.unesco.de/staette/bau-und-nutzung-des-spreewaldkahns/"
+    },
+    {
+      "question": "Welche Pflanze gehört neben Wasser, Malz und Hefe zu den vier klassischen Zutaten beim deutschen Bierbrauen?",
+      "answer": "Hopfen",
+      "distractors": ["Waldmeister", "Salbei", "Thymian"],
+      "explanation": "Die vier Zutaten bilden die Grundlage des traditionellen Brauhandwerks. Die Hefe sorgt für die Gärung.",
+      "source": "https://www.unesco.de/staette/handwerkliches-bierbrauen/"
+    },
+    {
+      "question": "Warum entwickelten sich in Deutschland so viele regionale Brotsorten?",
+      "answer": "Je nach Region gedieh anderes Getreide",
+      "distractors": ["Jede Stadt musste ein eigenes Rezept haben", "Getreide durfte nur lokal verkauft werden", "Nur Klöster durften Rezepte aufschreiben"],
+      "explanation": "Boden und Klima beeinflussen, was angebaut werden kann. Dazu kamen die eigenen Backtraditionen der vielen Landesteile.",
+      "source": "https://www.unesco.de/staette/deutsche-brotkultur/"
+    },
+    {
+      "question": "Aus welchem Material blasen Kunsthandwerker in Lauscha den traditionellen Christbaumschmuck?",
+      "answer": "Glas",
+      "distractors": ["Porzellan", "Wachs", "Zinn"],
+      "explanation": "Die mundgeblasenen Kugeln werden innen versilbert. Außen können sie lackiert und mit feinen Mustern verziert werden.",
+      "source": "https://www.unesco.de/staette/herstellung-von-mundgeblasenem-glaesernen-lauschaer-christbaumschmuck/"
+    },
+    {
+      "question": "Wie bleiben beim traditionellen Blaudruck die weißen Muster auf dem Stoff erhalten?",
+      "answer": "Eine aufgedruckte Masse hält Farbe ab",
+      "distractors": ["Man kratzt die blaue Farbe später ab", "Man näht weißes Papier auf", "Eine Schere schneidet die Muster aus"],
+      "explanation": "Vor dem Färben kommt eine Schutzmasse auf den Stoff. Im Indigo-Bad bleiben die bedeckten Stellen hell.",
+      "source": "https://www.unesco.de/staette/blaudruck/"
+    },
+    {
+      "question": "Wie heißen die gemusterten Druckstöcke, die beim Blaudruck verwendet werden?",
+      "answer": "Modeln",
+      "distractors": ["Spindeln", "Spulen", "Webschiffchen"],
+      "explanation": "Die Druckstöcke tragen Muster aus Holz oder Messing. Damit lässt sich das gleiche Motiv immer wieder auf den Stoff drucken.",
+      "source": "https://www.unesco.de/staette/blaudruck/"
+    },
+    {
+      "question": "In welchem Handwerk kreuzen sich Kettfäden und Schussfäden zu einem Stoff?",
+      "answer": "In der Weberei",
+      "distractors": ["In der Töpferei", "In der Papiermacherei", "In der Glasbläserei"],
+      "explanation": "Am Webstuhl verlaufen die Schussfäden quer zu den gespannten Kettfäden. So entsteht ein Gewebe.",
+      "source": "https://www.unesco.de/staette/handweberei/"
+    },
+    {
+      "question": "Welche Materialien gehören zur traditionellen Schwälmer Weißstickerei in Hessen?",
+      "answer": "Weißes Garn und Leinen",
+      "distractors": ["Goldfäden und Samt", "Roter Filz und Seide", "Bunte Perlen und Leder"],
+      "explanation": "Die Muster entstehen mit weißem Faden auf dicht gewebtem Leinen. Verschiedene Stiche lassen sie plastisch wirken.",
+      "source": "https://www.unesco.de/staette/schwaelmer-weissstickerei-hessenstickerei/"
+    },
+    {
+      "question": "Wo findet man die eingeritzten oder eingedrückten Muster des hessischen Kratzputzes?",
+      "answer": "An den Gefachen von Fachwerkhäusern",
+      "distractors": ["Auf Dachziegeln", "Auf geschnitzten Türen", "Auf hölzernen Fensterläden"],
+      "explanation": "Die Gefache sind die Flächen zwischen den Holzbalken. Die Muster werden in den noch frischen Putz gearbeitet.",
+      "source": "https://www.unesco.de/staette/hessischer-kratzputz/"
+    },
+    {
+      "question": "Was dreht sich beim traditionellen Drechseln einer Holzschale um die eigene Achse?",
+      "answer": "Das Werkstück",
+      "distractors": ["Die Werkzeugauflage", "Der Griff des Schneidwerkzeugs", "Der Standfuß der Drechselbank"],
+      "explanation": "Das Holz dreht sich in der Drechselbank. Mit einem Schneidwerkzeug formt der Drechsler die Schale.",
+      "source": "https://www.unesco.de/staette/drechslerhandwerk-traditionelle-technik-der-mechanischen-werkstoffbearbeitung-auf-basis-rotierender-werkstuecke"
+    },
+    {
+      "question": "Warum müssen Porzellanmaler beim Bemalen eines Tellers schon an den späteren Brand denken?",
+      "answer": "Die Farben können sich im Ofen verändern",
+      "distractors": ["Alle Farbtöne werden dort weiß", "Die Bemalung bestimmt die Tellerform", "Der Ofen entfernt jede Farbe"],
+      "explanation": "Zur Ausbildung gehört es, das Verhalten keramischer Farben beim Mischen und Brennen zu kennen.",
+      "source": "https://www.unesco.de/staette/porzellanmalerei/"
+    },
+    {
+      "question": "Die Gruppe führt ein Stück auf Niederdeutsch auf. Wie nennt man diese Sprache auch?",
+      "answer": "Plattdeutsch",
+      "distractors": ["Obersorbisch", "Französisch", "Bairisch"],
+      "explanation": "Das Theater gibt der vorwiegend gesprochenen niederdeutschen Sprache einen festen Platz im Kulturleben.",
+      "source": "https://www.unesco.de/staette/niederdeutsches-theater/"
+    },
+    {
+      "question": "In welchem Umfeld hat die lange Tradition deutscher Laienchöre wichtige Wurzeln?",
+      "answer": "In den Kirchen",
+      "distractors": ["In den ersten Kinos", "In den Rundfunkstudios", "In den frühen Automobilfabriken"],
+      "explanation": "Gemeinsames Singen war früh Teil des kirchlichen Lebens. Später prägten auch bürgerliche Chöre die Musikkultur.",
+      "source": "https://www.unesco.de/staette/chormusik-in-deutschen-amateurchoeren/"
+    },
+    {
+      "question": "Was ist typisch für die mündliche Tradition des Märchenerzählens?",
+      "answer": "Geschichten werden frei weitererzählt",
+      "distractors": ["Jeder Satz muss vorgelesen werden", "Nur der Verfasser darf erzählen", "Die Geschichten müssen gesungen werden"],
+      "explanation": "Beim Erzählen kann sich eine Geschichte mit jeder Generation verändern. Viele Kulturen kennen solche mündlichen Überlieferungen.",
+      "source": "https://www.unesco.de/staette/maerchenerzaehlen/"
+    },
+    {
+      "question": "Warum wird eine große Kirchenorgel meist für einen bestimmten Kirchenraum gebaut?",
+      "answer": "Ihr Klang soll zum Raum passen",
+      "distractors": ["Jede Gemeinde hat eine eigene Tonleiter", "Die Sitzplatzzahl bestimmt die Tonart", "Die Dachhöhe legt das Musiktempo fest"],
+      "explanation": "Beim Bau stimmen die Fachleute das Instrument auf die Architektur und die Akustik des Raumes ab.",
+      "source": "https://www.unesco.de/staette/orgelbau-und-orgelmusik"
+    },
+    {
+      "question": "Wo hat die Figur des Kasper in der deutschen Theatertradition ihren festen Platz?",
+      "answer": "Im Puppentheater",
+      "distractors": ["In der klassischen Oper", "Im höfischen Ballett", "Im antiken Tragödienchor"],
+      "explanation": "Im 19. Jahrhundert trat der Kasper auf Märkten und Straßen auf. Mit Witz konnte er sich auch über die Obrigkeit lustig machen.",
+      "source": "https://www.unesco.de/staette/kaspertheater-als-spielprinzip/"
+    },
+    {
+      "question": "Was macht den bayerisch-böhmischen Volkstanz „Zwiefacher“ besonders?",
+      "answer": "Der Takt wechselt während des Tanzes",
+      "distractors": ["Alle tanzen mit zwei Partnern", "Es spielen immer genau zwei Geigen", "Jeder Tanz hat genau zwei Strophen"],
+      "explanation": "Beim Zwiefachen wechseln sich Walzerschritte im Dreivierteltakt und Dreherschritte im Zweivierteltakt ab.",
+      "source": "https://www.unesco.de/staette/zwiefacher/"
+    },
+    {
+      "question": "In welcher Form sind die meisten deutschen Laienorchester organisiert?",
+      "answer": "Als Vereine",
+      "distractors": ["Als städtische Ämter", "Als Berufsgenossenschaften", "Als Stiftungen des Bundes"],
+      "explanation": "Gemeinsam zu musizieren verbindet die Mitglieder. Viele Orchester kümmern sich auch um den musikalischen Nachwuchs.",
+      "source": "https://www.unesco.de/staette/instrumentales-laien-und-amateurmusizieren/"
+    },
+    {
+      "question": "Wonach suchten die Pioniere des modernen Ausdruckstanzes in Deutschland?",
+      "answer": "Nach neuen Ausdrucksformen des Körpers",
+      "distractors": ["Nach den Schritten alter Hoftänze", "Nach einheitlichen Regeln für alle Tänze", "Nach einer festen Abfolge von Figuren"],
+      "explanation": "Die Tanzbewegung löste sich von festen Formen des klassischen Bühnentanzes und lud auch Laien zum Mitmachen ein.",
+      "source": "https://www.unesco.de/staette/moderner-tanz-in-deutschland/"
+    }
+  ]
+}

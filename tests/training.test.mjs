@@ -116,17 +116,20 @@ test("A correction cannot remove a previous miss or change flashcards or the Ger
 const lists = quizFiles.map((name) =>
   JSON.parse(readFileSync(new URL("../docs/quiz/" + name + ".json", import.meta.url), "utf8")));
 const questionsPerCategory = {
-  "Bundesländer": 80,
+  "Bundesländer": 160,
   "Städte": 80,
   "Flüsse": 80,
-  "Persönlichkeiten": 80,
+  "Persönlichkeiten": 120,
   "Inseln": 80,
   "Berge": 80,
   "Sehenswürdigkeiten": 80,
-  "Deutsche Geschichte": 130,
+  "Deutsche Geschichte": 180,
   "Europäische Hauptstädte": 80,
   "Pflanzen und Blumen": 80,
-  "Politik": 200,
+  "Politik": 280,
+  "Gesellschaft und Alltag": 120,
+  "Kultur und Traditionen": 100,
+  "Europa und EU": 80,
 };
 const quizSettings = {
   mode: "germany",

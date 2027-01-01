@@ -286,20 +286,25 @@ die Seite neu lädst.
 
 ### Deutschlandquiz
 
-Das Deutschlandquiz umfasst 1.050 Fragen in elf Kategorien. **Politik** enthält
-200 Fragen, **Deutsche Geschichte** 130 und die übrigen neun jeweils 80.
+Das Deutschlandquiz umfasst **1.600 Fragen in 14 Kategorien**. Unter
+**Runde anpassen** kannst du eine Kategorie auswählen oder alle mischen.
 
-- [Bundesländer](docs/quiz/bundeslaender.json)
-- [Städte](docs/quiz/staedte.json)
-- [Flüsse](docs/quiz/fluesse.json)
-- [Persönlichkeiten](docs/quiz/persoenlichkeiten.json)
-- [Inseln](docs/quiz/inseln.json)
-- [Berge](docs/quiz/berge.json)
-- [Sehenswürdigkeiten](docs/quiz/sehenswuerdigkeiten.json)
-- [Deutsche Geschichte](docs/quiz/geschichte.json)
-- [Europäische Hauptstädte](docs/quiz/europaeische_hauptstaedte.json)
-- [Pflanzen und Blumen](docs/quiz/pflanzen_und_blumen.json)
-- [Politik](docs/quiz/politik.json)
+| Kategorie | Fragen |
+|---|---:|
+| [Bundesländer](docs/quiz/bundeslaender.json) | 160 |
+| [Städte](docs/quiz/staedte.json) | 80 |
+| [Flüsse](docs/quiz/fluesse.json) | 80 |
+| [Persönlichkeiten](docs/quiz/persoenlichkeiten.json) | 120 |
+| [Inseln](docs/quiz/inseln.json) | 80 |
+| [Berge](docs/quiz/berge.json) | 80 |
+| [Sehenswürdigkeiten](docs/quiz/sehenswuerdigkeiten.json) | 80 |
+| [Deutsche Geschichte](docs/quiz/geschichte.json) | 180 |
+| [Europäische Hauptstädte](docs/quiz/europaeische_hauptstaedte.json) | 80 |
+| [Pflanzen und Blumen](docs/quiz/pflanzen_und_blumen.json) | 80 |
+| [Politik](docs/quiz/politik.json) | 280 |
+| [Gesellschaft und Alltag](docs/quiz/gesellschaft_und_alltag.json) | 120 |
+| [Kultur und Traditionen](docs/quiz/kultur_und_traditionen.json) | 100 |
+| [Europa und EU](docs/quiz/europa_und_eu.json) | 80 |
 
 Unter **Deutsche Geschichte** findest du auch Fragen zum Alltag der Römer,
 Kelten und Germanen, zu ihren Begegnungen und zu archäologischen Funden.
@@ -317,10 +322,24 @@ Bei **Pflanzen und Blumen** geht es um Wildblumen, Bäume, Nutzpflanzen
 und ihre Lebensräume. Welche Pflanzen wachsen im Wattenmeer und welche
 blühen auf dem Brocken?
 
-Bei **Politik** lernst du die Aufgaben von Gemeinden, Ländern und Bund kennen.
+Bei **Politik** lernst du Grundrechte, Wahlen und die Aufgaben von Gemeinden,
+Ländern und Bund kennen.
 Die historischen Fragen reichen bis ins Jahr 1900 zurück. Du ordnest
 Kanzler, Präsidenten, Minister und die Regierungschefs der Länder ihren
 Parteien, Ämtern und Amtszeiten zu.
+
+**Gesellschaft und Alltag** greift Situationen aus Schule, Beruf und Familie
+auf. Wer hilft bei Erziehungsfragen? Wie vergleichst du Preise im Supermarkt?
+
+Bei **Kultur und Traditionen** geht es um Feiertage, Religionen, regionale
+Bräuche und Handwerk, vom Martinsumzug bis zum Blaudruck.
+
+**Europa und EU** behandelt die europäische Einigung, die Aufgaben der
+EU-Organe und praktische Fragen zum Reisen, Arbeiten und Bezahlen in Europa.
+
+Einige Themen kommen auch im Einbürgerungstest vor. Für die gezielte
+Prüfungsvorbereitung gibt es den
+[offiziellen Fragenkatalog des BAMF](https://oet.bamf.de/ords/oetut/f?p=514:1).
 
 Jede Frage hat eine Lösung (`answer`), drei falsche Antworten (`distractors`),
 eine Erklärung (`explanation`) und eine Quelle (`source`). Die Website lädt die

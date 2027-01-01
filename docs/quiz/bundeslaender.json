@@ -560,6 +560,566 @@
       "distractors": ["Saarland", "Schleswig-Holstein", "Rheinland-Pfalz"],
       "explanation": "Neben Thüringen gehören Brandenburg, Mecklenburg-Vorpommern, Sachsen und Sachsen-Anhalt zu den fünf neuen Ländern.",
       "source": "https://www.deutschland.de/de/topic/politik/deutschland-europa/laender"
+    },
+    {
+      "question": "Welcher dieser Kreise liegt in Schleswig-Holstein?",
+      "answer": "Nordfriesland",
+      "distractors": ["Ostprignitz-Ruppin", "Vorpommern-Rügen", "Ammerland"],
+      "explanation": "Nordfriesland bildete bei der Bundestagswahl 2025 mit einem Teil Dithmarschens einen Wahlkreis.",
+      "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2025/wahlkreiseinteilung/bund-99/land-1/wahlkreis-2.html"
+    },
+    {
+      "question": "Welche Farben hat die Landesflagge Schleswig-Holsteins von oben nach unten?",
+      "answer": "Blau, Weiß, Rot",
+      "distractors": ["Rot, Weiß, Blau", "Weiß, Rot, Blau", "Blau, Rot, Weiß"],
+      "explanation": "Das Blau stammt aus Schleswig. Weiß und Rot stehen für Holstein.",
+      "source": "https://www.schleswig-holstein.de/DE/landesregierung/themen/kultur/landeskunde/landeskunde-flagge"
+    },
+    {
+      "question": "Mit 16 durfte Lea 2022 in Schleswig-Holstein schon den Landtag wählen. Ab welchem Alter durfte sie selbst kandidieren?",
+      "answer": "Ab 18 Jahren",
+      "distractors": ["Ab 16 Jahren", "Ab 21 Jahren", "Ab 25 Jahren"],
+      "explanation": "Wer selbst gewählt werden wollte, musste bei dieser Wahl mindestens zwei Jahre älter sein als die jüngsten Wähler.",
+      "source": "https://www.bpb.de/themen/wahl-o-mat/schleswig-holstein-2022/506399/fakten-zur-landtagswahl-schleswig-holstein-2022/"
+    },
+    {
+      "question": "In welchem Bundesland liegt Arnis, das wegen seiner geringen Einwohnerzahl als kleinste Stadt Deutschlands gilt?",
+      "answer": "Schleswig-Holstein",
+      "distractors": ["Brandenburg", "Hessen", "Thüringen"],
+      "explanation": "Arnis hat nur wenige Hundert Einwohner und ist trotzdem eine Stadt.",
+      "source": "https://www.deutschland.de/de/topic/politik/deutschland-europa/laender"
+    },
+    {
+      "question": "Welche Sportart steht bei der Kieler Woche in Schleswig-Holstein im Mittelpunkt der Regatten?",
+      "answer": "Segeln",
+      "distractors": ["Rudern", "Kanufahren", "Wasserski"],
+      "explanation": "Die Kieler Woche gehört zu den großen internationalen Segelveranstaltungen.",
+      "source": "https://www.deutschland.de/de/topic/politik/deutschland-europa/laender"
+    },
+    {
+      "question": "Zu welchem Hamburger Bezirk gehören die HafenCity und die Insel Neuwerk?",
+      "answer": "Hamburg-Mitte",
+      "distractors": ["Altona", "Bergedorf", "Hamburg-Nord"],
+      "explanation": "Zum Bezirk Hamburg-Mitte gehören auch weiter entfernte Gebiete wie die Nordseeinsel Neuwerk.",
+      "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2025/wahlkreiseinteilung/bund-99/land-2/wahlkreis-18.html"
+    },
+    {
+      "question": "Wie viele Stimmen konnte man bei der Hamburger Bürgerschaftswahl 2025 insgesamt vergeben?",
+      "answer": "Zehn",
+      "distractors": ["Zwei", "Fünf", "Acht"],
+      "explanation": "Je fünf Stimmen entfielen auf die Wahlkreislisten und die Landeslisten.",
+      "source": "https://www.bpb.de/themen/wahl-o-mat/hamburg-2025/558416/fakten-zur-hamburgischen-buergerschaftswahl-2025/"
+    },
+    {
+      "question": "Welches Bauwerk zeigt das Hamburger Landeswappen?",
+      "answer": "Eine Burg mit drei Türmen",
+      "distractors": ["Eine Brücke mit drei Bögen", "Ein Leuchtturm am Meer", "Eine Windmühle am Fluss"],
+      "explanation": "Über den beiden äußeren Türmen der Burg schwebt je ein Stern.",
+      "source": "https://hamburger-sammelsurium.de/hamburger-wappen.html"
+    },
+    {
+      "question": "Welche Anlage in Hamburg ist als „Tor zur Welt“ bekannt?",
+      "answer": "Der Überseehafen",
+      "distractors": ["Der Alte Elbtunnel", "Die Elbphilharmonie", "Das Rathaus"],
+      "explanation": "Der Hamburger Hafen verbindet die Stadt an der Elbe mit Handelsplätzen in aller Welt.",
+      "source": "https://www.deutschland.de/de/topic/politik/deutschland-europa/laender"
+    },
+    {
+      "question": "Was änderte sich 2015 an der regulären Wahlperiode der Hamburgischen Bürgerschaft?",
+      "answer": "Sie stieg von vier auf fünf Jahre",
+      "distractors": ["Sie sank von fünf auf vier Jahre", "Sie stieg von drei auf vier Jahre", "Sie sank von sechs auf fünf Jahre"],
+      "explanation": "Bis zu dieser Änderung wurde die Hamburger Bürgerschaft in der Regel alle vier Jahre gewählt.",
+      "source": "https://www.bpb.de/themen/wahl-o-mat/hamburg-2025/558416/fakten-zur-hamburgischen-buergerschaftswahl-2025/"
+    },
+    {
+      "question": "Welcher dieser Landkreise gehört zu Niedersachsen?",
+      "answer": "Ammerland",
+      "distractors": ["Vogtlandkreis", "Dithmarschen", "Gütersloh"],
+      "explanation": "Bei der Bundestagswahl 2025 gehörte das Ammerland zum selben Wahlkreis wie die Stadt Oldenburg.",
+      "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2025/wahlkreiseinteilung/bund-99/land-3/wahlkreis-27.html"
+    },
+    {
+      "question": "Für wie viele Jahre wird der Niedersächsische Landtag seit der Wahl von 1998 regulär gewählt?",
+      "answer": "Fünf",
+      "distractors": ["Drei", "Vier", "Sechs"],
+      "explanation": "Bei vorgezogenen Neuwahlen kann die Wahlperiode früher enden.",
+      "source": "https://www.bpb.de/themen/wahl-o-mat/niedersachsen-2022/512259/fakten-zur-landtagswahl-niedersachsen-2022/"
+    },
+    {
+      "question": "Welche Streifen liegen auf der Landesflagge Niedersachsens hinter dem Wappenschild?",
+      "answer": "Schwarz, Rot und Gold",
+      "distractors": ["Rot und Weiß", "Grün, Weiß und Rot", "Schwarz und Gold"],
+      "explanation": "Niedersachsen verwendet die Farben der Bundesflagge und setzt das Landeswappen darauf.",
+      "source": "https://www.stk.niedersachsen.de/download/73295/Staatssymbole.pdf#page=5"
+    },
+    {
+      "question": "In welchem Bundesland steht der stark geneigte Kirchturm von Suurhusen?",
+      "answer": "Niedersachsen",
+      "distractors": ["Bayern", "Brandenburg", "Sachsen"],
+      "explanation": "Der Kirchturm in Suurhusen ist sogar stärker geneigt als der berühmte Turm von Pisa.",
+      "source": "https://www.deutschland.de/de/topic/politik/deutschland-europa/laender"
+    },
+    {
+      "question": "Von der Nordsee bis in den Harz erstreckt sich welches nach Fläche zweitgrößte Bundesland?",
+      "answer": "Niedersachsen",
+      "distractors": ["Baden-Württemberg", "Nordrhein-Westfalen", "Sachsen-Anhalt"],
+      "explanation": "Nur Bayern hat eine größere Fläche als Niedersachsen.",
+      "source": "https://www.deutschland.de/de/topic/politik/deutschland-europa/laender"
+    },
+    {
+      "question": "Welcher Gegenstand ist das Wahrzeichen auf dem Bremer Landeswappen?",
+      "answer": "Ein Schlüssel",
+      "distractors": ["Ein Anker", "Ein Steuerrad", "Ein Schwert"],
+      "explanation": "Der Bremer Schlüssel ist neben der rot-weißen Flagge ein bekanntes Zeichen der Hansestadt.",
+      "source": "https://www.senatspressestelle.bremen.de/pressemitteilungen/bremisches-wappenzeichen-fuer-jedermann-8731"
+    },
+    {
+      "question": "Wie viele Jahre dauert die reguläre Wahlperiode der Bremischen Bürgerschaft?",
+      "answer": "Vier",
+      "distractors": ["Drei", "Fünf", "Sechs"],
+      "explanation": "Die Bürgerinnen und Bürger des Landes Bremen wählen ihr Landesparlament im Vierjahresrhythmus.",
+      "source": "https://www.bpb.de/themen/wahl-o-mat/bremen-2023/518791/fakten-zur-bremischen-buergerschaftswahl-2023/"
+    },
+    {
+      "question": "Welche Stadt bildete 2025 zusammen mit Teilen der Stadt Bremen den Bundestagswahlkreis 55?",
+      "answer": "Bremerhaven",
+      "distractors": ["Oldenburg", "Cuxhaven", "Wilhelmshaven"],
+      "explanation": "Zum Wahlkreis gehörten neben Bremerhaven unter anderem die Bremer Stadtbezirke Nord und West.",
+      "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2025/wahlkreiseinteilung/bund-99/land-4/wahlkreis-55.html"
+    },
+    {
+      "question": "Eine Liste erreichte 2023 nur in Bremerhaven sechs Prozent. Konnte sie so in die Bremische Bürgerschaft einziehen?",
+      "answer": "Ja, die Hürde galt je Wahlbereich",
+      "distractors": ["Nein, es zählte nur das Landesergebnis", "Nein, die Hürde lag bei zehn Prozent", "Ja, es gab gar keine Hürde"],
+      "explanation": "Bremen und Bremerhaven vergaben ihre Sitze getrennt. Fünf Prozent in einem der beiden Wahlbereiche genügten dort.",
+      "source": "https://www.bpb.de/themen/wahl-o-mat/bremen-2023/518791/fakten-zur-bremischen-buergerschaftswahl-2023/"
+    },
+    {
+      "question": "Welche Bezeichnung gehört zum offiziellen Landesnamen Bremens?",
+      "answer": "Freie Hansestadt",
+      "distractors": ["Freie und Hansestadt", "Freistaat", "Freie Reichsstadt"],
+      "explanation": "Bremen nennt sich Freie Hansestadt Bremen. Das zusätzliche „und“ gehört zum Namen Hamburgs.",
+      "source": "https://www.deutschland.de/de/topic/politik/deutschland-europa/laender"
+    },
+    {
+      "question": "In welchem Bundesland lag 2025 der Bundestagswahlkreis Hochsauerlandkreis?",
+      "answer": "Nordrhein-Westfalen",
+      "distractors": ["Rheinland-Pfalz", "Hessen", "Niedersachsen"],
+      "explanation": "Der Hochsauerlandkreis war 2025 der nordrhein-westfälische Wahlkreis 146.",
+      "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2025/wahlkreiseinteilung/bund-99/land-5/wahlkreis-146.html"
+    },
+    {
+      "question": "Welcher Fluss ist im Landeswappen von Nordrhein-Westfalen dargestellt?",
+      "answer": "Rhein",
+      "distractors": ["Ruhr", "Weser", "Lippe"],
+      "explanation": "Neben dem Fluss stehen das westfälische Pferd und die lippische Rose für weitere Landesteile.",
+      "source": "https://www.land.nrw/media/23172/download#page=9"
+    },
+    {
+      "question": "Wer legte für die Landtagswahl in Nordrhein-Westfalen 2022 die örtlichen Stimmbezirke fest?",
+      "answer": "Die Gemeindebehörden",
+      "distractors": ["Der Bundesrat", "Die Landesparteitage", "Die Bundesregierung"],
+      "explanation": "Die Gemeinden unterteilten die Wahlkreise vor Ort so, dass die Menschen gut an der Wahl teilnehmen konnten.",
+      "source": "https://www.bpb.de/themen/wahl-o-mat/nordrhein-westfalen-2022/507189/fakten-zur-landtagswahl-nordrhein-westfalen-2022/"
+    },
+    {
+      "question": "Welche beiden Wirtschaftszweige prägten das große Industrierevier Nordrhein-Westfalens besonders?",
+      "answer": "Kohlebergbau und Stahlindustrie",
+      "distractors": ["Schiffbau und Hochseefischerei", "Weinbau und Korkherstellung", "Salzgewinnung und Uhrenbau"],
+      "explanation": "Aus dem Land von Kohle und Stahl entwickelte sich auch ein wichtiger Standort für Forschung.",
+      "source": "https://www.deutschland.de/de/topic/politik/deutschland-europa/laender"
+    },
+    {
+      "question": "2022 bekam eine Bewerberin in einem NRW-Landtagswahlkreis mit 38 Prozent die meisten Erststimmen. Was folgte daraus?",
+      "answer": "Sie gewann das Direktmandat",
+      "distractors": ["Sie musste in die Stichwahl", "Ihr fehlten zwölf Prozentpunkte", "Der Landtag musste sie bestätigen"],
+      "explanation": "Für den Sieg im Wahlkreis reichte die relative Mehrheit. Sie musste also nur vor allen anderen liegen.",
+      "source": "https://www.bpb.de/themen/wahl-o-mat/nordrhein-westfalen-2022/507189/fakten-zur-landtagswahl-nordrhein-westfalen-2022/"
+    },
+    {
+      "question": "In welchem Bundesland liegen der Landkreis Fulda und der Vogelsbergkreis?",
+      "answer": "Hessen",
+      "distractors": ["Bayern", "Thüringen", "Saarland"],
+      "explanation": "Der Landkreis Fulda und ein Teil des Vogelsbergkreises gehörten 2025 zum selben Bundestagswahlkreis.",
+      "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2025/wahlkreiseinteilung/bund-99/land-6/wahlkreis-173.html"
+    },
+    {
+      "question": "Wie entschieden die Menschen in Hessen 2002 über die Verlängerung der Landtagswahlperiode?",
+      "answer": "Durch einen Volksentscheid",
+      "distractors": ["Durch eine Bürgermeisterwahl", "Durch eine Briefumfrage", "Durch eine Europawahl"],
+      "explanation": "Mit dem Volksentscheid wuchs die Wahlperiode des Hessischen Landtags von vier auf fünf Jahre.",
+      "source": "https://www.bpb.de/themen/wahl-o-mat/hessen-2023/523169/fakten-zur-landtagswahl-in-hessen-2023/"
+    },
+    {
+      "question": "Welches Zeichen bietet das Land Hessen allen an, die ihre Verbundenheit mit dem Land zeigen möchten?",
+      "answer": "Das Hessenzeichen",
+      "distractors": ["Das große Landessiegel", "Das amtliche Dienstsiegel", "Das offizielle Landeswappen"],
+      "explanation": "Das Hessenzeichen mit einem stilisierten Löwen wurde 1981 zur freien Verwendung geschaffen.",
+      "source": "https://innen.hessen.de/Buerger-Staat/Hoheitszeichen/Das-Hessische-Landeswappen"
+    },
+    {
+      "question": "Welche hessische Stadt unterlag Bonn am 3. November 1949 bei der Abstimmung über den Regierungssitz?",
+      "answer": "Frankfurt am Main",
+      "distractors": ["Darmstadt", "Kassel", "Wiesbaden"],
+      "explanation": "Frankfurt am Main galt damals als aussichtsreicher Kandidat für die Hauptstadt der jungen Bundesrepublik.",
+      "source": "https://www.bundestag.de/dokumente/textarchiv/1949-11-03-regierungssitz-bonn-337836"
+    },
+    {
+      "question": "Welches Bundesland reicht vom Sauerland im Norden bis zum Odenwald im Süden?",
+      "answer": "Hessen",
+      "distractors": ["Sachsen", "Saarland", "Schleswig-Holstein"],
+      "explanation": "Beide Mittelgebirge liegen nur zum Teil in Hessen und reichen über die Landesgrenzen hinaus.",
+      "source": "https://www.deutschland.de/de/topic/politik/deutschland-europa/laender"
+    },
+    {
+      "question": "Welchen Verwaltungsstatus hat die Stadt Trier in Rheinland-Pfalz gegenüber dem Landkreis Trier-Saarburg?",
+      "answer": "Sie ist kreisfrei",
+      "distractors": ["Sie ist Teil des Landkreises", "Sie bildet eine Verbandsgemeinde im Kreis", "Sie gehört zum Nachbarkreis"],
+      "explanation": "Stadt und Landkreis sind getrennte Verwaltungseinheiten. Bei der Bundestagswahl 2025 bildeten sie gemeinsam einen Wahlkreis.",
+      "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2025/wahlkreiseinteilung/bund-99/land-7/wahlkreis-202.html"
+    },
+    {
+      "question": "Wie heißt in Rheinland-Pfalz die Stimme, mit der man bei der Landtagswahl 2026 eine Parteiliste wählte?",
+      "answer": "Landesstimme",
+      "distractors": ["Bürgerstimme", "Bezirksstimme", "Wahlkreisstimme"],
+      "explanation": "Mit der Wahlkreisstimme wählte man dagegen eine Person im eigenen Wahlkreis.",
+      "source": "https://www.bpb.de/themen/wahl-o-mat/rheinland-pfalz-2026/575011/fakten-zur-landtagswahl-in-rheinland-pfalz/"
+    },
+    {
+      "question": "An welche drei historischen Kurgebiete erinnert das Landeswappen von Rheinland-Pfalz?",
+      "answer": "Trier, Mainz und Pfalz",
+      "distractors": ["Köln, Bayern und Sachsen", "Mainz, Hannover und Bayern", "Trier, Köln und Brandenburg"],
+      "explanation": "Das Wappen von 1948 vereint drei ältere Wappenbilder auf einem Schild.",
+      "source": "https://www.rlp.de/service/wappen-und-landessiegel"
+    },
+    {
+      "question": "In welchem Bundesland liegt Dierfeld, eine der kleinsten Gemeinden Deutschlands nach Einwohnerzahl?",
+      "answer": "Rheinland-Pfalz",
+      "distractors": ["Mecklenburg-Vorpommern", "Bayern", "Sachsen"],
+      "explanation": "In Dierfeld waren 2022 gerade einmal neun Menschen gemeldet.",
+      "source": "https://www.deutschland.de/de/topic/politik/deutschland-europa/laender"
+    },
+    {
+      "question": "In wie vielen Wahlkreisen wurden bei der Landtagswahl 2026 in Rheinland-Pfalz Direktmandate vergeben?",
+      "answer": "52",
+      "distractors": ["16", "44", "101"],
+      "explanation": "In jedem der 52 Wahlkreise entschieden die Wahlkreisstimmen über ein Mandat.",
+      "source": "https://www.bpb.de/themen/wahl-o-mat/rheinland-pfalz-2026/575011/fakten-zur-landtagswahl-in-rheinland-pfalz/"
+    },
+    {
+      "question": "Zu welchem baden-württembergischen Landkreis gehört die Gemeinde Weissach bei Leonberg?",
+      "answer": "Böblingen",
+      "distractors": ["Ludwigsburg", "Esslingen", "Göppingen"],
+      "explanation": "Weissach gehört zum Kreis Böblingen, bildete 2025 aber mit Orten aus dem Kreis Ludwigsburg einen gemeinsamen Bundestagswahlkreis.",
+      "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2025/wahlkreiseinteilung/bund-99/land-8/wahlkreis-265.html"
+    },
+    {
+      "question": "Welche beiden Landesfarben legt die Verfassung von Baden-Württemberg fest?",
+      "answer": "Schwarz und Gold",
+      "distractors": ["Weiß und Blau", "Grün und Weiß", "Rot und Gold"],
+      "explanation": "Die Landesfarben standen bereits fest, als über den Entwurf des Landeswappens noch beraten wurde.",
+      "source": "https://www.baden-wuerttemberg.de/de/unser-land/landeswappen-und-hymnen/landeswappen"
+    },
+    {
+      "question": "Was änderte sich 2026 bei der Landtagswahl in Baden-Württemberg an der Zahl der Stimmen pro Person?",
+      "answer": "Zwei statt einer",
+      "distractors": ["Eine statt zwei", "Drei statt zwei", "Fünf statt einer"],
+      "explanation": "Mit dem neuen Wahlrecht ließen sich Wahlkreiskandidat und Landesliste getrennt wählen.",
+      "source": "https://www.bpb.de/themen/wahl-o-mat/baden-wuerttemberg-2026/574366/fakten-zur-landtagswahl-in-baden-wuerttemberg-2026/"
+    },
+    {
+      "question": "Welche beiden Tiere halten den Schild im großen Landeswappen Baden-Württembergs?",
+      "answer": "Hirsch und Greif",
+      "distractors": ["Löwe und Adler", "Bär und Pferd", "Wolf und Stier"],
+      "explanation": "Der Hirsch ist das Wappentier Württembergs, der Greif das Wappentier Badens.",
+      "source": "https://www.baden-wuerttemberg.de/de/unser-land/landeswappen-und-hymnen/landeswappen"
+    },
+    {
+      "question": "Welches südwestdeutsche Bundesland wird oft liebevoll „Ländle“ genannt?",
+      "answer": "Baden-Württemberg",
+      "distractors": ["Hessen", "Rheinland-Pfalz", "Saarland"],
+      "explanation": "Trotz des kleinen Namens ist Baden-Württemberg nach Fläche das drittgrößte Bundesland.",
+      "source": "https://www.deutschland.de/de/topic/politik/deutschland-europa/laender"
+    },
+    {
+      "question": "In welchem bayerischen Landkreis liegt der Kurort Bad Füssing?",
+      "answer": "Passau",
+      "distractors": ["Rosenheim", "Regensburg", "Bamberg"],
+      "explanation": "Zum Landkreis Passau gehört Bad Füssing. Die Stadt Passau selbst ist kreisfrei.",
+      "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2025/wahlkreiseinteilung/bund-99/land-9/wahlkreis-228.html"
+    },
+    {
+      "question": "Wofür stehen die drei weißen Spitzen des „Fränkischen Rechens“ im bayerischen Staatswappen?",
+      "answer": "Ober-, Mittel- und Unterfranken",
+      "distractors": ["Drei Alpengipfel", "Drei königliche Residenzen", "Die Flüsse Main, Donau und Inn"],
+      "explanation": "Der Rechen steht für die drei fränkischen Regierungsbezirke Bayerns.",
+      "source": "https://www.stmi.bayern.de/staat-und-verfassung/staatssymbole/"
+    },
+    {
+      "question": "Welche Stimmen zählten bei der bayerischen Landtagswahl 2023 für die Sitzverteilung auf die Parteien?",
+      "answer": "Erst- und Zweitstimmen zusammen",
+      "distractors": ["Nur die Erststimmen", "Nur die Zweitstimmen", "Nur die Stimmen der Direktgewinner"],
+      "explanation": "In den bayerischen Wahlkreisen wurden beide Stimmenarten für die Parteien zusammengezählt.",
+      "source": "https://www.bpb.de/themen/wahl-o-mat/bayern-2023/523264/fakten-zur-landtagswahl-in-bayern-2023/"
+    },
+    {
+      "question": "Welches Tier vertritt Oberbayern und Niederbayern im großen bayerischen Staatswappen?",
+      "answer": "Ein blauer Panther",
+      "distractors": ["Ein goldener Löwe", "Ein weißes Pferd", "Ein schwarzer Adler"],
+      "explanation": "Der Panther stammt aus dem Wappen der Pfalzgrafen von Ortenburg. Der goldene Löwe steht heute für die Oberpfalz.",
+      "source": "https://www.stmi.bayern.de/staat-und-verfassung/staatssymbole/"
+    },
+    {
+      "question": "Wie heißt in Bayern das Gebiet, in dem bei der Landtagswahl eine Person per Erststimme direkt gewählt wird?",
+      "answer": "Stimmkreis",
+      "distractors": ["Regierungsviertel", "Landesbezirk", "Wahlbereich"],
+      "explanation": "Bayern war bei der Landtagswahl 2023 in 91 Stimmkreise unterteilt.",
+      "source": "https://www.bpb.de/themen/wahl-o-mat/bayern-2023/523264/fakten-zur-landtagswahl-in-bayern-2023/"
+    },
+    {
+      "question": "Welches Bundesland umfasst die Landkreise St. Wendel und Neunkirchen?",
+      "answer": "Saarland",
+      "distractors": ["Rheinland-Pfalz", "Hessen", "Baden-Württemberg"],
+      "explanation": "St. Wendel und mehrere Gemeinden aus dem Kreis Neunkirchen lagen 2025 im selben Bundestagswahlkreis.",
+      "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2025/wahlkreiseinteilung/bund-99/land-10/wahlkreis-298.html"
+    },
+    {
+      "question": "Wie viele Stimmen hatte man bei der saarländischen Landtagswahl 2022?",
+      "answer": "Eine",
+      "distractors": ["Zwei", "Drei", "Fünf"],
+      "explanation": "Mit einer einzigen Stimme wählte man eine Partei oder Wählergruppe.",
+      "source": "https://www.bpb.de/themen/wahl-o-mat/saarland-2022/505199/fakten-zur-landtagswahl-saarland-2022/"
+    },
+    {
+      "question": "Worüber stimmten die Menschen im Saarland am 23. Oktober 1955 ab?",
+      "answer": "Über das Saarstatut",
+      "distractors": ["Über die Euro-Einführung", "Über eine Fusion mit Rheinland-Pfalz", "Über die Wahl des Bundespräsidenten"],
+      "explanation": "67,7 Prozent der Abstimmenden lehnten das Saarstatut ab.",
+      "source": "https://www.bpb.de/themen/zeit-kulturgeschichte/deutschland-chronik/131458/23-oktober-1955/"
+    },
+    {
+      "question": "Welches ist mit rund 2.570 Quadratkilometern das kleinste deutsche Flächenland?",
+      "answer": "Saarland",
+      "distractors": ["Schleswig-Holstein", "Thüringen", "Rheinland-Pfalz"],
+      "explanation": "Kleiner sind nur die Stadtstaaten Bremen, Hamburg und Berlin.",
+      "source": "https://www.deutschland.de/de/topic/politik/deutschland-europa/laender"
+    },
+    {
+      "question": "Für welches Forschungsgebiet ist die saarländische Landeshauptstadt Saarbrücken besonders bekannt?",
+      "answer": "Informatik",
+      "distractors": ["Geologie", "Archäologie", "Astronomie"],
+      "explanation": "Die vielen Forschungsinstitute haben Saarbrücken den Beinamen „Welthauptstadt der Informatik“ eingebracht.",
+      "source": "https://www.deutschland.de/de/topic/politik/deutschland-europa/laender"
+    },
+    {
+      "question": "Welcher dieser Bezirke liegt in Berlin und bildete 2025 einen eigenen Bundestagswahlkreis?",
+      "answer": "Reinickendorf",
+      "distractors": ["Eimsbüttel", "Wandsbek", "Bergedorf"],
+      "explanation": "Der Wahlkreis Berlin-Reinickendorf umfasste den gesamten gleichnamigen Bezirk.",
+      "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2025/wahlkreiseinteilung/bund-99/land-11/wahlkreis-76.html"
+    },
+    {
+      "question": "Was sitzt im Berliner Landeswappen oben auf dem Schild mit dem Bären?",
+      "answer": "Eine goldene Laubkrone",
+      "distractors": ["Ein silberner Helm", "Ein roter Adler", "Ein grüner Lorbeerkranz"],
+      "explanation": "Die Krone hat fünf Blätter. Ihr unterer Rand sieht wie eine Stadtmauer mit Tor aus.",
+      "source": "https://www.berlin.de/sen/inneres/buerger-und-staat/verfassungs-und-verwaltungsrecht/hoheitszeichen/landeswappen/artikel.24365.php"
+    },
+    {
+      "question": "Wie alt musste man mindestens sein, um 2026 bei der Wahl zum Berliner Abgeordnetenhaus seine Stimme abzugeben?",
+      "answer": "16 Jahre",
+      "distractors": ["14 Jahre", "17 Jahre", "18 Jahre"],
+      "explanation": "Die Altersgrenze für die Stimmabgabe lag bei 16 Jahren. Für eine eigene Kandidatur musste man volljährig sein.",
+      "source": "https://www.bpb.de/themen/wahl-o-mat/berlin-2026/579822/fakten-zur-wahl-zum-abgeordnetenhaus-von-berlin-2026/"
+    },
+    {
+      "question": "Wie viele Abgeordnete wurden bei der Berliner Abgeordnetenhauswahl 2026 direkt in den Wahlkreisen gewählt?",
+      "answer": "78",
+      "distractors": ["12", "52", "130"],
+      "explanation": "Die weiteren Sitze wurden über Bezirks- oder Landeslisten vergeben.",
+      "source": "https://www.bpb.de/themen/wahl-o-mat/berlin-2026/579822/fakten-zur-wahl-zum-abgeordnetenhaus-von-berlin-2026/"
+    },
+    {
+      "question": "Welche zwei Funktionen vereint Berlin als einzige deutsche Stadt?",
+      "answer": "Bundesland und Bundeshauptstadt",
+      "distractors": ["Landkreis und Landeshauptstadt", "Freistaat und Bundeshauptstadt", "Hansestadt und Landkreis"],
+      "explanation": "Berlin ist eines der 16 Länder und zugleich die Hauptstadt der gesamten Bundesrepublik.",
+      "source": "https://www.deutschland.de/de/topic/politik/deutschland-europa/laender"
+    },
+    {
+      "question": "Welcher Landkreis bildete 2025 mit Ostprignitz-Ruppin und Teilen des Havellands einen Bundestagswahlkreis in Brandenburg?",
+      "answer": "Prignitz",
+      "distractors": ["Uckermark", "Barnim", "Märkisch-Oderland"],
+      "explanation": "Prignitz und Ostprignitz-Ruppin bildeten 2025 zusammen mit Teilen des Havellands einen Wahlkreis.",
+      "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2025/wahlkreiseinteilung/bund-99/land-12/wahlkreis-56.html"
+    },
+    {
+      "question": "Wie sind die beiden Querstreifen der brandenburgischen Landesflagge angeordnet?",
+      "answer": "Rot über Weiß",
+      "distractors": ["Weiß über Rot", "Schwarz über Gold", "Weiß über Grün"],
+      "explanation": "Die Streifen sind gleich breit. In der Mitte ist das Landeswappen zu sehen.",
+      "source": "https://bravors.brandenburg.de/gesetze/hzg"
+    },
+    {
+      "question": "Parteien welcher Minderheit waren bei der Landtagswahl 2024 in Brandenburg von der Fünfprozenthürde ausgenommen?",
+      "answer": "Der Sorben und Wenden",
+      "distractors": ["Der Dänen", "Der Friesen", "Der deutschsprachigen Belgier"],
+      "explanation": "Die Ausnahme galt für Parteien, die als Vertretung der sorbischen beziehungsweise wendischen Minderheit anerkannt waren.",
+      "source": "https://www.bpb.de/themen/wahl-o-mat/brandenburg-2024/551440/fakten-zur-brandenburgischen-landtagswahl-2024/"
+    },
+    {
+      "question": "Welche 1991 gegründete Universität in Frankfurt an der Oder verbindet Deutschland und Polen?",
+      "answer": "Europa-Universität Viadrina",
+      "distractors": ["Universität Potsdam", "Universität Rostock", "Freie Universität Berlin"],
+      "explanation": "Die Viadrina nahm im Oktober 1992 die ersten 460 Studierenden auf.",
+      "source": "https://www.europa-uni.de/de/universitaet/kommunikation/medienservice/viadrina-logbuch/30-jahre-viadrina/20210617-30jahre-auftakt/Beitrag/index.html"
+    },
+    {
+      "question": "Wie viele Sitze konnte der Landtag Brandenburg nach dem Wahlrecht von 2024 höchstens haben?",
+      "answer": "110",
+      "distractors": ["44", "88", "150"],
+      "explanation": "Die Mindestgröße lag bei 88 Sitzen. Durch zusätzliche Mandate konnte der Landtag auf bis zu 110 Sitze wachsen.",
+      "source": "https://www.bpb.de/themen/wahl-o-mat/brandenburg-2024/551440/fakten-zur-brandenburgischen-landtagswahl-2024/"
+    },
+    {
+      "question": "Zu welchem Landkreis in Mecklenburg-Vorpommern gehört das Ostseebad Graal-Müritz?",
+      "answer": "Landkreis Rostock",
+      "distractors": ["Vorpommern-Greifswald", "Nordwestmecklenburg", "Mecklenburgische Seenplatte"],
+      "explanation": "Die Gemeinde liegt im Landkreis Rostock. Die benachbarte Stadt Rostock ist kreisfrei.",
+      "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2025/wahlkreiseinteilung/bund-99/land-13/wahlkreis-14.html"
+    },
+    {
+      "question": "Welcher Tierkopf ist auf dem großen Landeswappen von Mecklenburg-Vorpommern gleich zweimal zu sehen?",
+      "answer": "Ein Stierkopf",
+      "distractors": ["Ein Pferdekopf", "Ein Wolfskopf", "Ein Hirschkopf"],
+      "explanation": "Im viergeteilten Wappen stehen die beiden gekrönten Stierköpfe einander diagonal gegenüber.",
+      "source": "https://www.landtag-mv.de/fileadmin/Publikationen/Publikationen_Aktuell/Verfassung_des_Landes_MV.pdf#page=1"
+    },
+    {
+      "question": "Ab welchem Alter konnte man bei der Landtagswahl 2026 in Mecklenburg-Vorpommern wählen?",
+      "answer": "Ab 16 Jahren",
+      "distractors": ["Ab 14 Jahren", "Ab 18 Jahren", "Ab 21 Jahren"],
+      "explanation": "Schon 16- und 17-Jährige konnten bei dieser Wahl über das Landesparlament mitentscheiden.",
+      "source": "https://www.bpb.de/themen/wahl-o-mat/mecklenburg-vorpommern-2026/579905/fakten-zur-landtagswahl-in-mecklenburg-vorpommern-2026/"
+    },
+    {
+      "question": "Welche Stadt ist die Landeshauptstadt von Mecklenburg-Vorpommern?",
+      "answer": "Schwerin",
+      "distractors": ["Rostock", "Stralsund", "Neubrandenburg"],
+      "explanation": "Die Landesregierung hat ihren Sitz in Schwerin, auch wenn Rostock größer ist.",
+      "source": "https://www.deutschland.de/de/topic/politik/deutschland-europa/laender"
+    },
+    {
+      "question": "Welches Bundesland hat mit seinen vielen Buchten und Inseln die längste Küste Deutschlands?",
+      "answer": "Mecklenburg-Vorpommern",
+      "distractors": ["Schleswig-Holstein", "Niedersachsen", "Bremen"],
+      "explanation": "Mit den Küsten der Inseln und der inneren Gewässer kommen in Mecklenburg-Vorpommern rund 2.000 Kilometer zusammen.",
+      "source": "https://www.deutschland.de/de/topic/politik/deutschland-europa/laender"
+    },
+    {
+      "question": "Zu welchem Bundesland gehört der Landkreis Görlitz?",
+      "answer": "Sachsen",
+      "distractors": ["Brandenburg", "Sachsen-Anhalt", "Thüringen"],
+      "explanation": "Zur Bundestagswahl 2025 bildete der sächsische Landkreis Görlitz einen eigenen Wahlkreis.",
+      "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2025/wahlkreiseinteilung/bund-99/land-14/wahlkreis-156.html"
+    },
+    {
+      "question": "Welches grüne Element verläuft schräg über das schwarz-goldene Wappen Sachsens?",
+      "answer": "Ein Rautenkranz",
+      "distractors": ["Ein Eichenzweig", "Ein Weinblatt", "Ein Tannenbaum"],
+      "explanation": "Den grünen Rautenkranz teilt das sächsische Wappen mit dem oberen Teil des Wappens von Sachsen-Anhalt.",
+      "source": "https://www.freistaat.sachsen.de/wappen-und-flaggen-3916.html"
+    },
+    {
+      "question": "Für welches Handwerk ist Glashütte in Sachsen besonders bekannt?",
+      "answer": "Uhrmacherei",
+      "distractors": ["Glasbläserei", "Porzellanmalerei", "Spitzenklöppelei"],
+      "explanation": "Glashütte ist berühmt für seine Uhren. Für Spitze ist dagegen das sächsische Plauen bekannt.",
+      "source": "https://www.deutschland.de/de/topic/politik/deutschland-europa/laender"
+    },
+    {
+      "question": "Wofür gab man bei der sächsischen Landtagswahl 2024 die Zweitstimme ab?",
+      "answer": "Für die Landesliste einer Partei",
+      "distractors": ["Für die Bürgermeisterwahl", "Für ein Mitglied des Bundesrats", "Für einen einzelnen Wahlkreisbewerber"],
+      "explanation": "Die Zweitstimmen bestimmten maßgeblich, wie viele Sitze die Parteien erhielten.",
+      "source": "https://www.bpb.de/themen/wahl-o-mat/sachsen-2024/550555/fakten-zur-wahl-des-saechsischen-landtags-2024/"
+    },
+    {
+      "question": "Welches der fünf 1990 hinzugekommenen Bundesländer hat die meisten Einwohner?",
+      "answer": "Sachsen",
+      "distractors": ["Brandenburg", "Sachsen-Anhalt", "Thüringen"],
+      "explanation": "Sachsen liegt bei der Einwohnerzahl unter diesen fünf Ländern vorn. Seine Hauptstadt ist Dresden.",
+      "source": "https://www.deutschland.de/de/topic/politik/deutschland-europa/laender"
+    },
+    {
+      "question": "Zu welchem Kreis in Sachsen-Anhalt gehören Aschersleben und Seeland?",
+      "answer": "Salzlandkreis",
+      "distractors": ["Harz", "Burgenlandkreis", "Mansfeld-Südharz"],
+      "explanation": "Obwohl sie zum Salzlandkreis gehören, bildeten die beiden Städte 2025 mit dem Landkreis Harz einen Bundestagswahlkreis.",
+      "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2025/wahlkreiseinteilung/bund-99/land-15/wahlkreis-68.html"
+    },
+    {
+      "question": "Worauf läuft der schwarze Bär im Landeswappen von Sachsen-Anhalt?",
+      "answer": "Auf einer roten Mauer",
+      "distractors": ["Auf einem grünen Hügel", "Auf einer goldenen Brücke", "Auf einer schwarzen Linie"],
+      "explanation": "Im unteren Wappenfeld ist eine Mauer mit Zinnen und einem offenen Tor zu sehen.",
+      "source": "https://mi.sachsen-anhalt.de/kommunales-hoheitsaufgaben-verwaltung/hoheitsaufgaben/page/hoheitszeichen-und-landessymbole"
+    },
+    {
+      "question": "Wie viele Wahlkreise waren bei der Landtagswahl 2026 in Sachsen-Anhalt für Direktmandate vorgesehen?",
+      "answer": "41",
+      "distractors": ["16", "64", "83"],
+      "explanation": "Von den regulär 83 Sitzen wurden 41 direkt in den Wahlkreisen vergeben.",
+      "source": "https://www.bpb.de/themen/wahl-o-mat/sachsen-anhalt-2026/579410/fakten-zur-landtagswahl-in-sachsen-anhalt-2026/"
+    },
+    {
+      "question": "In welchem Bundesland liegt Merseburg, der Geburtsort des YouTube-Mitgründers Jawed Karim?",
+      "answer": "Sachsen-Anhalt",
+      "distractors": ["Sachsen", "Nordrhein-Westfalen", "Hessen"],
+      "explanation": "Merseburg in Sachsen-Anhalt ist die Heimatstadt eines der drei YouTube-Gründer.",
+      "source": "https://www.deutschland.de/de/topic/politik/deutschland-europa/laender"
+    },
+    {
+      "question": "Wer darf in Sachsen-Anhalt seit der Gesetzesänderung von 2017 die Landesflagge verwenden?",
+      "answer": "Alle Menschen",
+      "distractors": ["Nur die Landesregierung", "Nur die Gemeinden", "Nur Mitglieder des Landtags"],
+      "explanation": "Die Landesflagge darf jeder verwenden. Für das amtliche Landeswappen gelten engere Regeln.",
+      "source": "https://mi.sachsen-anhalt.de/kommunales-hoheitsaufgaben-verwaltung/hoheitsaufgaben/page/hoheitszeichen-und-landessymbole"
+    },
+    {
+      "question": "In welchem Bundesland liegen der Kyffhäuserkreis und die Landkreise Eichsfeld und Nordhausen?",
+      "answer": "Thüringen",
+      "distractors": ["Sachsen-Anhalt", "Hessen", "Niedersachsen"],
+      "explanation": "Die drei Landkreise bildeten bei der Bundestagswahl 2025 gemeinsam den Wahlkreis 188.",
+      "source": "https://www.bundeswahlleiterin.de/bundestagswahlen/2025/wahlkreiseinteilung/bund-99/land-16/wahlkreis-188.html"
+    },
+    {
+      "question": "Wie viele silberne Sterne umgeben den Löwen im Thüringer Landeswappen?",
+      "answer": "Acht",
+      "distractors": ["Vier", "Sechs", "Zwölf"],
+      "explanation": "Die Sterne stehen auf blauem Grund rund um den rot-silbern gestreiften Löwen.",
+      "source": "https://parldok.thueringer-landtag.de/ParlDok/dokument/4240/gesetz-und-verordnungsblatt-nr-1-1991.pdf#page=1"
+    },
+    {
+      "question": "Wie teilen sich die 88 regulären Sitze im Thüringer Landtag nach dem Wahlrecht von 2024 auf?",
+      "answer": "44 Direkt- und 44 Listenmandate",
+      "distractors": ["22 Direkt- und 66 Listenmandate", "66 Direkt- und 22 Listenmandate", "Nur Direktmandate"],
+      "explanation": "Die Hälfte der regulären Sitze entfiel auf die 44 Wahlkreise. Zusätzliche Mandate konnten das Parlament vergrößern.",
+      "source": "https://www.bpb.de/themen/wahl-o-mat/thueringen-2024/550703/fakten-zur-thueringer-landtagswahl-2024/"
+    },
+    {
+      "question": "Welcher bekannte Höhenwanderweg führt durch den Thüringer Wald?",
+      "answer": "Rennsteig",
+      "distractors": ["Rheinsteig", "Harzer Hexenstieg", "Malerweg"],
+      "explanation": "Der Rennsteig verbindet auf rund 170 Kilometern Hörschel im Westen mit Blankenstein im Osten.",
+      "source": "https://www.thueringer-wald.com/rennsteig"
+    },
+    {
+      "question": "Warum beanspruchen mehrere Orte in Thüringen die Lage im Mittelpunkt Deutschlands für sich?",
+      "answer": "Es gibt verschiedene Berechnungsmethoden",
+      "distractors": ["Der Mittelpunkt wird jedes Jahr ausgelost", "Er folgt dem Sitz des Landtags", "Er wechselt mit der Jahreszeit"],
+      "explanation": "Je nachdem, wie man die Mitte eines Landes bestimmt, erhält man unterschiedliche Orte.",
+      "source": "https://www.deutschland.de/de/topic/politik/deutschland-europa/laender"
     }
   ]
 }
