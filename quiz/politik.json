@@ -1400,6 +1400,566 @@
       "distractors": ["2019", "2021", "2024"],
       "explanation": "Pistorius legte seinen Amtseid am 19. Januar 2023 im Bundestag ab. Wie seine Vorgängerin gehörte er der SPD an.",
       "source": "https://www.bundestag.de/dokumente/textarchiv/2023/kw03-de-vereidigung-929366"
+    },
+    {
+      "question": "Was erklärt der allererste Artikel des Grundgesetzes für unantastbar?",
+      "answer": "Die Würde des Menschen",
+      "distractors": ["Den Sitz der Regierung", "Die Höhe der Steuern", "Die Grenzen der Länder"],
+      "explanation": "Alle staatlichen Stellen müssen die Menschenwürde achten und schützen.",
+      "source": "https://www.gesetze-im-internet.de/gg/art_1.html"
+    },
+    {
+      "question": "Was bedeutet es für eine Behörde, dass Deutschland ein Rechtsstaat ist?",
+      "answer": "Auch sie muss sich ans Recht halten",
+      "distractors": ["Sie kann Gesetze selbst aufheben", "Sie steht über den Gerichten", "Sie darf Urteile ignorieren"],
+      "explanation": "Gesetze setzen auch dem Handeln des Staates Grenzen.",
+      "source": "https://www.bpb.de/kurz-knapp/lexika/lexikon-in-einfacher-sprache/250054/rechtsstaat/"
+    },
+    {
+      "question": "Lina kritisiert in einem Leserbrief die Pläne der Bundesregierung. Welches Grundrecht schützt sie dabei?",
+      "answer": "Meinungsfreiheit",
+      "distractors": ["Berufsfreiheit", "Freizügigkeit", "Versammlungsfreiheit"],
+      "explanation": "Artikel 5 schützt das Äußern und Verbreiten eigener Ansichten in Wort, Schrift und Bild.",
+      "source": "https://www.gesetze-im-internet.de/gg/art_5.html"
+    },
+    {
+      "question": "Welche Freiheit schützt eine Zeitungsredaktion bei ihrer unabhängigen Berichterstattung?",
+      "answer": "Pressefreiheit",
+      "distractors": ["Koalitionsfreiheit", "Vertragsfreiheit", "Gewerbefreiheit"],
+      "explanation": "Artikel 5 schützt die Presse und verbietet staatliche Vorzensur.",
+      "source": "https://www.gesetze-im-internet.de/gg/art_5.html"
+    },
+    {
+      "question": "Wo findet die Meinungsfreiheit laut Grundgesetz eine Grenze?",
+      "answer": "Beim Schutz der persönlichen Ehre",
+      "distractors": ["Bei Kritik an einem Gesetz", "Bei unpopulären Ansichten", "Bei einem Regierungswechsel"],
+      "explanation": "Zu den Schranken gehören auch die allgemeinen Gesetze und der Jugendschutz.",
+      "source": "https://www.gesetze-im-internet.de/gg/art_5.html"
+    },
+    {
+      "question": "Welches Beispiel widerspricht dem Gleichheitsgrundsatz in Artikel 3 des Grundgesetzes?",
+      "answer": "Ein Amt benachteiligt jemanden wegen seiner Herkunft",
+      "distractors": ["Eine Stadt baut einen barrierefreien Zugang", "Eine Behörde bietet Formulare in Leichter Sprache an", "Eine Schule unterstützt Kinder beim Lesenlernen"],
+      "explanation": "Die Herkunft darf kein Grund sein, einen Menschen schlechter zu behandeln.",
+      "source": "https://www.gesetze-im-internet.de/gg/art_3.html"
+    },
+    {
+      "question": "Ein Soldat lehnt den Kriegsdienst mit der Waffe aus Gewissensgründen ab. Was schützt Artikel 4?",
+      "answer": "Das Recht auf Kriegsdienstverweigerung",
+      "distractors": ["Das Recht auf freie Wohnortwahl", "Die freie Wahl der Dienststelle", "Das Recht auf politische Mitbestimmung"],
+      "explanation": "Niemand darf entgegen seinem Gewissen zum Kriegsdienst mit der Waffe gezwungen werden.",
+      "source": "https://www.gesetze-im-internet.de/gg/art_4.html"
+    },
+    {
+      "question": "Wer trägt nach dem Grundgesetz in erster Linie die Verantwortung für Pflege und Erziehung der Kinder?",
+      "answer": "Die Eltern",
+      "distractors": ["Das Schulamt", "Der Gemeinderat", "Die Familiengerichte"],
+      "explanation": "Pflege und Erziehung sind ein Recht und zugleich eine Pflicht der Eltern. Der Staat wacht darüber.",
+      "source": "https://www.gesetze-im-internet.de/gg/art_6.html"
+    },
+    {
+      "question": "Wer hat laut Grundgesetz die Aufsicht über das gesamte Schulwesen?",
+      "answer": "Der Staat",
+      "distractors": ["Die Elternvertretungen", "Die Kirchen", "Die Lehrergewerkschaften"],
+      "explanation": "Artikel 7 stellt auch das private Schulwesen unter staatliche Aufsicht.",
+      "source": "https://www.gesetze-im-internet.de/gg/art_7.html"
+    },
+    {
+      "question": "Menschen demonstrieren friedlich und ohne Waffen für bessere Radwege. Welches Grundrecht passt dazu?",
+      "answer": "Versammlungsfreiheit",
+      "distractors": ["Berufsfreiheit", "Freizügigkeit", "Unverletzlichkeit der Wohnung"],
+      "explanation": "Artikel 8 schützt friedliche Versammlungen. Für Kundgebungen im Freien können besondere Regeln gelten.",
+      "source": "https://www.gesetze-im-internet.de/gg/art_8.html"
+    },
+    {
+      "question": "Welches Grundrecht schützt Beschäftigte, die gemeinsam eine Gewerkschaft gründen wollen?",
+      "answer": "Koalitionsfreiheit",
+      "distractors": ["Wissenschaftsfreiheit", "Glaubensfreiheit", "Freizügigkeit"],
+      "explanation": "Artikel 9 schützt Zusammenschlüsse, die sich für bessere Arbeits- und Wirtschaftsbedingungen einsetzen.",
+      "source": "https://www.gesetze-im-internet.de/gg/art_9.html"
+    },
+    {
+      "question": "Eine Deutsche zieht von Stuttgart nach Kiel. Wie heißt das Grundrecht, das ihr die freie Wohnortwahl im Bundesgebiet sichert?",
+      "answer": "Freizügigkeit",
+      "distractors": ["Gewerbefreiheit", "Versammlungsfreiheit", "Vereinigungsfreiheit"],
+      "explanation": "Artikel 11 schützt die Entscheidung, an welchem Ort in Deutschland man leben möchte.",
+      "source": "https://www.gesetze-im-internet.de/gg/art_11.html"
+    },
+    {
+      "question": "Mia möchte selbst entscheiden, ob sie Bäckerin oder Ingenieurin wird. Welches Grundrecht schützt diese Entscheidung?",
+      "answer": "Berufsfreiheit",
+      "distractors": ["Pressefreiheit", "Kunstfreiheit", "Vereinigungsfreiheit"],
+      "explanation": "Artikel 12 schützt auch die freie Wahl von Arbeitsplatz und Ausbildungsstätte.",
+      "source": "https://www.gesetze-im-internet.de/gg/art_12.html"
+    },
+    {
+      "question": "Wer muss eine Wohnungsdurchsuchung im Regelfall anordnen, wenn keine Gefahr im Verzug ist?",
+      "answer": "Ein Richter oder eine Richterin",
+      "distractors": ["Das örtliche Bürgeramt", "Die Hausverwaltung", "Der Gemeinderat"],
+      "explanation": "Wegen des besonderen Schutzes der Wohnung ist grundsätzlich eine richterliche Anordnung nötig.",
+      "source": "https://www.gesetze-im-internet.de/gg/art_13.html"
+    },
+    {
+      "question": "Welches Recht gewährleistet Artikel 14 des Grundgesetzes neben dem Eigentum ausdrücklich?",
+      "answer": "Das Erbrecht",
+      "distractors": ["Das Wahlrecht", "Das Streikrecht", "Das Petitionsrecht"],
+      "explanation": "Der Gesetzgeber legt die Inhalte und Grenzen von Eigentum und Erbrecht fest.",
+      "source": "https://www.gesetze-im-internet.de/gg/art_14.html"
+    },
+    {
+      "question": "Welches Grundrecht nennt Artikel 16a für politisch Verfolgte?",
+      "answer": "Das Asylrecht",
+      "distractors": ["Das aktive Wahlrecht", "Das Recht auf ein Mandat", "Das Recht auf Einbürgerung"],
+      "explanation": "Artikel 16a nennt auch Einschränkungen, etwa bei der Einreise aus sicheren Drittstaaten.",
+      "source": "https://www.gesetze-im-internet.de/gg/art_16a.html"
+    },
+    {
+      "question": "Mehrere Jugendliche bitten den Bundestag schriftlich um ein neues Gesetz. Dürfen sie gemeinsam unterschreiben?",
+      "answer": "Ja, das Petitionsrecht gilt auch für Gruppen",
+      "distractors": ["Nein, nur Erwachsene dürfen unterschreiben", "Nein, nur einzeln ist das möglich", "Ja, aber nur als eingetragener Verein"],
+      "explanation": "Jeder Mensch darf sich allein oder zusammen mit anderen mit Bitten oder Beschwerden an die Volksvertretung wenden.",
+      "source": "https://www.gesetze-im-internet.de/gg/art_17.html"
+    },
+    {
+      "question": "Was muss selbst dann erhalten bleiben, wenn ein Gesetz ein Grundrecht zulässig einschränkt?",
+      "answer": "Der Wesensgehalt des Grundrechts",
+      "distractors": ["Der bisherige Gesetzestext", "Die Zustimmung aller Parteien", "Die alte Zuständigkeit jeder Behörde"],
+      "explanation": "Artikel 19 schützt den Kern eines Grundrechts vor Eingriffen des Gesetzgebers.",
+      "source": "https://www.gesetze-im-internet.de/gg/art_19.html"
+    },
+    {
+      "question": "Von wem geht laut Artikel 20 des Grundgesetzes alle Staatsgewalt aus?",
+      "answer": "Vom Volk",
+      "distractors": ["Vom Bundespräsidenten", "Von der Bundesregierung", "Von den Parteien"],
+      "explanation": "Das Volk übt Staatsgewalt unter anderem durch Wahlen und Abstimmungen aus.",
+      "source": "https://www.gesetze-im-internet.de/gg/art_20.html"
+    },
+    {
+      "question": "Welchen Auftrag nennt Artikel 20a auch mit Blick auf künftige Generationen?",
+      "answer": "Natur und Tiere schützen",
+      "distractors": ["Die Zahl der Bundesländer erhöhen", "Die Schulzeit verkürzen", "Eine einzige Energiequelle vorschreiben"],
+      "explanation": "Der Staat muss beim Schutz der natürlichen Lebensgrundlagen auch an kommende Generationen denken.",
+      "source": "https://www.gesetze-im-internet.de/gg/art_20a.html"
+    },
+    {
+      "question": "Welche der drei Staatsgewalten beschließt Gesetze?",
+      "answer": "Legislative",
+      "distractors": ["Exekutive", "Judikative", "Opposition"],
+      "explanation": "Legislative ist der Fachbegriff für die gesetzgebende Gewalt. Dazu gehören die Parlamente.",
+      "source": "https://www.bpb.de/kurz-knapp/lexika/lexikon-in-einfacher-sprache/249963/legislative/"
+    },
+    {
+      "question": "Zu welcher Staatsgewalt gehört die Polizei, wenn sie ein Gesetz durchsetzt?",
+      "answer": "Exekutive",
+      "distractors": ["Judikative", "Legislative", "Opposition"],
+      "explanation": "Die vollziehende Gewalt setzt Gesetze praktisch um. Zu ihr gehören Regierung und Verwaltung.",
+      "source": "https://www.bpb.de/kurz-knapp/lexika/lexikon-in-einfacher-sprache/249854/exekutive/"
+    },
+    {
+      "question": "Wie heißt die Staatsgewalt, zu der Richterinnen und Richter gehören?",
+      "answer": "Judikative",
+      "distractors": ["Exekutive", "Legislative", "Koalition"],
+      "explanation": "Die Judikative spricht Recht. Gerichte entscheiden zum Beispiel über Streitfälle.",
+      "source": "https://www.bpb.de/kurz-knapp/lexika/lexikon-in-einfacher-sprache/249944/judikative/"
+    },
+    {
+      "question": "Darf ein Minister einer Richterin vorschreiben, wie sie in einem konkreten Fall urteilen soll?",
+      "answer": "Nein, sie entscheidet unabhängig nach dem Gesetz",
+      "distractors": ["Ja, wenn er Justizminister ist", "Ja, nach Zustimmung des Kabinetts", "Nur bei politischen Verfahren"],
+      "explanation": "Artikel 97 schützt die richterliche Unabhängigkeit auch gegenüber der Regierung.",
+      "source": "https://www.gesetze-im-internet.de/gg/art_97.html"
+    },
+    {
+      "question": "Welche Aufgabe erfüllen Schöffinnen und Schöffen in einer strafrechtlichen Hauptverhandlung?",
+      "answer": "Sie entscheiden über Schuld und Strafe mit",
+      "distractors": ["Sie vertreten die Anklage", "Sie verteidigen den Angeklagten", "Sie führen das Sitzungsprotokoll"],
+      "explanation": "Schöffen wirken bei der Entscheidung mit demselben Stimmrecht wie Berufsrichter mit.",
+      "source": "https://www.gesetze-im-internet.de/gvg/__30.html"
+    },
+    {
+      "question": "Was für ein Amt übernehmen Bürgerinnen und Bürger, die als Schöffen am Gericht mitwirken?",
+      "answer": "Ein Ehrenamt",
+      "distractors": ["Ein Ministeramt", "Ein hauptberufliches Richteramt", "Ein parlamentarisches Mandat"],
+      "explanation": "Für das Schöffenamt üben Bürgerinnen und Bürger ehrenamtlich richterliche Aufgaben aus.",
+      "source": "https://www.gesetze-im-internet.de/gvg/__31.html"
+    },
+    {
+      "question": "Welche Strafe schließt das Grundgesetz ausdrücklich aus?",
+      "answer": "Die Todesstrafe",
+      "distractors": ["Die Geldstrafe", "Die Freiheitsstrafe", "Das Fahrverbot"],
+      "explanation": "Artikel 102 hat die Todesstrafe in der Bundesrepublik abgeschafft.",
+      "source": "https://www.gesetze-im-internet.de/gg/art_102.html"
+    },
+    {
+      "question": "Was bedeutet der Anspruch auf rechtliches Gehör vor Gericht?",
+      "answer": "Man darf sich zur Sache äußern",
+      "distractors": ["Man entscheidet über das Urteil", "Man wählt seinen Richter selbst", "Man gewinnt das Verfahren automatisch"],
+      "explanation": "Das Gericht muss den Beteiligten Gelegenheit geben, ihren Standpunkt vorzutragen.",
+      "source": "https://www.gesetze-im-internet.de/gg/art_103.html"
+    },
+    {
+      "question": "Darf eine Tat nachträglich zur Straftat erklärt und dann rückwirkend bestraft werden?",
+      "answer": "Nein, die Strafbarkeit muss vorher feststehen",
+      "distractors": ["Ja, wenn der Bundestag einstimmig entscheidet", "Ja, wenn die Tat öffentlich bekannt ist", "Nur innerhalb eines Jahres"],
+      "explanation": "Artikel 103 schützt davor, für eine Handlung bestraft zu werden, die zur Tatzeit noch nicht strafbar war.",
+      "source": "https://www.gesetze-im-internet.de/gg/art_103.html"
+    },
+    {
+      "question": "Die Polizei nimmt jemanden vorläufig fest. Wer entscheidet über die Fortdauer einer Freiheitsentziehung?",
+      "answer": "Ein Gericht",
+      "distractors": ["Das örtliche Rathaus", "Das Innenministerium", "Der Landtag"],
+      "explanation": "Eine richterliche Entscheidung muss bei einer Festnahme ohne vorherigen Gerichtsbeschluss unverzüglich eingeholt werden.",
+      "source": "https://www.gesetze-im-internet.de/gg/art_104.html"
+    },
+    {
+      "question": "Bei der Wahl will ein Arbeitgeber vorschreiben, welche Partei die Beschäftigten wählen sollen. Welchen Wahlgrundsatz verletzt dieser Druck?",
+      "answer": "Die Freiheit der Wahl",
+      "distractors": ["Die Unmittelbarkeit der Wahl", "Die Öffentlichkeit der Auszählung", "Die Allgemeinheit der Wahl"],
+      "explanation": "Jeder soll sich ohne Zwang entscheiden können. Niemand darf Beschäftigte zu einer bestimmten Wahl drängen.",
+      "source": "https://www.bundeswahlleiterin.de/service/glossar/w/wahlrechtsgrundsaetze.html"
+    },
+    {
+      "question": "Welche Regel wäre ein Verstoß gegen die Gleichheit der Wahl?",
+      "answer": "Reiche hätten doppelt so viele Stimmen",
+      "distractors": ["Alle bekämen denselben Stimmzettel im Wahlkreis", "Jede Stimme würde nur einmal gezählt", "Alle könnten die Briefwahl beantragen"],
+      "explanation": "Jede Stimme hat grundsätzlich denselben Zählwert, unabhängig vom Einkommen.",
+      "source": "https://www.bundeswahlleiterin.de/service/glossar/w/wahlrechtsgrundsaetze.html"
+    },
+    {
+      "question": "Was bedeutet „unmittelbar“ bei der Bundestagswahl?",
+      "answer": "Es gibt keine zwischengeschalteten Wahlleute",
+      "distractors": ["Das Ergebnis muss am Wahlabend feststehen", "Man wählt direkt den Bundeskanzler", "Es darf keine Briefwahl geben"],
+      "explanation": "Die Wähler bestimmen die Zusammensetzung des Parlaments ohne eine weitere Wahl durch Wahlleute.",
+      "source": "https://www.bundeswahlleiterin.de/service/glossar/w/wahlrechtsgrundsaetze.html"
+    },
+    {
+      "question": "Warum gibt es im Wahllokal abgeschirmte Kabinen?",
+      "answer": "Damit die Wahl geheim bleibt",
+      "distractors": ["Damit niemand die Auszählung sieht", "Damit man dort seinen Ausweis abgibt", "Damit jede Partei eine eigene Kabine hat"],
+      "explanation": "Andere sollen weder sehen noch später feststellen können, wie jemand abgestimmt hat.",
+      "source": "https://www.bundeswahlleiterin.de/service/glossar/w/wahlrechtsgrundsaetze.html"
+    },
+    {
+      "question": "Was darf eine Person mit passivem Wahlrecht bei einer Bundestagswahl tun?",
+      "answer": "Selbst als Kandidatin antreten",
+      "distractors": ["Für eine andere Person abstimmen", "Zwei Stimmzettel abgeben", "Den Wahltag festlegen"],
+      "explanation": "Wer gewählt werden kann, besitzt das passive Wahlrecht. Das aktive Wahlrecht betrifft die Stimmabgabe.",
+      "source": "https://www.bundeswahlleiterin.de/service/glossar/p/passives-wahlrecht.html"
+    },
+    {
+      "question": "Wie heißt der verschließbare Behälter, in den man im Wahllokal seinen Stimmzettel wirft?",
+      "answer": "Wahlurne",
+      "distractors": ["Wahlkabine", "Wahlvorstand", "Wahlregister"],
+      "explanation": "Die Wahlurne hat einen Schlitz für die Stimmzettel und bleibt während der Stimmabgabe geschlossen.",
+      "source": "https://www.bundeswahlleiterin.de/service/glossar/w/wahlurne.html"
+    },
+    {
+      "question": "Wer führt bei der Bundestagswahl das Verzeichnis der Wahlberechtigten für die einzelnen Wahlbezirke?",
+      "answer": "Die Gemeindebehörden",
+      "distractors": ["Die Parteien", "Die Fraktionen im Bundestag", "Das Bundesverfassungsgericht"],
+      "explanation": "Die Gemeinde legt für jeden Wahlbezirk ein eigenes Wählerverzeichnis an.",
+      "source": "https://www.gesetze-im-internet.de/bwahlg/__17.html"
+    },
+    {
+      "question": "Darf man bei einer Bundestagswahl die Abläufe im Wahlraum beobachten, ohne selbst zu wählen?",
+      "answer": "Ja, solange man die Wahl nicht stört",
+      "distractors": ["Nein, nur mit einer Pressekarte", "Nur als Mitglied einer Partei", "Erst nach Bekanntgabe des Ergebnisses"],
+      "explanation": "Der Ablauf ist öffentlich. Welche Kreuze die einzelnen Wähler setzen, bleibt geheim.",
+      "source": "https://www.gesetze-im-internet.de/bwahlg/__31.html"
+    },
+    {
+      "question": "Wann muss ein Wahlbrief zur Bundestagswahl spätestens bei der zuständigen Stelle eingegangen sein?",
+      "answer": "Am Wahltag um 18 Uhr",
+      "distractors": ["Am Freitag vor der Wahl um 12 Uhr", "Am Montag nach der Wahl um 8 Uhr", "Am Wahltag um Mitternacht"],
+      "explanation": "Es zählt der rechtzeitige Eingang des Wahlbriefs. Ein Poststempel vom Wahltag reicht dafür allein nicht aus.",
+      "source": "https://www.gesetze-im-internet.de/bwahlg/__36.html"
+    },
+    {
+      "question": "Wie werden die Stimmen auf einem vollständig leeren Stimmzettel bei der Bundestagswahl gewertet?",
+      "answer": "Beide sind ungültig",
+      "distractors": ["Beide gehen an die stärkste Partei", "Sie werden auf alle Parteien verteilt", "Die Zweitstimme zählt als gültig"],
+      "explanation": "Ohne Kennzeichnung lässt sich keine Wahlentscheidung ablesen.",
+      "source": "https://www.gesetze-im-internet.de/bwahlg/__39.html"
+    },
+    {
+      "question": "Wofür entscheidet man sich mit der Zweitstimme bei der Bundestagswahl?",
+      "answer": "Für die Landesliste einer Partei",
+      "distractors": ["Für eine Koalition", "Für einen Bürgermeister", "Für den Bundespräsidenten"],
+      "explanation": "Die Zweitstimmen sind maßgeblich dafür, wie viele Sitze die einzelnen Parteien erhalten.",
+      "source": "https://www.bundeswahlleiterin.de/service/glossar/z/zweitstimme.html"
+    },
+    {
+      "question": "Was soll bei einer Bewerbung um ein öffentliches Amt laut Artikel 33 des Grundgesetzes zählen?",
+      "answer": "Eignung, Befähigung und fachliche Leistung",
+      "distractors": ["Die Höhe der gezahlten Steuern", "Die Herkunft aus dem jeweiligen Bundesland", "Die Parteizugehörigkeit der Eltern"],
+      "explanation": "Beim Zugang zu öffentlichen Ämtern kommt es darauf an, wie gut die Person für die jeweilige Aufgabe qualifiziert ist.",
+      "source": "https://www.gesetze-im-internet.de/gg/art_33.html"
+    },
+    {
+      "question": "Welche Aufgabe weist das Grundgesetz den Parteien ausdrücklich zu?",
+      "answer": "An der politischen Willensbildung mitwirken",
+      "distractors": ["Die Stimmen im Wahllokal allein auszählen", "Gerichtsurteile überprüfen", "Die Bundesgesetze ausfertigen"],
+      "explanation": "Parteien bringen politische Vorschläge in die öffentliche Diskussion ein und wirken an der Willensbildung des Volkes mit.",
+      "source": "https://www.gesetze-im-internet.de/gg/art_21.html"
+    },
+    {
+      "question": "Wie muss eine politische Partei in Deutschland im Inneren organisiert sein?",
+      "answer": "Nach demokratischen Grundsätzen",
+      "distractors": ["Wie eine Aktiengesellschaft", "Nach den Vorgaben der Regierung", "Mit einem Vorsitz auf Lebenszeit"],
+      "explanation": "Auch innerhalb einer Partei gelten demokratische Regeln, etwa bei der Wahl der Parteiführung.",
+      "source": "https://www.gesetze-im-internet.de/gg/art_21.html"
+    },
+    {
+      "question": "Wer darf verbindlich feststellen, dass eine Partei verfassungswidrig ist?",
+      "answer": "Das Bundesverfassungsgericht",
+      "distractors": ["Das Bundesinnenministerium", "Die Bundesversammlung", "Der Bundeswahlleiter"],
+      "explanation": "Artikel 21 gibt die Entscheidung über die Verfassungswidrigkeit einer Partei dem Bundesverfassungsgericht.",
+      "source": "https://www.gesetze-im-internet.de/gg/art_21.html"
+    },
+    {
+      "question": "Welche zwei Dokumente braucht jede Partei nach dem Parteiengesetz in schriftlicher Form?",
+      "answer": "Satzung und Programm",
+      "distractors": ["Koalitionsvertrag und Haushaltsgesetz", "Wahlbenachrichtigung und Wahlschein", "Regierungserklärung und Kabinettsliste"],
+      "explanation": "Die Satzung regelt den Aufbau der Partei. Im Programm stehen ihre politischen Ziele.",
+      "source": "https://www.gesetze-im-internet.de/partg/__6.html"
+    },
+    {
+      "question": "Welches Organ beschließt auf Bundesebene über das Programm einer Partei?",
+      "answer": "Der Parteitag",
+      "distractors": ["Die Bundestagsverwaltung", "Der Bundesrat", "Die Bundesversammlung"],
+      "explanation": "Auf einem Parteitag stimmen Mitglieder oder gewählte Delegierte über wichtige Fragen der Partei ab.",
+      "source": "https://www.gesetze-im-internet.de/partg/__9.html"
+    },
+    {
+      "question": "Wie müssen die Mitglieder eines Parteivorstands gewählt werden?",
+      "answer": "In geheimer Wahl",
+      "distractors": ["Durch Zuruf", "Durch offenes Handzeichen", "Mit einer öffentlichen Namensliste"],
+      "explanation": "Für die Vorstandswahl schreibt das Parteiengesetz eine geheime Stimmabgabe vor.",
+      "source": "https://www.gesetze-im-internet.de/partg/__15.html"
+    },
+    {
+      "question": "Wie nennt man die Fraktionen im Bundestag, die die Regierung politisch nicht tragen?",
+      "answer": "Opposition",
+      "distractors": ["Kabinett", "Präsidium", "Bundesversammlung"],
+      "explanation": "Die Opposition kontrolliert die Regierung und entwickelt eigene politische Alternativen.",
+      "source": "https://www.bundestag.de/services/glossar/opposition-822700"
+    },
+    {
+      "question": "Was ist mit dem Plenum des Bundestages gemeint?",
+      "answer": "Die Vollversammlung der Abgeordneten",
+      "distractors": ["Die Runde der Fraktionsvorsitzenden", "Die Pressestelle des Parlaments", "Eine Sitzung der Minister"],
+      "explanation": "Im Plenum finden unter anderem Debatten, Wahlen und Abstimmungen über Gesetze statt.",
+      "source": "https://www.bundestag.de/services/glossar/plenum-245510"
+    },
+    {
+      "question": "Was ist die konstituierende Sitzung des Bundestages?",
+      "answer": "Die erste Sitzung einer Wahlperiode",
+      "distractors": ["Die letzte Sitzung vor der Sommerpause", "Die Beratung des Bundeshaushalts", "Ein Treffen der Landesregierungen"],
+      "explanation": "In seiner ersten Sitzung wählt der neue Bundestag unter anderem sein Präsidium.",
+      "source": "https://www.bundestag.de/services/glossar/konst_sitz-245634"
+    },
+    {
+      "question": "Bis wann muss ein neu gewählter Bundestag spätestens erstmals zusammentreten?",
+      "answer": "Am 30. Tag nach der Wahl",
+      "distractors": ["Am 7. Tag nach der Wahl", "Am 60. Tag nach der Wahl", "Am 90. Tag nach der Wahl"],
+      "explanation": "Mit dem Zusammentritt des neuen Bundestages endet die Wahlperiode des bisherigen Parlaments.",
+      "source": "https://www.gesetze-im-internet.de/gg/art_39.html"
+    },
+    {
+      "question": "Wer übt das Hausrecht im Gebäude des Bundestages aus?",
+      "answer": "Der Bundestagspräsident",
+      "distractors": ["Der Bundeskanzler", "Der Bundespräsident", "Der Berliner Polizeipräsident"],
+      "explanation": "Das Grundgesetz überträgt der Bundestagspräsidentin oder dem Bundestagspräsidenten dort auch die Polizeigewalt.",
+      "source": "https://www.gesetze-im-internet.de/gg/art_40.html"
+    },
+    {
+      "question": "Welches Gremium legt die Termine der Sitzungswochen des Bundestages fest?",
+      "answer": "Der Ältestenrat",
+      "distractors": ["Der Vermittlungsausschuss", "Der Bundesrat", "Der Wahlprüfungsausschuss"],
+      "explanation": "Der Ältestenrat stimmt auch die Tagesordnung und die Dauer der Debatten ab.",
+      "source": "https://www.bundestag.de/services/glossar/aeltestenrat-444538"
+    },
+    {
+      "question": "Was versteht man unter den Diäten der Bundestagsabgeordneten?",
+      "answer": "Ihre finanzielle Entschädigung",
+      "distractors": ["Ihre Sitzungswochen", "Ihre Arbeit in Ausschüssen", "Ihre Reisepässe"],
+      "explanation": "Die Entschädigung soll den Abgeordneten ermöglichen, ihr Mandat unabhängig auszuüben.",
+      "source": "https://www.bundestag.de/services/glossar/diaeten-245378"
+    },
+    {
+      "question": "Im Bundestag gibt es 270 Ja-Stimmen, 260 Nein-Stimmen und 100 Enthaltungen. Genügt das für eine einfache Mehrheit?",
+      "answer": "Ja, es gibt mehr Ja- als Nein-Stimmen",
+      "distractors": ["Nein, es fehlen 46 Ja-Stimmen", "Nein, Enthaltungen zählen als Nein", "Nein, alle müssen mit Ja oder Nein stimmen"],
+      "explanation": "Bei der einfachen Mehrheit werden die Enthaltungen nicht mitgezählt. Hier liegen die Ja-Stimmen um zehn vorn.",
+      "source": "https://www.bundestag.de/services/glossar/mehrheit-einfache-869668"
+    },
+    {
+      "question": "Ein Ausschuss des Bundestages hat Fragen an die Finanzministerin. Was darf er von ihr verlangen?",
+      "answer": "Dass sie zur Sitzung erscheint",
+      "distractors": ["Dass sie ihr Amt niederlegt", "Dass sie der Ausschussmehrheit beitritt", "Dass sie das Parlament auflöst"],
+      "explanation": "Sowohl der Bundestag als auch seine Ausschüsse dürfen die Anwesenheit von Mitgliedern der Bundesregierung verlangen.",
+      "source": "https://www.gesetze-im-internet.de/gg/art_43.html"
+    },
+    {
+      "question": "Welcher Ausschuss des Bundestages befasst sich mit Bitten und Beschwerden aus der Bevölkerung?",
+      "answer": "Petitionsausschuss",
+      "distractors": ["Haushaltsausschuss", "Vermittlungsausschuss", "Wahlausschuss"],
+      "explanation": "Das Grundgesetz schreibt für die Behandlung der Eingaben an den Bundestag einen eigenen Ausschuss vor.",
+      "source": "https://www.gesetze-im-internet.de/gg/art_45c.html"
+    },
+    {
+      "question": "Welche dieser Gruppen kann aus der Mitte des Bundestages einen Gesetzentwurf einbringen?",
+      "answer": "Eine Fraktion",
+      "distractors": ["Eine einzelne Abgeordnete allein", "Ein beliebiger Ortsverband", "Eine Gruppe von drei Besuchern"],
+      "explanation": "Neben einer Fraktion können dies auch mindestens fünf Prozent der Bundestagsmitglieder gemeinsam tun.",
+      "source": "https://www.bundestag.de/services/glossar/fraktionen-444784"
+    },
+    {
+      "question": "Was geschieht mit einem Gesetzentwurf im Bundestag üblicherweise nach der ersten Lesung?",
+      "answer": "Er geht zur Beratung an die Ausschüsse",
+      "distractors": ["Er wird sofort im Gesetzblatt verkündet", "Er wird automatisch geltendes Recht", "Er geht zwingend zur Volksabstimmung"],
+      "explanation": "Fachausschüsse prüfen die Einzelheiten und bereiten die nächste Lesung vor.",
+      "source": "https://www.bundestag.de/parlament/aufgaben/gesetzgebung_neu/gesetzgebung/weg-255468"
+    },
+    {
+      "question": "Wem leitet der Bundestagspräsident ein vom Bundestag beschlossenes Bundesgesetz als Nächstes zu?",
+      "answer": "Dem Bundesrat",
+      "distractors": ["Der Bundesversammlung", "Dem Bundesrechnungshof", "Der Bundesbank"],
+      "explanation": "Der Bundesrat erhält den Gesetzesbeschluss, damit die Länder am weiteren Verfahren mitwirken können.",
+      "source": "https://www.gesetze-im-internet.de/gg/art_77.html"
+    },
+    {
+      "question": "Wie viele Stimmen hat auch das kleinste Bundesland mindestens im Bundesrat?",
+      "answer": "Drei",
+      "distractors": ["Eine", "Zwei", "Vier"],
+      "explanation": "Das Grundgesetz legt für die Länder eine Spanne von drei bis sechs Stimmen fest.",
+      "source": "https://www.gesetze-im-internet.de/gg/art_51.html"
+    },
+    {
+      "question": "Was gilt, wenn eine wirksame bundesrechtliche Vorschrift und eine Landesvorschrift einander widersprechen?",
+      "answer": "Das Bundesrecht hat Vorrang",
+      "distractors": ["Das Landesrecht hat immer Vorrang", "Die ältere Vorschrift hat immer Vorrang", "Beide Vorschriften entfallen"],
+      "explanation": "Artikel 31 regelt, welches Recht im Konfliktfall vorgeht. Der Bund muss für seine Regelung zuständig sein.",
+      "source": "https://www.gesetze-im-internet.de/gg/art_31.html"
+    },
+    {
+      "question": "Wer darf Gesetze erlassen, wenn das Grundgesetz dem Bund dafür keine Zuständigkeit gibt?",
+      "answer": "Die Länder",
+      "distractors": ["Der Bundespräsident", "Die Bundesversammlung", "Der Bundesrechnungshof"],
+      "explanation": "Die Gesetzgebung liegt grundsätzlich bei den Ländern. Die Befugnisse des Bundes sind im Grundgesetz geregelt.",
+      "source": "https://www.gesetze-im-internet.de/gg/art_70.html"
+    },
+    {
+      "question": "Welchen Grundsatz schützt die sogenannte Ewigkeitsklausel vor einer Abschaffung?",
+      "answer": "Die Gliederung des Bundes in Länder",
+      "distractors": ["Die genaue Zahl der Wahlkreise", "Die Höhe der Abgeordnetendiäten", "Die Länge der Sommerpause"],
+      "explanation": "Auch mit einer Zweidrittelmehrheit darf der föderale Aufbau Deutschlands nicht abgeschafft werden.",
+      "source": "https://www.gesetze-im-internet.de/gg/art_79.html"
+    },
+    {
+      "question": "Welche Reihenfolge haben die Farben der deutschen Bundesflagge von oben nach unten?",
+      "answer": "Schwarz, Rot, Gold",
+      "distractors": ["Rot, Schwarz, Gold", "Gold, Rot, Schwarz", "Schwarz, Gold, Rot"],
+      "explanation": "Die Reihenfolge der drei Farben ist in Artikel 22 des Grundgesetzes festgelegt.",
+      "source": "https://www.gesetze-im-internet.de/gg/art_22.html"
+    },
+    {
+      "question": "Welche Widmung steht über dem Hauptportal des Reichstagsgebäudes in Berlin?",
+      "answer": "Dem deutschen Volke",
+      "distractors": ["Einigkeit und Recht und Freiheit", "In Vielfalt geeint", "Freiheit und Demokratie"],
+      "explanation": "Die bronzenen Buchstaben wurden im Dezember 1916 angebracht.",
+      "source": "https://www.bundestag.de/dokumente/textarchiv/1916-12-24-inschrift-reichstag-484614"
+    },
+    {
+      "question": "Welche Einrichtung prüft, ob der Bund ordnungsgemäß und wirtschaftlich mit Geld umgeht?",
+      "answer": "Der Bundesrechnungshof",
+      "distractors": ["Die Bundesversammlung", "Das Bundeskartellamt", "Das Statistische Bundesamt"],
+      "explanation": "Der Bundesrechnungshof prüft die Haushaltsführung und berichtet unter anderem an Bundestag und Bundesrat.",
+      "source": "https://www.gesetze-im-internet.de/gg/art_114.html"
+    },
+    {
+      "question": "Welche staatliche Ebene ist grundsätzlich für die Beziehungen Deutschlands zu anderen Staaten zuständig?",
+      "answer": "Der Bund",
+      "distractors": ["Die Landkreise", "Die Gemeinden", "Die Regierungsbezirke"],
+      "explanation": "Außenpolitik ist grundsätzlich Bundessache. In bestimmten Fällen können Länder mit Zustimmung der Bundesregierung Verträge schließen.",
+      "source": "https://www.gesetze-im-internet.de/gg/art_32.html"
+    },
+    {
+      "question": "Wie oft darf ein Bundespräsident unmittelbar hintereinander wiedergewählt werden?",
+      "answer": "Einmal",
+      "distractors": ["Zweimal", "Dreimal", "Unbegrenzt oft"],
+      "explanation": "Auf die erste Amtszeit darf direkt nur eine weitere folgen. Nach einer Unterbrechung ist eine neue Wahl möglich.",
+      "source": "https://www.gesetze-im-internet.de/gg/art_54.html"
+    },
+    {
+      "question": "Welches Amt ist laut Grundgesetz mit einem Sitz im Bundestag unvereinbar?",
+      "answer": "Bundespräsident",
+      "distractors": ["Bundeskanzler", "Bundesminister", "Fraktionsvorsitzender"],
+      "explanation": "Der Bundespräsident darf während seiner Amtszeit weder einer Regierung noch einem Parlament des Bundes oder eines Landes angehören.",
+      "source": "https://www.gesetze-im-internet.de/gg/art_55.html"
+    },
+    {
+      "question": "Vor welchen beiden Gremien legt ein neu gewählter Bundespräsident den Amtseid ab?",
+      "answer": "Bundestag und Bundesrat",
+      "distractors": ["Bundeskabinett und Bundesrat", "Bundesversammlung und Bundestag", "Bundesregierung und Bundesverfassungsgericht"],
+      "explanation": "Zum Amtseid kommen die Mitglieder von Bundestag und Bundesrat gemeinsam zusammen.",
+      "source": "https://www.gesetze-im-internet.de/gg/art_56.html"
+    },
+    {
+      "question": "Wer vertritt die Bundesrepublik nach dem Grundgesetz völkerrechtlich und empfängt die Botschafter anderer Staaten?",
+      "answer": "Der Bundespräsident",
+      "distractors": ["Der Bundestagspräsident", "Der Präsident des Bundesrates", "Der Präsident des Bundesverfassungsgerichts"],
+      "explanation": "Zu den Aufgaben des Staatsoberhaupts gehört es, ausländische diplomatische Vertreter offiziell zu empfangen.",
+      "source": "https://www.gesetze-im-internet.de/gg/art_59.html"
+    },
+    {
+      "question": "Wer schlägt dem Bundestag im ersten Wahlgang eine Person für das Kanzleramt vor?",
+      "answer": "Der Bundespräsident",
+      "distractors": ["Der Bundesratspräsident", "Die Bundesversammlung", "Der Ältestenrat"],
+      "explanation": "Der Bundestag stimmt über diesen Vorschlag ohne vorherige Aussprache ab.",
+      "source": "https://www.gesetze-im-internet.de/gg/art_63.html"
+    },
+    {
+      "question": "Wer ernennt die Bundesministerinnen und Bundesminister auf Vorschlag des Bundeskanzlers?",
+      "answer": "Der Bundespräsident",
+      "distractors": ["Der Bundestagspräsident", "Der Vorsitzende der größten Fraktion", "Der Präsident des Bundesrates"],
+      "explanation": "Auch bei der Entlassung eines Kabinettsmitglieds handelt der Bundespräsident auf Vorschlag des Kanzlers.",
+      "source": "https://www.gesetze-im-internet.de/gg/art_64.html"
+    },
+    {
+      "question": "Wie wird bestimmt, welches Kabinettsmitglied den Bundeskanzler vertritt?",
+      "answer": "Der Kanzler bestimmt einen Bundesminister",
+      "distractors": ["Der Bundesrat wählt einen Landesminister", "Das Amt geht an den ältesten Minister", "Die Bevölkerung stimmt direkt ab"],
+      "explanation": "Die vom Kanzler bestimmte Person wird meist Vizekanzler oder Vizekanzlerin genannt.",
+      "source": "https://www.gesetze-im-internet.de/gg/art_69.html"
+    },
+    {
+      "question": "Was macht ein Misstrauensvotum gegen den Bundeskanzler „konstruktiv“?",
+      "answer": "Der Bundestag wählt zugleich einen Nachfolger",
+      "distractors": ["Der Kanzler legt selbst den Termin fest", "Die Länder müssen einstimmig zustimmen", "Es findet immer eine Neuwahl statt"],
+      "explanation": "Für den Wechsel braucht der Nachfolger die Stimmen der Mehrheit aller Mitglieder des Bundestages.",
+      "source": "https://www.gesetze-im-internet.de/gg/art_67.html"
+    },
+    {
+      "question": "Der Kanzler verliert die Vertrauensfrage und schlägt Neuwahlen vor. Wer kann den Bundestag dann auflösen?",
+      "answer": "Der Bundespräsident",
+      "distractors": ["Der Kanzler allein", "Der Bundesrat", "Die Bundeswahlleiterin"],
+      "explanation": "Der Bundespräsident hat dafür höchstens 21 Tage. Das Recht erlischt, wenn der Bundestag vorher einen neuen Kanzler wählt.",
+      "source": "https://www.gesetze-im-internet.de/gg/art_68.html"
+    },
+    {
+      "question": "Wer hat in Friedenszeiten die Befehls- und Kommandogewalt über die Bundeswehr?",
+      "answer": "Der Bundesverteidigungsminister",
+      "distractors": ["Der Bundespräsident", "Der Bundestagspräsident", "Der Bundesinnenminister"],
+      "explanation": "Artikel 65a ordnet die Führung der Streitkräfte dem Verteidigungsressort zu.",
+      "source": "https://www.gesetze-im-internet.de/gg/art_65a.html"
+    },
+    {
+      "question": "Auf wen geht mit der Verkündung des Verteidigungsfalls die Befehls- und Kommandogewalt über die Streitkräfte über?",
+      "answer": "Auf den Bundeskanzler",
+      "distractors": ["Auf den Bundespräsidenten", "Auf den Bundesratspräsidenten", "Auf den Generalinspekteur"],
+      "explanation": "Für den Verteidigungsfall sieht das Grundgesetz einen Wechsel vom Verteidigungsministerium zum Kanzleramt vor.",
+      "source": "https://www.gesetze-im-internet.de/gg/art_115b.html"
     }
   ]
 }

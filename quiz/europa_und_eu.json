@@ -1,0 +1,565 @@
+{
+  "category": "Europa und EU",
+  "questions": [
+    {
+      "question": "Welche beiden Industrien sollten nach dem Schuman-Plan gemeinsam verwaltet werden?",
+      "answer": "Kohlebergbau und Stahlindustrie",
+      "distractors": ["Luftfahrt und Schiffbau", "Holzindustrie und Papierherstellung", "Automobilbau und Elektrotechnik"],
+      "explanation": "Für die Rüstungsindustrie waren Kohle und Stahl unentbehrlich. Die gemeinsame Kontrolle sollte Frieden sichern.",
+      "source": "https://european-union.europa.eu/principles-countries-history/history-eu/1945-59_de"
+    },
+    {
+      "question": "Welcher französische Außenminister stellte am 9. Mai 1950 seinen Plan für ein friedlicheres Europa vor?",
+      "answer": "Robert Schuman",
+      "distractors": ["Charles de Gaulle", "Konrad Adenauer", "Jean Monnet"],
+      "explanation": "Der Vorschlag ging als Schuman-Erklärung in die Geschichte ein. Heute feiert die EU am 9. Mai den Europatag.",
+      "source": "https://european-union.europa.eu/principles-countries-history/history-eu/1945-59_de"
+    },
+    {
+      "question": "Die Bundesrepublik, Frankreich und Italien gehörten zu den sechs Gründern der EWG. Wer waren die übrigen drei?",
+      "answer": "Belgien, Niederlande und Luxemburg",
+      "distractors": ["Belgien, Dänemark und Österreich", "Spanien, Portugal und Griechenland", "Irland, Schweden und Finnland"],
+      "explanation": "Die drei Benelux-Staaten unterzeichneten 1957 mit den anderen Gründungsstaaten die Römischen Verträge.",
+      "source": "https://european-union.europa.eu/principles-countries-history/history-eu/1945-59_de"
+    },
+    {
+      "question": "In welcher Stadt unterzeichneten sechs Staaten 1957 die Verträge zur Gründung von EWG und Euratom?",
+      "answer": "Rom",
+      "distractors": ["Paris", "Maastricht", "Lissabon"],
+      "explanation": "Ein Vertrag schuf die Europäische Wirtschaftsgemeinschaft, der andere eine Gemeinschaft für Atomenergie.",
+      "source": "https://european-union.europa.eu/principles-countries-history/history-eu/1945-59_de"
+    },
+    {
+      "question": "Welche Abgaben fielen 1968 im Warenhandel zwischen den sechs EWG-Ländern weg?",
+      "answer": "Zölle",
+      "distractors": ["Einkommensteuern", "Grundsteuern", "Mehrwertsteuern"],
+      "explanation": "Mit der Zollunion entfielen die Binnenzölle. Für Waren aus anderen Ländern führten die Partner gemeinsame Zölle ein.",
+      "source": "https://european-union.europa.eu/principles-countries-history/history-eu/1960-69_de"
+    },
+    {
+      "question": "Für welche Berufsgruppe war die 1962 gestartete gemeinsame Agrarpolitik besonders wichtig?",
+      "answer": "Landwirte",
+      "distractors": ["Bergleute", "Lehrkräfte", "Schiffbauer"],
+      "explanation": "Sie sollte unter anderem die Versorgung mit Lebensmitteln und das Einkommen in der Landwirtschaft sichern.",
+      "source": "https://european-union.europa.eu/principles-countries-history/history-eu/1960-69_de"
+    },
+    {
+      "question": "Welche drei Länder vergrößerten die Europäischen Gemeinschaften 1973 von sechs auf neun Mitglieder?",
+      "answer": "Dänemark, Irland und Vereinigtes Königreich",
+      "distractors": ["Griechenland, Spanien und Portugal", "Österreich, Schweden und Finnland", "Polen, Ungarn und Tschechien"],
+      "explanation": "Irland, Dänemark und das Vereinigte Königreich traten am 1. Januar 1973 bei. Es war die erste Erweiterung.",
+      "source": "https://european-union.europa.eu/principles-countries-history/history-eu/1970-79_de"
+    },
+    {
+      "question": "Was durften die Menschen in der Europäischen Gemeinschaft im Juni 1979 zum ersten Mal direkt wählen?",
+      "answer": "Das Europäische Parlament",
+      "distractors": ["Die Europäische Kommission", "Den Europäischen Rat", "Den Europäischen Gerichtshof"],
+      "explanation": "Zuvor hatten die Parlamente der Mitgliedsländer ihre Vertreter ins Europäische Parlament entsandt.",
+      "source": "https://european-union.europa.eu/principles-countries-history/history-eu/1970-79_de"
+    },
+    {
+      "question": "Welches Land wurde 1981 das zehnte Mitglied der Europäischen Gemeinschaften?",
+      "answer": "Griechenland",
+      "distractors": ["Portugal", "Malta", "Österreich"],
+      "explanation": "Nach dem Ende der Militärdiktatur 1974 konnte Griechenland seinen Weg in die Gemeinschaften fortsetzen.",
+      "source": "https://european-union.europa.eu/principles-countries-history/history-eu/1980-89_de"
+    },
+    {
+      "question": "Welche beiden Nachbarländer traten 1986 gemeinsam den Europäischen Gemeinschaften bei?",
+      "answer": "Spanien und Portugal",
+      "distractors": ["Italien und Slowenien", "Frankreich und Belgien", "Bulgarien und Rumänien"],
+      "explanation": "Durch diesen Beitritt stieg die Zahl der Mitgliedstaaten auf zwölf.",
+      "source": "https://european-union.europa.eu/principles-countries-history/history-eu/1980-89_de"
+    },
+    {
+      "question": "Welches Austauschprogramm startete 1987 für Studierende in Europa?",
+      "answer": "Erasmus",
+      "distractors": ["Galileo", "Horizon Europe", "Copernicus"],
+      "explanation": "Erasmus förderte das Studium an Hochschulen anderer europäischer Länder. Heute ist es Teil von Erasmus+.",
+      "source": "https://european-union.europa.eu/principles-countries-history/history-eu/1980-89_de"
+    },
+    {
+      "question": "Welcher Vertrag begründete 1993 die Europäische Union?",
+      "answer": "Der Vertrag von Maastricht",
+      "distractors": ["Der Vertrag von Versailles", "Der Vertrag von Lissabon", "Der Vertrag von Nizza"],
+      "explanation": "Die Mitgliedstaaten unterzeichneten den Vertrag 1992 in Maastricht. Er trat am 1. November 1993 in Kraft.",
+      "source": "https://european-union.europa.eu/principles-countries-history/history-eu/1990-99_de"
+    },
+    {
+      "question": "Welche drei Länder traten der EU zu Beginn des Jahres 1995 bei?",
+      "answer": "Finnland, Österreich und Schweden",
+      "distractors": ["Norwegen, Island und Dänemark", "Polen, Ungarn und Slowenien", "Estland, Lettland und Litauen"],
+      "explanation": "Die Erweiterung im Norden und in der Mitte Europas brachte die Union auf 15 Mitglieder.",
+      "source": "https://european-union.europa.eu/principles-countries-history/history-eu/1990-99_de"
+    },
+    {
+      "question": "Welches Abkommen ermöglichte ab 1995 Reisen ohne regelmäßige Personenkontrollen an Binnengrenzen?",
+      "answer": "Schengener Abkommen",
+      "distractors": ["Warschauer Pakt", "Schuman-Plan", "Römischer Vertrag"],
+      "explanation": "Das Abkommen ist nach dem Ort Schengen in Luxemburg benannt. Zunächst setzten sieben Länder die Regeln um.",
+      "source": "https://european-union.europa.eu/principles-countries-history/history-eu/1990-99_de"
+    },
+    {
+      "question": "Wie viele Länder traten der EU am 1. Mai 2004 gemeinsam bei?",
+      "answer": "Zehn",
+      "distractors": ["Drei", "Sechs", "Zwölf"],
+      "explanation": "Unter den neuen Mitgliedern waren acht Staaten Mittel- und Osteuropas sowie Malta und Zypern.",
+      "source": "https://european-union.europa.eu/principles-countries-history/history-eu/2000-09_de"
+    },
+    {
+      "question": "Welche beiden Inselstaaten wurden 2004 gemeinsam EU-Mitglieder?",
+      "answer": "Malta und Zypern",
+      "distractors": ["Irland und Malta", "Island und Zypern", "Irland und Island"],
+      "explanation": "Beide Länder traten am 1. Mai zusammen mit acht weiteren Staaten bei.",
+      "source": "https://european-union.europa.eu/principles-countries-history/history-eu/2000-09_de"
+    },
+    {
+      "question": "Welche beiden Staaten am Schwarzen Meer traten 2007 zusammen der EU bei?",
+      "answer": "Bulgarien und Rumänien",
+      "distractors": ["Türkei und Georgien", "Ukraine und Russland", "Kroatien und Slowenien"],
+      "explanation": "Mit diesen beiden südosteuropäischen Ländern zählte die EU damals 27 Mitglieder.",
+      "source": "https://european-union.europa.eu/principles-countries-history/history-eu/2000-09_de"
+    },
+    {
+      "question": "Welcher 2007 unterzeichnete Reformvertrag der EU trat im Dezember 2009 in Kraft?",
+      "answer": "Vertrag von Lissabon",
+      "distractors": ["Vertrag von Maastricht", "Vertrag von Amsterdam", "Vertrag von Nizza"],
+      "explanation": "Der Vertrag änderte die Arbeitsweise der EU und stärkte unter anderem das Europäische Parlament.",
+      "source": "https://european-union.europa.eu/principles-countries-history/history-eu/2000-09_de"
+    },
+    {
+      "question": "Mit welchem Nobelpreis wurde die Europäische Union 2012 ausgezeichnet?",
+      "answer": "Friedensnobelpreis",
+      "distractors": ["Literaturnobelpreis", "Nobelpreis für Physik", "Nobelpreis für Chemie"],
+      "explanation": "Die Auszeichnung würdigte den Beitrag der EU zu Frieden und Versöhnung in Europa.",
+      "source": "https://european-union.europa.eu/principles-countries-history/history-eu/2010-19_de"
+    },
+    {
+      "question": "Welches Land an der Adria trat 2013 als 28. Mitglied der EU bei?",
+      "answer": "Kroatien",
+      "distractors": ["Albanien", "Montenegro", "Slowenien"],
+      "explanation": "Kroatien wurde am 1. Juli 2013 aufgenommen. Sein Nachbar Slowenien gehörte der EU schon seit 2004 an.",
+      "source": "https://european-union.europa.eu/principles-countries-history/history-eu/2010-19_de"
+    },
+    {
+      "question": "In welchem Land stimmte 2016 eine Mehrheit bei einem Referendum für den Austritt aus der EU?",
+      "answer": "Vereinigtes Königreich",
+      "distractors": ["Irland", "Dänemark", "Schweden"],
+      "explanation": "Das Votum leitete den Brexit ein. Der tatsächliche Austritt folgte erst 2020.",
+      "source": "https://european-union.europa.eu/principles-countries-history/history-eu/2010-19_de"
+    },
+    {
+      "question": "Welches Ereignis veränderte am 31. Januar 2020 die Zahl der EU-Mitgliedstaaten?",
+      "answer": "Der Brexit",
+      "distractors": ["Der Beitritt Kroatiens", "Die deutsche Wiedervereinigung", "Die Aufnahme Rumäniens"],
+      "explanation": "Mit dem Austritt des Vereinigten Königreichs sank die Mitgliederzahl von 28 auf 27.",
+      "source": "https://european-union.europa.eu/principles-countries-history/history-eu/2020-today_de"
+    },
+    {
+      "question": "Wofür steht die Abkürzung EU?",
+      "answer": "Europäische Union",
+      "distractors": ["Europäische Einheit", "Europäische Umweltagentur", "Europäische Unternehmensgruppe"],
+      "explanation": "Die EU ist ein Zusammenschluss europäischer Staaten. Zum Beispiel bilden sie gemeinsam einen Binnenmarkt.",
+      "source": "https://european-union.europa.eu/easy-read_de"
+    },
+    {
+      "question": "Wie sehen die Sterne auf der Europaflagge aus?",
+      "answer": "Gold auf blauem Grund",
+      "distractors": ["Blau auf goldenem Grund", "Weiß auf rotem Grund", "Rot auf weißem Grund"],
+      "explanation": "Die Sterne bilden einen Kreis. Die Flagge steht auch über die EU hinaus für Europa.",
+      "source": "https://european-union.europa.eu/principles-countries-history/symbols/european-flag_de"
+    },
+    {
+      "question": "Wie viele Sterne behält die Europaflagge auch nach dem Beitritt weiterer Länder?",
+      "answer": "Zwölf",
+      "distractors": ["Sechs", "Fünfzehn", "Siebenundzwanzig"],
+      "explanation": "Die Zahl der Sterne ist fest. Sie ändert sich bei einer Erweiterung der EU nicht.",
+      "source": "https://european-union.europa.eu/principles-countries-history/symbols/european-flag_de"
+    },
+    {
+      "question": "Wofür steht der Sternenkreis der Europaflagge?",
+      "answer": "Für den Zusammenhalt der Völker",
+      "distractors": ["Für die ersten Mitgliedsländer", "Für die Monate des Jahres", "Für die wichtigsten EU-Organe"],
+      "explanation": "Die Sterne stehen für Einheit, Solidarität und Harmonie. Der Kreis betont die Verbundenheit.",
+      "source": "https://european-union.europa.eu/principles-countries-history/symbols/european-flag_de"
+    },
+    {
+      "question": "Aus welcher Sinfonie stammt die Melodie der Europahymne?",
+      "answer": "Beethovens Neunter",
+      "distractors": ["Mozarts Vierzigster", "Haydns Abschiedssinfonie", "Schuberts Unvollendeter"],
+      "explanation": "Ludwig van Beethoven vertonte im letzten Satz seiner neunten Sinfonie Schillers Gedicht „An die Freude“.",
+      "source": "https://european-union.europa.eu/principles-countries-history/symbols/european-anthem_de"
+    },
+    {
+      "question": "In welcher Sprache wird die Europahymne in ihrer offiziellen Fassung gesungen?",
+      "answer": "Sie kommt ohne Worte aus",
+      "distractors": ["Auf Deutsch", "Auf Französisch", "Auf Latein"],
+      "explanation": "Die Instrumentalfassung kann Menschen über Sprachgrenzen hinweg verbinden.",
+      "source": "https://european-union.europa.eu/principles-countries-history/symbols/european-anthem_de"
+    },
+    {
+      "question": "Wie lautet das Motto der Europäischen Union auf Deutsch?",
+      "answer": "In Vielfalt geeint",
+      "distractors": ["Einigkeit und Recht und Freiheit", "Freiheit, Gleichheit, Brüderlichkeit", "Einer für alle, alle für einen"],
+      "explanation": "Das Motto gilt seit 2000. Es verbindet den Gedanken der Zusammenarbeit mit dem Reichtum verschiedener Kulturen und Sprachen.",
+      "source": "https://european-union.europa.eu/principles-countries-history/symbols/eu-motto_de"
+    },
+    {
+      "question": "An welchem Datum begeht die Europäische Union den Europatag?",
+      "answer": "Am 9. Mai",
+      "distractors": ["Am 1. Januar", "Am 1. Mai", "Am 5. Mai"],
+      "explanation": "Der Tag erinnert an die Schuman-Erklärung von 1950. Viele EU-Einrichtungen öffnen zu diesem Anlass ihre Türen.",
+      "source": "https://european-union.europa.eu/principles-countries-history/europe-day_de"
+    },
+    {
+      "question": "Wie viele Amtssprachen hatte die EU nach dem Beitritt Kroatiens im Jahr 2013?",
+      "answer": "24",
+      "distractors": ["12", "18", "28"],
+      "explanation": "Kroatisch kam als 24. Sprache hinzu. Einige Länder teilen sich eine Amtssprache.",
+      "source": "https://european-union.europa.eu/principles-countries-history/languages_de"
+    },
+    {
+      "question": "Welche dieser Sprachen gehörte schon 1958 zu den ersten vier Amtssprachen der Gemeinschaften?",
+      "answer": "Niederländisch",
+      "distractors": ["Spanisch", "Englisch", "Portugiesisch"],
+      "explanation": "Die ersten vier waren Deutsch, Französisch, Italienisch und Niederländisch.",
+      "source": "https://european-union.europa.eu/principles-countries-history/languages_de"
+    },
+    {
+      "question": "Mara schreibt der Europäischen Kommission auf Polnisch. In welcher Sprache darf sie eine Antwort erwarten?",
+      "answer": "Auf Polnisch",
+      "distractors": ["Nur auf Englisch", "Nur auf Französisch", "Nur auf Deutsch"],
+      "explanation": "Wer sich in einer EU-Amtssprache an ein EU-Organ wendet, darf eine Antwort in derselben Sprache erhalten.",
+      "source": "https://european-union.europa.eu/principles-countries-history/languages_de"
+    },
+    {
+      "question": "Welcher Grundwert der EU verlangt, dass sich auch Regierungen an das Recht halten?",
+      "answer": "Rechtsstaatlichkeit",
+      "distractors": ["Freihandel", "Währungsunion", "Mehrsprachigkeit"],
+      "explanation": "Auch staatliches Handeln ist an Gesetze gebunden. Unabhängige Gerichte sind dafür wichtig.",
+      "source": "https://european-union.europa.eu/principles-countries-history/principles-and-values/aims-and-values_de"
+    },
+    {
+      "question": "Welches EU-Organ wählen die Bürgerinnen und Bürger unmittelbar?",
+      "answer": "Das Europäische Parlament",
+      "distractors": ["Die Europäische Kommission", "Den Europäischen Rat", "Den Europäischen Rechnungshof"],
+      "explanation": "Bei der Europawahl bestimmen die Wahlberechtigten ihre Abgeordneten. Das Parlament beschließt Gesetze und kontrolliert die Kommission.",
+      "source": "https://european-union.europa.eu/institutions-law-budget/institutions-and-bodies/search-all-eu-institutions-and-bodies/european-parliament_de"
+    },
+    {
+      "question": "Wie viel Zeit liegt regulär zwischen zwei Europawahlen?",
+      "answer": "Fünf Jahre",
+      "distractors": ["Drei Jahre", "Vier Jahre", "Sechs Jahre"],
+      "explanation": "Eine Wahlperiode des Europäischen Parlaments dauert fünf Jahre. Auf die Wahl 2019 folgte die Wahl 2024.",
+      "source": "https://european-union.europa.eu/institutions-law-budget/institutions-and-bodies/search-all-eu-institutions-and-bodies/european-parliament_de"
+    },
+    {
+      "question": "In welcher französischen Stadt finden die regulären monatlichen Plenartagungen des Europaparlaments statt?",
+      "answer": "Straßburg",
+      "distractors": ["Lyon", "Paris", "Metz"],
+      "explanation": "In Straßburg kommen die Abgeordneten zur großen Vollversammlung zusammen. Weitere Sitzungen finden in Brüssel statt.",
+      "source": "https://european-union.europa.eu/institutions-law-budget/institutions-and-bodies/search-all-eu-institutions-and-bodies/european-parliament_de"
+    },
+    {
+      "question": "Wonach schließen sich Abgeordnete im Europaparlament zu Fraktionen zusammen?",
+      "answer": "Nach politischen Überzeugungen",
+      "distractors": ["Nach ihren Geburtsorten", "Nach der Muttersprache", "Nach der Dauer ihrer Mitgliedschaft"],
+      "explanation": "Die Abgeordneten bilden über nationale Grenzen hinweg politische Gruppen.",
+      "source": "https://european-union.europa.eu/institutions-law-budget/institutions-and-bodies/search-all-eu-institutions-and-bodies/european-parliament_de"
+    },
+    {
+      "question": "Welche Aufgabe hat das Europäische Parlament bei der Aufstellung des jährlichen EU-Haushalts?",
+      "answer": "Es entscheidet mit dem Rat der EU",
+      "distractors": ["Es verteilt allein das Geld", "Es prüft nur die Belege im Nachhinein", "Es überlässt alles der Zentralbank"],
+      "explanation": "Parlament und Rat legen gemeinsam fest, wofür die EU im kommenden Jahr Geld ausgeben darf.",
+      "source": "https://european-union.europa.eu/institutions-law-budget/institutions-and-bodies/search-all-eu-institutions-and-bodies/european-parliament_de"
+    },
+    {
+      "question": "Im Rat der EU geht es um Landwirtschaft. Wen schicken die Mitgliedstaaten in der Regel zur Sitzung?",
+      "answer": "Ihre Agrarministerinnen und Agrarminister",
+      "distractors": ["Ihre obersten Richterinnen und Richter", "Ihre Staatsoberhäupter", "Ihre Zentralbankchefs"],
+      "explanation": "Je nach Thema kommen die zuständigen Regierungsmitglieder zusammen. Darum hört man auch den Namen „Ministerrat“.",
+      "source": "https://european-union.europa.eu/institutions-law-budget/institutions-and-bodies/search-all-eu-institutions-and-bodies/council-european-union_de"
+    },
+    {
+      "question": "Wie oft wechselt der reguläre Vorsitz im Rat der EU zwischen den Mitgliedstaaten?",
+      "answer": "Alle sechs Monate",
+      "distractors": ["Jeden Monat", "Alle zwei Jahre", "Alle fünf Jahre"],
+      "explanation": "Die Länder wechseln sich halbjährlich ab. Für den Rat „Auswärtige Angelegenheiten“ gilt eine besondere Regel.",
+      "source": "https://european-union.europa.eu/institutions-law-budget/institutions-and-bodies/search-all-eu-institutions-and-bodies/council-european-union_de"
+    },
+    {
+      "question": "Welches Organ beschließt im üblichen EU-Gesetzgebungsverfahren zusammen mit dem Parlament die Gesetze?",
+      "answer": "Der Rat der Europäischen Union",
+      "distractors": ["Der Europarat", "Der Europäische Rechnungshof", "Die Europäische Zentralbank"],
+      "explanation": "Im Rat der EU wirken die Regierungen der Mitgliedsländer an der Gesetzgebung mit.",
+      "source": "https://european-union.europa.eu/institutions-law-budget/institutions-and-bodies/search-all-eu-institutions-and-bodies/council-european-union_de"
+    },
+    {
+      "question": "Bei welchem EU-Gipfel treffen sich die Staats- und Regierungschefs der Mitgliedsländer?",
+      "answer": "Beim Europäischen Rat",
+      "distractors": ["Beim Europäischen Rechnungshof", "Bei der Europäischen Kommission", "Beim Gerichtshof der EU"],
+      "explanation": "Zum Europäischen Rat gehören auch sein Präsident und der Präsident oder die Präsidentin der Kommission.",
+      "source": "https://european-union.europa.eu/institutions-law-budget/institutions-and-bodies/search-all-eu-institutions-and-bodies/european-council_de"
+    },
+    {
+      "question": "Was ist die Hauptaufgabe des Europäischen Rates bei seinen Gipfeltreffen?",
+      "answer": "Die politische Richtung der EU bestimmen",
+      "distractors": ["EU-Gesetze im Detail verabschieden", "Die Leitzinsen bestimmen", "Streitfälle vor Gericht entscheiden"],
+      "explanation": "Die Staats- und Regierungschefs einigen sich auf gemeinsame Ziele. Die Gesetzgebung übernehmen andere Organe der EU.",
+      "source": "https://european-union.europa.eu/institutions-law-budget/institutions-and-bodies/search-all-eu-institutions-and-bodies/european-council_de"
+    },
+    {
+      "question": "Wer legt im üblichen EU-Gesetzgebungsverfahren den Vorschlag für ein neues Gesetz vor?",
+      "answer": "Die Europäische Kommission",
+      "distractors": ["Der Europäische Rechnungshof", "Der Gerichtshof der EU", "Die Europäische Zentralbank"],
+      "explanation": "Über den Vorschlag der Kommission beraten das Europäische Parlament und der Rat der EU.",
+      "source": "https://european-union.europa.eu/institutions-law-budget/institutions-and-bodies/search-all-eu-institutions-and-bodies/european-commission_de"
+    },
+    {
+      "question": "Wie viele Mitglieder stellte jedes EU-Land in der 2024 angetretenen Europäischen Kommission?",
+      "answer": "Eines",
+      "distractors": ["Zwei", "Drei", "Je nach Bevölkerungszahl verschieden viele"],
+      "explanation": "Die 27 Kommissionsmitglieder bilden zusammen das Kollegium. Sie sollen die Interessen der ganzen EU im Blick haben.",
+      "source": "https://european-union.europa.eu/institutions-law-budget/institutions-and-bodies/search-all-eu-institutions-and-bodies/european-commission_de"
+    },
+    {
+      "question": "An welches Gericht kann sich ein deutsches Gericht wenden, wenn die Auslegung von EU-Recht unklar ist?",
+      "answer": "An den Gerichtshof der EU",
+      "distractors": ["An den Europäischen Rechnungshof", "An den Internationalen Strafgerichtshof", "An das Schweizer Bundesgericht"],
+      "explanation": "Im Vorabentscheidungsverfahren klärt der Gerichtshof die Rechtsfrage. Das nationale Gericht entscheidet dann den Fall.",
+      "source": "https://european-union.europa.eu/institutions-law-budget/institutions-and-bodies/search-all-eu-institutions-and-bodies/court-justice-european-union-cjeu_de"
+    },
+    {
+      "question": "In welchem Land hat der Gerichtshof der Europäischen Union seinen Sitz?",
+      "answer": "Luxemburg",
+      "distractors": ["Frankreich", "Niederlande", "Belgien"],
+      "explanation": "Der Gerichtshof sitzt in der Stadt Luxemburg. Er sorgt für eine einheitliche Auslegung des EU-Rechts.",
+      "source": "https://european-union.europa.eu/institutions-law-budget/institutions-and-bodies/search-all-eu-institutions-and-bodies/court-justice-european-union-cjeu_de"
+    },
+    {
+      "question": "Wer prüft unabhängig, ob die EU ihre Einnahmen und Ausgaben korrekt abgerechnet hat?",
+      "answer": "Der Europäische Rechnungshof",
+      "distractors": ["Der Europäische Rat", "Der Rat der Europäischen Union", "Das Europäische Parlament allein"],
+      "explanation": "Seine Prüfer untersuchen auch, ob die EU ihr Geld wirtschaftlich eingesetzt hat.",
+      "source": "https://european-union.europa.eu/institutions-law-budget/institutions-and-bodies/search-all-eu-institutions-and-bodies/european-court-auditors-eca_de"
+    },
+    {
+      "question": "In welcher deutschen Stadt liegt der Hauptsitz der Europäischen Zentralbank?",
+      "answer": "Frankfurt am Main",
+      "distractors": ["Berlin", "Hamburg", "München"],
+      "explanation": "Die Europäische Zentralbank, kurz EZB, ist für die Geldpolitik im Eurogebiet zuständig.",
+      "source": "https://european-union.europa.eu/institutions-law-budget/institutions-and-bodies/search-all-eu-institutions-and-bodies/european-central-bank-ecb_de"
+    },
+    {
+      "question": "Was ist das vorrangige Ziel der Europäischen Zentralbank?",
+      "answer": "Stabile Preise im Euroraum",
+      "distractors": ["Gleiche Löhne in allen Ländern", "Ein einheitlicher Mehrwertsteuersatz", "Ein ausgeglichener EU-Haushalt"],
+      "explanation": "Die EZB soll die Kaufkraft des Euro sichern. Dafür beobachtet sie, wie sich die Preise entwickeln.",
+      "source": "https://european-union.europa.eu/institutions-law-budget/institutions-and-bodies/search-all-eu-institutions-and-bodies/european-central-bank-ecb_de"
+    },
+    {
+      "question": "An welcher Stellschraube kann die EZB drehen, um die Inflation zu beeinflussen?",
+      "answer": "An den Leitzinsen",
+      "distractors": ["An den Rentenbeiträgen", "An den Zolltarifen", "An den kommunalen Gebühren"],
+      "explanation": "Die Leitzinsen beeinflussen, wie teuer Kredite sind. Das kann die Nachfrage und damit die Preisentwicklung verändern.",
+      "source": "https://european-union.europa.eu/institutions-law-budget/institutions-and-bodies/search-all-eu-institutions-and-bodies/european-central-bank-ecb_de"
+    },
+    {
+      "question": "Welcher EU-Rechtsakt gilt als solcher unmittelbar in jedem Mitgliedstaat?",
+      "answer": "Eine Verordnung",
+      "distractors": ["Eine Richtlinie", "Eine Stellungnahme", "Eine Empfehlung"],
+      "explanation": "Eine EU-Verordnung ist verbindlich und gilt direkt. So regelt eine Verordnung zum Beispiel das Roaming.",
+      "source": "https://european-union.europa.eu/institutions-law-budget/law/types-legislation_de"
+    },
+    {
+      "question": "Was legt eine EU-Richtlinie für die betroffenen Mitgliedstaaten verbindlich fest?",
+      "answer": "Ein zu erreichendes Ziel",
+      "distractors": ["Den Wortlaut aller nationalen Gesetze", "Die Zusammensetzung ihrer Parlamente", "Das Datum der nächsten Wahlen"],
+      "explanation": "Wie ein Land das Ziel rechtlich umsetzt, entscheidet es grundsätzlich selbst.",
+      "source": "https://european-union.europa.eu/institutions-law-budget/law/types-legislation_de"
+    },
+    {
+      "question": "Eine EU-Institution veröffentlicht eine Empfehlung. Wie verbindlich ist sie rechtlich?",
+      "answer": "Sie ist unverbindlich",
+      "distractors": ["Sie gilt sofort wie ein Gesetz", "Sie bindet nur Privatpersonen", "Sie bindet nur Gerichte"],
+      "explanation": "Mit Empfehlungen können die EU-Organe ein Vorgehen nahelegen, ohne eine Rechtspflicht zu schaffen.",
+      "source": "https://european-union.europa.eu/institutions-law-budget/law/types-legislation_de"
+    },
+    {
+      "question": "An welche gewählte EU-Institution können Unionsbürger eine Petition richten?",
+      "answer": "An das Europäische Parlament",
+      "distractors": ["An den Europäischen Rat", "An den Europarat", "An die Europäische Zentralbank"],
+      "explanation": "Mit einer Petition kann man das Parlament auf ein Problem aufmerksam machen, das in den Aufgabenbereich der EU fällt.",
+      "source": "https://european-union.europa.eu/live-work-study/participate-interact-vote_de"
+    },
+    {
+      "question": "Clara ist Spanierin und lebt in Köln. An welcher Wahl darf sie unter den üblichen Voraussetzungen teilnehmen?",
+      "answer": "An der Stadtratswahl",
+      "distractors": ["An der Bundestagswahl", "An der Landtagswahl in NRW", "An der Wahl des Bundespräsidenten"],
+      "explanation": "EU-Bürger dürfen in ihrem Wohnsitzland an Kommunalwahlen teilnehmen. Das gilt auch für Deutsche in Spanien.",
+      "source": "https://european-union.europa.eu/live-work-study/participate-interact-vote_de"
+    },
+    {
+      "question": "Sofia aus Deutschland möchte in Italien leben und arbeiten. Wie heißt diese Freiheit in der EU?",
+      "answer": "Freizügigkeit",
+      "distractors": ["Zollfreiheit", "Versammlungsfreiheit", "Pressefreiheit"],
+      "explanation": "Als EU-Bürgerin kann Sofia in einem anderen Mitgliedstaat wohnen und arbeiten. Bei längeren Aufenthalten können Meldepflichten gelten.",
+      "source": "https://european-union.europa.eu/live-work-study/travelling-eu_de"
+    },
+    {
+      "question": "Was entfällt im Schengen-Raum an den Grenzen zwischen teilnehmenden Ländern normalerweise?",
+      "answer": "Regelmäßige Personenkontrollen",
+      "distractors": ["Die Pflicht zu gültigen Reisedokumenten", "Alle regionalen Mautgebühren", "Die Pflicht zum Führerschein beim Fahren"],
+      "explanation": "Vorübergehende Grenzkontrollen bleiben möglich. Ein gültiger Ausweis oder Reisepass gehört deshalb ins Gepäck.",
+      "source": "https://european-union.europa.eu/live-work-study/travelling-eu_de"
+    },
+    {
+      "question": "Für wen gelten neben Fluggästen ebenfalls besondere EU-Rechte bei Verspätungen und Ausfällen?",
+      "answer": "Für Bahnreisende",
+      "distractors": ["Für Fußgänger", "Für private Autofahrer", "Für Radfahrer auf eigenen Rädern"],
+      "explanation": "Auch wer mit Zug, Bus oder Schiff reist, kann sich je nach Reise auf EU-Vorschriften berufen.",
+      "source": "https://european-union.europa.eu/live-work-study/travelling-eu_de"
+    },
+    {
+      "question": "Welche Karte hilft gesetzlich Versicherten, wenn sie im EU-Urlaub unerwartet ärztliche Behandlung brauchen?",
+      "answer": "Die Europäische Krankenversicherungskarte",
+      "distractors": ["Der europäische Führerschein", "Die Europäische Jugendkarte", "Die Europäische Berufskarte"],
+      "explanation": "Die Karte ermöglicht medizinisch notwendige Leistungen im öffentlichen System zu den Bedingungen des Urlaubslandes.",
+      "source": "https://european-union.europa.eu/principles-countries-history/achievements_de"
+    },
+    {
+      "question": "Wie viele Grundfreiheiten bilden den Kern des europäischen Binnenmarktes?",
+      "answer": "Vier",
+      "distractors": ["Zwei", "Sechs", "Acht"],
+      "explanation": "Waren, Personen, Dienstleistungen und Kapital sollen sich frei zwischen den Mitgliedstaaten bewegen können.",
+      "source": "https://european-union.europa.eu/principles-countries-history/history-eu/1990-99_de"
+    },
+    {
+      "question": "Eine Bäckerei liefert Brot aus Aachen in ein Geschäft in Belgien. Welche Freiheit des Binnenmarkts nutzt sie?",
+      "answer": "Freien Warenverkehr",
+      "distractors": ["Freien Personenverkehr", "Niederlassungsfreiheit", "Versammlungsfreiheit"],
+      "explanation": "Die Bäckerei verkauft ein Erzeugnis über eine EU-Binnengrenze hinweg. Das Brot zählt als Ware.",
+      "source": "https://european-union.europa.eu/principles-countries-history/history-eu/1990-99_de"
+    },
+    {
+      "question": "Ein Architekt plant in Dresden ein Haus für eine Kundin in Prag. Welche EU-Freiheit nutzt er?",
+      "answer": "Den freien Dienstleistungsverkehr",
+      "distractors": ["Den freien Warenverkehr", "Die Arbeitnehmerfreizügigkeit", "Die Niederlassungsfreiheit"],
+      "explanation": "Der Architekt verkauft seine Planungsarbeit über die Grenze hinweg. Dazu muss er kein Büro in Prag eröffnen.",
+      "source": "https://european-union.europa.eu/principles-countries-history/history-eu/1990-99_de"
+    },
+    {
+      "question": "Seit wann konnte man in den ersten Euro-Ländern etwa bei Überweisungen in Euro rechnen?",
+      "answer": "Seit 1999",
+      "distractors": ["Seit 1989", "Seit 1995", "Seit 2002"],
+      "explanation": "Zunächst gab es den Euro als Buchgeld. Münzen und Scheine kamen drei Jahre später in Umlauf.",
+      "source": "https://european-union.europa.eu/institutions-law-budget/euro/history-and-purpose_de"
+    },
+    {
+      "question": "In wie vielen EU-Staaten gab es zum Jahresbeginn 2002 erstmals Euro-Bargeld?",
+      "answer": "In zwölf",
+      "distractors": ["In sechs", "In neun", "In fünfzehn"],
+      "explanation": "Bei der Einführung des Bargelds war auch Griechenland dabei. Es war dem Euroraum 2001 beigetreten.",
+      "source": "https://european-union.europa.eu/principles-countries-history/history-eu/2000-09_de"
+    },
+    {
+      "question": "Wie viele verschiedene Werte haben die normalen Euro-Umlaufmünzen, wenn man die Centstücke mitzählt?",
+      "answer": "Acht",
+      "distractors": ["Fünf", "Sechs", "Zehn"],
+      "explanation": "Es gibt sechs Centwerte von 1 bis 50 Cent. Dazu kommen die Münzen zu einem und zwei Euro.",
+      "source": "https://www.ecb.europa.eu/euro/coins/html/index.de.html"
+    },
+    {
+      "question": "An welchem Teil einer gewöhnlichen Euro-Münze erkennt man das Land, das sie ausgegeben hat?",
+      "answer": "An der nationalen Seite",
+      "distractors": ["Nur am Gewicht", "Nur an der Farbe", "An der Größe der Wertzahl"],
+      "explanation": "Jede Euro-Münze hat eine gemeinsame und eine nationale Seite. Das Motiv der nationalen Seite wählt das Ausgabeland.",
+      "source": "https://www.ecb.europa.eu/euro/coins/html/index.de.html"
+    },
+    {
+      "question": "Luca bringt ein italienisches Ein-Euro-Stück mit nach Deutschland. Wo kann er damit bezahlen?",
+      "answer": "Im gesamten Euroraum",
+      "distractors": ["Nur in Italien", "Nur in Italiens Nachbarländern", "Nur in Staaten mit derselben Sprache"],
+      "explanation": "Auch Münzen mit einem Motiv aus einem anderen Euro-Land sind im gesamten Währungsgebiet gültig.",
+      "source": "https://www.ecb.europa.eu/euro/coins/html/index.de.html"
+    },
+    {
+      "question": "Was zeigt die gemeinsame Seite der 1-, 2- und 5-Cent-Münzen neben dem Wert?",
+      "answer": "Einen Globus",
+      "distractors": ["Eine Brücke", "Einen Lorbeerkranz", "Den Eiffelturm"],
+      "explanation": "Auf der kleinen Weltkugel kann man die Lage Europas im Verhältnis zu Afrika und Asien erkennen.",
+      "source": "https://www.ecb.europa.eu/euro/coins/common/html/index.de.html"
+    },
+    {
+      "question": "Welchen Wert haben die besonderen Euro-Gedenkmünzen, die als normales Wechselgeld in Umlauf kommen?",
+      "answer": "2 Euro",
+      "distractors": ["1 Euro", "50 Cent", "20 Cent"],
+      "explanation": "Für solche Gedenkmünzen erhält die nationale Seite ein besonderes Motiv. Man kann damit ganz normal bezahlen.",
+      "source": "https://www.ecb.europa.eu/euro/coins/comm/html/index.de.html"
+    },
+    {
+      "question": "Welche Bauwerke sieht man auf den Rückseiten der Euro-Scheine der Europa-Serie?",
+      "answer": "Brücken",
+      "distractors": ["Leuchttürme", "Windmühlen", "Burgen"],
+      "explanation": "Die Brücken in verschiedenen Baustilen stehen für die Verbindung zwischen Menschen.",
+      "source": "https://www.ecb.europa.eu/euro/banknotes/current/html/index.de.html"
+    },
+    {
+      "question": "Welche Euro-Banknote der ersten Serie hat keinen Nachfolger in der Europa-Serie bekommen?",
+      "answer": "Der 500-Euro-Schein",
+      "distractors": ["Der 200-Euro-Schein", "Der 100-Euro-Schein", "Der 5-Euro-Schein"],
+      "explanation": "Die höchste Stückelung der Europa-Serie ist der 200-Euro-Schein. Alte 500-Euro-Scheine behalten ihren Wert.",
+      "source": "https://www.ecb.europa.eu/euro/banknotes/current/html/index.de.html"
+    },
+    {
+      "question": "Wie viele gültige Unterschriften braucht eine Europäische Bürgerinitiative EU-weit mindestens?",
+      "answer": "Eine Million",
+      "distractors": ["Zehntausend", "Hunderttausend", "Zehn Millionen"],
+      "explanation": "Zusätzlich müssen die Unterschriften in mindestens sieben EU-Ländern die jeweilige Mindestzahl erreichen.",
+      "source": "https://commission.europa.eu/get-involved/engage-eu-policymaking/european-citizens-initiative_de"
+    },
+    {
+      "question": "Was passiert, wenn eine Europäische Bürgerinitiative alle Hürden genommen hat?",
+      "answer": "Die Kommission prüft das Anliegen",
+      "distractors": ["Es gibt automatisch ein neues Gesetz", "Alle EU-Länder stimmen per Volksentscheid ab", "Das Parlament wird neu gewählt"],
+      "explanation": "Die Kommission muss ihre Entscheidung erläutern. Sie kann einen Gesetzesvorschlag vorlegen, ist dazu aber nicht verpflichtet.",
+      "source": "https://commission.europa.eu/get-involved/engage-eu-policymaking/european-citizens-initiative_de"
+    },
+    {
+      "question": "Was kostet der Anruf bei der 112 mit dem Handy während eines Urlaubs in einem anderen EU-Land?",
+      "answer": "Er ist kostenlos",
+      "distractors": ["Den üblichen Minutenpreis", "Eine Pauschale von einem Euro", "Die örtliche Gesprächsgebühr"],
+      "explanation": "In der gesamten EU ist die 112 als Notrufnummer aus dem Festnetz und vom Handy kostenlos erreichbar.",
+      "source": "https://digital-strategy.ec.europa.eu/de/policies/112"
+    },
+    {
+      "question": "Wo bündelt die EU für junge Menschen Infos über Austausch, Reisen und freiwilliges Engagement?",
+      "answer": "Im Europäischen Jugendportal",
+      "distractors": ["Im Amtsblatt der EU", "Im Zolltarif der EU", "Im Register der EU-Verträge"],
+      "explanation": "Dort findet man zum Beispiel Informationen zum Europäischen Solidaritätskorps und zu Möglichkeiten, im Ausland zu lernen.",
+      "source": "https://european-union.europa.eu/live-work-study/studying-and-training-eu_de"
+    },
+    {
+      "question": "Welches Land gehört zum Schengen-Raum, aber weder zur EU noch zum Europäischen Wirtschaftsraum?",
+      "answer": "Die Schweiz",
+      "distractors": ["Norwegen", "Spanien", "Island"],
+      "explanation": "Die Schweiz nimmt an Schengen teil. Island und Norwegen gehören zusätzlich zum Europäischen Wirtschaftsraum.",
+      "source": "https://www.europarl.europa.eu/erpl-app-public/factsheets/pdf/de/FTU_5.5.3.pdf"
+    },
+    {
+      "question": "Welche drei Länder ergänzen die EU-Staaten im Europäischen Wirtschaftsraum, kurz EWR?",
+      "answer": "Island, Liechtenstein und Norwegen",
+      "distractors": ["Schweiz, Monaco und Andorra", "Türkei, Serbien und Albanien", "Ukraine, Moldau und Georgien"],
+      "explanation": "Das EWR-Abkommen dehnt den gemeinsamen Binnenmarkt auf die drei Länder aus. Es trat 1994 in Kraft.",
+      "source": "https://european-union.europa.eu/principles-countries-history/history-eu/1990-99_de"
+    },
+    {
+      "question": "Welcher Grundsatz zur Gleichstellung von Frauen und Männern stand bereits 1957 in den Römischen Verträgen?",
+      "answer": "Gleicher Lohn für gleiche Arbeit",
+      "distractors": ["Gleiche Arbeitszeit in allen Berufen", "Einheitlicher Urlaub in der ganzen EU", "Ein gemeinsames Rentenalter"],
+      "explanation": "Die damaligen Vertragsstaaten verankerten den Grundsatz der gleichen Bezahlung für Frauen und Männer bei gleicher Arbeit.",
+      "source": "https://european-union.europa.eu/principles-countries-history/principles-and-values/aims-and-values_de"
+    }
+  ]
+}

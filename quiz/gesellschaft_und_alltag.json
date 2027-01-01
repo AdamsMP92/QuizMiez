@@ -1,0 +1,845 @@
+{
+  "category": "Gesellschaft und Alltag",
+  "questions": [
+    {
+      "question": "Häufiger Streit um Hausaufgaben belastet eine Familie. Welches Amt kann die Eltern zur Erziehung beraten?",
+      "answer": "Jugendamt",
+      "distractors": ["Standesamt", "Ordnungsamt", "Gesundheitsamt"],
+      "explanation": "Das Jugendamt unterstützt Familien und vermittelt bei Bedarf weitere Hilfen zur Erziehung.",
+      "source": "https://www.bamf.de/SharedDocs/Anlagen/DE/Integration/Einbuergerung/gesamtfragenkatalog-lebenindeutschland.pdf?__blob=publicationFile#page=95"
+    },
+    {
+      "question": "Wer darf sich bei familiären Problemen auch selbst an das Jugendamt wenden?",
+      "answer": "Die betroffenen Kinder",
+      "distractors": ["Nur die Eltern", "Nur Lehrkräfte", "Nur volljährige Geschwister"],
+      "explanation": "Kinder und Jugendliche haben ein eigenes Recht, sich in Erziehungsfragen an das Jugendamt zu wenden.",
+      "source": "https://www.gesetze-im-internet.de/sgb_8/__8.html"
+    },
+    {
+      "question": "Was sollen Eltern bei Entscheidungen über ihr Kind mit zunehmendem Alter stärker berücksichtigen?",
+      "answer": "Den Wunsch des Kindes nach Selbstständigkeit",
+      "distractors": ["Die Reihenfolge der Geschwister", "Die Meinung der Nachbarschaft", "Die Größe der Schulklasse"],
+      "explanation": "Eltern sollen mit ihrem Kind über die Erziehung sprechen und es entsprechend seiner Entwicklung einbeziehen.",
+      "source": "https://www.gesetze-im-internet.de/bgb/__1626.html"
+    },
+    {
+      "question": "Welches Recht haben Kinder in Deutschland auch dann, wenn sie zu Hause eine Regel gebrochen haben?",
+      "answer": "Eine gewaltfreie Erziehung",
+      "distractors": ["Unbegrenzte Zeit am Handy", "Freie Wahl der Schlafenszeit", "Eine Erhöhung des Taschengelds"],
+      "explanation": "Auch als Strafe sind Schläge und seelische Verletzungen verboten.",
+      "source": "https://www.gesetze-im-internet.de/bgb/__1631.html"
+    },
+    {
+      "question": "Eine Zweijährige soll tagsüber betreut werden. Welche Alternative zur Kita sieht das Gesetz für dieses Alter vor?",
+      "answer": "Kindertagespflege",
+      "distractors": ["Schulsozialarbeit", "Jugendgerichtshilfe", "Schüleraustausch"],
+      "explanation": "Vom ersten bis zum dritten Geburtstag besteht ein Anspruch auf Förderung in einer Kita oder in der Kindertagespflege.",
+      "source": "https://www.gesetze-im-internet.de/sgb_8/__24.html"
+    },
+    {
+      "question": "Worauf hat ein vierjähriges Kind vor dem Schuleintritt in Deutschland einen Rechtsanspruch?",
+      "answer": "Einen Platz in einer Kita",
+      "distractors": ["Einen Platz im Schwimmkurs", "Eine persönliche Musiklehrkraft", "Einen Platz im Ferienlager"],
+      "explanation": "Für Kinder ab drei Jahren gilt bis zum Schulbeginn der Anspruch auf einen Platz in einer Tageseinrichtung.",
+      "source": "https://www.bamf.de/SharedDocs/Anlagen/DE/Integration/Einbuergerung/gesamtfragenkatalog-lebenindeutschland.pdf?__blob=publicationFile#page=100"
+    },
+    {
+      "question": "Mit welchem Geburtstag wird man in Deutschland volljährig?",
+      "answer": "Mit dem 18.",
+      "distractors": ["Mit dem 14.", "Mit dem 16.", "Mit dem 21."],
+      "explanation": "Mit 18 endet die Minderjährigkeit. Das gilt auch für Jugendliche, die noch zur Schule gehen.",
+      "source": "https://www.bamf.de/SharedDocs/Anlagen/DE/Integration/Einbuergerung/gesamtfragenkatalog-lebenindeutschland.pdf?__blob=publicationFile#page=92"
+    },
+    {
+      "question": "Ab welchem Alter kann man in Deutschland für eine Straftat strafrechtlich verantwortlich sein?",
+      "answer": "Ab 14 Jahren",
+      "distractors": ["Ab 10 Jahren", "Ab 12 Jahren", "Ab 18 Jahren"],
+      "explanation": "Entscheidend ist das Alter zum Zeitpunkt der Tat. Wer damals noch keine 14 Jahre alt war, ist strafunmündig.",
+      "source": "https://www.gesetze-im-internet.de/stgb/__19.html"
+    },
+    {
+      "question": "Welches Getränk darf ein Supermarkt einem 16-Jährigen verkaufen, der allein einkauft?",
+      "answer": "Ein Pils",
+      "distractors": ["Einen Kräuterlikör", "Einen Rum mit Cola", "Einen Kornbrand"],
+      "explanation": "Bier ist beim Einkauf allein ab 16 erlaubt. Für Spirituosen und Mischgetränke mit Spirituosen gilt die Altersgrenze von 18 Jahren.",
+      "source": "https://www.gesetze-im-internet.de/juschg/__9.html"
+    },
+    {
+      "question": "Wie heißt der besondere gesetzliche Schutz für Beschäftigte während der Schwangerschaft und rund um die Geburt?",
+      "answer": "Mutterschutz",
+      "distractors": ["Elternzeit", "Pflegezeit", "Familienversicherung"],
+      "explanation": "Der Mutterschutz umfasst unter anderem Schutzfristen vor und nach der Geburt.",
+      "source": "https://www.bamf.de/SharedDocs/Anlagen/DE/Integration/Einbuergerung/gesamtfragenkatalog-lebenindeutschland.pdf?__blob=publicationFile#page=92"
+    },
+    {
+      "question": "Wie heißt die berufliche Auszeit, die auch ein angestellter Vater zur Betreuung seines Babys nehmen kann?",
+      "answer": "Elternzeit",
+      "distractors": ["Kindergeld", "Mutterschutz", "Bildungsurlaub"],
+      "explanation": "Mit der Elternzeit können Beschäftigte ihre Arbeit unterbrechen oder reduzieren, um ihr Kind selbst zu betreuen.",
+      "source": "https://www.gesetze-im-internet.de/beeg/__15.html"
+    },
+    {
+      "question": "Zwei Menschen möchten in Deutschland heiraten. Bei welcher Stelle melden sie die Eheschließung an?",
+      "answer": "Beim Standesamt",
+      "distractors": ["Beim Finanzamt", "Beim Amtsgericht", "Beim Einwohnermeldeamt"],
+      "explanation": "Das Standesamt prüft die Voraussetzungen und nimmt bei der Trauung das Ja der beiden entgegen.",
+      "source": "https://www.bamf.de/SharedDocs/Anlagen/DE/Integration/Einbuergerung/gesamtfragenkatalog-lebenindeutschland.pdf?__blob=publicationFile#page=98"
+    },
+    {
+      "question": "Zwei Frauen möchten in Deutschland heiraten. Welche Verbindung können sie wie ein Mann und eine Frau eingehen?",
+      "answer": "Eine Ehe",
+      "distractors": ["Nur eine eingetragene Partnerschaft", "Nur eine Verlobung", "Nur eine Wohngemeinschaft"],
+      "explanation": "Seit der Öffnung der Ehe können auch gleichgeschlechtliche Paare miteinander verheiratet sein.",
+      "source": "https://www.gesetze-im-internet.de/bgb/__1353.html"
+    },
+    {
+      "question": "Mit wie vielen Menschen darf eine Person in Deutschland gleichzeitig verheiratet sein?",
+      "answer": "Mit höchstens einer Person",
+      "distractors": ["Mit bis zu zwei Personen", "Mit bis zu drei Personen", "Mit beliebig vielen Personen"],
+      "explanation": "Eine bestehende Ehe muss zunächst enden, bevor jemand erneut heiraten kann.",
+      "source": "https://www.bamf.de/SharedDocs/Anlagen/DE/Integration/Einbuergerung/gesamtfragenkatalog-lebenindeutschland.pdf?__blob=publicationFile#page=94"
+    },
+    {
+      "question": "Was bedeutet das „Trennungsjahr“ vor einer Scheidung im Regelfall?",
+      "answer": "Ein Jahr getrennt leben",
+      "distractors": ["Ein Jahr verheiratet sein", "Ein Jahr auf den Gerichtstermin warten", "Ein Jahr eine Eheberatung besuchen"],
+      "explanation": "Der Begriff bezieht sich darauf, wie lange die Eheleute bereits getrennt leben.",
+      "source": "https://www.bamf.de/SharedDocs/Anlagen/DE/Integration/Einbuergerung/gesamtfragenkatalog-lebenindeutschland.pdf?__blob=publicationFile#page=95"
+    },
+    {
+      "question": "Wer spricht in Deutschland eine Scheidung rechtsverbindlich aus?",
+      "answer": "Ein Gericht",
+      "distractors": ["Das Standesamt", "Eine Anwaltskanzlei", "Eine Eheberatungsstelle"],
+      "explanation": "Die Ehe endet mit der rechtskräftigen gerichtlichen Entscheidung über die Scheidung.",
+      "source": "https://www.gesetze-im-internet.de/bgb/__1564.html"
+    },
+    {
+      "question": "Die Eltern einer 22-Jährigen sind gegen den Einzug bei ihrem Freund. Wer entscheidet über ihren Wohnort?",
+      "answer": "Die 22-Jährige selbst",
+      "distractors": ["Die Eltern gemeinsam", "Das Jugendamt", "Das Familiengericht"],
+      "explanation": "Volljährige dürfen selbst entscheiden, mit wem sie zusammenleben möchten.",
+      "source": "https://www.bamf.de/SharedDocs/Anlagen/DE/Integration/Einbuergerung/gesamtfragenkatalog-lebenindeutschland.pdf?__blob=publicationFile#page=99"
+    },
+    {
+      "question": "Ein Nachbar öffnet absichtlich und ohne Erlaubnis deinen verschlossenen Brief. Was verletzt er damit?",
+      "answer": "Das Briefgeheimnis",
+      "distractors": ["Die ärztliche Schweigepflicht", "Das Wahlgeheimnis", "Das Urheberrecht"],
+      "explanation": "Auch wenn die Post im falschen Briefkasten landet, bleibt der Inhalt des Briefs geschützt.",
+      "source": "https://www.bamf.de/SharedDocs/Anlagen/DE/Integration/Einbuergerung/gesamtfragenkatalog-lebenindeutschland.pdf?__blob=publicationFile#page=101"
+    },
+    {
+      "question": "Ein Schwimmbad lehnt zwei Gäste allein wegen ihrer Hautfarbe ab. Welcher Grundsatz wird verletzt?",
+      "answer": "Gleichbehandlung",
+      "distractors": ["Gewerbefreiheit", "Koalitionsfreiheit", "Freie Berufswahl"],
+      "explanation": "Wer Menschen allein wegen ihrer Hautfarbe vom Besuch ausschließt, diskriminiert sie.",
+      "source": "https://www.bamf.de/SharedDocs/Anlagen/DE/Integration/Einbuergerung/gesamtfragenkatalog-lebenindeutschland.pdf?__blob=publicationFile#page=104"
+    },
+    {
+      "question": "Welches Kürzel steht für das Gesetz gegen Benachteiligungen etwa wegen des Alters oder einer Behinderung?",
+      "answer": "AGG",
+      "distractors": ["BGB", "StVO", "BBiG"],
+      "explanation": "AGG steht für Allgemeines Gleichbehandlungsgesetz. Es schützt auch vor Benachteiligungen wegen der Religion.",
+      "source": "https://www.gesetze-im-internet.de/agg/__1.html"
+    },
+    {
+      "question": "Welche Schule besuchen die meisten Kinder in Deutschland direkt nach dem Kindergarten?",
+      "answer": "Grundschule",
+      "distractors": ["Realschule", "Berufsschule", "Gesamtschule"],
+      "explanation": "Die Grundschule ist die erste gemeinsame Schulstufe. Danach wechseln Kinder auf weiterführende Schulen.",
+      "source": "https://www.make-it-in-germany.com/de/ankommen-bleiben/familie/schulsystem"
+    },
+    {
+      "question": "In welchen zwei Bundesländern umfasst die Grundschule üblicherweise sechs Klassenstufen?",
+      "answer": "Berlin und Brandenburg",
+      "distractors": ["Bayern und Baden-Württemberg", "Hamburg und Bremen", "Hessen und Thüringen"],
+      "explanation": "In den übrigen Bundesländern endet die Grundschule in der Regel nach Klasse vier.",
+      "source": "https://www.make-it-in-germany.com/de/ankommen-bleiben/familie/schulsystem"
+    },
+    {
+      "question": "Wie nennt man den Schulabschluss, der die allgemeine Hochschulreife bescheinigt?",
+      "answer": "Abitur",
+      "distractors": ["Mittlere Reife", "Gesellenbrief", "Hauptschulabschluss"],
+      "explanation": "Das Abitur wird je nach Bildungsgang meist nach der zwölften oder dreizehnten Klasse abgelegt. Es eröffnet den Weg zum Studium an einer Universität.",
+      "source": "https://www.make-it-in-germany.com/de/ankommen-bleiben/familie/schulsystem"
+    },
+    {
+      "question": "Wie viel Schulgeld zahlen Eltern für den regulären Unterricht an einer öffentlichen Grundschule?",
+      "answer": "Keines",
+      "distractors": ["Eine Monatsmiete pro Jahr", "Einen Beitrag pro Schulfach", "Eine Gebühr für jeden Unterrichtstag"],
+      "explanation": "Der Besuch öffentlicher Schulen ist kostenlos. Für Dinge wie Hefte können trotzdem Ausgaben entstehen.",
+      "source": "https://www.make-it-in-germany.com/de/ankommen-bleiben/familie/schulsystem"
+    },
+    {
+      "question": "Die Familie findet vor den Sommerferien günstigere Flüge. Was gilt für ihr schulpflichtiges Kind ohne Beurlaubung?",
+      "answer": "Es muss bis zu den Ferien zum Unterricht",
+      "distractors": ["Es darf eine Woche früher abreisen", "Es muss nur zu Klassenarbeiten kommen", "Es darf den Unterricht selbst abwählen"],
+      "explanation": "Zur Schulpflicht gehört die regelmäßige Teilnahme am Unterricht. Ein günstiger Flug hebt sie nicht auf.",
+      "source": "https://www.bamf.de/SharedDocs/Anlagen/DE/Integration/Einbuergerung/gesamtfragenkatalog-lebenindeutschland.pdf?__blob=publicationFile#page=97"
+    },
+    {
+      "question": "Jana arbeitet tagsüber und will mit 32 das Abitur nachholen. Welche Schule ist darauf ausgerichtet?",
+      "answer": "Abendgymnasium",
+      "distractors": ["Musikschule", "Grundschule", "Fachhochschule"],
+      "explanation": "Das Abendgymnasium bietet Erwachsenen einen Weg zum Abitur auf dem zweiten Bildungsweg.",
+      "source": "https://www.bamf.de/SharedDocs/Anlagen/DE/Integration/Einbuergerung/gesamtfragenkatalog-lebenindeutschland.pdf?__blob=publicationFile#page=96"
+    },
+    {
+      "question": "In der Volkshochschule gibt es Foto-, Sprach- und Computerkurse. Welchem Zweck dienen sie vor allem?",
+      "answer": "Der Weiterbildung",
+      "distractors": ["Der Einschulung", "Der Vergabe von Doktortiteln", "Der Ausbildung von Lehrkräften"],
+      "explanation": "Volkshochschulen bieten Kurse zu vielen Themen an, auch für Menschen mit abgeschlossener Ausbildung.",
+      "source": "https://www.bamf.de/SharedDocs/Anlagen/DE/Integration/Einbuergerung/gesamtfragenkatalog-lebenindeutschland.pdf?__blob=publicationFile#page=100"
+    },
+    {
+      "question": "Mila sucht einen Ausbildungsplatz. Wo kann sie sich bei der Agentur für Arbeit über Berufe informieren?",
+      "answer": "Im Berufsinformationszentrum",
+      "distractors": ["Im Einwohnermeldeamt", "In der Familienkasse", "In der Rentenberatung"],
+      "explanation": "Das Berufsinformationszentrum, kurz BiZ, unterstützt die Suche nach passenden Berufen und Ausbildungsplätzen.",
+      "source": "https://www.bamf.de/SharedDocs/Anlagen/DE/Integration/Einbuergerung/gesamtfragenkatalog-lebenindeutschland.pdf?__blob=publicationFile#page=96"
+    },
+    {
+      "question": "Welche beiden Lernorte verbinden Jugendliche in einer klassischen dualen Berufsausbildung?",
+      "answer": "Betrieb und Berufsschule",
+      "distractors": ["Universität und Gymnasium", "Realschule und Hochschule", "Volkshochschule und Universität"],
+      "explanation": "Im Betrieb üben Auszubildende praktische Tätigkeiten. Die Berufsschule vermittelt dazu fachliche und allgemeine Kenntnisse.",
+      "source": "https://www.gesetze-im-internet.de/bbig_2005/__2.html"
+    },
+    {
+      "question": "Welche Phase beginnt für Leon am ersten Tag seiner Ausbildung zum Industriekaufmann?",
+      "answer": "Probezeit",
+      "distractors": ["Elternzeit", "Kündigungsfrist", "Prüfungszeit"],
+      "explanation": "Die Probezeit einer solchen Ausbildung dauert mindestens einen und höchstens vier Monate.",
+      "source": "https://www.gesetze-im-internet.de/bbig_2005/__20.html"
+    },
+    {
+      "question": "Was muss ein Betrieb seiner Auszubildenden auch bei vielen Aufträgen am Berufsschultag ermöglichen?",
+      "answer": "Die Teilnahme am Unterricht",
+      "distractors": ["Einen Klassenwechsel", "Das Überspringen der Prüfung", "Die Abwahl eines Schulfachs"],
+      "explanation": "Für die Teilnahme am Berufsschulunterricht muss der Ausbildungsbetrieb seine Auszubildenden freistellen.",
+      "source": "https://www.gesetze-im-internet.de/bbig_2005/__15.html"
+    },
+    {
+      "question": "Wer muss einer Auszubildenden das für die betriebliche Ausbildung erforderliche Werkzeug kostenlos bereitstellen?",
+      "answer": "Der Ausbildungsbetrieb",
+      "distractors": ["Die Berufsschulklasse", "Die Familie der Auszubildenden", "Die Arbeitsagentur"],
+      "explanation": "Zu den Ausbildungsmitteln gehören auch Werkstoffe und nötige Fachliteratur.",
+      "source": "https://www.gesetze-im-internet.de/bbig_2005/__14.html"
+    },
+    {
+      "question": "Was führen Auszubildende als Dokumentation ihrer Ausbildung schriftlich oder elektronisch?",
+      "answer": "Einen Ausbildungsnachweis",
+      "distractors": ["Ein Arbeitszeugnis", "Einen Urlaubsantrag", "Eine Lohnabrechnung"],
+      "explanation": "Der Ausbildungsnachweis wird oft Berichtsheft genannt. Er hält den Verlauf der Ausbildung fest.",
+      "source": "https://www.gesetze-im-internet.de/bbig_2005/__13.html"
+    },
+    {
+      "question": "Wie entwickelt sich die Vergütung während einer regulären dreijährigen Ausbildung nach dem Berufsbildungsgesetz?",
+      "answer": "Sie steigt mindestens jährlich",
+      "distractors": ["Sie halbiert sich nach der Probezeit", "Sie entfällt im letzten Jahr", "Sie bleibt immer gleich"],
+      "explanation": "Wer in der Ausbildung vorankommt, hat Anspruch auf eine steigende Ausbildungsvergütung.",
+      "source": "https://www.gesetze-im-internet.de/bbig_2005/__17.html"
+    },
+    {
+      "question": "Welche Kammer ist für die Berufsausbildung im Handwerk zuständig?",
+      "answer": "Handwerkskammer",
+      "distractors": ["Ärztekammer", "Landwirtschaftskammer", "Rechtsanwaltskammer"],
+      "explanation": "Bei Handwerksberufen ist die Handwerkskammer zuständig. Für viele gewerbliche Berufe außerhalb des Handwerks ist es die IHK.",
+      "source": "https://www.gesetze-im-internet.de/bbig_2005/__71.html"
+    },
+    {
+      "question": "Ali hat die Abschlussprüfung seiner Ausbildung zum Verkäufer beim ersten Versuch nicht bestanden. Wie oft darf er sie wiederholen?",
+      "answer": "Zweimal",
+      "distractors": ["Einmal", "Dreimal", "Unbegrenzt oft"],
+      "explanation": "Das Berufsbildungsgesetz erlaubt zwei Wiederholungen. Zusammen mit dem ersten Versuch sind es drei Anläufe.",
+      "source": "https://www.gesetze-im-internet.de/bbig_2005/__37.html"
+    },
+    {
+      "question": "Lea möchte gleichzeitig einen Berufsabschluss und einen Hochschulabschluss erwerben. Welcher Studienweg passt dazu?",
+      "answer": "Ein ausbildungsintegrierendes Studium",
+      "distractors": ["Ein reines Fernstudium ohne Betrieb", "Ein Gastsemester", "Ein Promotionsstudium"],
+      "explanation": "Diese Form des dualen Studiums verbindet eine anerkannte Berufsausbildung mit einem Studium.",
+      "source": "https://web.arbeitsagentur.de/bildung/studium/duales-studium"
+    },
+    {
+      "question": "Welcher Studienabschluss folgt häufig zur fachlichen Vertiefung auf einen Bachelor?",
+      "answer": "Master",
+      "distractors": ["Abitur", "Gesellenbrief", "Mittlere Reife"],
+      "explanation": "Ein Masterstudium baut in der Regel auf einem ersten Hochschulabschluss auf.",
+      "source": "https://web.arbeitsagentur.de/bildung/studium/bachelor-und-master"
+    },
+    {
+      "question": "Eine Biologin hat den Abschluss „B.Sc.“ erworben. Wofür steht die Abkürzung?",
+      "answer": "Bachelor of Science",
+      "distractors": ["Bachelor of Arts", "Master of Science", "Bachelor of Education"],
+      "explanation": "Der Bachelor of Science ist ein verbreiteter erster Hochschulabschluss in den Naturwissenschaften.",
+      "source": "https://web.arbeitsagentur.de/bildung/studium/bachelor-und-master"
+    },
+    {
+      "question": "Wie nennt man im Studium eine Einheit aus mehreren inhaltlich zusammengehörenden Lehrveranstaltungen?",
+      "answer": "Modul",
+      "distractors": ["Semester", "Fakultät", "Mensa"],
+      "explanation": "Ein Modul bündelt Lerninhalte, zum Beispiel eine Vorlesung mit einer passenden Übung.",
+      "source": "https://web.arbeitsagentur.de/bildung/studium/bachelor-und-master"
+    },
+    {
+      "question": "Wer vertritt in einem privaten Betrieb als gewähltes Gremium die Interessen der Beschäftigten?",
+      "answer": "Der Betriebsrat",
+      "distractors": ["Der Vorstand", "Die Personalabteilung", "Die Geschäftsführung"],
+      "explanation": "Der Betriebsrat kann die Beschäftigten bei Konflikten mit dem Arbeitgeber unterstützen.",
+      "source": "https://www.bamf.de/SharedDocs/Anlagen/DE/Integration/Einbuergerung/gesamtfragenkatalog-lebenindeutschland.pdf?__blob=publicationFile#page=105"
+    },
+    {
+      "question": "Ab welchem Alter dürfen Beschäftigte eines Betriebs grundsätzlich den Betriebsrat wählen?",
+      "answer": "Ab 16 Jahren",
+      "distractors": ["Ab 14 Jahren", "Ab 18 Jahren", "Ab 21 Jahren"],
+      "explanation": "Bei der Betriebsratswahl dürfen auch 16- und 17-jährige Beschäftigte ihre Stimme abgeben.",
+      "source": "https://www.gesetze-im-internet.de/betrvg/__7.html"
+    },
+    {
+      "question": "Wobei bestimmt der Betriebsrat mit, wenn kein Gesetz oder Tarifvertrag die Frage bereits regelt?",
+      "answer": "Bei der Lage der täglichen Pausen",
+      "distractors": ["Beim Verkaufspreis der Produkte", "Bei der Wahl des Firmennamens", "Bei der Gestaltung des Firmenlogos"],
+      "explanation": "Der Betriebsrat darf mitentscheiden, wann der Arbeitstag in einem Betrieb beginnt, endet und unterbrochen wird.",
+      "source": "https://www.gesetze-im-internet.de/betrvg/__87.html"
+    },
+    {
+      "question": "Wer verhandelt auf der Seite der Beschäftigten einen Tarifvertrag mit einem Arbeitgeberverband?",
+      "answer": "Eine Gewerkschaft",
+      "distractors": ["Ein Betriebsarzt", "Eine Berufsgenossenschaft", "Ein Finanzamt"],
+      "explanation": "Gewerkschaften können mit einzelnen Arbeitgebern oder ihren Verbänden Tarifverträge schließen.",
+      "source": "https://www.gesetze-im-internet.de/tvg/__2.html"
+    },
+    {
+      "question": "Ben hat seinen vereinbarten Lohn nicht bekommen. Vor welchem Gericht kann er ihn als Arbeitnehmer einklagen?",
+      "answer": "Arbeitsgericht",
+      "distractors": ["Sozialgericht", "Finanzgericht", "Verwaltungsgericht"],
+      "explanation": "Streitigkeiten zwischen Arbeitgebern und Beschäftigten aus dem Arbeitsverhältnis gehören grundsätzlich vor das Arbeitsgericht.",
+      "source": "https://www.gesetze-im-internet.de/arbgg/__2.html"
+    },
+    {
+      "question": "Leyla fühlt sich im Betrieb wegen ihrer Religion benachteiligt. Was muss die zuständige Stelle mit ihrer Beschwerde tun?",
+      "answer": "Sie prüfen und das Ergebnis mitteilen",
+      "distractors": ["Sie erst nach einem Gerichtsurteil lesen", "Sie am Schwarzen Brett veröffentlichen", "Sie an alle Kunden weiterleiten"],
+      "explanation": "Das Gleichbehandlungsgesetz gibt Beschäftigten ein Beschwerderecht im Betrieb.",
+      "source": "https://www.gesetze-im-internet.de/agg/__13.html"
+    },
+    {
+      "question": "Ein Bewerber im Rollstuhl kann alle Aufgaben einer Bürostelle erfüllen. Welcher alleinige Ablehnungsgrund wäre diskriminierend?",
+      "answer": "Seine Behinderung",
+      "distractors": ["Fehlende Fachkenntnisse", "Ein zu hoher Gehaltswunsch", "Ein zu später Arbeitsbeginn"],
+      "explanation": "Eine Behinderung, die der Tätigkeit nicht im Weg steht, darf nicht zum Ausschluss von der Stelle führen.",
+      "source": "https://www.bamf.de/SharedDocs/Anlagen/DE/Integration/Einbuergerung/gesamtfragenkatalog-lebenindeutschland.pdf?__blob=publicationFile#page=103"
+    },
+    {
+      "question": "Eva arbeitet regelmäßig 28 Stunden pro Woche, vergleichbare Vollzeitkräfte arbeiten 38. Wie nennt man diese geringere Wochenarbeitszeit?",
+      "answer": "Teilzeit",
+      "distractors": ["Vollzeit", "Gleitzeit", "Wechselschicht"],
+      "explanation": "Entscheidend für Teilzeit ist die kürzere regelmäßige Arbeitszeit im Vergleich zur Vollzeitstelle.",
+      "source": "https://www.gesetze-im-internet.de/tzbfg/__2.html"
+    },
+    {
+      "question": "Eine Erwachsene arbeitet acht Stunden im Büro. Wie lang müssen ihre Pausen nach der gesetzlichen Grundregel zusammen mindestens sein?",
+      "answer": "30 Minuten",
+      "distractors": ["15 Minuten", "45 Minuten", "60 Minuten"],
+      "explanation": "Bei mehr als sechs und bis zu neun Stunden Arbeit sind mindestens 30 Minuten Pause vorgesehen.",
+      "source": "https://www.gesetze-im-internet.de/arbzg/__4.html"
+    },
+    {
+      "question": "Ein Büroangestellter hat um 20 Uhr Feierabend. Wann darf er nach der regulären elfstündigen Ruhezeit frühestens wieder anfangen?",
+      "answer": "Um 7 Uhr",
+      "distractors": ["Um 5 Uhr", "Um 6 Uhr", "Um 8 Uhr"],
+      "explanation": "Bis Mitternacht vergehen vier Stunden. Die übrigen sieben Stunden enden am nächsten Morgen um sieben Uhr.",
+      "source": "https://www.gesetze-im-internet.de/arbzg/__5.html"
+    },
+    {
+      "question": "Wie hoch ist der gesetzliche Mindesturlaub eines erwachsenen Beschäftigten für ein volles Jahr bei einer Sechstagewoche?",
+      "answer": "24 Werktage",
+      "distractors": ["12 Werktage", "18 Werktage", "30 Werktage"],
+      "explanation": "Bei sechs Arbeitstagen pro Woche entsprechen 24 Werktage vier freien Wochen.",
+      "source": "https://www.gesetze-im-internet.de/burlg/__3.html"
+    },
+    {
+      "question": "Eine Ärztin bescheinigt Tim im Urlaub drei Tage Arbeitsunfähigkeit. Wie werden diese Tage beim Jahresurlaub behandelt?",
+      "answer": "Sie zählen nicht als Urlaubstage",
+      "distractors": ["Sie zählen als halbe Urlaubstage", "Sie zählen als drei Urlaubstage", "Sie verdoppeln den Urlaubsabzug"],
+      "explanation": "Ärztlich nachgewiesene Tage der Arbeitsunfähigkeit werden nicht auf den Jahresurlaub angerechnet.",
+      "source": "https://www.gesetze-im-internet.de/burlg/__9.html"
+    },
+    {
+      "question": "Nora ist krank und kann nicht arbeiten. Wann muss sie ihren Arbeitgeber darüber informieren?",
+      "answer": "Unverzüglich",
+      "distractors": ["Erst nach drei Tagen", "Bei der nächsten Lohnzahlung", "Nach ihrer Rückkehr"],
+      "explanation": "Neben der Arbeitsunfähigkeit muss Nora auch mitteilen, wie lange diese voraussichtlich dauert.",
+      "source": "https://www.gesetze-im-internet.de/entgfg/__5.html"
+    },
+    {
+      "question": "Ein langjähriger Mitarbeiter ist erstmals wegen einer Krankheit arbeitsunfähig. Wie lange zahlt der Arbeitgeber sein Gehalt normalerweise weiter?",
+      "answer": "Bis zu sechs Wochen",
+      "distractors": ["Bis zu drei Tage", "Bis zu zwei Wochen", "Bis zu zwölf Monate"],
+      "explanation": "Bei unverschuldeter Arbeitsunfähigkeit sieht das Gesetz grundsätzlich bis zu sechs Wochen Entgeltfortzahlung vor.",
+      "source": "https://www.gesetze-im-internet.de/entgfg/__3.html"
+    },
+    {
+      "question": "Wo kann ein Angestellter nachsehen, welche Zulagen und Abzüge bei der letzten Gehaltszahlung berücksichtigt wurden?",
+      "answer": "In der Entgeltabrechnung",
+      "distractors": ["Im Urlaubsplan", "Im Tätigkeitsbericht", "Im Arbeitszeugnis"],
+      "explanation": "Die Abrechnung schlüsselt auf, wie sich die Zahlung für einen bestimmten Zeitraum zusammensetzt.",
+      "source": "https://www.gesetze-im-internet.de/gewo/__108.html"
+    },
+    {
+      "question": "Was enthält ein qualifiziertes Arbeitszeugnis zusätzlich zu Art und Dauer der Beschäftigung?",
+      "answer": "Eine Beurteilung von Leistung und Verhalten",
+      "distractors": ["Eine Liste aller Krankentage", "Die private Steuererklärung", "Eine Übersicht der Rentenbeiträge"],
+      "explanation": "Beschäftigte können bei ihrem Ausscheiden ein qualifiziertes Zeugnis mit einer solchen Beurteilung verlangen.",
+      "source": "https://www.gesetze-im-internet.de/gewo/__109.html"
+    },
+    {
+      "question": "Paul möchte seinen Arbeitsplatz ordentlich kündigen. Welche Frist bestimmt mit, wann sein Vertrag enden kann?",
+      "answer": "Kündigungsfrist",
+      "distractors": ["Widerrufsfrist", "Einspruchsfrist", "Zahlungsfrist"],
+      "explanation": "Bei einer ordentlichen Kündigung muss zwischen Zugang der Erklärung und Vertragsende eine bestimmte Zeit liegen.",
+      "source": "https://www.bamf.de/SharedDocs/Anlagen/DE/Integration/Einbuergerung/gesamtfragenkatalog-lebenindeutschland.pdf?__blob=publicationFile#page=106"
+    },
+    {
+      "question": "Welche Form genügt für die Kündigung eines gewöhnlichen Arbeitsvertrags in Deutschland?",
+      "answer": "Ein eigenhändig unterschriebener Brief",
+      "distractors": ["Eine Sprachnachricht", "Eine einfache E-Mail", "Ein Anruf bei der Personalabteilung"],
+      "explanation": "Eine Kündigung des Arbeitsverhältnisses muss schriftlich erfolgen. Die elektronische Form ist ausgeschlossen.",
+      "source": "https://www.gesetze-im-internet.de/bgb/__623.html"
+    },
+    {
+      "question": "Die Chefin eines Betriebs mit Betriebsrat will einem Angestellten kündigen. Was muss sie zuvor tun?",
+      "answer": "Den Betriebsrat anhören",
+      "distractors": ["Eine Belegschaftsabstimmung abhalten", "Die Zustimmung aller Kunden einholen", "Die Stelle öffentlich ausschreiben"],
+      "explanation": "Die Chefin muss den Betriebsrat über die Gründe informieren und ihm Gelegenheit zur Stellungnahme geben.",
+      "source": "https://www.gesetze-im-internet.de/betrvg/__102.html"
+    },
+    {
+      "question": "Wie nennt man das Gehalt, das nach Abzug von Steuern und Sozialbeiträgen übrig bleibt?",
+      "answer": "Nettogehalt",
+      "distractors": ["Bruttogehalt", "Grundgehalt", "Tarifgehalt"],
+      "explanation": "Der Betrag vor den Abzügen heißt brutto. Der verbleibende Betrag heißt netto.",
+      "source": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/319967/bruttolohn-nettolohn/"
+    },
+    {
+      "question": "Welche dieser Versicherungen gehört zur gesetzlichen Sozialversicherung in Deutschland?",
+      "answer": "Rentenversicherung",
+      "distractors": ["Hausratversicherung", "Reisegepäckversicherung", "Fahrradversicherung"],
+      "explanation": "Die gesetzliche Rentenversicherung sichert Beschäftigte unter anderem im Ruhestand finanziell ab.",
+      "source": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321149/sozialversicherung/"
+    },
+    {
+      "question": "Malik verliert seine Stelle. Welcher Versicherungszweig finanziert das Arbeitslosengeld, wenn er die Voraussetzungen erfüllt?",
+      "answer": "Arbeitslosenversicherung",
+      "distractors": ["Unfallversicherung", "Pflegeversicherung", "Rentenversicherung"],
+      "explanation": "Das Arbeitslosengeld ersetzt bei erfüllten Voraussetzungen für eine begrenzte Zeit einen Teil des Einkommens.",
+      "source": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321149/sozialversicherung/"
+    },
+    {
+      "question": "Wer trägt für gesetzlich krankenversicherte Beschäftigte in der Regel die Kosten eines Arztbesuchs bei einer Erkältung?",
+      "answer": "Die Krankenkasse",
+      "distractors": ["Die Rentenkasse", "Die Berufsgenossenschaft", "Die Pflegekasse"],
+      "explanation": "Zum Leistungsangebot der gesetzlichen Krankenversicherung gehört die Behandlung von Krankheiten.",
+      "source": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321149/sozialversicherung/"
+    },
+    {
+      "question": "Wie heißt der Schutz, über den ein Kind unter bestimmten Voraussetzungen in der Krankenkasse der Eltern mitversichert ist?",
+      "answer": "Familienversicherung",
+      "distractors": ["Haftpflichtversicherung", "Restschuldversicherung", "Ausbildungsversicherung"],
+      "explanation": "In der gesetzlichen Krankenversicherung können neben Kindern unter bestimmten Bedingungen auch Ehepartner mitversichert sein.",
+      "source": "https://www.gesetze-im-internet.de/sgb_5/__10.html"
+    },
+    {
+      "question": "Eine Schülerin verletzt sich beim Sportunterricht. Welche gesetzliche Versicherung ist für diesen Schulunfall zuständig?",
+      "answer": "Unfallversicherung",
+      "distractors": ["Pflegeversicherung", "Arbeitslosenversicherung", "Rentenversicherung"],
+      "explanation": "Zur gesetzlichen Unfallversicherung gehören auch Schülerinnen und Schüler während des Schulbesuchs.",
+      "source": "https://www.gesetze-im-internet.de/sgb_7/__2.html"
+    },
+    {
+      "question": "Auf welchem Weg greift bei einem Angestellten normalerweise der gesetzliche Unfallschutz aus seiner Beschäftigung?",
+      "answer": "Auf dem direkten Weg zur Arbeit",
+      "distractors": ["Beim privaten Sonntagsausflug", "Auf dem Weg zum Urlaubshotel", "Beim Spaziergang nach dem Abendessen"],
+      "explanation": "Auch ein Unfall auf dem unmittelbaren Arbeitsweg kann als sogenannter Wegeunfall versichert sein.",
+      "source": "https://www.gesetze-im-internet.de/sgb_7/__8.html"
+    },
+    {
+      "question": "Was ist entscheidend, wenn die Pflegekasse prüft, ob jemand dauerhaft Hilfe im Alltag braucht?",
+      "answer": "Wie selbstständig die Person ist",
+      "distractors": ["Wie hoch die Miete ist", "Wie groß die Familie ist", "Wie lange sie schon Rente bezieht"],
+      "explanation": "Die Begutachtung berücksichtigt zum Beispiel, ob sich die Person selbst waschen und anziehen kann.",
+      "source": "https://www.gesetze-im-internet.de/sgb_11/__14.html"
+    },
+    {
+      "question": "Wie viele Pflegegrade unterscheidet die gesetzliche Pflegeversicherung?",
+      "answer": "Fünf",
+      "distractors": ["Drei", "Vier", "Sieben"],
+      "explanation": "Die Skala reicht von Pflegegrad 1 für geringe bis zu Pflegegrad 5 für besonders schwere Einschränkungen mit speziellen Anforderungen an die Pflege.",
+      "source": "https://www.gesetze-im-internet.de/sgb_11/__15.html"
+    },
+    {
+      "question": "Ein Mann mit Pflegegrad 3 organisiert seine Pflege zu Hause mit seiner Familie. Welche Geldleistung kann er dafür beantragen?",
+      "answer": "Pflegegeld",
+      "distractors": ["Wohngeld", "Elterngeld", "Kurzarbeitergeld"],
+      "explanation": "Ab Pflegegrad 2 kommt Pflegegeld infrage, wenn die nötige häusliche Pflege sichergestellt ist.",
+      "source": "https://www.gesetze-im-internet.de/sgb_11/__37.html"
+    },
+    {
+      "question": "Was passiert bei einem gewöhnlichen Angestelltenverhältnis mit der Lohnsteuer?",
+      "answer": "Der Arbeitgeber führt sie ans Finanzamt ab",
+      "distractors": ["Der Betriebsrat sammelt sie monatlich ein", "Die Krankenkasse zahlt sie ans Rathaus", "Das Finanzamt zieht sie an der Ladenkasse ein"],
+      "explanation": "Der Arbeitgeber behält die Lohnsteuer bei der Gehaltszahlung ein und überweist sie an das Finanzamt.",
+      "source": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/319967/bruttolohn-nettolohn/"
+    },
+    {
+      "question": "Das Finanzamt hat eine Ausgabe im Einkommensteuerbescheid übersehen. Wie heißt der übliche Rechtsbehelf dagegen?",
+      "answer": "Einspruch",
+      "distractors": ["Kündigung", "Rücktritt", "Abmahnung"],
+      "explanation": "Mit einem Einspruch kann man das Finanzamt bitten, den Bescheid noch einmal zu prüfen.",
+      "source": "https://www.bamf.de/SharedDocs/Anlagen/DE/Integration/Einbuergerung/gesamtfragenkatalog-lebenindeutschland.pdf?__blob=publicationFile#page=103"
+    },
+    {
+      "question": "Welche Abgabe erklärt, warum die Mitgliedschaft in einer Kirche bei der Steuererklärung eine Rolle spielen kann?",
+      "answer": "Kirchensteuer",
+      "distractors": ["Grundsteuer", "Gewerbesteuer", "Umsatzsteuer"],
+      "explanation": "Die Kirchensteuer für Mitglieder wird in der Regel auf Grundlage der Einkommensteuer berechnet.",
+      "source": "https://www.bamf.de/SharedDocs/Anlagen/DE/Integration/Einbuergerung/gesamtfragenkatalog-lebenindeutschland.pdf?__blob=publicationFile#page=108"
+    },
+    {
+      "question": "Warum holen die Tafeln noch gutes, unverkauftes Obst bei Supermärkten ab?",
+      "answer": "Um es an Menschen mit wenig Geld zu verteilen",
+      "distractors": ["Um daraus Tierfutter herzustellen", "Um es auf Auktionen zu versteigern", "Um Lebensmittelpreise zu ermitteln"],
+      "explanation": "Tafeln retten überschüssige Lebensmittel und unterstützen damit Menschen, die von Armut betroffen sind.",
+      "source": "https://www.tafel.de/service/faqs"
+    },
+    {
+      "question": "Wo gründete eine Gruppe von Frauen 1993 die erste deutsche Tafel?",
+      "answer": "In Berlin",
+      "distractors": ["In Bremen", "In Dresden", "In Stuttgart"],
+      "explanation": "Die Initiativgruppe Berliner Frauen brachte die Idee einer organisierten Lebensmittelhilfe nach dem Vorbild aus New York nach Deutschland.",
+      "source": "https://www.tafel.de/service/faqs"
+    },
+    {
+      "question": "Für welchen Dienst steht das Kürzel BFD, etwa bei einem freiwilligen Einsatz im Seniorenheim?",
+      "answer": "Bundesfreiwilligendienst",
+      "distractors": ["Berufsfachdienst", "Bundesferiendienst", "Bildungsförderdienst"],
+      "explanation": "Der Bundesfreiwilligendienst ermöglicht einen freiwilligen Einsatz für das Gemeinwohl.",
+      "source": "https://www.bundesfreiwilligendienst.de/bundesfreiwilligendienst/a-bis-z"
+    },
+    {
+      "question": "Was vereinbaren Freiwillige im Bundesfreiwilligendienst mit ihrer Einsatzstelle als finanzielle Anerkennung?",
+      "answer": "Ein Taschengeld",
+      "distractors": ["Eine Umsatzprovision", "Eine Ausbildungsvergütung", "Einen Beamtenbezug"],
+      "explanation": "Die konkrete Höhe des Taschengelds wird mit der Einsatzstelle im gesetzlichen Rahmen vereinbart.",
+      "source": "https://www.bundesfreiwilligendienst.de/bundesfreiwilligendienst/a-bis-z"
+    },
+    {
+      "question": "Der örtliche Sportclub führt den Zusatz „e. V.“. Was bedeutet das?",
+      "answer": "Eingetragener Verein",
+      "distractors": ["Ehrenamtlicher Vorstand", "Europäischer Verband", "Eigenständige Vereinigung"],
+      "explanation": "Diesen Namenszusatz erhält ein Verein mit der Eintragung ins Vereinsregister.",
+      "source": "https://www.gesetze-im-internet.de/bgb/__65.html"
+    },
+    {
+      "question": "Wer vertritt einen eingetragenen Sportverein nach dem Bürgerlichen Gesetzbuch nach außen?",
+      "answer": "Der Vorstand",
+      "distractors": ["Das Trainerteam", "Die gesamte Jugendmannschaft", "Der örtliche Sportausschuss"],
+      "explanation": "Der Vorstand ist der gesetzliche Vertreter des Vereins, etwa wenn dieser einen Vertrag schließt.",
+      "source": "https://www.gesetze-im-internet.de/bgb/__26.html"
+    },
+    {
+      "question": "Bei welchem Treffen stimmen Vereinsmitglieder in der Regel über wichtige gemeinsame Angelegenheiten ab?",
+      "answer": "Mitgliederversammlung",
+      "distractors": ["Betriebsversammlung", "Gemeinderatssitzung", "Elternabend"],
+      "explanation": "In der Mitgliederversammlung können Mitglieder über angekündigte Themen Beschlüsse fassen.",
+      "source": "https://www.gesetze-im-internet.de/bgb/__32.html"
+    },
+    {
+      "question": "Eine Sachbearbeiterin behandelt dich bei einem Behördentermin herabwürdigend. An wen kannst du dich dort mit einer Beschwerde wenden?",
+      "answer": "An die Behördenleitung",
+      "distractors": ["An die Schulleitung", "An die Hausverwaltung", "An den Betriebsrat deiner Firma"],
+      "explanation": "Eine sachliche Beschwerde bei der Leitung kann helfen, das Verhalten von Behördenmitarbeitern prüfen zu lassen.",
+      "source": "https://www.bamf.de/SharedDocs/Anlagen/DE/Integration/Einbuergerung/gesamtfragenkatalog-lebenindeutschland.pdf?__blob=publicationFile#page=102"
+    },
+    {
+      "question": "Mira ist in eine neue Stadt gezogen. Bei welcher Stelle meldet sie ihren neuen Wohnsitz an?",
+      "answer": "Einwohnermeldeamt",
+      "distractors": ["Standesamt", "Gewerbeamt", "Straßenverkehrsamt"],
+      "explanation": "Je nach Gemeinde ist die Meldebehörde zum Beispiel im Bürgerbüro zu finden.",
+      "source": "https://www.bamf.de/SharedDocs/Anlagen/DE/Integration/Einbuergerung/gesamtfragenkatalog-lebenindeutschland.pdf?__blob=publicationFile#page=94"
+    },
+    {
+      "question": "Welche Frist gilt normalerweise für die Anmeldung nach dem Einzug in eine neue Wohnung in Deutschland?",
+      "answer": "Zwei Wochen",
+      "distractors": ["Drei Tage", "Sechs Wochen", "Drei Monate"],
+      "explanation": "Die Frist beginnt mit dem tatsächlichen Einzug. Das Datum auf dem Mietvertrag kann davon abweichen.",
+      "source": "https://www.gesetze-im-internet.de/bmg/__17.html"
+    },
+    {
+      "question": "Womit bestätigt der Wohnungsgeber für die Anmeldung, dass die Mieterin tatsächlich eingezogen ist?",
+      "answer": "Wohnungsgeberbestätigung",
+      "distractors": ["Schufa-Auskunft", "Nebenkostenabrechnung", "Wohnberechtigungsschein"],
+      "explanation": "Die Bestätigung des Wohnungsgebers enthält unter anderem die Anschrift und das Einzugsdatum.",
+      "source": "https://www.gesetze-im-internet.de/bmg/__19.html"
+    },
+    {
+      "question": "Wo findet eine Mieterin typischerweise die gemeinsamen Regeln für die Nutzung von Waschküche und Treppenhaus?",
+      "answer": "In der Hausordnung",
+      "distractors": ["Im Bebauungsplan", "Im Grundbuch", "Im Mietspiegel"],
+      "explanation": "Die Hausordnung regelt das Zusammenleben in einem Gebäude, etwa die Nutzung von Gemeinschaftsräumen.",
+      "source": "https://www.bamf.de/SharedDocs/Anlagen/DE/Integration/Einbuergerung/gesamtfragenkatalog-lebenindeutschland.pdf?__blob=publicationFile#page=103"
+    },
+    {
+      "question": "Was erhält eine Familie durch einen Mietvertrag über eine Wohnung grundsätzlich?",
+      "answer": "Das Recht, die Wohnung zu nutzen",
+      "distractors": ["Das Eigentum am Grundstück", "Die Hälfte des Kaufpreises", "Ein Stimmrecht als Eigentümerin"],
+      "explanation": "Der Vermieter überlässt die Wohnung für die Mietzeit. Die Familie zahlt dafür die vereinbarte Miete.",
+      "source": "https://www.gesetze-im-internet.de/bgb/__535.html"
+    },
+    {
+      "question": "In der Mietwohnung fällt im Winter die Heizung aus. Wem muss der Mieter diesen Mangel unverzüglich melden?",
+      "answer": "Dem Vermieter",
+      "distractors": ["Dem Finanzamt", "Dem Nachmieter", "Dem Grundbuchamt"],
+      "explanation": "Die schnelle Meldung soll es dem Vermieter ermöglichen, den Mangel zu beheben.",
+      "source": "https://www.gesetze-im-internet.de/bgb/__536c.html"
+    },
+    {
+      "question": "Die Nettokaltmiete beträgt 600 Euro im Monat. Wie hoch darf die verlangte Mietkaution für die Wohnung höchstens sein?",
+      "answer": "1.800 Euro",
+      "distractors": ["600 Euro", "1.200 Euro", "2.400 Euro"],
+      "explanation": "Die Obergrenze beträgt drei Monatsmieten ohne die gesondert ausgewiesenen Betriebskosten.",
+      "source": "https://www.gesetze-im-internet.de/bgb/__551.html"
+    },
+    {
+      "question": "Wie darf eine Mieterin die vereinbarte Geldkaution für ihre Wohnung laut Gesetz aufteilen?",
+      "answer": "In drei gleiche Monatsraten",
+      "distractors": ["In zwölf Jahresraten", "Nur in zwei Wochenraten", "Ausschließlich in eine Einmalzahlung"],
+      "explanation": "Die erste Rate ist zu Beginn des Mietverhältnisses fällig, die weiteren mit den beiden folgenden Mietzahlungen.",
+      "source": "https://www.gesetze-im-internet.de/bgb/__551.html"
+    },
+    {
+      "question": "Wie oft muss der Vermieter über die monatlichen Vorauszahlungen für Betriebskosten abrechnen?",
+      "answer": "Jährlich",
+      "distractors": ["Jeden Monat", "Alle fünf Jahre", "Nur beim Auszug"],
+      "explanation": "In der jährlichen Abrechnung werden die Vorauszahlungen den tatsächlichen Betriebskosten gegenübergestellt.",
+      "source": "https://www.gesetze-im-internet.de/bgb/__556.html"
+    },
+    {
+      "question": "Lea ist zwölf. Wann kann sie nach dem „Taschengeldparagraphen“ ohne extra Erlaubnis einen Comic kaufen?",
+      "answer": "Wenn sie ihn ganz mit freiem Taschengeld bezahlt",
+      "distractors": ["Wenn sie zehn Prozent anzahlt", "Wenn sie eine spätere Zahlung verspricht", "Wenn die beste Freundin unterschreibt"],
+      "explanation": "Lea muss den Kauf vollständig mit Geld bezahlen, das ihr für diesen Zweck oder zur freien Verfügung überlassen wurde.",
+      "source": "https://www.gesetze-im-internet.de/bgb/__110.html"
+    },
+    {
+      "question": "Nudeln gibt es in Packungen mit 400 und 600 Gramm. Welche Angabe zeigt ohne Umrechnen, welche Nudeln pro Kilo günstiger sind?",
+      "answer": "Der Grundpreis je Kilogramm",
+      "distractors": ["Der Preis je Packung", "Das Mindesthaltbarkeitsdatum", "Die Artikelnummer"],
+      "explanation": "Beim Grundpreis bezieht sich der Preis beider Produkte auf dieselbe Menge.",
+      "source": "https://www.gesetze-im-internet.de/pangv_2022/__5.html"
+    },
+    {
+      "question": "Im Laden steht am Rucksack ein Gesamtpreis von 49 Euro. Was gilt für die Umsatzsteuer?",
+      "answer": "Sie ist bereits enthalten",
+      "distractors": ["Sie kommt erst an der Kasse dazu", "Sie fällt nur bei Kartenzahlung an", "Sie wird erst im nächsten Jahr fällig"],
+      "explanation": "Der ausgeschilderte Gesamtpreis für Verbraucher umfasst die Umsatzsteuer und die weiteren Preisbestandteile.",
+      "source": "https://www.gesetze-im-internet.de/pangv_2022/__2.html"
+    },
+    {
+      "question": "Wer muss bei einem Kaufvertrag über ein Fahrrad grundsätzlich dafür sorgen, dass der Käufer Eigentümer wird?",
+      "answer": "Der Verkäufer",
+      "distractors": ["Die Fahrradwerkstatt", "Die Versicherung", "Die Zulassungsstelle"],
+      "explanation": "Zur Pflicht des Verkäufers gehören sowohl die Übergabe des Fahrrads als auch die Übertragung des Eigentums.",
+      "source": "https://www.gesetze-im-internet.de/bgb/__433.html"
+    },
+    {
+      "question": "Der neu gekaufte Toaster ist schon bei Übergabe kaputt. Welches Recht kann die Käuferin beim Händler zunächst geltend machen?",
+      "answer": "Nacherfüllung",
+      "distractors": ["Kostenlose Zusatzversicherung", "Doppelten Kaufpreis als Prämie", "Automatische Vertragsverlängerung"],
+      "explanation": "Ein Mangel bei Übergabe gibt der Käuferin grundsätzlich das Recht, eine einwandfreie Ware zu verlangen.",
+      "source": "https://www.gesetze-im-internet.de/bgb/__437.html"
+    },
+    {
+      "question": "Welche Wahl hat ein Käufer bei der Nacherfüllung für mangelhafte Ware grundsätzlich?",
+      "answer": "Reparatur oder Ersatzlieferung",
+      "distractors": ["Rabattkarte oder Treuepunkte", "Kredit oder Ratenzahlung", "Gutschein oder Mitgliedschaft"],
+      "explanation": "Der Verkäufer kann die gewählte Art der Nacherfüllung unter bestimmten Voraussetzungen ablehnen, etwa bei unverhältnismäßigen Kosten.",
+      "source": "https://www.gesetze-im-internet.de/bgb/__439.html"
+    },
+    {
+      "question": "Wie lang ist die gewöhnliche gesetzliche Widerrufsfrist, wenn du privat ein Paar Schuhe in einem Onlineshop bestellst?",
+      "answer": "14 Tage",
+      "distractors": ["Drei Tage", "Ein Monat", "Sechs Monate"],
+      "explanation": "Die reguläre Frist für den Widerruf eines solchen Verbrauchervertrags beträgt zwei Wochen.",
+      "source": "https://www.gesetze-im-internet.de/bgb/__355.html"
+    },
+    {
+      "question": "Für welche Onlinebestellung gilt wegen der Art der Ware in der Regel kein gesetzliches Widerrufsrecht?",
+      "answer": "Schnell verderbliche frische Erdbeeren",
+      "distractors": ["Ein schlichter Regenschirm", "Ein Fußball ohne Aufdruck", "Ein gewöhnliches Bücherregal"],
+      "explanation": "Schnell verderbliche Waren gehören zu den gesetzlichen Ausnahmen vom Widerrufsrecht.",
+      "source": "https://www.gesetze-im-internet.de/bgb/__312g.html"
+    },
+    {
+      "question": "Welche Beschriftung macht beim letzten Klick auf eine Bestellung die Zahlungspflicht eindeutig?",
+      "answer": "Zahlungspflichtig bestellen",
+      "distractors": ["Weiter zur Übersicht", "Auf die Merkliste", "Daten bestätigen"],
+      "explanation": "Vor dem Kauf muss für Verbraucher klar sein, dass der Klick eine Zahlungspflicht auslöst.",
+      "source": "https://www.gesetze-im-internet.de/bgb/__312j.html"
+    },
+    {
+      "question": "Ein neuer Fernseher bleibt beim ersten Einschalten dunkel. Wie nennt man es, wenn du den Defekt beim Händler beanstandest?",
+      "answer": "Reklamation",
+      "distractors": ["Reservierung", "Finanzierung", "Registrierung"],
+      "explanation": "Mit einer Reklamation meldest du dem Verkäufer einen Mangel an der Ware.",
+      "source": "https://www.bamf.de/SharedDocs/Anlagen/DE/Integration/Einbuergerung/gesamtfragenkatalog-lebenindeutschland.pdf?__blob=publicationFile#page=108"
+    },
+    {
+      "question": "Du findest auf dem Gehweg eine wertvolle Uhr und nimmst sie an dich. Wem meldest du den Fund, wenn der Besitzer unbekannt ist?",
+      "answer": "Dem örtlichen Fundbüro",
+      "distractors": ["Dem Finanzamt", "Dem Standesamt", "Der Rentenversicherung"],
+      "explanation": "Bei wertvollen Fundsachen musst du die zuständige Behörde unverzüglich informieren, wenn sich der Eigentümer nicht feststellen lässt.",
+      "source": "https://www.gesetze-im-internet.de/bgb/__965.html"
+    },
+    {
+      "question": "Zwei gleichrangige Straßen kreuzen sich ohne Schilder oder Ampel. Von welcher Seite kommt das Auto mit Vorfahrt?",
+      "answer": "Von rechts",
+      "distractors": ["Von links", "Von der breiteren Straße", "Aus der Richtung mit mehr Verkehr"],
+      "explanation": "An einer solchen Kreuzung gilt die Regel „rechts vor links“.",
+      "source": "https://www.gesetze-im-internet.de/stvo_2013/__8.html"
+    },
+    {
+      "question": "Am Eingang eines Kreisverkehrs stehen die Schilder „Vorfahrt gewähren“ und „Kreisverkehr“. Wer hat Vorrang?",
+      "answer": "Wer schon im Kreis fährt",
+      "distractors": ["Wer in den Kreis einfahren will", "Wer zuerst blinkt", "Wer das größte Fahrzeug hat"],
+      "explanation": "Bei dieser Schilderkombination müssen Einfahrende den Verkehr auf der Kreisfahrbahn vorbeilassen.",
+      "source": "https://www.gesetze-im-internet.de/stvo_2013/__8.html"
+    },
+    {
+      "question": "Welche Höchstgeschwindigkeit gilt für ein Auto innerorts unter günstigen Bedingungen, wenn nichts anderes angeordnet ist?",
+      "answer": "50 km/h",
+      "distractors": ["30 km/h", "60 km/h", "70 km/h"],
+      "explanation": "In geschlossenen Ortschaften gilt grundsätzlich Tempo 50. Bei schlechter Sicht kann eine geringere Geschwindigkeit nötig sein.",
+      "source": "https://www.gesetze-im-internet.de/stvo_2013/__3.html"
+    },
+    {
+      "question": "Wie viel seitlichen Abstand muss ein Auto beim Überholen einer Radfahrerin innerorts im Regelfall mindestens halten?",
+      "answer": "1,5 Meter",
+      "distractors": ["0,5 Meter", "1 Meter", "2,5 Meter"],
+      "explanation": "Innerorts sind es mindestens 1,5 Meter, außerorts mindestens 2 Meter.",
+      "source": "https://www.gesetze-im-internet.de/stvo_2013/__5.html"
+    },
+    {
+      "question": "Welches gesetzliche Mindestalter gilt in Deutschland für das Fahren mit einem E-Scooter im Straßenverkehr?",
+      "answer": "Ab 14 Jahren",
+      "distractors": ["Ab 10 Jahren", "Ab 12 Jahren", "Ab 16 Jahren"],
+      "explanation": "Das gesetzliche Mindestalter für solche Elektrokleinstfahrzeuge beträgt 14 Jahre.",
+      "source": "https://www.gesetze-im-internet.de/ekfv/__3.html"
+    },
+    {
+      "question": "Wo entsteht bei Stau die Rettungsgasse auf einer Autobahn mit drei Spuren pro Richtung?",
+      "answer": "Zwischen der linken und der mittleren Spur",
+      "distractors": ["Zwischen der mittleren und der rechten Spur", "Nur auf dem Standstreifen", "Auf der äußersten linken Spur"],
+      "explanation": "Die Fahrzeuge ganz links weichen nach links aus, die übrigen nach rechts. So bleibt dazwischen Platz für Einsatzkräfte.",
+      "source": "https://www.gesetze-im-internet.de/stvo_2013/__11.html"
+    },
+    {
+      "question": "Die Ampel ist grün, aber wegen eines Staus müsstest du mitten auf der Kreuzung stehen bleiben. Was gilt?",
+      "answer": "Vor der Kreuzung warten",
+      "distractors": ["Bis zur Kreuzungsmitte fahren", "Den Gehweg zum Ausweichen benutzen", "Langsam auf den Zebrastreifen rollen"],
+      "explanation": "Trotz Grün muss die Kreuzung frei bleiben, damit der Querverkehr später passieren kann.",
+      "source": "https://www.gesetze-im-internet.de/stvo_2013/__11.html"
+    },
+    {
+      "question": "Ein Linienbus fährt mit Warnblinker auf eine Haltestelle zu. Darf ein Auto ihn dabei überholen?",
+      "answer": "Nein, es muss dahinter bleiben",
+      "distractors": ["Ja, mit Schrittgeschwindigkeit", "Ja, wenn der Bus langsam fährt", "Ja, nach einem kurzen Hupen"],
+      "explanation": "Während sich der Bus mit eingeschaltetem Warnblinklicht der Haltestelle nähert, gilt ein Überholverbot.",
+      "source": "https://www.gesetze-im-internet.de/stvo_2013/__20.html"
+    },
+    {
+      "question": "Du gehst allein außerorts an einer Landstraße ohne Gehweg und Seitenstreifen. Wo gehst du, wenn es zumutbar ist?",
+      "answer": "Am linken Fahrbahnrand",
+      "distractors": ["Am rechten Fahrbahnrand", "Auf der Mittellinie", "In der Mitte der rechten Spur"],
+      "explanation": "Am linken Rand sieht man den Verkehr auf der eigenen Straßenseite entgegenkommen.",
+      "source": "https://www.gesetze-im-internet.de/stvo_2013/__25.html"
+    },
+    {
+      "question": "Eine Frau will am Zebrastreifen erkennbar zu Fuß über die Straße. Was muss ein herannahender Autofahrer tun?",
+      "answer": "Langsam heranfahren und nötigenfalls warten",
+      "distractors": ["Hupen und im gleichen Tempo weiterfahren", "Das Auto vor ihm schnell überholen", "Nur bei einem Handzeichen abbremsen"],
+      "explanation": "Der Autofahrer muss der Fußgängerin das Überqueren ermöglichen.",
+      "source": "https://www.gesetze-im-internet.de/stvo_2013/__26.html"
+    },
+    {
+      "question": "Welche Farben leuchten an einer normalen deutschen Autoampel unmittelbar vor dem Wechsel auf Grün gleichzeitig?",
+      "answer": "Rot und Gelb",
+      "distractors": ["Gelb und Grün", "Rot und Grün", "Weiß und Gelb"],
+      "explanation": "Nach Rot folgt die kurze Rot-Gelb-Phase. Erst Grün gibt den Verkehr frei.",
+      "source": "https://www.gesetze-im-internet.de/stvo_2013/__37.html"
+    },
+    {
+      "question": "Ein Rettungswagen nähert sich mit Blaulicht und Einsatzhorn. Was müssen die übrigen Verkehrsteilnehmer tun?",
+      "answer": "Unverzüglich freie Bahn schaffen",
+      "distractors": ["Direkt hinter dem Wagen herfahren", "Unabhängig vom Standort abrupt bremsen", "Auf ein zusätzliches Handzeichen warten"],
+      "explanation": "Die Kombination aus Blaulicht und Einsatzhorn fordert alle auf, den Weg für das Einsatzfahrzeug freizumachen.",
+      "source": "https://www.gesetze-im-internet.de/stvo_2013/__38.html"
+    },
+    {
+      "question": "Unter welcher Nummer erreichst du in Deutschland bei einem Brand die Feuerwehr?",
+      "answer": "112",
+      "distractors": ["110", "115", "116117"],
+      "explanation": "Über die 112 erreicht man die Feuerwehr und den Rettungsdienst.",
+      "source": "https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/ratgeber-notfallvorsorge.pdf?__blob=publicationFile&v=32#page=38"
+    },
+    {
+      "question": "Welche Rufnummer ist in Deutschland der direkte Notruf der Polizei?",
+      "answer": "110",
+      "distractors": ["112", "115", "116117"],
+      "explanation": "In einer akuten Gefahrensituation erreicht man unter 110 die Polizei.",
+      "source": "https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/ratgeber-notfallvorsorge.pdf?__blob=publicationFile&v=32#page=38"
+    },
+    {
+      "question": "Welche bundesweite Rufnummer verbindet dich mit dem ärztlichen Bereitschaftsdienst?",
+      "answer": "116117",
+      "distractors": ["115", "110", "112"],
+      "explanation": "Die 116117 ist die Nummer des ärztlichen Bereitschaftsdienstes. Bei Lebensgefahr gilt die 112.",
+      "source": "https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/ratgeber-notfallvorsorge.pdf?__blob=publicationFile&v=32#page=38"
+    },
+    {
+      "question": "Eine leere Milchtüte besteht aus beschichtetem Karton. Wohin gehört sie in einer Gemeinde mit Gelber Tonne?",
+      "answer": "In die Gelbe Tonne",
+      "distractors": ["Ins Altpapier", "In die Biotonne", "In den Altglascontainer"],
+      "explanation": "Getränkekartons bestehen aus mehreren Materialien. Sie werden mit den Leichtverpackungen gesammelt.",
+      "source": "https://www.umweltbundesamt.de/themen/abfaelle-im-haushalt"
+    },
+    {
+      "question": "Was erleichtert das Recycling eines leeren Joghurtbechers aus Kunststoff mit Aludeckel?",
+      "answer": "Den Deckel ganz abziehen",
+      "distractors": ["Den Deckel in den Becher pressen", "Den Becher in Zeitungspapier wickeln", "Den Becher mit dem Deckel verkleben"],
+      "explanation": "Sind die Materialien getrennt, lassen sich Kunststoff und Aluminium leichter sortieren.",
+      "source": "https://www.umweltbundesamt.de/themen/abfaelle-im-haushalt"
+    },
+    {
+      "question": "Was gehört in den Altglascontainer für Weißglas?",
+      "answer": "Ein leeres farbloses Marmeladenglas",
+      "distractors": ["Eine zerbrochene Fensterscheibe", "Ein weißer Porzellanteller", "Ein kleiner Spiegel"],
+      "explanation": "Die Altglascontainer sind für Glasverpackungen vorgesehen. Fensterglas und Spiegel gehören nicht hinein.",
+      "source": "https://www.umweltbundesamt.de/themen/abfaelle-im-haushalt"
+    },
+    {
+      "question": "Welche Küchenreste eignen sich für die Biotonne?",
+      "answer": "Kaffeesatz und Apfelschalen",
+      "distractors": ["Teelichter und Alufolie", "Plastikbeutel und Gummibänder", "Kronkorken und Flaschendeckel"],
+      "explanation": "Organische Küchenreste lassen sich verwerten. Verpackungen müssen vorher entfernt werden.",
+      "source": "https://www.umweltbundesamt.de/themen/abfaelle-im-haushalt"
+    },
+    {
+      "question": "Wohin kann man leere Haushaltsbatterien beim nächsten Einkauf bringen?",
+      "answer": "Zur Batteriesammelbox im Handel",
+      "distractors": ["In den Altpapiercontainer", "In die Gelbe Tonne", "In die Biotonne"],
+      "explanation": "Viele Supermärkte und Drogerien sammeln Altbatterien. Auch kommunale Wertstoffhöfe nehmen sie an.",
+      "source": "https://www.umweltbundesamt.de/themen/abfaelle-im-haushalt"
+    }
+  ]
+}

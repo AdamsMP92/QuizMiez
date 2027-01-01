@@ -1,8 +1,8 @@
 import {
   canCorrectAnswer, checkAnswer, grammarExercises, isCloze, makeQuestions, poolFor, quizEntries, quizFiles,
   reopenQuestion, saveAnswer, shortcutDigit,
-} from "./training.mjs?v=063e73383f488c4b977e7f89f1401d9fe8f58162";
-import { checkMathAnswer, makeMathQuestions } from "./math.mjs?v=063e73383f488c4b977e7f89f1401d9fe8f58162";
+} from "./training.mjs?v=989d1f212e388de4a1c1635c35c636c4b88db8cc";
+import { checkMathAnswer, makeMathQuestions } from "./math.mjs?v=989d1f212e388de4a1c1635c35c636c4b88db8cc";
 
 const $ = (selector) => document.querySelector(selector);
 const modeButtons = document.querySelectorAll("#modes button, #vocabularyTabs button");
@@ -39,6 +39,7 @@ const topicIcons = {
   Bundesländer: "pin", Städte: "city", Flüsse: "waves", Persönlichkeiten: "person",
   Inseln: "lighthouse", Berge: "mountains", Sehenswürdigkeiten: "landmark", "Deutsche Geschichte": "history",
   "Europäische Hauptstädte": "globe", "Pflanzen und Blumen": "leaf", Politik: "ballot",
+  "Gesellschaft und Alltag": "people", "Kultur und Traditionen": "music", "Europa und EU": "europe",
 };
 const wordTypes = { Nomen: "Nomen", Verben: "Verb", Adjektive: "Adjektiv" };
 const defaults = {
@@ -175,7 +176,7 @@ function switchMath(operation, kind) {
 
 async function loadQuiz() {
   const lists = await Promise.all(quizFiles.map(async (name) => {
-    const response = await fetch(`quiz/${name}.json?v=063e73383f488c4b977e7f89f1401d9fe8f58162`);
+    const response = await fetch(`quiz/${name}.json?v=989d1f212e388de4a1c1635c35c636c4b88db8cc`);
     if (!response.ok) throw new Error(name + " · HTTP " + response.status);
     return response.json();
   }));
@@ -185,7 +186,7 @@ async function loadQuiz() {
 async function loadGrammar() {
   const names = Object.keys(grammarExercises).filter((name) => name !== "definite");
   return Object.fromEntries(await Promise.all(names.map(async (name) => {
-    const response = await fetch(`grammar/${name}.json?v=063e73383f488c4b977e7f89f1401d9fe8f58162`);
+    const response = await fetch(`grammar/${name}.json?v=989d1f212e388de4a1c1635c35c636c4b88db8cc`);
     if (!response.ok) throw new Error(name + " · HTTP " + response.status);
     return [name, await response.json()];
   })));
@@ -920,7 +921,7 @@ $("#reload").addEventListener("click", () => {
 async function init() {
   restorePreferences();
   $("#loadText").textContent = "Wörter werden geladen …";
-  const response = await fetch("dictionary.json?v=063e73383f488c4b977e7f89f1401d9fe8f58162");
+  const response = await fetch("dictionary.json?v=989d1f212e388de4a1c1635c35c636c4b88db8cc");
   if (!response.ok) throw new Error("Wörterbuch · HTTP " + response.status);
   dictionary = await response.json();
   if (!dictionary.entries?.length) throw new Error("Das Wörterbuch ist leer.");

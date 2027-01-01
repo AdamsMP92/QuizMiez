@@ -910,6 +910,356 @@
       "distractors": ["Ein Schaf", "Ein Pferd", "Ein Wildschwein"],
       "explanation": "Die Figuren aus Schöneberg stammen aus dem 3. Jahrhundert nach Christus. Ähnliche Rinderfiguren fand man auch in anderen germanischen Siedlungen.",
       "source": "https://www.smb.museum/museen-einrichtungen/museumsinsel-berlin/ausstellungen/detail/germanen/"
+    },
+    {
+      "question": "Wie nennt man die Kämpfe an weitgehend unveränderten Frontlinien, wie sie ab Herbst 1914 im Westen typisch waren?",
+      "answer": "Stellungskrieg",
+      "distractors": ["Bewegungskrieg", "Seekrieg", "Luftkrieg"],
+      "explanation": "Die Armeen gruben sich in langen Grabensystemen ein. Trotz schwerer Kämpfe verschob sich die Front oft kaum.",
+      "source": "https://www.dhm.de/lemo/kapitel/erster-weltkrieg/kriegsverlauf/stellungskrieg"
+    },
+    {
+      "question": "In welcher Hafenstadt löste der Matrosenaufstand Anfang November 1918 eine landesweite Revolution aus?",
+      "answer": "Kiel",
+      "distractors": ["Rostock", "Hamburg", "Lübeck"],
+      "explanation": "Die Matrosen wehrten sich gegen einen letzten Flotteneinsatz und forderten die Freilassung verhafteter Kameraden.",
+      "source": "https://www.dhm.de/lemo/kapitel/weimarer-republik/revolution-191819/matrosenaufstand-1918"
+    },
+    {
+      "question": "Welcher internationalen Organisation trat Deutschland 1926 bei, um sich wieder an der Friedenssicherung zu beteiligen?",
+      "answer": "Dem Völkerbund",
+      "distractors": ["Den Vereinten Nationen", "Dem Europarat", "Der Europäischen Gemeinschaft"],
+      "explanation": "Außenminister Gustav Stresemann setzte sich für die Aufnahme ein. Deutschland erhielt einen ständigen Sitz im Völkerbundrat.",
+      "source": "https://www.dhm.de/lemo/kapitel/weimarer-republik/aussenpolitik/voelkerbund"
+    },
+    {
+      "question": "Wie traf die Weltwirtschaftskrise ab 1929 Millionen Beschäftigte in Deutschland?",
+      "answer": "Sie verloren ihre Arbeit",
+      "distractors": ["Sie erhielten erstmals bezahlten Urlaub", "Sie wechselten in den Staatsdienst", "Sie bekamen eine staatliche Grundrente"],
+      "explanation": "Kredite aus dem Ausland fielen weg. Viele Betriebe mussten die Produktion drosseln oder ganz schließen.",
+      "source": "https://www.dhm.de/lemo/kapitel/weimarer-republik/industrie-und-wirtschaft/weltwirtschaftskrise"
+    },
+    {
+      "question": "In welchem Zeitraum herrschte in Deutschland die nationalsozialistische Diktatur?",
+      "answer": "1933 bis 1945",
+      "distractors": ["1914 bis 1918", "1919 bis 1933", "1939 bis 1949"],
+      "explanation": "Hitler wurde 1933 Reichskanzler. Die NS-Herrschaft endete mit der militärischen Niederlage 1945.",
+      "source": "https://www.dhm.de/ausstellungen/dauerausstellung/ns-regime-und-zweiter-weltkrieg/"
+    },
+    {
+      "question": "Was geschah mit der Pressefreiheit durch die Reichstagsbrandverordnung vom Februar 1933?",
+      "answer": "Sie wurde außer Kraft gesetzt",
+      "distractors": ["Sie wurde erstmals eingeführt", "Sie galt nur noch für Zeitungen", "Sie wurde auf den Rundfunk ausgeweitet"],
+      "explanation": "Die Verordnung setzte mehrere Grundrechte außer Kraft und erleichterte die Verfolgung politischer Gegner.",
+      "source": "https://www.dhm.de/lemo/kapitel/ns-regime/etablierung-der-ns-herrschaft/reichstagsbrand"
+    },
+    {
+      "question": "Was bezweckten die Nationalsozialisten mit der sogenannten Gleichschaltung?",
+      "answer": "Kontrolle über Staat und Gesellschaft",
+      "distractors": ["Einheitliche Löhne in allen Berufen", "Gleiche Schulabschlüsse in Europa", "Ein gemeinsames Stromnetz"],
+      "explanation": "Die NS-Führung beseitigte die Eigenständigkeit vieler Organisationen und zwang ihnen ihre politischen Ziele auf.",
+      "source": "https://www.dhm.de/lemo/kapitel/ns-regime/etablierung/gleichschaltung"
+    },
+    {
+      "question": "Welche Organisationen zerschlugen die Nationalsozialisten am 2. Mai 1933?",
+      "answer": "Die freien Gewerkschaften",
+      "distractors": ["Die Landwirtschaftskammern", "Die Handwerksinnungen", "Die Industrieverbände"],
+      "explanation": "SA und SS besetzten Gewerkschaftshäuser. Viele Funktionäre wurden festgenommen.",
+      "source": "https://www.dhm.de/lemo/kapitel/ns-regime/etablierung-der-ns-herrschaft/zerschlagung-der-gewerkschaften"
+    },
+    {
+      "question": "Was verbarg sich hinter der Abkürzung „Gestapo“ in der NS-Zeit?",
+      "answer": "Geheime Staatspolizei",
+      "distractors": ["Gemeinsame Stadtpolizei", "Generalstab der Polizei", "Gesamtstaatliche Postaufsicht"],
+      "explanation": "Die politische Polizei des Regimes verfolgte unter anderem Menschen, die Widerstand leisteten.",
+      "source": "https://www.dhm.de/lemo/kapitel/ns-regime/ns-organisationen/gestapo"
+    },
+    {
+      "question": "In welchem Ort bei München richtete das NS-Regime bereits im März 1933 ein Konzentrationslager ein?",
+      "answer": "Dachau",
+      "distractors": ["Freising", "Starnberg", "Erding"],
+      "explanation": "Zu den ersten Häftlingen gehörten politische Gegner des Regimes. Dachau wurde zum Vorbild für weitere Konzentrationslager.",
+      "source": "https://www.dhm.de/lemo/kapitel/der-zweite-weltkrieg/voelkermord/kz-dachau"
+    },
+    {
+      "question": "Welche Stadt nutzte das NS-Regime 1936 als Bühne für die Olympischen Sommerspiele?",
+      "answer": "Berlin",
+      "distractors": ["München", "Garmisch-Partenkirchen", "Köln"],
+      "explanation": "Berlin erhielt den Zuschlag noch während der Weimarer Republik. Die NS-Führung nutzte das Sportereignis später für ihre Propaganda.",
+      "source": "https://www.dhm.de/lemo/kapitel/ns-regime/innenpolitik/olymp"
+    },
+    {
+      "question": "Welche Gotteshäuser setzten Nationalsozialisten während der Novemberpogrome 1938 in Brand?",
+      "answer": "Synagogen",
+      "distractors": ["Moscheen", "Orthodoxe Kirchen", "Buddhistische Tempel"],
+      "explanation": "Die Angriffe richteten sich gegen Jüdinnen und Juden. Auch ihre Wohnungen und Geschäfte wurden verwüstet.",
+      "source": "https://www.dhm.de/lemo/kapitel/ns-regime/ausgrenzung-und-verfolgung/novemberpogrom-1938"
+    },
+    {
+      "question": "Welches Land griff die deutsche Wehrmacht am 22. Juni 1941 trotz eines Nichtangriffspakts an?",
+      "answer": "Die Sowjetunion",
+      "distractors": ["Frankreich", "Dänemark", "Griechenland"],
+      "explanation": "Mit dem Überfall begann ein von der NS-Führung geplanter Vernichtungskrieg im Osten Europas.",
+      "source": "https://www.dhm.de/lemo/kapitel/der-zweite-weltkrieg/kriegsverlauf/ueberfall-auf-die-sowjetunion-1941"
+    },
+    {
+      "question": "Millionen Menschen aus besetzten Ländern mussten für das NS-Regime arbeiten. Wie heißt diese Form der Arbeit?",
+      "answer": "Zwangsarbeit",
+      "distractors": ["Kurzarbeit", "Leiharbeit", "Akkordarbeit"],
+      "explanation": "Viele der Betroffenen wurden nach Deutschland verschleppt. Sie mussten etwa in Fabriken oder auf Bauernhöfen arbeiten.",
+      "source": "https://www.dhm.de/lemo/kapitel/zweiter-weltkrieg/kriegsverlauf/europa-unter-deutscher-besatzung"
+    },
+    {
+      "question": "Welches Verbrechen bezeichnen die Begriffe „Holocaust“ und „Schoah“?",
+      "answer": "Den Völkermord an den europäischen Juden",
+      "distractors": ["Den Überfall auf Polen", "Die Blockade von Leningrad", "Den Luftkrieg über Europa"],
+      "explanation": "Die Nationalsozialisten und ihre Helfer ermordeten rund sechs Millionen jüdische Kinder, Frauen und Männer.",
+      "source": "https://encyclopedia.ushmm.org/content/de/article/introduction-to-the-holocaust?parent=de%2F28"
+    },
+    {
+      "question": "Was stimmten Vertreter des NS-Staates im Januar 1942 bei der Wannsee-Konferenz ab?",
+      "answer": "Die Organisation des Mordes an Europas Juden",
+      "distractors": ["Die Aufteilung Deutschlands in Besatzungszonen", "Den Rückzug der Wehrmacht aus Frankreich", "Die Bedingungen eines Waffenstillstands"],
+      "explanation": "Der Massenmord hatte bereits begonnen. In Berlin besprachen Vertreter von SS und Behörden die weitere Zusammenarbeit.",
+      "source": "https://www.dhm.de/lemo/kapitel/der-zweite-weltkrieg/voelkermord/wannsee-konferenz"
+    },
+    {
+      "question": "Bei welcher Stadt an der Wolga kapitulierte Anfang 1943 die eingeschlossene deutsche 6. Armee?",
+      "answer": "Stalingrad",
+      "distractors": ["Leningrad", "Moskau", "Kiew"],
+      "explanation": "Sowjetische Truppen hatten die Armee eingekesselt. Die Niederlage erschütterte in Deutschland den Glauben an einen Sieg.",
+      "source": "https://www.dhm.de/lemo/kapitel/der-zweite-weltkrieg/kriegsverlauf/schlacht-um-stalingrad-194243"
+    },
+    {
+      "question": "Welche Armee befreite am 27. Januar 1945 die noch im Lagerkomplex Auschwitz verbliebenen Gefangenen?",
+      "answer": "Die sowjetische Armee",
+      "distractors": ["Die britische Armee", "Die französische Armee", "Die US-Armee"],
+      "explanation": "Kurz vor dem Eintreffen der Roten Armee hatte die SS viele Häftlinge auf Todesmärsche gezwungen.",
+      "source": "https://encyclopedia.ushmm.org/content/de/article/the-holocaust-and-world-war-ii-key-dates?series=251"
+    },
+    {
+      "question": "Was wurde im Mai 1945 zunächst in Reims und erneut in Berlin-Karlshorst unterzeichnet?",
+      "answer": "Die bedingungslose Kapitulation der Wehrmacht",
+      "distractors": ["Der Friedensvertrag von Versailles", "Die Erklärung zur Gründung der UNO", "Das Potsdamer Abkommen"],
+      "explanation": "In Berlin unterzeichneten Vertreter der deutschen Streitkräfte die Kapitulation erneut, diesmal im sowjetischen Hauptquartier.",
+      "source": "https://www.dhm.de/lemo/kapitel/der-zweite-weltkrieg/kriegsverlauf/kriegsende-1945"
+    },
+    {
+      "question": "In wie viele Besatzungszonen teilten die Siegermächte Deutschland nach dem Zweiten Weltkrieg auf?",
+      "answer": "Vier",
+      "distractors": ["Zwei", "Drei", "Fünf"],
+      "explanation": "Die USA, Großbritannien, Frankreich und die Sowjetunion verwalteten jeweils eine Zone. Für Berlin gab es eine besondere Regelung.",
+      "source": "https://www.hdg.de/lemo/kapitel/nachkriegsjahre/befreiung-und-besatzung/alliierte-besatzung.html"
+    },
+    {
+      "question": "Wie hieß das gemeinsame Gremium der vier Besatzungsmächte für Fragen, die ganz Deutschland betrafen?",
+      "answer": "Alliierter Kontrollrat",
+      "distractors": ["Parlamentarischer Rat", "Rat der Volksbeauftragten", "Bundesrat"],
+      "explanation": "Im Sommer 1945 nahm das Gremium in Berlin seine Arbeit auf. Ihm gehörten die vier Oberbefehlshaber an.",
+      "source": "https://www.hdg.de/lemo/kapitel/nachkriegsjahre/befreiung-und-besatzung/alliierte-besatzung.html"
+    },
+    {
+      "question": "Wie nannten die Alliierten den Versuch, Deutschland nach 1945 von nationalsozialistischen Einflüssen zu befreien?",
+      "answer": "Entnazifizierung",
+      "distractors": ["Entmilitarisierung", "Dezentralisierung", "Entkolonialisierung"],
+      "explanation": "Die Alliierten verboten die NSDAP. Später prüften auch deutsche Spruchkammern, wie stark Einzelne das Regime unterstützt hatten.",
+      "source": "https://www.hdg.de/lemo/kapitel/nachkriegsjahre/entnazifizierung-und-antifaschismus/entnazifizierung.html"
+    },
+    {
+      "question": "Welche Erfahrung verband gegen Kriegsende und danach Millionen Deutsche aus Schlesien und Ostpreußen?",
+      "answer": "Flucht und Vertreibung",
+      "distractors": ["Anwerbung als Gastarbeiter", "Freiwillige Übersiedlung in die USA", "Umsiedlung wegen des Braunkohleabbaus"],
+      "explanation": "Viele flohen vor der Roten Armee oder mussten ihre Heimat nach dem Krieg verlassen. Familien wurden oft getrennt.",
+      "source": "https://www.hdg.de/lemo/kapitel/nachkriegsjahre/alltag/flucht-und-vertreibung.html"
+    },
+    {
+      "question": "Was trennte der „Eiserne Vorhang“ im Europa des Kalten Krieges?",
+      "answer": "Den sowjetischen Machtbereich vom Westen",
+      "distractors": ["Die beiden deutschen Küstenregionen", "Die westlichen Besatzungszonen voneinander", "Skandinavien vom europäischen Festland"],
+      "explanation": "Die politische Teilung verlief mitten durch Deutschland. Vielerorts sicherten Zäune und Wachtürme die Grenze.",
+      "source": "https://www.hdg.de/lemo/bestand/objekt/karikatur-hicks-eiserner-vorhang.html"
+    },
+    {
+      "question": "Welche zwei Parteien wurden 1946 in der sowjetischen Besatzungszone zur SED vereinigt?",
+      "answer": "SPD und KPD",
+      "distractors": ["CDU und LDP", "SPD und CDU", "KPD und Zentrum"],
+      "explanation": "Viele Sozialdemokraten lehnten den Zusammenschluss ab. Die sowjetische Besatzungsmacht setzte sie unter Druck.",
+      "source": "https://www.hdg.de/lemo/kapitel/nachkriegsjahre/neuanfaenge/zwangsvereinigung-zur-sed.html"
+    },
+    {
+      "question": "Wie hieß das US-Hilfsprogramm für den wirtschaftlichen Wiederaufbau Europas nach dem Zweiten Weltkrieg?",
+      "answer": "Marshallplan",
+      "distractors": ["Dawesplan", "Youngplan", "Schumanplan"],
+      "explanation": "US-Außenminister George Marshall stellte das Programm 1947 vor. Auch die westlichen Besatzungszonen Deutschlands profitierten davon.",
+      "source": "https://www.hdg.de/lemo/kapitel/nachkriegsjahre/doppelte-staatsgruendung/marshall-plan-und-waehrungsreform.html"
+    },
+    {
+      "question": "Welche Besatzungsmacht sperrte im Juni 1948 die Landwege in die Westsektoren Berlins?",
+      "answer": "Die Sowjetunion",
+      "distractors": ["Frankreich", "Großbritannien", "Die USA"],
+      "explanation": "Die Blockade schnitt West-Berlin von wichtigen Lieferungen ab. Erst im Mai 1949 wurden die Wege wieder freigegeben.",
+      "source": "https://www.hdg.de/lemo/kapitel/nachkriegsjahre/doppelte-staatsgruendung/berlin-blockade-1948"
+    },
+    {
+      "question": "Welche Stadt bestimmte der Bundestag 1949 zum vorläufigen Sitz von Parlament und Regierung?",
+      "answer": "Bonn",
+      "distractors": ["Frankfurt am Main", "Stuttgart", "Düsseldorf"],
+      "explanation": "Viele Abgeordnete hofften auf eine baldige Wiedervereinigung und eine Rückkehr nach Berlin.",
+      "source": "https://www.bundestag.de/besuche/ausstellungen/verfassung/tafel29/tafel29-199724"
+    },
+    {
+      "question": "Welcher Staatsname wurde ab dem 7. Oktober 1949 mit „DDR“ abgekürzt?",
+      "answer": "Deutsche Demokratische Republik",
+      "distractors": ["Deutscher Demokratischer Rat", "Deutsche Demokratische Regierung", "Deutsche Demokratische Region"],
+      "explanation": "Die Verfassung trat am Gründungstag in Kraft. Trotz des Staatsnamens entwickelte sich keine parlamentarische Demokratie.",
+      "source": "https://www.hdg.de/lemo/kapitel/nachkriegsjahre/doppelte-staatsgruendung/entstehung-der-ddr-provisorische-volkskammer"
+    },
+    {
+      "question": "Welche Partei bestimmte in der DDR trotz der Existenz weiterer Parteien die Politik?",
+      "answer": "SED",
+      "distractors": ["LDPD", "NDPD", "DBD"],
+      "explanation": "Die führende Rolle der Sozialistischen Einheitspartei Deutschlands stand ab 1968 sogar in der Verfassung.",
+      "source": "https://www.hdg.de/lemo/lernen/hdg/objekt-politbuerotisch.html"
+    },
+    {
+      "question": "Mit welchem Jahrzehnt verbindet man vor allem das westdeutsche „Wirtschaftswunder“ nach dem Krieg?",
+      "answer": "Mit den 1950er-Jahren",
+      "distractors": ["Mit den 1920er-Jahren", "Mit den 1970er-Jahren", "Mit den 1990er-Jahren"],
+      "explanation": "Die Wirtschaft der jungen Bundesrepublik wuchs rasch. Auch die Nachfrage aus dem Ausland trug zum Aufschwung bei.",
+      "source": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-gruenderjahre/wirtschaft-und-gesellschaft-im-westen/wirtschaftswunder.html"
+    },
+    {
+      "question": "Welche Wirtschaftsordnung verband in der jungen Bundesrepublik Wettbewerb mit sozialer Absicherung?",
+      "answer": "Soziale Marktwirtschaft",
+      "distractors": ["Zentralplanwirtschaft", "Kriegswirtschaft", "Reine Selbstversorgung"],
+      "explanation": "Zum wirtschaftlichen Aufschwung kamen Maßnahmen wie der soziale Wohnungsbau und die Rentenreform.",
+      "source": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-gruenderjahre/wirtschaft-und-gesellschaft-im-westen.html"
+    },
+    {
+      "question": "Wie nennt man das Wirtschaftssystem der DDR, in dem staatliche Stellen den Betrieben Produktionsziele vorgaben?",
+      "answer": "Zentralplanwirtschaft",
+      "distractors": ["Soziale Marktwirtschaft", "Freie Marktwirtschaft", "Tauschwirtschaft"],
+      "explanation": "Staatliche Pläne legten fest, welche Waren die Betriebe in welchen Mengen herstellen sollten.",
+      "source": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-gruenderjahre/wirtschaft-und-gesellschaft-im-osten/sozialistische-zentralplanwirtschaft.html"
+    },
+    {
+      "question": "Was war in der DDR eine LPG?",
+      "answer": "Eine landwirtschaftliche Produktionsgenossenschaft",
+      "distractors": ["Eine landesweite Postgesellschaft", "Eine lokale Parteigruppe", "Eine Lehranstalt für politische Geschichte"],
+      "explanation": "Bauern sollten ihre Höfe gemeinsam bewirtschaften. Die SED setzte viele von ihnen unter Druck, einer LPG beizutreten.",
+      "source": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-gruenderjahre/wirtschaft-und-gesellschaft-im-osten/kollektivierung-der-landwirtschaft.html"
+    },
+    {
+      "question": "Wogegen protestierten die Bauarbeiter der Ost-Berliner Stalinallee im Juni 1953 zunächst?",
+      "answer": "Gegen höhere Arbeitsnormen",
+      "distractors": ["Gegen die Schließung ihrer Fabrik", "Gegen den Bau der Berliner Mauer", "Gegen die Abschaffung der D-Mark"],
+      "explanation": "Sie sollten in gleicher Zeit mehr leisten. Aus ihrem Protest entwickelte sich ein landesweiter Aufstand.",
+      "source": "https://www.hdg.de/lemo/jahreschronik/1953.html"
+    },
+    {
+      "question": "Welchem Militärbündnis gehörte die DDR seit dessen Gründung 1955 an?",
+      "answer": "Dem Warschauer Pakt",
+      "distractors": ["Der NATO", "Der Westeuropäischen Union", "Dem Balkanpakt"],
+      "explanation": "Die Sowjetunion und sieben weitere Staaten schlossen den Vertrag in der polnischen Hauptstadt.",
+      "source": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-gruenderjahre/weg-nach-osten/beitritt-zum-warschauer-pakt.html"
+    },
+    {
+      "question": "Welche weltliche Feier förderte die DDR-Führung als Alternative zu Konfirmation und Firmung?",
+      "answer": "Jugendweihe",
+      "distractors": ["Abschlussball", "Schuleinführung", "Pioniergeburtstag"],
+      "explanation": "Am Ende der achten Klasse sollten Jugendliche bei der Feier ein öffentliches Gelöbnis ablegen.",
+      "source": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-gruenderjahre/wirtschaft-und-gesellschaft-im-osten/jugendweihe.html"
+    },
+    {
+      "question": "Welche Gruppen sollten Hammer und Zirkel im Staatswappen der DDR darstellen?",
+      "answer": "Arbeiter und Intellektuelle",
+      "distractors": ["Bauern und Arbeiter", "Handwerker und Soldaten", "Kaufleute und Bauern"],
+      "explanation": "Der Hammer stand für die Arbeiter, der Zirkel für die sogenannte Intelligenz. Der Ährenkranz stand für die Bauern.",
+      "source": "https://www.ddr-museum.de/de/blog/archive/das-hausbuch"
+    },
+    {
+      "question": "Wann begann die DDR damit, die Grenze zu West-Berlin für den Mauerbau abzuriegeln?",
+      "answer": "Am 13. August 1961",
+      "distractors": ["Am 17. Juni 1953", "Am 7. Oktober 1949", "Am 9. November 1989"],
+      "explanation": "Zunächst sperrten bewaffnete Kräfte die Straßen mit Stacheldraht. In den folgenden Tagen entstanden erste Mauerabschnitte.",
+      "source": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-gruenderjahre/mauerbau/13-august-1961-mauerbau.html"
+    },
+    {
+      "question": "Warum wollte die DDR-Führung 1961 den Fluchtweg über Berlin schließen?",
+      "answer": "Um die Abwanderung in den Westen zu stoppen",
+      "distractors": ["Um neue Bahnstrecken zu bauen", "Um den Transitverkehr zu erleichtern", "Um Zollkontrollen abzuschaffen"],
+      "explanation": "Millionen Menschen hatten die DDR bereits verlassen. Viele nutzten die bis dahin offene Grenze in Berlin.",
+      "source": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-gruenderjahre/mauerbau/flucht-und-notaufnahme"
+    },
+    {
+      "question": "Gegen welche Gesetzespläne protestierten 1968 Studierende und Gewerkschaften in der Bundesrepublik?",
+      "answer": "Gegen die Notstandsgesetze",
+      "distractors": ["Gegen das Ermächtigungsgesetz", "Gegen die Hartz-Gesetze", "Gegen das Sozialistengesetz"],
+      "explanation": "Viele fürchteten, der Staat könne in einer Krise die Grundrechte zu stark einschränken.",
+      "source": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-modernisierung/bundesrepublik-im-wandel/notstandsgesetze.html"
+    },
+    {
+      "question": "Welche Einrichtungen vereinbarten die beiden deutschen Staaten 1972 im Grundlagenvertrag anstelle von Botschaften?",
+      "answer": "Ständige Vertretungen",
+      "distractors": ["Generalkonsulate", "Gemeinsame Ministerien", "Militärmissionen"],
+      "explanation": "Die Bundesrepublik wollte ihre besonderen Beziehungen zur DDR wahren und hielt am Ziel der deutschen Einheit fest.",
+      "source": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-modernisierung/neue-ostpolitik/grundlagenvertrag.html"
+    },
+    {
+      "question": "Welche Terrorgruppe entführte 1977 im „Deutschen Herbst“ den Arbeitgeberpräsidenten Hanns Martin Schleyer?",
+      "answer": "Rote Armee Fraktion",
+      "distractors": ["Rote Brigaden", "ETA", "IRA"],
+      "explanation": "Die Entführer wollten inhaftierte Mitglieder der RAF freipressen. Sie ermordeten Schleyer nach dem Scheitern der Erpressung.",
+      "source": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-krisenmanagement/linksterrorismus-rote-armee-fraktion/deutscher-herbst.html"
+    },
+    {
+      "question": "Für welche beiden Automarken gab es in der DDR oft Wartelisten von mehr als zehn Jahren?",
+      "answer": "Trabant und Wartburg",
+      "distractors": ["Opel und Ford", "Audi und BMW", "Porsche und Mercedes-Benz"],
+      "explanation": "Die DDR-Betriebe konnten den Bedarf an Neuwagen nicht decken. Die Wartezeit lag zeitweise bei durchschnittlich 15 Jahren.",
+      "source": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-krisenmanagement/niedergang-der-ddr/mangelwirtschaft"
+    },
+    {
+      "question": "Welches Land öffnete im September 1989 seine Grenze zu Österreich für Flüchtlinge aus der DDR?",
+      "answer": "Ungarn",
+      "distractors": ["Die Tschechoslowakei", "Jugoslawien", "Die Schweiz"],
+      "explanation": "Viele DDR-Bürger nutzten die neue Route über Ungarn und Österreich, um in die Bundesrepublik zu gelangen.",
+      "source": "https://www.hdg.de/lemo/kapitel/deutsche-einheit/wandel-im-osten/massenflucht.html"
+    },
+    {
+      "question": "An welcher Leipziger Kirche nahmen die Montagsdemonstrationen 1989 nach Friedensgebeten ihren Anfang?",
+      "answer": "Nikolaikirche",
+      "distractors": ["Thomaskirche", "Peterskirche", "Michaeliskirche"],
+      "explanation": "Am 4. September blieben nach dem Friedensgebet rund tausend Menschen auf dem Vorplatz und forderten unter anderem Reisefreiheit.",
+      "source": "https://www.hdg.de/lemo/kapitel/deutsche-einheit/friedliche-revolution/montagsdemonstrationen.html"
+    },
+    {
+      "question": "Was forderten die Demonstrierenden im Herbst 1989 mit dem Ruf „Wir sind das Volk“?",
+      "answer": "Demokratische Mitsprache",
+      "distractors": ["Die Rückkehr zur Monarchie", "Strengere Grenzkontrollen", "Mehr Befugnisse für die Stasi"],
+      "explanation": "Die Menschen wollten frei ihre Meinung sagen und über die Zukunft der DDR mitentscheiden.",
+      "source": "https://www.hdg.de/lemo/kapitel/deutsche-einheit/friedliche-revolution/montagsdemonstrationen.html"
+    },
+    {
+      "question": "Wo verhandelten Ende 1989 DDR-Oppositionsgruppen, die SED und die Blockparteien über Reformen?",
+      "answer": "Am Zentralen Runden Tisch",
+      "distractors": ["Im Alliierten Kontrollrat", "Im Parlamentarischen Rat", "Im Bundesrat"],
+      "explanation": "Die Beteiligten berieten auch über eine neue Verfassung für die DDR. Ihr Entwurf trat nie in Kraft.",
+      "source": "https://www.bundestag.de/besuche/ausstellungen/verfassung/tafel34"
+    },
+    {
+      "question": "Was änderte sich am 1. Juli 1990 beim Bezahlen in der DDR?",
+      "answer": "Die D-Mark wurde offizielle Währung",
+      "distractors": ["Die Reichsmark kehrte zurück", "Der Euro wurde eingeführt", "Die DDR führte erstmals eine eigene Mark ein"],
+      "explanation": "Die Währungsunion trat schon drei Monate vor der politischen Einheit in Kraft.",
+      "source": "https://www.hdg.de/lemo/kapitel/deutsche-einheit/weg-zur-einheit/wirtschafts-waehrungs-und-sozialunion.html"
+    },
+    {
+      "question": "Wie viele neue Bundesländer kamen 1990 bei der Wiedervereinigung hinzu?",
+      "answer": "Fünf",
+      "distractors": ["Drei", "Vier", "Sechs"],
+      "explanation": "Es waren Brandenburg, Mecklenburg-Vorpommern, Sachsen, Sachsen-Anhalt und Thüringen. Ost- und West-Berlin bildeten zusammen das Land Berlin.",
+      "source": "https://www.bundestag.de/besuche/ausstellungen/verfassung/tafel34"
     }
   ]
 }
