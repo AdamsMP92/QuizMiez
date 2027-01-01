@@ -6,10 +6,10 @@
     <meta name="theme-color" content="#e4f2e7" />
     <meta name="author" content="Dr. Michael P. Adams" />
     <title>QuizMiez · Vokabeln, Grammatik, Deutschland und Rechnen</title>
-    <link rel="icon" href="icon.svg?v=408c8a00b944b8c87483678bf0697a9a5584a24d" type="image/svg+xml" />
-    <link rel="manifest" href="manifest.json?v=408c8a00b944b8c87483678bf0697a9a5584a24d" />
-    <link rel="stylesheet" href="styles.css?v=408c8a00b944b8c87483678bf0697a9a5584a24d" />
-    <script type="module" src="app.js?v=408c8a00b944b8c87483678bf0697a9a5584a24d"></script>
+    <link rel="icon" href="icon.svg?v=36c6dd5e2f4552c08c4233e840dc2a63727dc9c8" type="image/svg+xml" />
+    <link rel="manifest" href="manifest.json?v=36c6dd5e2f4552c08c4233e840dc2a63727dc9c8" />
+    <link rel="stylesheet" href="styles.css?v=36c6dd5e2f4552c08c4233e840dc2a63727dc9c8" />
+    <script type="module" src="app.js?v=36c6dd5e2f4552c08c4233e840dc2a63727dc9c8"></script>
   </head>
   <body data-mode="write" data-color="salbei">
     <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
@@ -236,6 +236,13 @@
                   <svg class="icon" aria-hidden="true"><use href="#repeat"/></svg>
                   Korrigieren
                 </button>
+                <a id="sourceLink" class="button outline" aria-keyshortcuts="8" hidden
+                   target="_blank" rel="noopener noreferrer" aria-label="Quelle in neuem Tab öffnen">
+                  <kbd aria-hidden="true">8</kbd> Quelle
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M14 4h6v6M20 4 10 14M10 5H5a1 1 0 0 0-1 1v13a1 1 0 0 0 1 1h13a1 1 0 0 0 1-1v-5"/>
+                  </svg>
+                </a>
                 <button id="next" type="button" class="primary">
                   <kbd aria-hidden="true">9</kbd>
                   <span>Weiter</span> <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
@@ -280,8 +287,8 @@
         </svg>
         Quiztöne
       </label>
-      <audio id="correctMeow" src="audio/richtig.mp3?v=408c8a00b944b8c87483678bf0697a9a5584a24d" preload="auto" hidden></audio>
-      <audio id="wrongMeow" src="audio/falsch.mp3?v=408c8a00b944b8c87483678bf0697a9a5584a24d" preload="auto" hidden></audio>
+      <audio id="correctMeow" src="audio/richtig.mp3?v=36c6dd5e2f4552c08c4233e840dc2a63727dc9c8" preload="auto" hidden></audio>
+      <audio id="wrongMeow" src="audio/falsch.mp3?v=36c6dd5e2f4552c08c4233e840dc2a63727dc9c8" preload="auto" hidden></audio>
     </main>
 
     <footer>

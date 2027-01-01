@@ -1,8 +1,8 @@
 import {
   canCorrectAnswer, checkAnswer, grammarExercises, isCloze, makeQuestions, poolFor, quizEntries, quizFiles,
   reopenQuestion, saveAnswer, shortcutDigit,
-} from "./training.mjs?v=408c8a00b944b8c87483678bf0697a9a5584a24d";
-import { checkMathAnswer, makeMathQuestions } from "./math.mjs?v=408c8a00b944b8c87483678bf0697a9a5584a24d";
+} from "./training.mjs?v=36c6dd5e2f4552c08c4233e840dc2a63727dc9c8";
+import { checkMathAnswer, makeMathQuestions } from "./math.mjs?v=36c6dd5e2f4552c08c4233e840dc2a63727dc9c8";
 
 const $ = (selector) => document.querySelector(selector);
 const modeButtons = document.querySelectorAll("#modes button, #vocabularyTabs button");
@@ -175,7 +175,7 @@ function switchMath(operation, kind) {
 
 async function loadQuiz() {
   const lists = await Promise.all(quizFiles.map(async (name) => {
-    const response = await fetch(`quiz/${name}.json?v=408c8a00b944b8c87483678bf0697a9a5584a24d`);
+    const response = await fetch(`quiz/${name}.json?v=36c6dd5e2f4552c08c4233e840dc2a63727dc9c8`);
     if (!response.ok) throw new Error(name + " · HTTP " + response.status);
     return response.json();
   }));
@@ -185,7 +185,7 @@ async function loadQuiz() {
 async function loadGrammar() {
   const names = Object.keys(grammarExercises).filter((name) => name !== "definite");
   return Object.fromEntries(await Promise.all(names.map(async (name) => {
-    const response = await fetch(`grammar/${name}.json?v=408c8a00b944b8c87483678bf0697a9a5584a24d`);
+    const response = await fetch(`grammar/${name}.json?v=36c6dd5e2f4552c08c4233e840dc2a63727dc9c8`);
     if (!response.ok) throw new Error(name + " · HTTP " + response.status);
     return [name, await response.json()];
   })));
@@ -556,6 +556,10 @@ function renderFeedback(question, answer) {
   $("#feedbackActions").hidden = !answer;
   const correction = $("#correction");
   correction.hidden = !canCorrectAnswer(round);
+  const sourceLink = $("#sourceLink");
+  sourceLink.hidden = mode !== "germany" || !answer;
+  if (sourceLink.hidden) sourceLink.removeAttribute("href");
+  else sourceLink.href = question.entry.source;
   if (!answer) return;
 
   setShortcut(correction, mode !== "write");
@@ -575,14 +579,6 @@ function renderFeedback(question, answer) {
     const verdict = document.createElement("strong");
     verdict.textContent = answer.correct ? "Richtig!" : "Richtig wäre „" + question.expected + "“.";
     line.append(verdict, " " + (question.entry.explanation ?? articleRules[question.expected]));
-    if (mode === "germany") {
-      const link = document.createElement("a");
-      link.href = question.entry.source;
-      link.target = "_blank";
-      link.rel = "noopener noreferrer";
-      link.textContent = "Quelle ↗";
-      line.append(" ", link);
-    }
     note.append(line);
     return;
   }
@@ -890,10 +886,10 @@ document.addEventListener("keydown", (event) => {
   }
   if (!digit) return;
   // Several modes share the same numbers. Only activate a visible, enabled action.
-  for (const button of section.querySelectorAll(`button[aria-keyshortcuts="${digit}"]:enabled`)) {
-    if (button.closest("[hidden]")) continue;
+  for (const action of section.querySelectorAll(`[aria-keyshortcuts="${digit}"]:not(:disabled)`)) {
+    if (action.closest("[hidden]")) continue;
     event.preventDefault();
-    button.click();
+    action.click();
     return;
   }
 });
@@ -924,7 +920,7 @@ $("#reload").addEventListener("click", () => {
 async function init() {
   restorePreferences();
   $("#loadText").textContent = "Wörter werden geladen …";
-  const response = await fetch("dictionary.json?v=408c8a00b944b8c87483678bf0697a9a5584a24d");
+  const response = await fetch("dictionary.json?v=36c6dd5e2f4552c08c4233e840dc2a63727dc9c8");
   if (!response.ok) throw new Error("Wörterbuch · HTTP " + response.status);
   dictionary = await response.json();
   if (!dictionary.entries?.length) throw new Error("Das Wörterbuch ist leer.");
